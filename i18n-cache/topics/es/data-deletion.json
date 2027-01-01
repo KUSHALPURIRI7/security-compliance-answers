@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "En una auditoría SOC 2, el auditor evalúa si su empresa ha establecido controles efectivos para gestionar el ciclo de vida de la información confidencial, centrándose específicamente en los criterios de eliminación. Los revisores buscan evidencia de que usted cuenta con un proceso documentado y repetible para purgar datos tras la finalización de un contrato o a solicitud del cliente, asegurando que la información sea irrecuperable. Desean verificar que estos controles no sean solo políticas escritas, sino que se ejecuten de manera consistente durante el período de revisión. Una respuesta sólida demuestra madurez operativa y supervisión interna, proporcionando al auditor la garantía necesaria de que sus prácticas de manejo de datos mitigan eficazmente los riesgos de acceso no autorizado.",
+  "requirement": "Para satisfacer los requisitos de SOC 2, su empresa debe demostrar que existen controles efectivos que previenen el acceso o la divulgación no autorizada durante la eliminación de datos. Según C1.2, usted debe garantizar que la eliminación de información confidencial se alinee con sus compromisos de confidencialidad declarados. Además, CC6.5 exige que los activos físicos solo se retiren del servicio una vez que todos los datos se hayan vuelto irrecuperables. Usted debe aplicar estos procesos de manera consistente en bases de datos primarias, copias de seguridad secundarias y cualquier dato en poder de subprocesadores externos. Los auditores evaluarán si sus procedimientos están documentados, aprobados y ejecutados efectivamente durante todo el período de informe. Debe proporcionar evidencia de que los datos se purgan permanentemente y que el proceso de eliminación es verificado por la gerencia para mitigar el riesgo de fuga de datos después de que concluye un contrato de servicio. Recuerde que los criterios de SOC 2 se centran en los resultados y no en tecnologías específicas.",
+  "template": "Tras la [contract end date] o la recepción de una solicitud formal, [Company name] ejecuta un procedimiento de destrucción de datos. Iniciamos una eliminación definitiva de los datos del cliente de nuestra [primary database] y activamos una purga de las copias de seguridad de [backup frequency]. Notificamos a todos los subprocesadores relevantes para que realicen una eliminación equivalente. Una vez completado, emitimos un [certificate type] al cliente como verificación. Nos aseguramos de que todos los medios físicos sean saneados según los estándares de la industria antes de su eliminación. Todas las actividades de eliminación se registran y revisan por [department] para garantizar el cumplimiento de nuestros compromisos internos de confidencialidad.",
+  "evidence": [
+   "Documento de política de eliminación de datos",
+   "Procedimiento operativo estándar para la purga de datos",
+   "Muestra de certificado de confirmación de eliminación",
+   "Registros de confirmación de eliminación de subprocesadores",
+   "Registros de eliminación de activos"
+  ],
+  "mistakes": [
+   "No incluir las copias de seguridad en el alcance de la eliminación",
+   "Descuidar la obtención de confirmación de eliminación por parte de los subprocesadores",
+   "Falta de evidencia que demuestre la revisión gerencial de la eliminación"
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require specific software for deletion?",
+    "a": "No. SOC 2 se basa en resultados. Debemos demostrar que nuestro método elegido vuelve los datos efectivamente irrecuperables, alineándose con nuestros compromisos de confidencialidad y el requisito de descontinuar las protecciones solo después de que los datos sean destruidos."
+   },
+   {
+    "q": "How is the effectiveness of deletion tested?",
+    "a": "La efectividad se valida mediante auditorías internas y revisiones gerenciales de los registros de eliminación, asegurando que los procedimientos tanto para la eliminación lógica de datos como para la eliminación de medios físicos se sigan de manera consistente."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Para una certificación ISO 27001, esta pregunta evalúa su Sistema de Gestión de Seguridad de la Información (ISMS) y su adhesión a las políticas establecidas sobre la eliminación de información. El auditor verifica que usted haya identificado todos los activos de información y haya implementado medidas técnicas para eliminarlos o destruirlos de forma segura, en cumplimiento con las obligaciones legales y contractuales. Buscan pruebas de que sus procesos para la gestión del ciclo de vida de los activos son consistentes, documentados y revisados regularmente para verificar su eficacia. Una respuesta de alta calidad demuestra que usted trata la eliminación de datos como un procedimiento de seguridad crítico, asegurando que su empresa mantenga la confidencialidad e integridad de la información durante todo su ciclo de vida dentro de su entorno controlado.",
+  "requirement": "ISO/IEC 27001:2022 requiere un Sistema de Gestión de Seguridad de la Información que aborde todo el ciclo de vida de la información. El control A.8.10 (Eliminación de información) exige que la información se elimine cuando ya no sea necesaria, siguiendo un proceso definido. Además, A.7.14 (Eliminación segura o reutilización de equipos) requiere que los equipos que contienen medios de almacenamiento sean saneados o destruidos para evitar fugas de información. Las empresas deben definir períodos de retención y métodos de eliminación claros dentro de sus políticas. Esto asegura que los datos no se retengan indefinidamente y que el proceso de eliminación sea robusto, verificable y esté alineado con el marco de gestión de riesgos más amplio de la empresa y su Declaración de Aplicabilidad documentada.",
+  "template": "De acuerdo con nuestro ISMS, [Company name] mantiene una política de retención de datos que activa la eliminación tras [trigger event]. Utilizamos [deletion tool/method] para asegurar el borrado lógico de los datos de [systems]. Para el hardware físico, seguimos A.7.14 utilizando [disposal method] para asegurar que los datos sean irrecuperables. Mantenemos un [log type] para registrar la fecha y el método de eliminación. Cuando los servicios finalizan, realizamos una purga final de datos en todos los entornos, incluyendo [backup locations]. Proporcionamos [documentation type] al cliente como evidencia de que su información ha sido eliminada de forma segura de nuestros sistemas.",
+  "evidence": [
+   "Política de retención y eliminación de datos",
+   "Extracto de la Declaración de Aplicabilidad",
+   "Registros de eliminación de equipos",
+   "Evidencia de scripts de eliminación lógica",
+   "Informe de auditoría interna sobre el ciclo de vida de los datos"
+  ],
+  "mistakes": [
+   "Aplicación inconsistente de los períodos de retención",
+   "Ignorar los requisitos de eliminación de medios físicos en el ISMS",
+   "Falta de verificación documentada para la eliminación de datos de subprocesadores"
+  ],
+  "faq": [
+   {
+    "q": "Is a certificate of destruction mandatory?",
+    "a": "Aunque no se menciona explícitamente, A.8.10 requiere evidencia de que la información ha sido eliminada. Proporcionar un certificado o registro formal es una forma estándar de demostrar el cumplimiento ante los auditores."
+   },
+   {
+    "q": "How does this relate to the Statement of Applicability?",
+    "a": "Nuestra Declaración de Aplicabilidad confirma que A.8.10 y A.7.14 son controles activos dentro de nuestro ISMS, lo que significa que estamos formalmente comprometidos con estas prácticas específicas de eliminación y borrado."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el DPDP Act, esta consulta está diseñada para evaluar su preparación para cumplir con las obligaciones legales relativas a la eliminación de datos personales. Un revisor o la Data Protection Board evaluará si usted cuenta con los mecanismos técnicos y procedimentales para cumplir con la solicitud de eliminación de un titular de datos o para borrar los datos una vez que se haya cumplido el propósito específico del procesamiento. Buscan evidencia de que sus sistemas pueden localizar y eliminar permanentemente los datos en toda su infraestructura. Una respuesta sólida demuestra su compromiso con los derechos del titular de los datos y su capacidad organizacional para mantener el cumplimiento bajo el marco regulatorio próximo.",
+  "requirement": "El DPDP Act, 2023, pone un énfasis significativo en los derechos de los titulares de los datos. La Section 8(7) exige que un fiduciario de datos elimine los datos personales tras la retirada del consentimiento o cuando el propósito del procesamiento ya no se cumpla, a menos que la ley exija su retención. Además, el fiduciario debe garantizar que cualquier procesador de datos que actúe en su nombre también realice esta eliminación. La Section 12 establece el derecho del titular de los datos a la corrección y eliminación. Las empresas deben estar preparadas para atender estas solicitudes y mantener procesos transparentes para la eliminación segura de datos una vez que la base legal para el procesamiento deje de existir.",
+  "template": "Como fiduciario de datos, [Company name] se está preparando para el cumplimiento total del DPDP Act. Tras [request or contract end], iniciamos la eliminación de los datos personales. Nos aseguramos de que todos los [systems] sean purgados y que nuestros [subprocessors] reciban instrucciones de eliminar los datos de acuerdo con la Section 8(7). Mantenemos un [tracking system] para documentar el cumplimiento de las solicitudes de eliminación. Estamos actualizando nuestros flujos de trabajo internos para asegurar que podamos verificar y confirmar la finalización de estas eliminaciones, respaldando los derechos del titular de los datos bajo la Section 12 a medida que nos acercamos a la fecha de entrada en vigor.",
+  "evidence": [
+   "Flujo de trabajo de solicitud de eliminación de datos",
+   "Actualización de la política de privacidad interna",
+   "Cláusulas del acuerdo de procesamiento de datos con subprocesadores",
+   "Registro de solicitudes de eliminación",
+   "Mapa de inventario de datos"
+  ],
+  "mistakes": [
+   "No tener en cuenta los datos almacenados por procesadores externos",
+   "Falta de un proceso definido para manejar la retirada del consentimiento",
+   "Confundir las obligaciones de retención con los requisitos de procesamiento"
+  ],
+  "faq": [
+   {
+    "q": "Are these obligations currently enforceable?",
+    "a": "El DPDP Act fue promulgado en 2023, y las obligaciones específicas serán aplicables a partir del 13 de mayo de 2027. Actualmente estamos alineando nuestros sistemas para cumplir con estos requisitos para esa fecha."
+   },
+   {
+    "q": "Do we need to notify the customer after deletion?",
+    "a": "Sí, la Section 12 y la Section 8(7) implican una necesidad de transparencia. Proporcionamos una confirmación de eliminación para asegurar que el titular de los datos sea informado de que su solicitud ha sido atendida."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "En el contexto del GDPR, esta pregunta aborda el requisito fundamental para que los procesadores de datos ayuden a los controladores a cumplir con el 'Derecho de supresión' y las obligaciones contractuales al final del ciclo de vida del servicio. El delegado de protección de datos de un cliente de la UE necesita confirmar que usted cuenta con procedimientos documentados para eliminar o devolver todos los datos personales tras una solicitud o la finalización del contrato, según lo requerido por su acuerdo de procesamiento de datos. Quieren asegurarse de que usted haya verificado métodos técnicos para prevenir la retención no autorizada. Una respuesta clara demuestra que usted respeta la autoridad del controlador sobre los datos y cuenta con las salvaguardas necesarias para evitar la proliferación de datos.",
+  "requirement": "El GDPR Article 17 otorga a los interesados el derecho a la supresión, mientras que el Article 28(3) impone obligaciones estrictas a los procesadores. Un procesador debe, a elección del controlador, eliminar o devolver todos los datos personales al controlador después de finalizar la prestación de servicios y eliminar las copias existentes, a menos que el derecho de la Unión o de los Estados miembros exija su almacenamiento. Estas medidas deben ser apropiadas al riesgo, según lo exigido por el Article 32. Las empresas deben tener procedimientos documentados para asegurar que la eliminación sea exhaustiva, incluyendo todas las copias de seguridad y los datos procesados por subprocesadores, y proporcionar a los controladores la evidencia necesaria para demostrar el cumplimiento durante las auditorías.",
+  "template": "Bajo nuestro Acuerdo de Procesamiento de Datos, [Company name] actúa como procesador. Tras la finalización del contrato, seguimos nuestro [standard procedure] para eliminar todos los datos del cliente de los [primary systems] y [backup repositories]. Nos aseguramos de que nuestros subprocesadores realicen la misma eliminación, según lo requerido por el Article 28(3). Proporcionamos al controlador [confirmation document] como prueba de finalización. Para solicitudes individuales de supresión bajo el Article 17, ejecutamos la eliminación dentro de [timeframe] y notificamos al controlador. Todos los procesos están diseñados para cumplir con los estándares de seguridad del Article 32, asegurando que los datos sean eliminados permanentemente y sean irrecuperables.",
+  "evidence": [
+   "Plantilla de Acuerdo de Procesamiento de Datos (DPA)",
+   "Procedimiento de eliminación documentado",
+   "Lista de subprocesadores con términos de eliminación",
+   "Registros de solicitudes de supresión de datos",
+   "Certificado de destrucción de datos"
+  ],
+  "mistakes": [
+   "Olvidar incluir los datos almacenados en copias de seguridad o registros",
+   "No proporcionar evidencia del cumplimiento de los subprocesadores",
+   "No alinear los plazos de eliminación con las obligaciones del DPA"
+  ],
+  "faq": [
+   {
+    "q": "Is a certificate of destruction required by GDPR?",
+    "a": "El GDPR no exige un certificado específico, pero el Article 28(3) requiere que ayudemos al controlador a demostrar el cumplimiento. Un certificado es la forma más efectiva de proporcionar esta evidencia."
+   },
+   {
+    "q": "What happens if we have a legal obligation to keep data?",
+    "a": "El Article 28(3) permite la retención si el derecho de la Unión o de los Estados miembros lo exige. Documentamos la base legal específica para cualquier dato retenido para asegurar la transparencia con el controlador."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Para el cumplimiento de HIPAA, esta pregunta se centra en su rol como socio comercial (Business Associate) en la salvaguarda de la información de salud protegida (PHI) a través de su disposición final. El oficial de cumplimiento de una entidad cubierta está verificando que usted mantenga políticas estrictas para la eliminación segura de PHI, asegurando que los medios y registros electrónicos se vuelvan inaccesibles cuando ya no sean necesarios. Están evaluando su adhesión a los requisitos de la regla de seguridad para la eliminación de activos electrónicos a fin de evitar la divulgación no autorizada. Una respuesta sólida demuestra que usted ha implementado procedimientos rigurosos y auditables que protegen la privacidad del paciente y cumplen con sus obligaciones legales de gestionar la PHI de forma segura hasta su destrucción permanente.",
+  "requirement": "HIPAA requiere que los Business Associates implementen salvaguardas robustas para la Información de Salud Protegida (PHI). Bajo 45 CFR 164.310(d)(2)(i), la eliminación de ePHI y los medios en los que se almacena es una especificación de implementación requerida. Los Business Associates deben abordar la disposición final de la PHI en sus contratos según 45 CFR 164.504(e). Esto incluye asegurar que la PHI sea devuelta o destruida tras la finalización del contrato. La empresa debe documentar el proceso de eliminación, asegurando que los métodos utilizados vuelvan la ePHI ilegible, indecifrable y que no pueda ser reconstruida, evitando así el acceso no autorizado durante el ciclo de vida de eliminación.",
+  "template": "Como Business Associate, [Company name] se adhiere a 45 CFR 164.310(d)(2)(i) con respecto a la eliminación de ePHI. Tras la finalización del contrato, seguimos nuestra [disposal policy] para destruir de forma segura toda la ePHI almacenada en [databases] y [backup media]. Utilizamos [sanitization method] para asegurar que los datos sean irrecuperables. Ejecutamos estas acciones según nuestro Business Associate Agreement bajo 45 CFR 164.504(e). Mantenemos [disposal logs] que documentan la fecha, el método y el personal involucrado en la destrucción. Se proporciona un [confirmation report] formal a la entidad cubierta para verificar que toda la PHI ha sido destruida de acuerdo con nuestras obligaciones de seguridad.",
+  "evidence": [
+   "Copia del Business Associate Agreement (BAA)",
+   "Política de eliminación de ePHI",
+   "Registros de saneamiento de medios",
+   "Documentación de registros de eliminación",
+   "Verificación de la destrucción por parte de sub-business associates"
+  ],
+  "mistakes": [
+   "Tratar la especificación de eliminación como 'abordable' sin la documentación adecuada",
+   "No sanear los medios de almacenamiento utilizados para copias de seguridad",
+   "Documentación incompleta del proceso de destrucción"
+  ],
+  "faq": [
+   {
+    "q": "Is the disposal rule mandatory?",
+    "a": "Sí. 45 CFR 164.310(d)(2)(i) es una especificación de implementación 'Requerida', lo que significa que debemos tener una política y un procedimiento formales para la disposición final de la ePHI y los medios en los que se almacena."
+   },
+   {
+    "q": "How is 'destruction' defined under HIPAA?",
+    "a": "HIPAA requiere que el método vuelva la PHI ilegible, indecifrable y que no pueda ser reconstruida. Utilizamos saneamiento estándar de la industria o destrucción física para cumplir con este alto umbral."
+   }
+  ]
+ }
+}

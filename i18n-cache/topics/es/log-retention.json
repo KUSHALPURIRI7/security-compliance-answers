@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo determina y gestiona su empresa los periodos de retención de los registros de seguridad para garantizar una visibilidad adecuada para el monitoreo de anomalías y la investigación de incidentes? Los auditores buscan evidencia de que la retención de registros no es arbitraria, sino que está alineada con la necesidad de detectar accesos no autorizados o irregularidades en el sistema, tal como lo requieren los Trust Services Criteria. Específicamente, desean verificar que los registros se conserven el tiempo suficiente para respaldar el análisis retrospectivo de eventos de seguridad, asegurando que cualquier anomalía identificada mediante el monitoreo pueda rastrearse hasta su causa raíz dentro del alcance del entorno operativo del sistema.",
+  "requirement": "Bajo el marco SOC 2, específicamente el CC7.2 relacionado con el monitoreo de anomalías, las entidades deben implementar procesos para monitorear los componentes del sistema en busca de anomalías. Si bien los criterios no dictan un número específico de días para la retención de registros, el requisito se basa en resultados. Las organizaciones deben definir un periodo de retención que permita la identificación, investigación y análisis efectivos de los eventos de seguridad. El diseño del control debe garantizar que los registros se conserven de manera que respalden la detección de cambios no autorizados o actividades sospechosas. Los auditores esperan que la organización documente la justificación del periodo de retención elegido, demostrando que es suficiente para cumplir con los objetivos de monitoreo y que el acceso a estos registros está restringido al personal autorizado para mantener su integridad.",
+  "template": "Mantenemos los registros de seguridad durante [number] días en nuestra [log management platform] para respaldar el monitoreo de anomalías como parte de nuestro compromiso con la seguridad del sistema. El acceso a estos registros está estrictamente limitado a [role/team] mediante [access control method]. Los registros se rotan automáticamente según nuestra política de retención definida, y realizamos revisiones periódicas para garantizar que nuestra configuración de registro siga siendo efectiva para detectar posibles eventos de seguridad. Para el archivo a largo plazo, los registros se trasladan a [storage location] con [encryption method] habilitado para garantizar la confidencialidad e integridad de la pista de auditoría.",
+  "evidence": [
+   "Documento de política de retención de registros",
+   "Captura de pantalla de la configuración de la herramienta de registro",
+   "Lista de control de acceso para el almacenamiento de registros",
+   "Evidencia de rotación automatizada de registros",
+   "Muestra de archivos de registro archivados"
+  ],
+  "mistakes": [
+   "Establecer un periodo de retención sin una justificación documentada.",
+   "No restringir el acceso a la plataforma de registro.",
+   "Ignorar los registros de sistemas periféricos o que no son de producción."
+  ],
+  "faq": [
+   {
+    "q": "¿Exige SOC 2 una duración de retención específica?",
+    "a": "No. SOC 2 no es prescriptivo. Debe definir un periodo de retención que le permita cumplir con su compromiso de monitoreo de anomalías y respuesta a incidentes. El auditor evalúa si la duración elegida es razonable dado su perfil de riesgo específico."
+   },
+   {
+    "q": "¿Qué evidencia demuestra que mi retención de registros es suficiente?",
+    "a": "Proporcione documentación que muestre sus configuraciones de retención, controles de acceso y evidencia de que los registros se están generando y almacenando según lo previsto. Demostrar un proceso para revisar estos registros en busca de anomalías también es fundamental para el cumplimiento."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo gestiona el ciclo de vida de los registros de seguridad, incluyendo su generación, almacenamiento y protección, para cumplir con los requisitos de su Sistema de Gestión de Seguridad de la Información (ISMS)? Los auditores evaluarán cómo equilibra la necesidad de pistas de auditoría con el requisito de proteger los registros. La consulta se centra en si sus prácticas de registro son coherentes con su Declaración de Aplicabilidad, asegurando que los datos de registro no solo se recopilen, sino que también estén protegidos contra alteraciones no autorizadas, pérdidas o eliminación prematura durante todo el ciclo de vida de retención.",
+  "requirement": "ISO/IEC 27001:2022 requiere que las organizaciones establezcan controles para el registro y la protección de registros. Bajo el A.8.15, las organizaciones deben implementar registros para documentar actividades, excepciones y eventos de seguridad. Complementando esto, el A.5.33 exige la protección de los registros para garantizar que estén disponibles cuando se necesiten y protegidos contra el acceso no autorizado o la manipulación. La organización debe definir y documentar los periodos de retención de los registros de seguridad en función de los requisitos comerciales y las obligaciones legales. Estos registros deben almacenarse en un entorno seguro donde se mantenga su integridad y se controle el acceso. La organización debe demostrar que estos controles funcionan según lo previsto en la documentación de su ISMS.",
+  "template": "De acuerdo con nuestro ISMS, implementamos registros en toda nuestra infraestructura para capturar eventos relevantes para la seguridad, tal como se describe en nuestra política de registro. Los registros se conservan durante [duration] dentro de [system name] para cumplir con nuestros requisitos operativos y de auditoría. Garantizamos la protección de estos registros bajo el A.5.33 utilizando [encryption/access control] para evitar modificaciones o eliminaciones no autorizadas. Nuestro cronograma de retención se revisa [frequency] para garantizar la alineación con nuestras necesidades comerciales y obligaciones de cumplimiento. Todo acceso a los almacenes de registros se registra y monitorea para garantizar la rendición de cuentas.",
+  "evidence": [
+   "Política y procedimiento de registro",
+   "Extracto de la Declaración de Aplicabilidad",
+   "Configuración del sistema para la retención de registros",
+   "Registros de acceso para el sistema de gestión de registros",
+   "Evidencia de verificaciones periódicas de integridad de registros"
+  ],
+  "mistakes": [
+   "Aplicar el mismo periodo de retención a todos los tipos de registros.",
+   "Carecer de una política documentada para la protección de registros.",
+   "No alinear la retención con la Declaración de Aplicabilidad."
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo determina ISO 27001 la retención de registros?",
+    "a": "ISO 27001 no exige una duración específica. Debe determinar el periodo de retención en función de su evaluación de riesgos y requisitos comerciales, documentando esto en sus políticas internas y en la Declaración de Aplicabilidad."
+   },
+   {
+    "q": "¿Cuál es el enfoque del A.5.33 con respecto a los registros?",
+    "a": "El A.5.33 se centra en la protección de los registros. Para los registros, esto significa garantizar que los datos no sean manipulados, estén protegidos contra el acceso no autorizado y permanezcan disponibles durante la duración del periodo de retención definido."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Cómo garantiza su empresa que los registros de seguridad se conserven y gestionen de conformidad con los requisitos de salvaguardas de seguridad razonables y retención de datos bajo el DPDP Act y las DPDP Rules? Los clientes están evaluando si sus prácticas de registro cumplen con los estándares mínimos para proteger los datos personales. Esto incluye garantizar que los registros no se conserven indefinidamente, que estén protegidos por controles de acceso sólidos y que haya establecido un cronograma de retención claro que se alinee con las obligaciones específicas establecidas en las DPDP Rules para los procesadores y controladores de datos.",
+  "requirement": "Las DPDP Rules, 2025, específicamente la Rule 6 y la Rule 8, establecen el marco para las salvaguardas de seguridad razonables y la retención de datos. Se requiere que las organizaciones implementen registros, monitoreo y revisión como parte de sus salvaguardas de seguridad. Además, las reglas mencionan explícitamente un requisito para conservar los registros durante al menos un año para fines específicos. Las organizaciones deben garantizar que los registros estén protegidos mediante cifrado o controles de acceso y que exista un proceso claro para la eliminación de datos. Si bien muchas disposiciones se aplican a partir del 13 de mayo de 2027, las organizaciones deben alinear sus prácticas actuales de registro y retención con estos estándares para garantizar la preparación.",
+  "template": "Implementamos registros y monitoreo de seguridad como parte de nuestras salvaguardas de seguridad razonables. Nuestros registros se conservan durante un mínimo de [duration] para respaldar la respuesta a incidentes y el cumplimiento de la Rule 6 de las DPDP Rules, 2025. Protegemos estos registros utilizando [encryption/access controls] para garantizar la integridad y confidencialidad de los datos que contienen. Nuestra política de retención incluye un proceso definido para la eliminación segura de los registros una vez que el periodo de retención ha expirado. Actualmente estamos alineando nuestras prácticas internas para garantizar el pleno cumplimiento del marco DPDP antes de las fechas de implementación obligatorias.",
+  "evidence": [
+   "Política de retención y eliminación de datos",
+   "Documentación de salvaguardas de seguridad",
+   "Configuración de retención de registros",
+   "Política de control de acceso para datos de registro",
+   "Registro de revisiones de seguridad periódicas"
+  ],
+  "mistakes": [
+   "Conservar registros indefinidamente sin un propósito definido.",
+   "No implementar controles de acceso en el almacenamiento de registros.",
+   "Reclamar el cumplimiento total antes de la fecha de entrada en vigor de 2027."
+  ],
+  "faq": [
+   {
+    "q": "¿Exige el DPDP un periodo mínimo de retención de registros?",
+    "a": "Sí, las DPDP Rules, 2025, mencionan una retención mínima de un año de ciertos registros para fines específicos. Las organizaciones deben documentar su cronograma de retención para reflejar este requisito."
+   },
+   {
+    "q": "¿Qué salvaguardas se requieren para el almacenamiento de registros?",
+    "a": "La Rule 6 requiere salvaguardas de seguridad razonables, incluyendo cifrado, control de acceso y monitoreo. Debe asegurarse de que los almacenes de registros estén protegidos contra el acceso no autorizado y la manipulación."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo garantiza que sus prácticas de registro respeten los principios de limitación de almacenamiento y seguridad del procesamiento según lo requerido por el GDPR? Los clientes que actúan como controladores de datos necesitan verificar que usted, como procesador, no conserve registros que contengan datos personales durante más tiempo del necesario para el propósito para el cual fueron procesados. Debe demostrar que su infraestructura de registro incluye medidas técnicas y organizativas apropiadas para garantizar la confidencialidad, integridad y disponibilidad continuas de los registros, al tiempo que se adhiere al principio de minimización de datos.",
+  "requirement": "Bajo el GDPR Article 5, los datos personales deben mantenerse de una forma que permita la identificación de los interesados durante no más tiempo del necesario para los fines para los cuales se procesan los datos personales. El Article 32 requiere la implementación de medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo, lo que incluye la capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas de procesamiento. Para los registros de seguridad, esto significa equilibrar la necesidad de monitoreo de seguridad con la obligación de limitar el almacenamiento. Las organizaciones deben definir periodos de retención claros, implementar controles de acceso y garantizar que los registros se procesen de manera que proteja los derechos de los interesados.",
+  "template": "Gestionamos los registros de seguridad de acuerdo con nuestras obligaciones bajo el GDPR Article 5 y el Article 32. Conservamos los registros durante [duration], que es el periodo mínimo necesario para respaldar nuestras capacidades de monitoreo de seguridad y respuesta a incidentes. Implementamos medidas técnicas, como [encryption/pseudonymisation], para proteger los datos dentro de estos registros. El acceso está restringido al personal autorizado y realizamos revisiones periódicas para garantizar que nuestra retención de registros siga cumpliendo con el principio de limitación de almacenamiento. No conservamos registros durante más tiempo del requerido para nuestros fines de seguridad legítimos.",
+  "evidence": [
+   "Acuerdo de procesamiento de datos",
+   "Política de retención de registros",
+   "Documentación de medidas técnicas (p. ej., cifrado)",
+   "Registros de auditoría de control de acceso",
+   "Registro de actividades de procesamiento (ROPA)"
+  ],
+  "mistakes": [
+   "Almacenar registros indefinidamente sin una justificación comercial.",
+   "Incluir datos personales innecesarios en los registros de seguridad.",
+   "No documentar la base legal para la retención de registros."
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo equilibro el registro de seguridad con la limitación de almacenamiento del GDPR?",
+    "a": "Defina un periodo de retención específico basado en sus necesidades de seguridad. Documente este periodo en su política y asegúrese de que los registros se purguen o anonimicen automáticamente una vez que expire el periodo."
+   },
+   {
+    "q": "¿Se consideran los registros de seguridad como datos personales bajo el GDPR?",
+    "a": "Si los registros contienen direcciones IP, nombres de usuario u otros identificadores que pueden vincularse a una persona física, son datos personales. Debe aplicar los principios del GDPR a estos registros."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Cómo implementa su empresa controles de auditoría para registrar y examinar la actividad en sistemas que contienen ePHI, y cómo gestiona la retención de estos registros de auditoría? Las entidades cubiertas por HIPAA deben garantizar que sus socios comerciales mantengan pistas de auditoría suficientes para detectar accesos no autorizados o modificaciones a la información de salud. Debe demostrar que sus prácticas de retención de registros son coherentes con el requisito de conservar la documentación durante seis años, como se especifica en la HIPAA Security Rule, y que estos registros están protegidos contra el acceso no autorizado.",
+  "requirement": "La HIPAA Security Rule, específicamente 45 CFR 164.312(b), requiere la implementación de controles de auditoría que registren y examinen la actividad en los sistemas de información que contienen o utilizan información de salud protegida electrónica (ePHI). Si bien la implementación técnica específica es abordable, la organización debe documentar su proceso de toma de decisiones. Además, 45 CFR 164.316(b)(2)(i) requiere que la documentación requerida se conserve durante seis años a partir de la fecha de su creación o la fecha en que estuvo vigente por última vez. Las organizaciones deben garantizar que los registros de auditoría, como parte de su documentación de seguridad y mecanismos de control de auditoría, se mantengan y protejan de acuerdo con estos estándares para garantizar la integridad del entorno de ePHI.",
+  "template": "Mantenemos controles de auditoría según lo requerido por 45 CFR 164.312(b) para monitorear la actividad en sistemas que manejan ePHI. Nuestros registros se conservan durante [duration], asegurando que cumplimos con nuestros requisitos de retención de documentación bajo 45 CFR 164.316(b)(2)(i). Protegemos estos registros utilizando [encryption/access control] para garantizar que estén disponibles para fines de auditoría y protegidos contra el acceso no autorizado. Realizamos revisiones periódicas de estos registros para detectar posibles incidentes de seguridad. Nuestra política de retención está documentada y se revisa [frequency] para garantizar que siga siendo efectiva y alineada con los requisitos de HIPAA.",
+  "evidence": [
+   "Política de control de auditoría",
+   "Documentación de la evaluación de riesgos de HIPAA",
+   "Cronograma de retención de registros",
+   "Configuración de control de acceso",
+   "Evidencia de revisión periódica de registros de auditoría"
+  ],
+  "mistakes": [
+   "Confundir la retención de registros del sistema con la regla de documentación de seis años.",
+   "No documentar la justificación de la configuración de retención de registros.",
+   "Carecer de evidencia de revisiones periódicas de registros de auditoría."
+  ],
+  "faq": [
+   {
+    "q": "¿Exige HIPAA conservar todos los registros durante seis años?",
+    "a": "HIPAA requiere conservar la documentación requerida durante seis años. Si bien los registros de auditoría a menudo se consideran parte de esta documentación, debe documentar su política específica sobre qué registros se conservan y durante cuánto tiempo."
+   },
+   {
+    "q": "¿Qué son los controles de auditoría 'abordables'?",
+    "a": "Abordable significa que debe evaluar si el control es razonable y apropiado para su entorno. Si determina que lo es, debe implementarlo y documentar su proceso de toma de decisiones."
+   }
+  ]
+ }
+}

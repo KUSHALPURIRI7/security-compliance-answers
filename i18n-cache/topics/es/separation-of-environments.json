@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo garantiza su empresa que las actividades de desarrollo y pruebas no comprometan la seguridad o la integridad del entorno de producción? Los auditores buscan comprender los límites lógicos y físicos entre estos entornos para asegurar que los cambios estén autorizados y que los datos de producción permanezcan protegidos contra el acceso no autorizado o la modificación accidental. Esta consulta se centra en si la arquitectura de su infraestructura y sus políticas de control de acceso impiden eficazmente la interacción no autorizada entre entornos, apoyando así la integridad general del sistema y la seguridad de la información del cliente, tal como lo requieren los Trust Services Criteria.",
+  "requirement": "Bajo SOC 2, las organizaciones deben implementar una arquitectura de seguridad de acceso lógico según lo definido en CC6.1 y mantener procesos rigurosos de gestión de cambios según CC8.1. Aunque SOC 2 no exige configuraciones técnicas específicas para la separación de entornos, requiere que la organización diseñe y opere controles para evitar el acceso no autorizado a información de producción sensible. Esto requiere una clara separación lógica entre los entornos de desarrollo, pruebas y producción. Los controles deben garantizar que solo el personal autorizado tenga acceso a la producción y que los cambios pasen por un ciclo de vida de desarrollo y pruebas definido antes de su implementación. El auditor evalúa si la arquitectura restringe eficazmente el acceso a los activos de producción y si el proceso de gestión de cambios evita que el código o los cambios de configuración no verificados afecten al entorno de producción, garantizando la disponibilidad y confidencialidad del sistema.",
+  "template": "Nuestra infraestructura utiliza entornos lógicos distintos para desarrollo, pruebas y producción. El acceso al entorno de producción está restringido al personal autorizado mediante [authentication method], mientras que los entornos de desarrollo y pruebas están aislados utilizando [network/logical separation method]. Aplicamos una estricta separación de funciones; los desarrolladores no tienen acceso directo a los sistemas de producción. Todos los cambios de código siguen un ciclo de vida documentado, requiriendo [approval process] antes de la implementación. No utilizamos datos de producción reales de clientes en entornos que no sean de producción; en su lugar, utilizamos [data masking/synthetic data] para garantizar la privacidad de los datos. La arquitectura de nuestro entorno se revisa [frequency] para asegurar el cumplimiento continuo de nuestras políticas de seguridad internas.",
+  "evidence": [
+   "Diagramas de red lógica que muestran la segmentación del entorno",
+   "Matriz de control de acceso para cada entorno",
+   "Política de gestión de cambios documentada",
+   "Evidencia de registros de implementación de código",
+   "Documentación del procedimiento de enmascaramiento/anonimización de datos"
+  ],
+  "mistakes": [
+   "Conceder acceso a producción a los desarrolladores",
+   "Utilizar datos reales de clientes para pruebas",
+   "Falta de registros para el acceso entre entornos"
+  ],
+  "faq": [
+   {
+    "q": "¿Requieren separación física de los servidores?",
+    "a": "No. Utilizamos separación lógica dentro de nuestra infraestructura en la nube para aislar entornos, lo cual es una práctica común para proveedores SaaS y satisface nuestros requisitos de control interno para la seguridad de acceso lógico."
+   },
+   {
+    "q": "¿Cómo se audita el acceso a la producción?",
+    "a": "Todo acceso a los entornos de producción se registra de forma centralizada. Estos registros se revisan periódicamente para garantizar que solo el personal autorizado realice acciones aprobadas de acuerdo con nuestra política de gestión de cambios."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo mantienen la separación de los entornos de desarrollo, pruebas y producción para proteger sus activos de información? Esta pregunta aborda el riesgo de cambios no autorizados o fugas de datos resultantes de un aislamiento insuficiente. Los auditores buscan evidencia de que las actividades de desarrollo y pruebas se llevan a cabo en entornos que son lógica o físicamente distintos de la producción, asegurando que la información de prueba se maneje de forma segura y que los sistemas de producción permanezcan estables y protegidos contra interferencias no autorizadas o corrupción accidental durante el ciclo de vida del desarrollo.",
+  "requirement": "ISO/IEC 27001:2022 requiere que las organizaciones gestionen los riesgos asociados con las interacciones entre entornos. Específicamente, el Anexo A.8.31 exige la separación de los entornos de desarrollo, pruebas y producción para evitar el acceso o cambios no autorizados a los sistemas de producción. Además, el Anexo A.8.33 requiere que la información de prueba, particularmente los datos que pueden contener información sensible, esté protegida y gestionada adecuadamente. La organización debe definir e implementar controles que aseguren que el desarrollo y las pruebas no afecten la integridad de los servicios de producción. Esto implica un estricto control de acceso, gestión de configuración segura y el uso de datos saneados o sintéticos en entornos que no son de producción. El objetivo es asegurar que los entornos de producción permanezcan aislados, estables y seguros durante todo el ciclo de vida del desarrollo de software.",
+  "template": "Mantenemos una estricta separación entre los entornos de desarrollo, pruebas y producción para mitigar los riesgos de seguridad. Nuestra gestión de entornos sigue la norma ISO/IEC 27001:2022 A.8.31, utilizando [network/cloud isolation technology] para asegurar que no exista conectividad directa entre desarrollo y producción. Según A.8.33, nos aseguramos de que los datos de prueba sean [sanitized/synthetic] y nunca incluyan datos de producción reales de clientes. El acceso a la producción está estrictamente limitado a [authorized roles] utilizando [MFA/privileged access management]. Los canales de implementación están automatizados y requieren [approval steps] para evitar que código no autorizado llegue a producción. Realizamos revisiones [frequency] de la configuración de nuestro entorno para asegurar el cumplimiento de nuestras políticas de ISMS.",
+  "evidence": [
+   "Documento de arquitectura de aislamiento de entornos",
+   "Política de gestión de datos de prueba",
+   "Lista de personal autorizado por entorno",
+   "Configuraciones de red",
+   "Registros de control de cambios"
+  ],
+  "mistakes": [
+   "Compartir credenciales entre entornos",
+   "Utilizar bases de datos de producción para pruebas",
+   "Falta de procedimientos de aislamiento documentados"
+  ],
+  "faq": [
+   {
+    "q": "¿Está automatizada la separación de sus entornos?",
+    "a": "Sí, el aprovisionamiento de nuestros entornos se gestiona a través de infraestructura como código, lo que garantiza que los límites del entorno se apliquen y mantengan de manera consistente de acuerdo con nuestros estándares de seguridad."
+   },
+   {
+    "q": "¿Cómo manejan los datos de prueba?",
+    "a": "Prohibimos estrictamente el uso de datos de producción de clientes en entornos de prueba. Utilizamos herramientas automatizadas para generar datos sintéticos que imitan los esquemas de producción sin contener información personal real."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Qué medidas ha implementado para asegurar que los datos personales procesados en entornos de desarrollo o pruebas estén protegidos contra el acceso no autorizado y posibles brechas? Con las DPDP Rules, 2025 enfatizando salvaguardas de seguridad razonables, las organizaciones deben demostrar que han implementado medidas técnicas robustas para evitar el uso indebido o la exposición de datos personales durante actividades que no son de producción. Esta consulta evalúa si sus prácticas de gestión de entornos se alinean con el requisito de implementar salvaguardas como cifrado, enmascaramiento o tokenización para proteger los datos personales durante todo el ciclo de vida del desarrollo.",
+  "requirement": "Las DPDP Rules, 2025, Rule 6, exigen que los fiduciarios de datos implementen salvaguardas de seguridad razonables para proteger los datos personales. Aunque las reglas no detallan explícitamente la arquitectura de los entornos de desarrollo y producción, requieren medidas técnicas como cifrado, ofuscación, enmascaramiento o tokens virtuales para garantizar la seguridad de los datos. En consecuencia, separar los entornos es una estrategia esencial para minimizar el riesgo de exponer datos personales. Si se utilizan datos personales para pruebas, deben protegerse mediante estrictos controles de acceso y técnicas de minimización de datos. Las organizaciones deben asegurarse de que su arquitectura de seguridad impida el acceso no autorizado a los datos personales, mantenga la confidencialidad de los datos procesados en entornos que no son de producción e incluya registros y monitoreo integrales para detectar y responder a posibles incidentes de seguridad.",
+  "template": "Implementamos salvaguardas de seguridad razonables de acuerdo con las DPDP Rules, 2025. Nuestros entornos de desarrollo, pruebas y producción están aislados para garantizar la seguridad de los datos personales. Utilizamos técnicas de [encryption/masking/tokenization] para asegurar que no se expongan datos personales reales en entornos que no son de producción. El acceso a entornos que contienen datos personales está estrictamente controlado y monitoreado, con registros conservados durante [duration] según lo requerido. Nuestra arquitectura de seguridad está diseñada para evitar el acceso no autorizado y asegurar que todas las actividades de procesamiento permanezcan dentro de límites protegidos. Realizamos evaluaciones internas [frequency] para verificar que nuestras salvaguardas de seguridad sigan siendo efectivas y estén alineadas con las expectativas regulatorias.",
+  "evidence": [
+   "Política de protección de datos y privacidad",
+   "Evidencia de implementación de enmascaramiento de datos",
+   "Registros de control de acceso",
+   "Informe de evaluación de seguridad interna",
+   "Documentación de la política de retención de datos"
+  ],
+  "mistakes": [
+   "Almacenar datos en texto plano en entornos de prueba",
+   "No registrar el acceso a los datos de prueba",
+   "Permitir un acceso amplio de los desarrolladores a la producción"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo apoya su estrategia de entorno el cumplimiento de la DPDP?",
+    "a": "Al aislar estrictamente los entornos y aplicar enmascaramiento de datos a cualquier dato utilizado para pruebas, aseguramos que los datos personales nunca se expongan en sistemas que no son de producción, cumpliendo así nuestra obligación de implementar salvaguardas de seguridad razonables."
+   },
+   {
+    "q": "¿Conservan registros de acceso a los datos?",
+    "a": "Sí, mantenemos registros detallados de acceso a sistemas que contienen datos personales. Estos registros se revisan periódicamente y se conservan durante al menos un año para garantizar la rendición de cuentas y facilitar la respuesta ante incidentes."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo garantiza que los entornos de desarrollo y pruebas no comprometan la seguridad de los datos personales? El GDPR Article 32 requiere que los responsables y encargados del tratamiento implementen medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esta pregunta busca verificar que ha implementado medidas como la seudonimización o el cifrado para proteger los datos personales durante las fases de desarrollo y pruebas, asegurando así la confidencialidad e integridad continuas de los datos procesados en su entorno.",
+  "requirement": "Bajo el GDPR Article 32, la organización debe implementar medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo, incluyendo la seudonimización y el cifrado de datos personales. La separación de los entornos de desarrollo, pruebas y producción es una medida organizativa crítica para proteger la integridad y confidencialidad de los datos. Al asegurar que los datos de producción no sean accesibles dentro de los entornos de desarrollo o pruebas, o asegurando que dichos datos estén adecuadamente seudonimizados o cifrados, la organización mitiga el riesgo de procesamiento no autorizado. La organización debe ser capaz de demostrar que estos entornos están separados lógicamente, que el acceso está restringido según el principio de menor privilegio y que la eficacia de estas medidas de seguridad se prueba regularmente.",
+  "template": "Cumplimos con el GDPR Article 32 implementando medidas técnicas y organizativas apropiadas para asegurar los datos. Nuestros entornos están separados para garantizar que los datos personales estén protegidos contra el acceso no autorizado durante el desarrollo y las pruebas. Utilizamos técnicas de [pseudonymization/encryption] para cualquier dato utilizado en entornos que no son de producción para asegurar la confidencialidad e integridad de los datos personales. El acceso a los entornos de producción está estrictamente limitado al personal autorizado y está sujeto a [MFA/logging]. Realizamos pruebas [frequency] de nuestras medidas de seguridad para asegurar que sigan siendo efectivas contra riesgos en evolución y para mantener la resiliencia de nuestros sistemas de procesamiento.",
+  "evidence": [
+   "Evaluación de impacto de protección de datos (DPIA)",
+   "Especificaciones técnicas para la seudonimización de datos",
+   "Política de control de acceso",
+   "Informes de auditoría y pruebas de seguridad",
+   "Plantillas de acuerdo de procesamiento de datos (DPA)"
+  ],
+  "mistakes": [
+   "Ausencia de seudonimización para datos de prueba",
+   "Falta de evaluación de riesgos para el acceso al entorno",
+   "Registro inadecuado del acceso a la producción"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo evalúan los riesgos de la configuración de su entorno?",
+    "a": "Realizamos evaluaciones de riesgo periódicas que consideran la naturaleza, el alcance y el contexto de nuestro procesamiento. Esto nos permite implementar medidas técnicas apropiadas, como el aislamiento del entorno y el cifrado de datos, para abordar los riesgos identificados."
+   },
+   {
+    "q": "¿Está su separación de entornos lista para auditoría?",
+    "a": "Sí, mantenemos documentación de nuestra arquitectura de seguridad y controles de acceso, los cuales se revisan durante nuestras auditorías internas periódicas para asegurar el cumplimiento de los requisitos de seguridad del GDPR."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Cómo garantiza que la ePHI esté protegida cuando se realizan actividades de desarrollo y pruebas? La norma HIPAA 45 CFR 164.312(a)(1) requiere que implemente políticas y procedimientos que permitan el acceso solo a aquellas personas o programas de software a los que se les hayan otorgado derechos de acceso. Esta pregunta evalúa si su estrategia de separación de entornos evita el acceso no autorizado a información de salud protegida electrónica (ePHI) asegurando que los desarrolladores o las herramientas de prueba no tengan acceso a bases de datos de producción que contengan información sensible de pacientes.",
+  "requirement": "Bajo la HIPAA Security Rule 45 CFR 164.312(a)(1), la organización debe implementar controles de acceso para asegurar que solo las personas o programas autorizados tengan acceso a la ePHI. Aunque la regla no exige explícitamente entornos separados, el requisito de controlar el acceso hace que la separación de entornos sea una práctica estándar y necesaria para el cumplimiento de HIPAA. La organización debe asegurar que la ePHI no sea accesible en entornos de desarrollo o prueba a menos que sea necesario, y aun así, solo con la autorización adecuada. Si se utiliza ePHI, debe estar protegida por los mismos estándares de seguridad que los datos de producción. La organización debe documentar sus decisiones con respecto a estos controles, asegurando que el acceso a la ePHI esté restringido, monitoreado y auditado para evitar la divulgación o modificación no autorizada.",
+  "template": "Cumplimos con HIPAA 45 CFR 164.312(a)(1) implementando estrictos controles de acceso en todos los entornos. Los entornos de desarrollo y prueba están separados lógicamente de la producción para evitar el acceso no autorizado a la ePHI. No utilizamos ePHI real en entornos que no son de producción; en su lugar, utilizamos protocolos de [de-identification/masking]. El acceso a los sistemas de producción que contienen ePHI está restringido al personal autorizado que ha pasado por [training/clearance]. Todo acceso a la ePHI se registra y monitorea para detectar actividades no autorizadas. Documentamos nuestras decisiones de control de acceso y las revisamos [frequency] para asegurar que sigan siendo apropiadas y efectivas para proteger la información del paciente dentro de nuestros sistemas.",
+  "evidence": [
+   "Política de control de acceso para ePHI",
+   "Documento de procedimiento de desidentificación/enmascaramiento",
+   "Registros de acceso para sistemas de producción",
+   "Análisis de riesgos documentado",
+   "Registros de capacitación para el personal autorizado"
+  ],
+  "mistakes": [
+   "Almacenar ePHI en bases de datos de prueba sin cifrar",
+   "Compartir claves de producción con desarrolladores",
+   "No documentar las decisiones de control de acceso"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo evitan que los desarrolladores accedan a los datos de los pacientes?",
+    "a": "Aplicamos una estricta separación lógica y controles de acceso. Los desarrolladores no tienen acceso a las bases de datos de producción que contienen ePHI, y solo utilizamos datos desidentificados o sintéticos en nuestros entornos de desarrollo y pruebas."
+   },
+   {
+    "q": "¿Están documentadas sus decisiones de control de acceso?",
+    "a": "Sí, como lo requiere HIPAA, mantenemos documentación de nuestras políticas de control de acceso y la justificación detrás de nuestras configuraciones de seguridad, las cuales se revisan periódicamente para asegurar el cumplimiento continuo."
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo garantiza su empresa la alta disponibilidad y la redundancia? Esta pregunta busca comprender sus prácticas de resiliencia operativa y gestión de capacidad en el contexto de los criterios de Disponibilidad y Confidencialidad de SOC 2. Los auditores desean verificar que su empresa ha establecido procesos para monitorear, mantener y recuperar sus sistemas de manera efectiva. Usted debe demostrar que su infraestructura está diseñada para resistir fallos y que tiene la capacidad de cumplir con los compromisos de nivel de servicio establecidos. El enfoque está en la madurez de sus controles subyacentes en lugar de en pilas tecnológicas específicas, asegurando que su entorno permanezca disponible y con buen rendimiento para sus usuarios durante todo el periodo de informe.",
+  "requirement": "Para cumplir con los criterios de SOC 2, su empresa debe demostrar alineación con A1.1 (Gestión de capacidad) y A1.2 (Respaldo y recuperación). A1.1 requiere el mantenimiento, monitoreo y evaluación de la capacidad para asegurar que su infraestructura pueda cumplir con los compromisos de disponibilidad. Usted debe proporcionar evidencia de que realiza un seguimiento del rendimiento del sistema y escala los recursos en consecuencia. A1.2 requiere procesos documentados para protecciones ambientales y respaldo de datos para asegurar que la infraestructura de recuperación esté lista cuando sea necesario. Aunque SOC 2 no exige tecnologías específicas, usted debe proporcionar al auditor documentación, como diagramas de arquitectura, que demuestre que la redundancia está diseñada en su entorno. También debe mostrar que sus planes de recuperación se prueban regularmente para asegurar que los objetivos de disponibilidad se cumplan incluso durante una interrupción inesperada del sistema o un fallo de infraestructura.",
+  "template": "Mantenemos la disponibilidad del sistema utilizando una arquitectura multizona en las regiones de [Cloud Provider]. Nuestro proceso de gestión de capacidad, según lo definido en A1.1, implica el monitoreo continuo de [Metric Name] para asegurar que los recursos cumplan con nuestros compromisos de servicio. Realizamos respaldos automatizados de todos los datos críticos según lo requerido por A1.2, con una infraestructura de recuperación probada con una frecuencia de [Frequency]. Nuestro tiempo de actividad se rastrea a través de [Monitoring Tool], y el rendimiento histórico se documenta en nuestros registros internos. Aseguramos la redundancia para todos los servicios críticos, permitiendo la conmutación por error automática en caso de fallo de hardware o software.",
+  "evidence": [
+   "Diagrama de arquitectura que muestra la redundancia multizona",
+   "Capturas de pantalla del panel de monitoreo de capacidad",
+   "Política documentada de respaldo y recuperación",
+   "Evidencia de pruebas recientes de recuperación ante desastres",
+   "Informe de tiempo de actividad de los últimos 12 meses"
+  ],
+  "mistakes": [
+   "Afirmar un 100% de tiempo de actividad, lo cual rara vez es alcanzable",
+   "No proporcionar evidencia de pruebas de respaldos",
+   "Confundir la recuperación ante desastres con una simple alta disponibilidad"
+  ],
+  "faq": [
+   {
+    "q": "¿Necesito mostrar mi código fuente para la redundancia?",
+    "a": "No. Los auditores de SOC 2 se centran en los controles operativos y el diseño de la infraestructura, no en el código fuente subyacente. Concéntrese en proporcionar diagramas de arquitectura y evidencia del monitoreo de capacidad."
+   },
+   {
+    "q": "¿Con qué frecuencia debo probar mi infraestructura de recuperación?",
+    "a": "Aunque no se exige una frecuencia específica, la mejor práctica de la industria es al menos anualmente, o siempre que se realicen cambios significativos en el entorno de producción para asegurar el cumplimiento continuo."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo garantiza su empresa la alta disponibilidad y la redundancia? Esta pregunta evalúa su cumplimiento con los requisitos de ISO/IEC 27001:2022 con respecto a la continuidad operativa. Los revisores buscan evidencia de que su empresa ha implementado salvaguardas estructurales para prevenir interrupciones del servicio y que gestiona proactivamente la capacidad de sus instalaciones de procesamiento de información. Este es un componente fundamental de su Sistema de Gestión de Seguridad de la Información (ISMS), demostrando que ha identificado los riesgos para la disponibilidad y ha implementado los controles necesarios para mitigarlos de manera efectiva. Su respuesta debe reflejar los controles identificados en su Declaración de Aplicabilidad.",
+  "requirement": "El cumplimiento con ISO/IEC 27001:2022 requiere la adhesión a A.8.14 (Redundancia de instalaciones de procesamiento de información) y A.8.6 (Gestión de capacidad). A.8.14 requiere la implementación de componentes redundantes para asegurar que las instalaciones de procesamiento de información cumplan con los requisitos de disponibilidad. Usted debe demostrar que su arquitectura está construida para evitar puntos únicos de fallo. A.8.6 requiere que gestione la capacidad de sus recursos para prevenir la degradación del rendimiento o el fallo del sistema. Usted debe proporcionar evidencia de que monitorea la utilización de recursos y que el diseño de su infraestructura es suficiente para manejar las cargas esperadas. Estos controles deben estar documentados dentro de su ISMS, y usted debe ser capaz de producir evidencia de revisiones y pruebas regulares de estas medidas de redundancia.",
+  "template": "De acuerdo con nuestro ISMS, mantenemos la redundancia de las instalaciones de procesamiento de información según A.8.14. Nuestra infraestructura utiliza [Redundancy Strategy] para asegurar la operación continua. Gestionamos la capacidad bajo A.8.6 monitoreando [Resource Type] y escalando de acuerdo con [Scaling Policy]. Realizamos revisiones regulares de nuestros controles de capacidad y redundancia para asegurar que sigan siendo efectivos contra las amenazas actuales. Todos los componentes críticos de la infraestructura están configurados con capacidades de conmutación por error, y nuestra arquitectura se revisa con una frecuencia de [Frequency] para asegurar que cumple con nuestros objetivos de disponibilidad establecidos y los requisitos organizacionales.",
+  "evidence": [
+   "Declaración de Aplicabilidad que muestra A.8.14 y A.8.6",
+   "Minutas de reuniones de revisión de gestión de capacidad",
+   "Documentación de configuración de redundancia",
+   "Informes de monitoreo de rendimiento del sistema",
+   "Resultados de pruebas de conmutación por error de infraestructura"
+  ],
+  "mistakes": [
+   "Declarar que su empresa tiene certificación ISO cuando solo cumple con la norma",
+   "Omitir la referencia a su Declaración de Aplicabilidad",
+   "No vincular la gestión de capacidad con el monitoreo del rendimiento"
+  ],
+  "faq": [
+   {
+    "q": "¿Debo tener un sitio de recuperación ante desastres separado?",
+    "a": "ISO 27001 no exige estrictamente un sitio físico secundario, pero usted debe demostrar que su estrategia de redundancia elegida mitiga efectivamente el riesgo de pérdida de servicio según A.8.14."
+   },
+   {
+    "q": "¿La gestión de capacidad se trata solo de la CPU del servidor?",
+    "a": "No. La gestión de capacidad incluye almacenamiento, ancho de banda y rendimiento de la base de datos, todo lo cual debe ser monitoreado para asegurar la disponibilidad y resiliencia del sistema."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Cómo garantiza su empresa la alta disponibilidad y la redundancia? Bajo las DPDP Rules, 2025, esta consulta se relaciona con el requisito de 'salvaguardas de seguridad razonables' para proteger los datos personales. La Data Protection Board of India espera que las organizaciones mantengan la disponibilidad y continuidad de los datos para prevenir la pérdida o destrucción no autorizada de datos personales. Como la ley enfatiza la protección de los datos personales a lo largo de su ciclo de vida, su capacidad para mantener el tiempo de actividad y recuperarse de incidentes es un reflejo directo de su compromiso con la integridad y disponibilidad de los datos para sus titulares de datos.",
+  "requirement": "Las DPDP Rules, 2025, Rule 6 exigen la implementación de salvaguardas de seguridad razonables, lo que incluye disposiciones explícitas para respaldos y continuidad. Usted debe mantener sistemas que aseguren la disponibilidad de los datos personales, previniendo la pérdida, destrucción o daño accidental. Aunque la ley se centra en la protección de datos, mantener una alta disponibilidad es un componente necesario de su postura de seguridad más amplia. Usted debe documentar sus procedimientos para la continuidad y los respaldos de datos, asegurando que pueda restaurar el acceso a los datos personales con prontitud. Además, debe asegurarse de que sus proveedores de servicios o procesadores de datos estén contractualmente obligados a mantener estándares similares, asegurando un nivel consistente de seguridad a lo largo del ciclo de vida del procesamiento de datos.",
+  "template": "Para asegurar la disponibilidad de los datos personales según lo requerido por las DPDP Rules, 2025, hemos implementado salvaguardas de seguridad razonables, incluyendo [Backup Solution] y [Continuity Procedure]. Mantenemos sistemas redundantes para asegurar la disponibilidad de los datos y prevenir la destrucción no autorizada. Nuestros planes de continuidad se revisan con una frecuencia de [Frequency] para asegurar que podamos restaurar el acceso a los datos personales en caso de un incidente. Hemos establecido disposiciones contractuales con nuestros procesadores de datos para asegurar que se adhieran a nuestros estándares de seguridad, manteniendo la integridad y disponibilidad de los datos personales a lo largo del ciclo de vida del procesamiento.",
+  "evidence": [
+   "Política de respaldo y retención de datos",
+   "Documentación del plan de continuidad del negocio",
+   "Cláusulas contractuales para procesadores de datos",
+   "Registro de comprobaciones recientes de integridad de respaldos",
+   "Plan de respuesta a incidentes para la disponibilidad de datos"
+  ],
+  "mistakes": [
+   "Asumir que el cumplimiento con DPDP está totalmente activo antes de 2027",
+   "Ignorar el requisito de asegurar los datos en los procesadores",
+   "No documentar la retención de registros"
+  ],
+  "faq": [
+   {
+    "q": "¿DPDP requiere porcentajes de tiempo de actividad específicos?",
+    "a": "No. Las DPDP Rules se centran en 'salvaguardas de seguridad razonables'. Usted debe definir qué es razonable para su escala de datos y perfil de riesgo para prevenir la pérdida de datos."
+   },
+   {
+    "q": "¿Los respaldos se consideran 'datos personales' bajo DPDP?",
+    "a": "Sí, si contienen datos personales. Por lo tanto, los respaldos deben protegerse con las mismas salvaguardas de seguridad que los datos de producción activos."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo garantiza su empresa la alta disponibilidad y la resiliencia? Esta pregunta se dirige a su capacidad para cumplir con los requisitos del GDPR Article 32, que exige que los responsables y encargados del tratamiento implementen medidas técnicas para garantizar la confidencialidad, integridad, disponibilidad y resiliencia permanentes de los sistemas de tratamiento. Usted debe demostrar que ha considerado los riesgos para los datos que procesa y que ha implementado medidas apropiadas para restaurar la disponibilidad y el acceso a los datos personales de manera oportuna tras un incidente físico o técnico. Este es un aspecto crítico de su responsabilidad bajo el reglamento.",
+  "requirement": "El GDPR Article 32 requiere que usted implemente medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye explícitamente la capacidad de restaurar la disponibilidad y el acceso a los datos personales de manera oportuna en caso de un incidente físico o técnico. Usted debe demostrar que sus medidas de redundancia y alta disponibilidad son proporcionales al riesgo involucrado en sus actividades de procesamiento. Debe documentar sus procedimientos de prueba para probar la efectividad de estas medidas. Como procesador, debe proporcionar a sus clientes garantías suficientes de que estas medidas están implementadas, a menudo documentadas dentro de su Acuerdo de Procesamiento de Datos.",
+  "template": "Aseguramos la resiliencia de nuestros sistemas de procesamiento a través de [Redundancy Measure], lo que permite la restauración de la disponibilidad según lo requerido por el GDPR Article 32. Nuestra infraestructura está diseñada para mitigar los riesgos para los datos personales, con conmutación por error automatizada y procesos de [Backup Type]. Probamos regularmente la efectividad de estas medidas, como se documenta en nuestro [Testing Report]. Mantenemos estas medidas para asegurar que los datos personales permanezcan disponibles, incluso en caso de incidentes técnicos. Nuestras medidas de seguridad se evalúan con una frecuencia de [Frequency] para asegurar que sigan siendo apropiadas para los riesgos asociados con nuestras actividades de procesamiento.",
+  "evidence": [
+   "Resumen del Acuerdo de Procesamiento de Datos (DPA)",
+   "Evaluación de riesgos documentada para el procesamiento",
+   "Evidencia de pruebas regulares de disponibilidad",
+   "Registros de recuperación y restauración ante desastres",
+   "Especificaciones técnicas de la configuración de redundancia"
+  ],
+  "mistakes": [
+   "No vincular la disponibilidad con la evaluación de riesgos",
+   "Descuidar la prueba del proceso de restauración",
+   "Proporcionar afirmaciones de marketing genéricas en lugar de detalles técnicos"
+  ],
+  "faq": [
+   {
+    "q": "¿Qué significa 'manera oportuna' para la restauración?",
+    "a": "El GDPR no define un tiempo específico. Depende del riesgo para el interesado. Su objetivo de tiempo de recuperación (RTO) debe basarse en su evaluación de riesgos interna."
+   },
+   {
+    "q": "¿Se requiere cifrado para la disponibilidad?",
+    "a": "Aunque el cifrado es principalmente para la confidencialidad, el GDPR Article 32 lo enumera junto con la disponibilidad. Asegúrese de que sus respaldos estén cifrados para mantener la integridad y la seguridad durante la restauración."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Cómo garantiza su empresa la alta disponibilidad y la redundancia? Esta pregunta aborda su obligación como socio comercial de asegurar la protección de la información de salud protegida (PHI). Bajo la HIPAA Security Rule, usted debe asegurar que la PHI esté disponible cuando sea necesario para la entidad cubierta. Esto implica implementar medidas que le permitan continuar con los procesos comerciales críticos durante una emergencia. Su respuesta debe asegurar al cliente que su infraestructura es lo suficientemente resiliente para prevenir la pérdida no autorizada de acceso a la PHI, lo cual es esencial para la continuidad de la atención al paciente.",
+  "requirement": "Para cumplir con la HIPAA Security Rule, usted debe implementar un plan de operación en modo de emergencia según lo requerido por 45 CFR 164.308(a)(7)(ii)(C). Esta es una especificación de implementación requerida que exige que usted tenga procedimientos para permitir la continuación de los procesos comerciales críticos para la protección de la PHI mientras opera en modo de emergencia. Usted debe evaluar los riesgos para sus sistemas e implementar soluciones de redundancia o respaldo que sean razonables y apropiadas. Su documentación debe mostrar que ha considerado cómo mantener el acceso a la PHI durante los fallos del sistema y que tiene un plan para restaurar las operaciones de manera efectiva, minimizando así el impacto en la entidad cubierta.",
+  "template": "Mantenemos un plan de operación en modo de emergencia de acuerdo con 45 CFR 164.308(a)(7)(ii)(C) para asegurar la disponibilidad de la PHI. Nuestra arquitectura utiliza [Redundancy Type] para mantener los procesos críticos durante las interrupciones del sistema. Realizamos respaldos de todos los sistemas relacionados con la PHI con una frecuencia de [Frequency], y hemos verificado nuestra capacidad para restaurar estos sistemas como parte de nuestra planificación de contingencia. Nuestros procedimientos de emergencia se revisan con una frecuencia de [Frequency] para asegurar que sigan siendo efectivos. En caso de un fallo, nuestros sistemas están diseñados para conmutar por error a [Backup Site/System], asegurando que la PHI permanezca accesible para los usuarios autorizados.",
+  "evidence": [
+   "Documento del plan de operación en modo de emergencia",
+   "Registros de pruebas del plan de contingencia",
+   "Política de respaldo y restauración de datos",
+   "Informe de evaluación de riesgos para sistemas de PHI",
+   "Resumen del Acuerdo de Socio Comercial (BAA)"
+  ],
+  "mistakes": [
+   "No abordar explícitamente el requisito de 'modo de emergencia'",
+   "Tratar a HIPAA como un requisito puramente técnico, no administrativo",
+   "Descuidar la documentación del proceso de toma de decisiones para los controles 'abordables'"
+  ],
+  "faq": [
+   {
+    "q": "¿Un plan de recuperación ante desastres es lo mismo que un plan de operación en modo de emergencia?",
+    "a": "Están relacionados pero son distintos. El plan de operación en modo de emergencia se centra en mantener los procesos críticos durante la emergencia, mientras que la recuperación ante desastres se centra en la restauración a largo plazo."
+   },
+   {
+    "q": "¿Debo informar el tiempo de inactividad a la entidad cubierta?",
+    "a": "Revise su BAA. La mayoría de los BAA requieren la notificación de incidentes de seguridad, y una pérdida significativa de disponibilidad puede constituir un evento reportable bajo su contrato."
+   }
+  ]
+ }
+}

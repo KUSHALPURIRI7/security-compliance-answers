@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo garantiza su empresa que solo el personal autorizado tenga acceso a los sistemas y datos confidenciales, y cómo evita el acceso no autorizado o la escalada de privilegios? El auditor busca verificar que sus controles internos restringen eficazmente el acceso de los usuarios al mínimo necesario para sus funciones laborales específicas, asegurando que los roles estén claramente definidos y que el acceso se revoque puntualmente tras la terminación o cambios de rol.",
+  "requirement": "Para cumplir con los criterios de SOC 2, su empresa debe demostrar que el acceso se aprovisiona de acuerdo con el principio de privilegio mínimo. Bajo el CC6.1, se espera que mantenga una arquitectura de seguridad de acceso lógico robusta. Además, el CC6.3 requiere un proceso formal para autorizar, modificar y eliminar derechos de acceso basados en roles definidos. Debe mantener documentación que asigne los roles de usuario a permisos específicos del sistema para asegurar una clara segregación de funciones. Debido a que los criterios de SOC 2 describen resultados en lugar de tecnologías específicas, usted tiene flexibilidad sobre cómo cumplir con estos requisitos. Los auditores evaluarán si sus controles se aplican eficazmente y se revisan periódicamente para garantizar que el acceso siga siendo apropiado para las necesidades comerciales actuales y que cualquier privilegio excesivo sea identificado y remediado.",
+  "template": "Aplicamos el principio de privilegio mínimo asignando el acceso de los usuarios a roles definidos dentro de [system name]. El acceso se otorga basándose en la necesidad de conocer requerida para [job function]. Realizamos revisiones [frequency] de todas las cuentas privilegiadas para asegurar que el acceso siga siendo apropiado. Los cambios en los niveles de acceso se gestionan a través de [request system], requiriendo la aprobación de [role]. El acceso se revoca automáticamente tras [event, e.g., employee offboarding]. Nuestra arquitectura de acceso lógico asegura que los privilegios administrativos se limiten a [number] personal autorizado, y todas las acciones privilegiadas se capturan en registros de auditoría inmutables para su revisión.",
+  "evidence": [
+   "Matriz de control de acceso basado en roles",
+   "Lista de cuentas privilegiadas y propietarios",
+   "Tickets de solicitud y aprobación de acceso",
+   "Registros de revisión de acceso de usuarios",
+   "Registros de terminación y revocación de acceso"
+  ],
+  "mistakes": [
+   "Proporcionar una lista de todos los usuarios en lugar de solo las cuentas privilegiadas",
+   "No documentar el proceso de aprobación para las solicitudes de acceso",
+   "Falta de evidencia que demuestre revisiones periódicas de acceso"
+  ],
+  "faq": [
+   {
+    "q": "¿Con qué frecuencia revisan el acceso?",
+    "a": "Realizamos revisiones formales de acceso de forma [frequency]. Estas revisiones implican verificar que los permisos actuales de cada usuario se alineen con su rol laboral documentado y que todas las cuentas inactivas o innecesarias sean deshabilitadas o eliminadas puntualmente del sistema."
+   },
+   {
+    "q": "¿Aplican la segregación de funciones?",
+    "a": "Sí. Aseguramos que las tareas críticas, como el despliegue de código y el acceso al entorno de producción, estén segregadas. Ninguna persona tiene la autoridad para iniciar y aprobar cambios de alto riesgo, asegurando una verificación independiente de las modificaciones en sistemas sensibles."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo gestiona su organización los derechos de acceso privilegiado y restringe el acceso a la información para asegurar que solo las personas autorizadas puedan acceder a los activos de información confidenciales? El revisor busca evidencia de que ha implementado un enfoque estructurado para gestionar el acceso, consistente con su Declaración de Aplicabilidad, para evitar la modificación o divulgación no autorizada de información.",
+  "requirement": "Para cumplir con ISO/IEC 27001:2022, debe demostrar el cumplimiento del principio de privilegio mínimo mediante la implementación de políticas de control de acceso robustas. Su respuesta debe alinearse con los controles específicos identificados en su Declaración de Aplicabilidad. Asegúrese de que los derechos de acceso privilegiado se gestionen y supervisen estrictamente de acuerdo con ISO/IEC 27001:2022 A.8.2. Además, debe aplicar restricciones de acceso a la información para asegurar que los usuarios solo accedan a los datos necesarios para sus roles, como se describe en ISO/IEC 27001:2022 A.8.3. Finalmente, mantenga una segregación de funciones adecuada para evitar conflictos de interés y acciones no autorizadas, según lo requerido por ISO/IEC 27001:2022 A.5.3. Su documentación debe definir claramente cómo se solicita, otorga y revisa el acceso para verificar que estos controles sigan siendo efectivos y consistentes con su sistema de gestión de seguridad de la información establecido.",
+  "template": "Nuestra política de control de acceso está alineada con los requisitos de ISO/IEC 27001:2022. Restringimos el acceso a la información (A.8.3) por defecto, otorgando permisos solo según sea necesario para tareas comerciales específicas. Los derechos de acceso privilegiado (A.8.2) están limitados a [specific roles] y requieren [authentication method]. Mantenemos la segregación de funciones (A.5.3) asegurando que [task A] y [task B] sean realizados por diferentes personas. Todos los derechos de acceso se revisan [frequency] para asegurar que sigan estando actualizados. Nuestro proceso de auditoría interna valida que estos controles se apliquen consistentemente y que cualquier desviación sea identificada y remediada a través de nuestro proceso de no conformidad.",
+  "evidence": [
+   "Documento de Política de Control de Acceso",
+   "Extracto de la Declaración de Aplicabilidad",
+   "Matriz de segregación de funciones",
+   "Registros de solicitud de acceso privilegiado",
+   "Informe de revisión de derechos de acceso"
+  ],
+  "mistakes": [
+   "Aplicación inconsistente de los controles de acceso en diferentes departamentos",
+   "Falta de documentación para la autorización de acceso privilegiado",
+   "Fallo al vincular los controles de acceso con la Declaración de Aplicabilidad"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se protege el acceso privilegiado?",
+    "a": "Las cuentas privilegiadas están protegidas por autenticación multifactor y están sujetas a una supervisión estricta. Limitamos el número de usuarios con derechos administrativos al mínimo absoluto necesario para mantener las operaciones del sistema."
+   },
+   {
+    "q": "¿Cómo manejan la segregación de funciones?",
+    "a": "Definimos roles sensibles y aseguramos que las responsabilidades se distribuyan de modo que ninguna persona pueda realizar acciones conflictivas. Esto está documentado en nuestra matriz de roles y se aplica mediante controles de acceso técnicos en nuestra infraestructura."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Qué medidas de seguridad razonables tiene implementadas para evitar el acceso no autorizado a datos personales, y cómo garantiza que solo el personal autorizado pueda acceder a dichos datos? La consulta se centra en su preparación para cumplir con los requisitos de las DPDP Rules, 2025, específicamente con respecto a la protección de datos personales y la implementación de controles de acceso como medida de seguridad mínima.",
+  "requirement": "Para alinearse con la Digital Personal Data Protection Act, 2023 y las DPDP Rules, 2025, debe implementar medidas de seguridad razonables, incluidos mecanismos robustos de control de acceso. Bajo las DPDP Rules, 2025, Rule 6, se espera que restrinja el acceso a los datos personales a personas autorizadas según sus funciones específicas. Esto implica establecer políticas de acceso claras, utilizar controles técnicos como cifrado o enmascaramiento, y mantener un registro y supervisión exhaustivos para evitar la divulgación no autorizada. Tenga en cuenta que la mayoría de las obligaciones bajo la DPDP Act y sus reglas se aplican a partir del 13 de mayo de 2027. Hasta esa fecha, debe describir su preparación actual con precisión y evitar reclamar el cumplimiento de disposiciones que aún no están en vigor. Construir estos controles de manera proactiva demuestra un compromiso con los estándares de seguridad requeridos por el marco.",
+  "template": "Implementamos medidas de seguridad razonables, incluido un estricto control de acceso, para proteger los datos personales en alineación con las DPDP Rules, 2025. El acceso se otorga basándose en el principio de privilegio mínimo, asegurando que los empleados solo accedan a los datos personales necesarios para sus funciones. Utilizamos [encryption/masking] para asegurar aún más los datos en reposo y en tránsito. Los registros de acceso se mantienen y revisan [frequency] para detectar actividad no autorizada. Estamos refinando activamente nuestro marco de gobernanza de datos para asegurar que todos los datos personales se manejen de acuerdo con los requisitos establecidos en la DPDP Act y las reglas asociadas.",
+  "evidence": [
+   "Política de Acceso a Datos",
+   "Muestra de registros de control de acceso",
+   "Documentación técnica sobre enmascaramiento/cifrado de datos",
+   "Informe de auditoría interna sobre medidas de seguridad",
+   "Registros de capacitación de empleados sobre privacidad de datos"
+  ],
+  "mistakes": [
+   "Reclamar el cumplimiento total antes de la fecha límite de 2027",
+   "Falta de documentación para la retención de registros de acceso",
+   "Tratar el control de acceso como un problema puramente técnico sin respaldo de políticas"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo protegen los datos personales?",
+    "a": "Implementamos medidas de seguridad razonables, incluidos controles técnicos como cifrado y enmascaramiento, junto con controles administrativos como una estricta gestión de acceso, para asegurar que los datos personales estén protegidos contra el acceso no autorizado en todo momento."
+   },
+   {
+    "q": "¿Cuánto tiempo conservan los registros de acceso?",
+    "a": "De acuerdo con los requisitos emergentes, conservamos los registros de acceso durante al menos un año. Estos registros se supervisan para identificar cualquier posible acceso no autorizado a datos personales."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo implementa la protección de datos desde el diseño y por defecto, y qué medidas técnicas y organizativas tiene implementadas para garantizar la seguridad del tratamiento? El revisor está evaluando su rol como encargado del tratamiento y si sus controles de acceso son apropiados al riesgo, según lo requerido por el GDPR.",
+  "requirement": "Para cumplir con el Reglamento General de Protección de Datos de la UE (Reglamento (UE) 2016/679), debe implementar medidas técnicas y organizativas que reflejen un enfoque basado en el riesgo. Bajo el Art. 25 del GDPR, debe garantizar la protección de datos desde el diseño y por defecto, lo que incluye limitar el tratamiento de datos a lo estrictamente necesario mediante el principio de privilegio mínimo. Además, el Art. 32 del GDPR requiere que mantenga la confidencialidad, integridad y resiliencia continuas de los sistemas de tratamiento. Se espera que demuestre que los procesos de gestión de acceso están diseñados para restringir el acceso a los datos solo al personal autorizado. Estas medidas de seguridad deben probarse y verificarse regularmente para asegurar que el nivel de protección siga siendo apropiado a los riesgos identificados, reconociendo que las leyes nacionales pueden proporcionar requisitos adicionales.",
+  "template": "Cumplimos con los Artículos 25 y 32 del GDPR integrando la protección de datos desde el diseño en nuestra gestión de acceso. El acceso se restringe al mínimo necesario para las actividades de tratamiento. Empleamos [technical measure, e.g., pseudonymization] para minimizar la exposición de datos. Nuestras medidas organizativas incluyen auditorías [frequency] de los derechos de acceso y capacitación obligatoria en seguridad. Aseguramos la confidencialidad e integridad continuas de los datos restringiendo el acceso administrativo a [number] personal. Todo acceso se registra y se somete a revisiones [frequency] para asegurar que nuestras medidas de seguridad sigan siendo apropiadas a los riesgos identificados y que los datos se traten únicamente según las instrucciones del responsable del tratamiento.",
+  "evidence": [
+   "Evaluación de Impacto de Protección de Datos (EIPD)",
+   "Política de Control de Acceso",
+   "Registro de Actividades de Tratamiento (RAT)",
+   "Informes de pruebas de seguridad y auditoría",
+   "Registro de autorización de acceso"
+  ],
+  "mistakes": [
+   "No documentar la evaluación de riesgos detrás de los controles de acceso",
+   "Asumir que el cumplimiento del GDPR es responsabilidad exclusiva del responsable del tratamiento",
+   "Falta de evidencia sobre las pruebas de las medidas de seguridad"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo garantizan la protección de datos desde el diseño?",
+    "a": "Integramos la protección de datos en nuestro ciclo de vida de desarrollo, asegurando que los controles de acceso se definan antes de que se despliegue cualquier nuevo sistema o funcionalidad, minimizando así el riesgo para los datos personales desde el inicio."
+   },
+   {
+    "q": "¿Se prueban sus medidas de seguridad?",
+    "a": "Sí, realizamos pruebas de seguridad regulares y auditorías internas para verificar la efectividad de nuestras medidas técnicas y organizativas, asegurando que sigan siendo apropiadas para los riesgos identificados en nuestras actividades de tratamiento."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Qué políticas y procedimientos tiene implementados para gestionar el acceso a la Información de Salud Protegida electrónica (ePHI), y cómo garantiza que solo el personal autorizado tenga acceso? El revisor está confirmando su rol como socio comercial y su cumplimiento con los estándares de HIPAA para la gestión de acceso a la información y el control de acceso.",
+  "requirement": "Para cumplir con HIPAA (45 CFR 164.308(a)(4) y 164.312(a)(1)), debe implementar políticas para autorizar el acceso a la ePHI y asegurar que el acceso se restrinja únicamente a personas o programas autorizados. Debido a que muchas especificaciones de implementación de la Regla de Seguridad de HIPAA son 'abordables' (addressable), usted debe evaluar si estos controles son razonables y apropiados para su entorno específico, implementarlos si es así, y mantener documentación de su decisión. Debe demostrar procedimientos claros para otorgar, modificar y terminar el acceso a sistemas que contienen ePHI. Además, debe asegurar que los derechos de acceso se asignen basándose en el principio de privilegio mínimo y que estos controles se supervisen y revisen regularmente para evitar el acceso no autorizado a información de salud sensible. Verifique siempre el texto actual de la regla antes de basarse en él.",
+  "template": "Mantenemos políticas para autorizar el acceso a la ePHI según lo requerido por HIPAA. El acceso se otorga basándose en el estándar de 'mínimo necesario', asegurando que solo el personal autorizado acceda a la ePHI a través de [system name]. Realizamos revisiones [frequency] de los derechos de acceso y mantenemos documentación para todas las solicitudes de acceso. Nuestros procedimientos de control de acceso se evalúan regularmente para verificar su efectividad. Utilizamos [authentication method] para evitar el acceso no autorizado y asegurar que todo acceso a la ePHI sea registrado. Hemos documentado nuestra evaluación de estos controles como razonables y apropiados para nuestras funciones de socio comercial, asegurando una alineación total con los requisitos de la Regla de Seguridad de HIPAA.",
+  "evidence": [
+   "Política de Gestión de Acceso a la Información",
+   "Evaluación de riesgos de seguridad HIPAA documentada",
+   "Registros de autorización y terminación de acceso",
+   "Registros de acceso al sistema",
+   "Registros de capacitación de empleados sobre cumplimiento de HIPAA"
+  ],
+  "mistakes": [
+   "No documentar la decisión de evaluación de los controles 'abordables'",
+   "Otorgar acceso administrativo amplio a personal no esencial",
+   "Falta de registros de auditoría para el acceso a sistemas que contienen ePHI"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se autoriza el acceso a la ePHI?",
+    "a": "El acceso a la ePHI se autoriza a través de un proceso de solicitud formal que evalúa la necesidad específica de los datos. El acceso se otorga solo a aquellos cuyas funciones laborales lo requieren y se revoca inmediatamente tras la terminación."
+   },
+   {
+    "q": "¿Está documentada su política de control de acceso?",
+    "a": "Sí, mantenemos una política integral de Gestión de Acceso a la Información que describe nuestros procedimientos para autorizar y supervisar el acceso a la ePHI, la cual se revisa anualmente para asegurar que siga siendo efectiva y apropiada."
+   }
+  ]
+ }
+}

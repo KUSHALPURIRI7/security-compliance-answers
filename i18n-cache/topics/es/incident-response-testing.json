@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo valida su empresa la eficacia de sus procedimientos de respuesta a incidentes bajo el marco SOC 2? Los auditores buscan evidencia de que su programa definido de respuesta a incidentes no solo esté documentado, sino que se pruebe activamente para garantizar que funciona según lo previsto. Este proceso confirma que su equipo puede identificar, contener y recuperarse de eventos de seguridad mientras mantiene la integridad y disponibilidad del sistema. Demostrar un cronograma recurrente de pruebas y las actualizaciones posteriores a su documentación proporciona la garantía necesaria de que sus controles operativos están diseñados adecuadamente y operan eficazmente durante todo el período de informe.",
+  "requirement": "Para cumplir con los criterios SOC 2, específicamente CC7.4 con respecto a la ejecución de un programa definido de respuesta a incidentes y CC7.5 con respecto a la recuperación y mejora, las organizaciones deben demostrar que sus procedimientos de respuesta a incidentes se prueban periódicamente. Si bien los criterios no exigen una frecuencia o método de prueba específico, requieren evidencia de que la organización evalúa su capacidad para responder y recuperarse de incidentes de seguridad identificados. Esto implica realizar simulaciones o ejercicios de mesa (tabletop exercises), documentar los hallazgos e implementar acciones correctivas para mejorar el plan de respuesta. Los auditores examinan estos artefactos para verificar que el control no solo esté diseñado para abordar posibles amenazas, sino que también se mantenga y refine activamente en función de resultados reales o simulados para garantizar la protección continua de los datos del cliente.",
+  "template": "Realizamos ejercicios de mesa [frequency] para validar nuestros procedimientos de respuesta a incidentes, según lo requerido por nuestro marco de control interno. Estos ejercicios involucran a [key departments], simulando varios escenarios de amenazas para probar nuestras capacidades de identificación, contención y recuperación. Después del ejercicio, documentamos las lecciones aprendidas y actualizamos nuestro plan de respuesta a incidentes para abordar cualquier brecha identificada. Todos los informes de ejercicios son revisados por [management/security team] para garantizar la mejora continua. Mantenemos registros de asistencia, escenarios de ejercicios y seguimiento de remediación como parte de nuestro compromiso continuo con la seguridad y disponibilidad de nuestros sistemas.",
+  "evidence": [
+   "Agendas de ejercicios de mesa",
+   "Registros de asistencia para ejercicios de simulación",
+   "Informes posteriores a la acción de ejercicios de respuesta a incidentes",
+   "Actualizaciones documentadas de los procedimientos de respuesta a incidentes",
+   "Cronograma anual de ejercicios de seguridad planificados"
+  ],
+  "mistakes": [
+   "Proporcionar un plan que nunca ha sido probado",
+   "No documentar las lecciones aprendidas de los ejercicios",
+   "Registros de asistencia inconsistentes para las partes interesadas clave"
+  ],
+  "faq": [
+   {
+    "q": "¿Necesita realizar pruebas de penetración a gran escala para satisfacer los requisitos de respuesta a incidentes de SOC 2?",
+    "a": "No. Si bien las pruebas de penetración son una práctica de seguridad común, CC7.4 y CC7.5 se centran en la madurez de su proceso de respuesta a incidentes. Los ejercicios de mesa suelen ser suficientes para demostrar que su equipo sabe cómo responder y recuperarse cuando se detecta un incidente."
+   },
+   {
+    "q": "¿Qué sucede si no tenemos un cronograma de pruebas formal?",
+    "a": "Un auditor puede identificar esto como una deficiencia de control. Sin un cronograma recurrente, no puede proporcionar evidencia de que su programa de respuesta a incidentes esté operando eficazmente durante el transcurso del período de auditoría."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo cumple su empresa los requisitos para la planificación y preparación de la gestión de incidentes bajo ISO/IEC 27001:2022? Los auditores de certificación evalúan si ha establecido un enfoque sistemático para manejar incidentes de seguridad de la información. Esto implica verificar que su equipo esté preparado para responder a incidentes y que usted aprenda activamente de estos eventos para mejorar su postura de seguridad. Proporcionar evidencia de ejercicios regulares, informes documentados y actualizaciones posteriores a sus procesos de gestión de incidentes demuestra que está monitoreando y mejorando eficazmente su sistema de gestión de seguridad de la información (ISMS) en alineación con los estándares internacionales.",
+  "requirement": "ISO/IEC 27001:2022 requiere que las organizaciones gestionen los incidentes de seguridad de la información a través de la planificación y preparación (A.5.24) y aprendiendo de esos incidentes (A.5.27). Probar el plan de respuesta a incidentes es un componente fundamental para garantizar que la preparación sea efectiva. Las organizaciones deben realizar ejercicios regulares para validar que sus procedimientos de respuesta se entiendan, sean aplicables y capaces de mitigar los riesgos de seguridad. Los hallazgos de estas pruebas deben analizarse para identificar debilidades, y la organización debe actualizar sus procesos en consecuencia. Este ciclo iterativo de planificación, prueba y aprendizaje garantiza que el ISMS permanezca resiliente frente a las amenazas en evolución y mantenga la alineación con los objetivos de seguridad establecidos por la organización.",
+  "template": "De acuerdo con nuestro ISMS, realizamos ejercicios de respuesta a incidentes [frequency]. Estas sesiones están diseñadas para probar nuestra preparación según lo descrito en A.5.24, involucrando a [roles] para simular escenarios de amenazas realistas. Después de cada ejercicio, realizamos una sesión informativa para capturar las lecciones aprendidas, cumpliendo con los requisitos de A.5.27. Cualquier ajuste necesario a nuestros procedimientos de gestión de incidentes es rastreado e implementado por [department]. Mantenemos un repositorio de documentación de ejercicios, incluidos escenarios, comentarios de los participantes y elementos de acción, que se revisan durante nuestras reuniones de revisión de la dirección para garantizar la eficacia continua de nuestras capacidades de respuesta a incidentes.",
+  "evidence": [
+   "Informes de ejercicios de gestión de incidentes",
+   "Evidencia de la revisión de la dirección sobre los resultados de los ejercicios",
+   "Registros de actualizaciones de procesos tras las simulaciones",
+   "Cronograma definido para pruebas periódicas de incidentes",
+   "Lista de personal capacitado en respuesta a incidentes"
+  ],
+  "mistakes": [
+   "Tratar las pruebas de incidentes como una actividad única",
+   "No vincular los resultados de los ejercicios con las actualizaciones de los procedimientos",
+   "Excluir a las partes interesadas relevantes del ejercicio"
+  ],
+  "faq": [
+   {
+    "q": "¿ISO/IEC 27001:2022 exige un tipo específico de prueba de incidentes?",
+    "a": "No. El estándar requiere que planifique y se prepare para los incidentes y aprenda de ellos. La metodología de prueba específica debe basarse en su evaluación de riesgos y la naturaleza de sus activos de información."
+   },
+   {
+    "q": "¿Cómo demuestro que estoy aprendiendo de los incidentes?",
+    "a": "Usted demuestra esto manteniendo documentación que vincule los hallazgos de sus ejercicios o incidentes del mundo real con cambios específicos realizados en sus planes, políticas o controles técnicos de respuesta a incidentes."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Cómo demuestra su empresa su compromiso con las medidas técnicas y organizativas bajo la DPDP Act, 2023 de la India? Como fiduciario de datos (Data Fiduciary), se espera que implemente prácticas de seguridad sólidas para proteger los datos personales. Si bien la Ley proporciona una obligación de alto nivel de mantener una seguridad razonable, los clientes buscan evidencia de que su programa de respuesta a incidentes no es solo teórico. Las pruebas regulares de su capacidad para responder y mitigar las brechas de datos son un componente crítico para demostrar que ha implementado las medidas organizativas necesarias para observar la Ley y proteger los datos que se le han confiado.",
+  "requirement": "La sección 8(4) de la DPDP Act, 2023 requiere que los fiduciarios de datos implementen medidas técnicas y organizativas apropiadas para garantizar la seguridad de los datos personales. Probar el plan de respuesta a incidentes es una medida organizativa vital que garantiza que la empresa pueda gestionar eficazmente una brecha de datos o un incidente de seguridad. Al realizar ejercicios regulares, la organización verifica su capacidad para identificar, contener y reportar incidentes según lo exige la ley. Estas pruebas permiten a la organización identificar vulnerabilidades en su estrategia de respuesta y refinar sus medidas para minimizar el riesgo de daño a los principales de datos. Documentar estos ejercicios sirve como evidencia de los esfuerzos proactivos de la organización para mantener la seguridad y el cumplimiento.",
+  "template": "Priorizamos la seguridad de los datos personales mediante la implementación de medidas organizativas según lo requerido por la DPDP Act, 2023. Nuestro enfoque incluye pruebas [frequency] de nuestros protocolos de respuesta a incidentes para garantizar que podamos gestionar eficazmente los eventos de seguridad. Estos ejercicios simulan posibles brechas de datos para evaluar nuestro tiempo de respuesta, canales de comunicación y estrategias de mitigación. Los resultados son documentados y revisados por nuestro [security team] para garantizar que nuestras medidas sigan siendo apropiadas para los riesgos identificados. Estamos comprometidos a mantener estos estándares y mejorar continuamente nuestras capacidades de respuesta para proteger los datos personales de nuestros usuarios.",
+  "evidence": [
+   "Informes de ejercicios de respuesta a incidentes",
+   "Registros de auditoría interna de pruebas de seguridad",
+   "Procedimientos documentados de respuesta a brechas",
+   "Registros de capacitación del personal sobre protocolos de incidentes",
+   "Evidencia de revisiones de procedimientos posteriores a incidentes"
+  ],
+  "mistakes": [
+   "Asumir que la ley no requiere pruebas proactivas",
+   "No documentar los resultados de las simulaciones de incidentes",
+   "No alinear la respuesta a incidentes con los requisitos de privacidad de datos"
+  ],
+  "faq": [
+   {
+    "q": "¿La DPDP Act exige explícitamente ejercicios de mesa?",
+    "a": "La Ley requiere medidas técnicas y organizativas apropiadas. Las pruebas regulares se consideran ampliamente una mejor práctica y una medida organizativa necesaria para garantizar que pueda cumplir con sus obligaciones bajo la sección 8(4)."
+   },
+   {
+    "q": "¿Cuándo se vuelven plenamente activos estos requisitos?",
+    "a": "Si bien la DPDP Act está en vigor, la mayoría de las obligaciones comerciales bajo la Ley y sus DPDP Rules se aplican a partir del 13 de mayo de 2027. Actualmente estamos implementando estas medidas para garantizar el cumplimiento para esa fecha."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo garantiza su empresa la resiliencia y disponibilidad de los sistemas de procesamiento según lo requerido por el GDPR Article 32? El GDPR requiere que los controladores y procesadores implementen medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Probar la eficacia de su plan de respuesta a incidentes es una actividad clave para demostrar que puede restaurar la disponibilidad y el acceso a los datos personales de manera oportuna después de un incidente. Los clientes esperan evidencia de que usted prueba regularmente sus procedimientos para garantizar que sigan siendo efectivos contra las amenazas actuales.",
+  "requirement": "El GDPR Article 32 exige explícitamente que las organizaciones implementen un proceso para probar, evaluar y valorar regularmente la eficacia de las medidas técnicas y organizativas para garantizar la seguridad del procesamiento. Un plan de respuesta a incidentes es una medida organizativa central. Al probar este plan a través de simulaciones o ejercicios, la organización cumple con el requisito de verificar que puede restaurar la disponibilidad y el acceso a los datos personales en caso de un incidente físico o técnico. Estas pruebas proporcionan la evidencia necesaria para demostrar que la organización ha considerado los riesgos y tiene un método probado y confiable para responder a los incidentes de seguridad, protegiendo así los derechos y libertades de los interesados.",
+  "template": "Mantenemos un programa sólido de respuesta a incidentes que se prueba [frequency] para garantizar la eficacia de nuestras medidas de seguridad, en alineación con el GDPR Article 32. Nuestras actividades de prueba incluyen [type of exercise], que evalúa nuestra capacidad para detectar, contener y recuperarnos de incidentes que podrían afectar la disponibilidad o integridad de los datos personales. Documentamos los resultados de estas pruebas y utilizamos los hallazgos para actualizar nuestras estrategias de respuesta. Este proceso de evaluación continua garantiza que nuestras medidas técnicas y organizativas sigan siendo efectivas y apropiadas para el panorama de amenazas en evolución, apoyando nuestro compromiso con la protección de datos.",
+  "evidence": [
+   "Registros de pruebas periódicas de respuesta a incidentes",
+   "Informes posteriores a la acción de simulaciones de seguridad",
+   "Mejoras documentadas en los procedimientos de respuesta",
+   "Evidencia de capacitación regular en concienciación sobre seguridad",
+   "Documentación de evaluación de riesgos vinculada a las pruebas"
+  ],
+  "mistakes": [
+   "Ignorar el requisito de probar la 'eficacia'",
+   "No actualizar los planes después de una prueba fallida",
+   "No mantener la documentación para la revisión del auditor"
+  ],
+  "faq": [
+   {
+    "q": "¿Por qué se menciona específicamente la prueba de respuesta a incidentes para el GDPR?",
+    "a": "El Article 32 requiere que usted pruebe la eficacia de sus medidas. Si su plan de respuesta a incidentes no se prueba, no puede demostrar que sus medidas son efectivas para restaurar la disponibilidad como exige el reglamento."
+   },
+   {
+    "q": "¿Esto se aplica a mí si soy un procesador?",
+    "a": "Sí. El GDPR Article 32 se aplica tanto a controladores como a procesadores. Como procesador, usted debe implementar medidas apropiadas para garantizar la seguridad del procesamiento que realiza en nombre de sus clientes."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Cómo cumple su empresa con los requisitos de la HIPAA Security Rule para procedimientos de incidentes y evaluación periódica? HIPAA exige que identifique y responda a los incidentes de seguridad y realice evaluaciones periódicas de sus políticas de seguridad. Los clientes esperan evidencia de que tiene un plan de respuesta a incidentes probado para garantizar que pueda mitigar el daño y documentar los resultados cuando ocurre un incidente de seguridad. Proporcionar evidencia de sus actividades de prueba confirma que está cumpliendo con sus obligaciones de evaluar la eficacia de sus procedimientos de seguridad en la protección de información de salud protegida (PHI).",
+  "requirement": "Bajo 45 CFR 164.308(a)(6), las organizaciones deben implementar políticas y procedimientos para abordar los incidentes de seguridad, incluida la identificación, respuesta y mitigación de daños. Además, 45 CFR 164.308(a)(8) requiere evaluaciones periódicas técnicas y no técnicas de las políticas y procedimientos de seguridad. Probar el plan de respuesta a incidentes sirve como un componente crítico de estas evaluaciones. Al realizar ejercicios regulares, la organización garantiza que sus procedimientos de incidentes sean efectivos y apropiados. Esta práctica permite a la organización refinar su respuesta a incidentes sospechosos o conocidos, asegurando la protección de PHI y manteniendo el cumplimiento de la HIPAA Security Rule a través de procesos documentados y repetibles que se evalúan periódicamente.",
+  "template": "Mantenemos procedimientos de respuesta a incidentes según lo requerido por 45 CFR 164.308(a)(6) y realizamos evaluaciones periódicas de estos procedimientos de acuerdo con 45 CFR 164.308(a)(8). Realizamos ejercicios de mesa [frequency] para probar nuestra respuesta a posibles incidentes de seguridad que involucren PHI. Estos ejercicios nos permiten evaluar nuestra capacidad para mitigar daños y documentar resultados. Los hallazgos de estas evaluaciones se utilizan para actualizar nuestro plan de respuesta a incidentes, asegurando que nuestros controles de seguridad sigan siendo efectivos. Mantenemos documentación completa de nuestras actividades de prueba, las cuales están disponibles para su revisión para demostrar nuestro compromiso continuo con la seguridad y privacidad de la información de salud protegida.",
+  "evidence": [
+   "Informes de ejercicios de respuesta a incidentes",
+   "Documentación de evaluaciones periódicas de seguridad",
+   "Registros de acciones de mitigación de incidentes tomadas",
+   "Evidencia de actualizaciones a los procedimientos de respuesta",
+   "Registros de capacitación para el equipo de respuesta a incidentes"
+  ],
+  "mistakes": [
+   "No realizar evaluaciones periódicas de los procedimientos",
+   "No documentar los resultados de las pruebas de incidentes",
+   "Tratar el cumplimiento de HIPAA como un requisito estático"
+  ],
+  "faq": [
+   {
+    "q": "¿Es probar el plan de respuesta a incidentes un requisito obligatorio de HIPAA?",
+    "a": "Si bien la Security Rule no utiliza el término 'ejercicio de mesa', requiere una evaluación periódica de sus políticas y procedimientos de seguridad. Las pruebas son la forma más efectiva de satisfacer este requisito para su programa de respuesta a incidentes."
+   },
+   {
+    "q": "¿Cuál es el objetivo principal de estas pruebas bajo HIPAA?",
+    "a": "El objetivo es garantizar que pueda identificar, responder y mitigar el daño de un incidente de seguridad, protegiendo así la confidencialidad, integridad y disponibilidad de la información de salud protegida."
+   }
+  ]
+ }
+}

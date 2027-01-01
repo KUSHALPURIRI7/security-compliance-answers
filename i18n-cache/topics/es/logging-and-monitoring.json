@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "El revisor está indagando sobre su capacidad para detectar y responder ante accesos no autorizados o irregularidades en el sistema. Esta pregunta es fundamental para los Common Criteria, centrándose específicamente en cómo mantiene la visibilidad de su entorno de producción. Desean verificar que su empresa ha implementado controles técnicos para registrar la actividad del sistema y procesos para revisar dichos registros en busca de anomalías. Esto garantiza que, si ocurre un incidente de seguridad, usted disponga del rastro necesario para identificar el alcance y el impacto, demostrando que sus controles internos están diseñados adecuadamente y operan eficazmente durante el período de examen.",
+  "requirement": "Bajo SOC 2, este control se asigna directamente a CC7.2, que requiere que la entidad supervise los componentes del sistema en busca de anomalías para identificar posibles incidentes de seguridad. Además, CC4.1 exige evaluaciones continuas y separadas para garantizar que estos controles de supervisión funcionen según lo previsto. Aunque SOC 2 no exige un software de registro específico, requiere que los registros capturados sean suficientes para detectar accesos no autorizados o fallos del sistema. Los auditores buscarán evidencia de que su configuración de registro es integral en toda la infraestructura de producción y que usted realiza revisiones periódicas o utiliza alertas automatizadas para identificar comportamientos anómalos. El objetivo es proporcionar una seguridad razonable de que sus procesos de supervisión están activos, controlados y son capaces de respaldar sus actividades de respuesta a incidentes durante todo el período del informe.",
+  "template": "Mantenemos un registro integral en todos nuestros entornos de producción para detectar accesos no autorizados y anomalías del sistema. La actividad del sistema es capturada por [Logging Solution] e ingerida en nuestra [SIEM/Monitoring Tool] para su análisis en tiempo real. Hemos configurado alertas para [specific security events, e.g., unauthorized login attempts or privilege escalation]. Nuestro equipo de seguridad revisa los informes de actividad del sistema con una [frequency, e.g., weekly] base para garantizar la integridad operativa. Todos los registros se conservan durante [retention period] para respaldar la auditabilidad. El acceso a estos registros está restringido al personal autorizado, y cualquier anomalía identificada se escala a través de nuestro proceso formal de gestión de incidentes.",
+  "evidence": [
+   "Documentación de la configuración de registro del sistema",
+   "Capturas de pantalla del panel de control de SIEM o supervisión",
+   "Muestra de registros de revisión periódica de logs",
+   "Política de respuesta a incidentes",
+   "Lista de control de acceso para sistemas de registro"
+  ],
+  "mistakes": [
+   "Proporcionar registros que carecen de suficiente detalle para las pistas de auditoría",
+   "No documentar el proceso de revisión para las anomalías identificadas",
+   "Descuidar la restricción del acceso a los registros mismos"
+  ],
+  "faq": [
+   {
+    "q": "¿Exige SOC 2 herramientas de registro específicas?",
+    "a": "No, SOC 2 es tecnológicamente neutral. Se centra en el resultado de la supervisión de anomalías. Puede utilizar cualquier combinación de registros nativos de la nube, SIEM de terceros o scripts personalizados, siempre que pueda demostrar que están configurados para detectar anomalías y se revisan regularmente."
+   },
+   {
+    "q": "¿Qué constituye una anomalía en este contexto?",
+    "a": "Las anomalías incluyen comportamientos inesperados del sistema, cambios de configuración no autorizados, intentos fallidos de autenticación repetidos o accesos desde ubicaciones geográficas inusuales. Su supervisión debe estar ajustada para mostrar estos eventos para su investigación."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Esta pregunta busca confirmar que su empresa ha establecido procesos sistemáticos para registrar eventos y supervisar las actividades de seguridad. ISO 27001 pone un gran énfasis en el ciclo de vida operativo de los controles de seguridad. El revisor desea confirmar que no solo ha activado el registro, sino que ha definido responsabilidades para supervisar estos registros con el fin de detectar brechas de seguridad. Esto demuestra un enfoque proactivo para mantener la confidencialidad, integridad y disponibilidad de la información, que es el objetivo principal de su Sistema de Gestión de Seguridad de la Información (ISMS).",
+  "requirement": "En el contexto de ISO 27001:2022, esto se aborda mediante A.8.15 (Logging) y A.8.16 (Monitoring activities). A.8.15 requiere que se produzcan, conserven y revisen regularmente registros para documentar las actividades de los usuarios, excepciones y eventos de seguridad. A.8.16 amplía esto al requerir que supervise sus sistemas en busca de desviaciones de la línea base de seguridad establecida. El cumplimiento se verifica a través de su Declaración de Aplicabilidad, que debe definir el alcance de su supervisión. Debe demostrar que su registro cubre los componentes críticos del sistema y que sus actividades de supervisión están integradas en sus procedimientos operativos. La evidencia debe demostrar que los registros están protegidos contra manipulaciones y que los resultados de la supervisión desencadenan las acciones apropiadas.",
+  "template": "De acuerdo con nuestro ISMS, implementamos el registro y la supervisión para mantener la supervisión de nuestros sistemas de información. Registramos [types of events, e.g., authentication, administrative actions] en toda nuestra infraestructura. Estos registros se almacenan en [storage location] y están protegidos contra modificaciones no autorizadas. Utilizamos [monitoring tool] para realizar una supervisión continua de las actividades de seguridad. Nuestro equipo revisa estos registros [frequency] para identificar patrones sospechosos o problemas operativos. Cualquier evento de seguridad detectado se gestiona de acuerdo con nuestros procedimientos documentados de respuesta a incidentes. Nos aseguramos de que nuestras configuraciones de registro y supervisión se actualicen siempre que se realicen cambios en nuestro entorno de producción.",
+  "evidence": [
+   "Extracto de la Declaración de Aplicabilidad (SoA)",
+   "Documento de política de registro y supervisión",
+   "Estándares de configuración para registros del sistema",
+   "Evidencia de reuniones periódicas de revisión de registros",
+   "Configuración de alertas automatizadas"
+  ],
+  "mistakes": [
+   "Registrar eventos sin un proceso definido para su revisión",
+   "Dejar los registros sin protección contra manipulaciones administrativas",
+   "Centrarse solo en los registros de seguridad mientras se ignoran los registros de disponibilidad del sistema"
+  ],
+  "faq": [
+   {
+    "q": "¿Necesito registrar cada evento del sistema?",
+    "a": "ISO 27001 requiere el registro de eventos que sean relevantes para la seguridad, como inicios de sesión de usuarios, cambios de privilegios y errores del sistema. Debe definir qué constituye un 'evento de seguridad' en su política basándose en su evaluación de riesgos."
+   },
+   {
+    "q": "¿Cómo se relaciona esto con la Declaración de Aplicabilidad?",
+    "a": "Su SoA confirma qué controles del Anexo A están activos. Si usted declara A.8.15 y A.8.16, debe demostrar la implementación de estos controles tal como se describe en sus políticas internas y procedimientos operativos."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "El revisor está evaluando su preparación para el DPDP Act, 2023, centrándose específicamente en su rol como Fiduciario de Datos o Procesador. Bajo las próximas DPDP Rules, 2025, existe un mandato específico para mantener salvaguardas de seguridad, lo que incluye el registro y la supervisión. El revisor desea asegurarse de que su empresa está construyendo la infraestructura técnica necesaria para proteger los datos personales y que tiene un plan para cumplir con los requisitos de retención y revisión definidos en las reglas antes de que sean plenamente exigibles.",
+  "requirement": "Rule 6 de las DPDP Rules, 2025, exige explícitamente salvaguardas de seguridad razonables, incluyendo control de acceso, registro, supervisión y revisión. Además, requiere que los registros y los datos personales se conserven durante al menos un año. Aunque las obligaciones principales entran en vigor en 2027, el revisor busca evidencia de que está diseñando sus sistemas teniendo en cuenta estos requisitos. Debe demostrar que su infraestructura de registro rastrea el acceso a los datos personales y que ha establecido procesos para revisar estos registros regularmente. Su documentación debe reflejar un compromiso con estas salvaguardas como parte de su estrategia más amplia para proteger los datos personales en cumplimiento con el Act.",
+  "template": "Actualmente estamos alineando nuestra arquitectura de seguridad con los requisitos del DPDP Act, 2023. Mantenemos registros de acceso a los sistemas que contienen datos personales, los cuales son capturados a través de [system]. Nuestra estrategia de supervisión incluye [monitoring approach] para detectar accesos no autorizados o anomalías. Hemos establecido una política de retención para garantizar que estos registros se conserven durante al menos un año, según lo requerido. Nuestro equipo de seguridad realiza revisiones [frequency] de estos registros para garantizar la seguridad continua de los datos personales. Estamos comprometidos a implementar estas salvaguardas y asegurar que nuestros procesos cumplan plenamente con las DPDP Rules para la fecha de entrada en vigor.",
+  "evidence": [
+   "Documento de política de protección de datos",
+   "Evidencia de la configuración de retención de registros (1 año)",
+   "Documentación de control de acceso para datos personales",
+   "Hoja de ruta de auditoría interna para la preparación del DPDP",
+   "Documentación de diseño de salvaguardas de seguridad"
+  ],
+  "mistakes": [
+   "Reclamar el cumplimiento total antes de la fecha de entrada en vigor",
+   "No abordar el requisito de retención de registros de un año",
+   "Carecer de un registro específico para el acceso a datos personales"
+  ],
+  "faq": [
+   {
+    "q": "¿Cuál es el significado del requisito de retención de un año?",
+    "a": "Rule 6 de las DPDP Rules, 2025, exige específicamente que los registros y los datos personales deben conservarse durante al menos un año. Este es un umbral de cumplimiento específico para el cual debe planificar en su infraestructura."
+   },
+   {
+    "q": "¿Son estos requisitos obligatorios actualmente?",
+    "a": "El DPDP Act y las Rules tienen plazos específicos para su aplicación. Aunque debe prepararse ahora, asegúrese de que su documentación distinga claramente entre las capacidades operativas actuales y su hoja de ruta para el cumplimiento total en las fechas pertinentes."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "El revisor está evaluando si su empresa, como procesador de datos, ha implementado medidas técnicas y organizativas suficientes para proteger los datos personales según lo requerido por el Article 32 del GDPR. Necesitan confirmar que usted puede detectar y responder a incidentes de seguridad, garantizando la confidencialidad, integridad y disponibilidad continuas de los datos que le confían. Esta es una parte estándar de la debida diligencia del proveedor para asegurar que usted es capaz de mitigar los riesgos para los derechos y libertades de los interesados mediante una supervisión proactiva.",
+  "requirement": "El Article 32 del GDPR exige que los procesadores implementen medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye explícitamente la capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas de procesamiento, y la capacidad de restaurar la disponibilidad y el acceso a los datos personales de manera oportuna. El registro y la supervisión son componentes esenciales de este requisito, ya que le permiten detectar incidentes y probar la eficacia de sus medidas de seguridad. Debe ser capaz de demostrar que su supervisión es proporcional a los riesgos identificados en sus evaluaciones de impacto de protección de datos y que estas medidas se prueban regularmente.",
+  "template": "Para garantizar la seguridad del procesamiento según lo requerido por el Article 32 del GDPR, hemos implementado un programa sólido de registro y supervisión. Nuestros sistemas registran [types of events] para detectar accesos no autorizados y mantener la resiliencia del sistema. Utilizamos [monitoring tool] para supervisar estos registros en tiempo real en busca de cualquier anomalía que pueda afectar la confidencialidad o integridad de los datos personales. Realizamos revisiones [frequency] de nuestros registros y llevamos a cabo pruebas periódicas de nuestras medidas de seguridad para garantizar su eficacia continua. Nuestro plan de respuesta a incidentes está integrado con estas actividades de supervisión para asegurar que podamos restaurar el acceso y la disponibilidad si ocurre un incidente de seguridad.",
+  "evidence": [
+   "Documento de medidas técnicas y organizativas (TOMs)",
+   "Informe de pruebas de seguridad o pruebas de penetración",
+   "Política de respuesta a incidentes",
+   "Documentación de la configuración de registro",
+   "Evidencia de revisiones periódicas de los controles de seguridad"
+  ],
+  "mistakes": [
+   "No vincular el registro con las capacidades de respuesta a incidentes",
+   "Tratar la supervisión como una tarea de 'configurar y olvidar'",
+   "No documentar la justificación basada en el riesgo para el alcance de su registro"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo determino qué es 'apropiado' para el GDPR?",
+    "a": "La idoneidad se determina mediante una evaluación de riesgos. Considere la naturaleza, el alcance, el contexto y el propósito del procesamiento, así como el riesgo para los derechos y libertades de los interesados. Su registro debe escalarse para coincidir con estos riesgos."
+   },
+   {
+    "q": "¿Exige el GDPR formatos de registro específicos?",
+    "a": "No, el GDPR se basa en principios. Debe elegir medidas que garanticen la seguridad de manera efectiva. La clave es demostrar que su supervisión le permite detectar incidentes que podrían poner en peligro los datos que procesa en nombre de sus clientes."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "El revisor está realizando una evaluación de cumplimiento de HIPAA para garantizar que su empresa cumple con los requisitos de la Regla de Seguridad para controles de auditoría y revisiones de actividad del sistema. Como asociado comercial, se le exige implementar mecanismos que registren y examinen la actividad en los sistemas que contienen información de salud protegida (PHI). El revisor necesita ver que usted tiene controles específicos para rastrear quién accede a la PHI y que tiene un proceso formal para revisar estos registros con el fin de detectar posibles accesos no autorizados o brechas de seguridad.",
+  "requirement": "Bajo la Regla de Seguridad de HIPAA, 45 CFR 164.312(b) requiere la implementación de hardware, software o mecanismos procedimentales que registren y examinen la actividad en los sistemas de información que contienen o utilizan ePHI. Además, 45 CFR 164.308(a)(1)(ii)(D) requiere que usted implemente procedimientos para revisar regularmente los registros de actividad del sistema de información, como registros de auditoría e informes de acceso. Estos son críticos para detectar accesos no autorizados. Aunque estos controles son 'abordables', debe documentar su evaluación de por qué son apropiados para su entorno y cómo los ha implementado. Debe demostrar que sus registros de auditoría son suficientes para reconstruir la actividad y que su proceso de revisión es consistente y documentado.",
+  "template": "Hemos implementado controles de auditoría de acuerdo con 45 CFR 164.312(b) para registrar la actividad en los sistemas que contienen o utilizan ePHI. Nuestra configuración de registro captura [specific events, e.g., access, modification, deletion of PHI]. Realizamos revisiones periódicas de la actividad del sistema de información según lo requerido por 45 CFR 164.308(a)(1)(ii)(D) con una [frequency] base para detectar posibles incidentes de seguridad. Estas revisiones están documentadas, y cualquier anomalía identificada se aborda a través de nuestro proceso de respuesta a incidentes. Hemos evaluado estos controles como razonables y apropiados para nuestro entorno y nos aseguramos de que se mantengan como parte de nuestro programa continuo de cumplimiento de HIPAA.",
+  "evidence": [
+   "Documentación de implementación de controles de auditoría",
+   "Registros de revisión de actividad del sistema de información",
+   "Informe de evaluación de riesgos de HIPAA",
+   "Política de respuesta a incidentes",
+   "Documentación de las decisiones de implementación de controles abordables"
+  ],
+  "mistakes": [
+   "No revisar los registros de auditoría después de haberlos recopilado",
+   "No incluir el acceso a PHI en el alcance de su registro",
+   "Descuidar la documentación del proceso de toma de decisiones para los controles 'abordables'"
+  ],
+  "faq": [
+   {
+    "q": "¿Qué significa 'abordable' para estos controles de HIPAA?",
+    "a": "Abordable no significa opcional. Debe evaluar si el control es razonable y apropiado. Si lo es, lo implementa. Si no, debe documentar por qué no es apropiado e implementar una medida alternativa equivalente."
+   },
+   {
+    "q": "¿Con qué frecuencia debo revisar la actividad del sistema?",
+    "a": "HIPAA requiere una revisión 'regular'. La frecuencia debe ser definida por su evaluación de riesgos. Para sistemas de alto riesgo que contienen ePHI, las revisiones deben ser más frecuentes para garantizar la detección oportuna de accesos no autorizados."
+   }
+  ]
+ }
+}

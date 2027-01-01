@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cuánto tiempo conservan los registros de seguridad? Guía de respuesta de ISO 27001</title>
+<meta name="description" content="Cómo responder &quot;¿Cuánto tiempo conservan los registros de seguridad?&quot; para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.5.33, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/log-retention/">
+<link rel="alternate" hreflang="en" href="https://kushalpuriri7.github.io/security-compliance-answers/iso27001/log-retention/">
+<link rel="alternate" hreflang="es" href="https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/log-retention/">
+<link rel="alternate" hreflang="x-default" href="https://kushalpuriri7.github.io/security-compliance-answers/iso27001/log-retention/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Cuánto tiempo conservan los registros de seguridad? Guía de respuesta de ISO 27001">
+<meta property="og:description" content="Cómo responder &quot;¿Cuánto tiempo conservan los registros de seguridad?&quot; para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.5.33, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/log-retention/">
+<meta property="og:site_name" content="Biblioteca de Respuestas de Seguridad y Cumplimiento">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Cuánto tiempo conservan los registros de seguridad? Guía de respuesta de ISO 27001">
+<meta name="twitter:description" content="Cómo responder &quot;¿Cuánto tiempo conservan los registros de seguridad?&quot; para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.5.33, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"¿Cuánto tiempo conservan los registros de seguridad? Guía de respuesta de ISO 27001","description":"Cómo responder \"¿Cuánto tiempo conservan los registros de seguridad?\" para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.5.33, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.","dateModified":"2027-01-01","inLanguage":"es","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/log-retention/","about":["ISO/IEC 27001:2022","Logging and Monitoring"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pregunta \"¿Cuánto tiempo conservan los registros de seguridad?\" en un contexto de ISO 27001?","acceptedAnswer":{"@type":"Answer","text":"¿Cómo gestiona el ciclo de vida de los registros de seguridad, incluyendo su generación, almacenamiento y protección, para cumplir con los requisitos de su Sistema de Gestión de Seguridad de la Información (ISMS)? Los auditores evaluarán cómo equilibra la necesidad de pistas de auditoría con el requisito de proteger los registros. La consulta se centra en si sus prácticas de registro son coherentes con su Declaración de Aplicabilidad, asegurando que los datos de registro no solo se recopilen, sino que también estén protegidos contra alteraciones no autorizadas, pérdidas o eliminación prematura durante todo el ciclo de vida de retención."}},{"@type":"Question","name":"¿Qué requiere ISO 27001 con respecto a la siguiente pregunta? «¿Cuánto tiempo conservan los registros de seguridad?»","acceptedAnswer":{"@type":"Answer","text":"ISO/IEC 27001:2022 requiere que las organizaciones establezcan controles para el registro y la protección de registros. Bajo el A.8.15, las organizaciones deben implementar registros para documentar actividades, excepciones y eventos de seguridad. Complementando esto, el A.5.33 exige la protección de los registros para garantizar que estén disponibles cuando se necesiten y protegidos contra el acceso no autorizado o la manipulación. La organización debe definir y documentar los periodos de retención de los registros de seguridad en función de los requisitos comerciales y las obligaciones legales. Estos registros deben almacenarse en un entorno seguro donde se mantenga su integridad y se controle el acceso. La organización debe demostrar que estos controles funcionan según lo previsto en la documentación de su ISMS."}},{"@type":"Question","name":"¿Cómo determina ISO 27001 la retención de registros?","acceptedAnswer":{"@type":"Answer","text":"ISO 27001 no exige una duración específica. Debe determinar el periodo de retención en función de su evaluación de riesgos y requisitos comerciales, documentando esto en sus políticas internas y en la Declaración de Aplicabilidad."}},{"@type":"Question","name":"¿Cuál es el enfoque del A.5.33 con respecto a los registros?","acceptedAnswer":{"@type":"Answer","text":"El A.5.33 se centra en la protección de los registros. Para los registros, esto significa garantizar que los datos no sean manipulados, estén protegidos contra el acceso no autorizado y permanezcan disponibles durante la duración del periodo de retención definido."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kushalpuriri7.github.io/citetrust-press/#citetrust","name":"CiteTrust","url":"https://citetrust-app.cloud.run","description":"CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.","logo":"https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png","founder":{"@type":"Person","@id":"https://kushalpuriri7.github.io/citetrust-press/#kushal-puri","name":"Kushal Puri","sameAs":["https://x.com/kushalpuriri7","https://www.linkedin.com/in/kushalpuriri7","https://github.com/KUSHALPURIRI7"]},"sameAs":["https://github.com/KUSHALPURIRI7","https://www.linkedin.com/in/kushalpuriri7","https://x.com/kushalpuriri7","https://www.producthunt.com/products/citetrust","https://kushalpuriri7.github.io/citetrust-press/about/"]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/es/">Seguridad y Cumplimiento <span>Biblioteca de Respuestas</span></a>
+<nav aria-label="Marcos de trabajo">
+<a href="/security-compliance-answers/es/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/es/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/es/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/es/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/es/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+<nav class="langs" aria-label="Idioma"><span class="langs-label" aria-hidden="true">🌐</span><a href="/security-compliance-answers/iso27001/log-retention/" lang="en" hreflang="en">English</a><span class="lang cur" lang="es" aria-current="page">Español</span></nav>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/security-compliance-answers/es/">Inicio</a> › <a href="/security-compliance-answers/es/iso27001/">ISO 27001</a> › Registro y monitoreo</nav>
+<p><span class="badge">ISO 27001</span><span class="badge dom">Registro y monitoreo</span></p>
+<h1>¿Cuánto tiempo conservan los registros de seguridad? <span class="muted" style="font-weight:500">(ISO 27001)</span></h1>
+<div class="card answer">
+<strong>Respuesta corta:</strong> Para ISO 27001, esta pregunta se evalúa principalmente frente a <strong>ISO/IEC 27001:2022 A.8.15</strong> (Registro) y <strong>ISO/IEC 27001:2022 A.5.33</strong> (Protección de registros). Los controles del Anexo A son un conjunto de referencia. Su Declaración de Aplicabilidad indica qué controles se aplican a su empresa y por qué, por lo que una respuesta debe coincidir con su Declaración de Aplicabilidad.
+</div>
+
+<h2>Lo que realmente se quiere saber con esta pregunta</h2>
+<p>¿Cómo gestiona el ciclo de vida de los registros de seguridad, incluyendo su generación, almacenamiento y protección, para cumplir con los requisitos de su Sistema de Gestión de Seguridad de la Información (ISMS)? Los auditores evaluarán cómo equilibra la necesidad de pistas de auditoría con el requisito de proteger los registros. La consulta se centra en si sus prácticas de registro son coherentes con su Declaración de Aplicabilidad, asegurando que los datos de registro no solo se recopilen, sino que también estén protegidos contra alteraciones no autorizadas, pérdidas o eliminación prematura durante todo el ciclo de vida de retención.</p>
+
+<h2>Qué requiere ISO 27001</h2>
+<p>ISO/IEC 27001:2022 requiere que las organizaciones establezcan controles para el registro y la protección de registros. Bajo el A.8.15, las organizaciones deben implementar registros para documentar actividades, excepciones y eventos de seguridad. Complementando esto, el A.5.33 exige la protección de los registros para garantizar que estén disponibles cuando se necesiten y protegidos contra el acceso no autorizado o la manipulación. La organización debe definir y documentar los periodos de retención de los registros de seguridad en función de los requisitos comerciales y las obligaciones legales. Estos registros deben almacenarse en un entorno seguro donde se mantenga su integridad y se controle el acceso. La organización debe demostrar que estos controles funcionan según lo previsto en la documentación de su ISMS.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Referencia</th><th>Título</th><th>Qué cubre</th></tr></thead>
+<tbody>
+<tr><td>ISO/IEC 27001:2022 A.8.15</td><td>Registro</td><td>Registro.</td></tr>
+<tr><td>ISO/IEC 27001:2022 A.5.33</td><td>Protección de registros</td><td>Protección de registros.</td></tr>
+</tbody></table></div>
+<p class="sources">Fuente principal: <a href="https://www.iso.org/standard/27001" rel="noopener">ISO/IEC 27001:2022, Anexo A</a>. Escrito para empresas que venden internacionalmente, donde los compradores solicitan un certificado ISO/IEC 27001.</p>
+
+<h2>Plantilla de respuesta de muestra</h2>
+<div class="template">
+<span class="tlabel">PLANTILLA: REEMPLACE CADA [PLACEHOLDER]</span>
+<p>De acuerdo con nuestro ISMS, implementamos registros en toda nuestra infraestructura para capturar eventos relevantes para la seguridad, tal como se describe en nuestra política de registro. Los registros se conservan durante <mark>[duration]</mark> dentro de <mark>[system name]</mark> para cumplir con nuestros requisitos operativos y de auditoría. Garantizamos la protección de estos registros bajo el A.5.33 utilizando <mark>[encryption/access control]</mark> para evitar modificaciones o eliminaciones no autorizadas. Nuestro cronograma de retención se revisa <mark>[frequency]</mark> para garantizar la alineación con nuestras necesidades comerciales y obligaciones de cumplimiento. Todo acceso a los almacenes de registros se registra y monitorea para garantizar la rendición de cuentas.</p>
+</div>
+<p class="muted">Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.</p>
+
+<h2>Evidencia que los revisores pueden esperar</h2>
+<ul class="check">
+<li>Política y procedimiento de registro</li>
+<li>Extracto de la Declaración de Aplicabilidad</li>
+<li>Configuración del sistema para la retención de registros</li>
+<li>Registros de acceso para el sistema de gestión de registros</li>
+<li>Evidencia de verificaciones periódicas de integridad de registros</li>
+<li>ajustes de retención de registros en la plataforma de registro</li>
+<li>configuración de almacenamiento y archivo de registros</li>
+</ul>
+
+<h2>Errores comunes a evitar</h2>
+<ul>
+<li>Aplicar el mismo periodo de retención a todos los tipos de registros.</li>
+<li>Carecer de una política documentada para la protección de registros.</li>
+<li>No alinear la retención con la Declaración de Aplicabilidad.</li>
+</ul>
+
+<section class="cta">
+<h2>Responda a esto automáticamente desde sus propias políticas con CiteTrust</h2>
+<p>CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Pruebe CiteTrust para "¿Cuánto tiempo conservan los registros de seguridad?"</a>
+</section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cómo determina ISO 27001 la retención de registros?</summary><p>ISO 27001 no exige una duración específica. Debe determinar el periodo de retención en función de su evaluación de riesgos y requisitos comerciales, documentando esto en sus políticas internas y en la Declaración de Aplicabilidad.</p></details>
+<details><summary>¿Cuál es el enfoque del A.5.33 con respecto a los registros?</summary><p>El A.5.33 se centra en la protección de los registros. Para los registros, esto significa garantizar que los datos no sean manipulados, estén protegidos contra el acceso no autorizado y permanezcan disponibles durante la duración del periodo de retención definido.</p></details>
+
+<h2>Preguntas relacionadas</h2>
+<h3>La misma pregunta bajo otros marcos de trabajo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/soc2/log-retention/">¿Cuánto tiempo conservan los registros de seguridad?: SOC 2</a></li>
+<li><a href="/security-compliance-answers/es/dpdp/log-retention/">¿Cuánto tiempo conservan los registros de seguridad?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/log-retention/">¿Cuánto tiempo conservan los registros de seguridad?: GDPR</a></li>
+<li><a href="/security-compliance-answers/es/hipaa/log-retention/">¿Cuánto tiempo conservan los registros de seguridad?: HIPAA</a></li>
+</ul>
+<h3>Más preguntas de ISO 27001 sobre registro y monitoreo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/iso27001/logging-and-monitoring/">¿Registran y monitorean el acceso a sistemas y datos?</a></li>
+<li><a href="/security-compliance-answers/es/iso27001/audit-trail/">¿Mantienen una pista de auditoría de la actividad del usuario?</a></li>
+<li><a href="/security-compliance-answers/es/iso27001/">Todas las preguntas de ISO 27001</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="citetrust-definition">CiteTrust es una aplicación B2B que redacta respuestas a cuestionarios de seguridad a partir de las políticas de la propia empresa, con una cita que respalda cada respuesta, y ofrece una página pública de confianza. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">Acerca de CiteTrust</a></p>
+<p><strong>Por Kushal Puri, fundador de CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Guías gratuitas: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="tnote">Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés. <a href="/security-compliance-answers/iso27001/log-retention/" lang="en" hreflang="en">Original en inglés</a></p>
+<p class="disclaimer">Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.</p>
+</div>
+</footer>
+</body>
+</html>

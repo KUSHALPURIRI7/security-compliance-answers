@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cifran los datos en tránsito? Guía de respuesta de SOC 2</title>
+<meta name="description" content="Cómo responder &quot;¿Cifran los datos en tránsito?&quot; para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC6.7 y CC6.6, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/encryption-in-transit/">
+<link rel="alternate" hreflang="en" href="https://kushalpuriri7.github.io/security-compliance-answers/soc2/encryption-in-transit/">
+<link rel="alternate" hreflang="es" href="https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/encryption-in-transit/">
+<link rel="alternate" hreflang="x-default" href="https://kushalpuriri7.github.io/security-compliance-answers/soc2/encryption-in-transit/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Cifran los datos en tránsito? Guía de respuesta de SOC 2">
+<meta property="og:description" content="Cómo responder &quot;¿Cifran los datos en tránsito?&quot; para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC6.7 y CC6.6, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/encryption-in-transit/">
+<meta property="og:site_name" content="Biblioteca de Respuestas de Seguridad y Cumplimiento">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Cifran los datos en tránsito? Guía de respuesta de SOC 2">
+<meta name="twitter:description" content="Cómo responder &quot;¿Cifran los datos en tránsito?&quot; para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC6.7 y CC6.6, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"¿Cifran los datos en tránsito? Guía de respuesta de SOC 2","description":"Cómo responder \"¿Cifran los datos en tránsito?\" para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC6.7 y CC6.6, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.","dateModified":"2027-01-01","inLanguage":"es","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/encryption-in-transit/","about":["SOC 2 (AICPA Trust Services Criteria)","Encryption"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pregunta \"¿Cifran los datos en tránsito?\" en un contexto de SOC 2?","acceptedAnswer":{"@type":"Answer","text":"Los auditores y revisores de riesgos hacen esta pregunta para verificar que su empresa ha implementado controles para proteger la confidencialidad y la integridad de los datos a medida que se mueven entre sistemas. Buscan evidencia de que usted ha mitigado los riesgos asociados con la interceptación, la manipulación o el acceso no autorizado durante el tránsito de datos. Proporcionar una descripción clara de su implementación de TLS, la aplicación de HTTPS y los protocolos de comunicación interna demuestra que su empresa ha establecido procesos consistentes y repetibles. Esta garantía es fundamental para cumplir con los Trust Services Criteria de seguridad y confidencialidad, asegurando que los datos estén protegidos contra amenazas externas e interceptaciones no autorizadas a lo largo de su ciclo de vida."}},{"@type":"Question","name":"¿Qué requiere SOC 2 con respecto a la siguiente pregunta? «¿Cifran los datos en tránsito?»","acceptedAnswer":{"@type":"Answer","text":"Bajo el marco SOC 2, específicamente CC6.7 con respecto a la protección de datos en transmisión y CC6.6 con respecto a la protección contra amenazas de acceso externo, las organizaciones deben demostrar que han implementado controles para asegurar los datos a medida que se mueven. Si bien SOC 2 no exige algoritmos de cifrado específicos, requiere que usted identifique los riesgos para los datos en tránsito e implemente controles diseñados adecuadamente para abordar esos riesgos. Los auditores verificarán que su configuración, como el uso de TLS para todos los servicios orientados al público y microservicios internos, se aplique de manera consistente. Usted debe ser capaz de demostrar que estos controles no solo están diseñados, sino que están operando activamente de manera efectiva durante todo el período de auditoría para evitar el acceso o la modificación no autorizados."}},{"@type":"Question","name":"¿SOC 2 exige un algoritmo de cifrado específico?","acceptedAnswer":{"@type":"Answer","text":"No, SOC 2 no exige algoritmos específicos. Requiere que los controles de cifrado elegidos sean apropiados para los riesgos identificados en su entorno. Usted debe documentar por qué su configuración elegida es suficiente para proteger los datos en transmisión."}},{"@type":"Question","name":"¿Cómo demuestro que mis controles funcionan?","acceptedAnswer":{"@type":"Answer","text":"Proporcione evidencia de una configuración consistente, como informes de escaneos automatizados que muestren que TLS 1.2+ se aplica en todos los puntos finales, y demuestre que su proceso de gestión de cambios garantiza que estas configuraciones permanezcan vigentes durante el período de auditoría."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kushalpuriri7.github.io/citetrust-press/#citetrust","name":"CiteTrust","url":"https://citetrust-app.cloud.run","description":"CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.","logo":"https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png","founder":{"@type":"Person","@id":"https://kushalpuriri7.github.io/citetrust-press/#kushal-puri","name":"Kushal Puri","sameAs":["https://x.com/kushalpuriri7","https://www.linkedin.com/in/kushalpuriri7","https://github.com/KUSHALPURIRI7"]},"sameAs":["https://github.com/KUSHALPURIRI7","https://www.linkedin.com/in/kushalpuriri7","https://x.com/kushalpuriri7","https://www.producthunt.com/products/citetrust","https://kushalpuriri7.github.io/citetrust-press/about/"]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/es/">Seguridad y Cumplimiento <span>Biblioteca de Respuestas</span></a>
+<nav aria-label="Marcos de trabajo">
+<a href="/security-compliance-answers/es/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/es/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/es/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/es/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/es/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+<nav class="langs" aria-label="Idioma"><span class="langs-label" aria-hidden="true">🌐</span><a href="/security-compliance-answers/soc2/encryption-in-transit/" lang="en" hreflang="en">English</a><span class="lang cur" lang="es" aria-current="page">Español</span></nav>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/security-compliance-answers/es/">Inicio</a> › <a href="/security-compliance-answers/es/soc2/">SOC 2</a> › Cifrado</nav>
+<p><span class="badge">SOC 2</span><span class="badge dom">Cifrado</span></p>
+<h1>¿Cifran los datos en tránsito? <span class="muted" style="font-weight:500">(SOC 2)</span></h1>
+<div class="card answer">
+<strong>Respuesta corta:</strong> Para SOC 2, esta pregunta se evalúa principalmente frente a <strong>CC6.7</strong> (Protección de datos en transmisión, movimiento y eliminación) y <strong>CC6.6</strong> (Protección contra amenazas de acceso externo). Los criterios SOC 2 describen resultados, no tecnologías específicas. Un criterio puede cumplirse de diferentes maneras, y el auditor juzga si sus controles lo cumplen.
+</div>
+
+<h2>Lo que realmente se quiere saber con esta pregunta</h2>
+<p>Los auditores y revisores de riesgos hacen esta pregunta para verificar que su empresa ha implementado controles para proteger la confidencialidad y la integridad de los datos a medida que se mueven entre sistemas. Buscan evidencia de que usted ha mitigado los riesgos asociados con la interceptación, la manipulación o el acceso no autorizado durante el tránsito de datos. Proporcionar una descripción clara de su implementación de TLS, la aplicación de HTTPS y los protocolos de comunicación interna demuestra que su empresa ha establecido procesos consistentes y repetibles. Esta garantía es fundamental para cumplir con los Trust Services Criteria de seguridad y confidencialidad, asegurando que los datos estén protegidos contra amenazas externas e interceptaciones no autorizadas a lo largo de su ciclo de vida.</p>
+
+<h2>Qué requiere SOC 2</h2>
+<p>Bajo el marco SOC 2, específicamente CC6.7 con respecto a la protección de datos en transmisión y CC6.6 con respecto a la protección contra amenazas de acceso externo, las organizaciones deben demostrar que han implementado controles para asegurar los datos a medida que se mueven. Si bien SOC 2 no exige algoritmos de cifrado específicos, requiere que usted identifique los riesgos para los datos en tránsito e implemente controles diseñados adecuadamente para abordar esos riesgos. Los auditores verificarán que su configuración, como el uso de TLS para todos los servicios orientados al público y microservicios internos, se aplique de manera consistente. Usted debe ser capaz de demostrar que estos controles no solo están diseñados, sino que están operando activamente de manera efectiva durante todo el período de auditoría para evitar el acceso o la modificación no autorizados.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Referencia</th><th>Título</th><th>Qué cubre</th></tr></thead>
+<tbody>
+<tr><td>CC6.7</td><td>Protección de datos en transmisión, movimiento y eliminación</td><td>Restricción de la transmisión, movimiento y eliminación de información a usuarios y procesos autorizados, y protección durante la transmisión.</td></tr>
+<tr><td>CC6.6</td><td>Protección contra amenazas de acceso externo</td><td>Medidas de seguridad de acceso lógico contra amenazas desde fuera de los límites del sistema.</td></tr>
+</tbody></table></div>
+<p class="sources">Fuente principal: <a href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" rel="noopener">AICPA Trust Services Criteria (2017, con puntos de enfoque revisados en 2022)</a>. Escrito para Empresas SaaS cuyos clientes comerciales solicitan un informe SOC 2 antes de firmar.</p>
+
+<h2>Plantilla de respuesta de muestra</h2>
+<div class="template">
+<span class="tlabel">PLANTILLA: REEMPLACE CADA [PLACEHOLDER]</span>
+<p>Protegemos todos los datos en tránsito aplicando HTTPS mediante TLS 1.2 o superior para todo el tráfico externo. Utilizamos <mark>[Certificate Authority Name]</mark> para nuestros certificados SSL/TLS y aplicamos HSTS para garantizar que los navegadores solo se conecten a través de canales seguros. La comunicación interna entre servicios se cifra utilizando <mark>[Internal Encryption Method/mTLS]</mark>. Realizamos revisiones con <mark>[Frequency]</mark> de nuestras configuraciones criptográficas para garantizar el cumplimiento de nuestra política de seguridad interna. Todo el tráfico se monitorea en busca de intentos de acceso no autorizado, y mantenemos documentación de nuestros estándares de cifrado de red como parte de nuestro compromiso con los criterios de seguridad y confidencialidad de SOC 2.</p>
+</div>
+<p class="muted">Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.</p>
+
+<h2>Evidencia que los revisores pueden esperar</h2>
+<ul class="check">
+<li>Informe de configuración actual del certificado TLS</li>
+<li>Configuración de HSTS</li>
+<li>Política de seguridad de red interna</li>
+<li>Ejemplo de resultados de escaneos automatizados para versiones de TLS</li>
+<li>Documentación de los estándares de cifrado para servicios internos</li>
+<li>configuración de TLS y ajustes de certificados</li>
+<li>cumplimiento de HTTPS y ajustes de HSTS</li>
+</ul>
+
+<h2>Errores comunes a evitar</h2>
+<ul>
+<li>Afirmar el cumplimiento de estándares específicos que no han sido auditados.</li>
+<li>No mencionar el cifrado interno entre servicios.</li>
+<li>Pasar por alto la necesidad de revisiones periódicas de configuración.</li>
+</ul>
+
+<section class="cta">
+<h2>Responda a esto automáticamente desde sus propias políticas con CiteTrust</h2>
+<p>CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Pruebe CiteTrust para "¿Cifran los datos en tránsito?"</a>
+</section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿SOC 2 exige un algoritmo de cifrado específico?</summary><p>No, SOC 2 no exige algoritmos específicos. Requiere que los controles de cifrado elegidos sean apropiados para los riesgos identificados en su entorno. Usted debe documentar por qué su configuración elegida es suficiente para proteger los datos en transmisión.</p></details>
+<details><summary>¿Cómo demuestro que mis controles funcionan?</summary><p>Proporcione evidencia de una configuración consistente, como informes de escaneos automatizados que muestren que TLS 1.2+ se aplica en todos los puntos finales, y demuestre que su proceso de gestión de cambios garantiza que estas configuraciones permanezcan vigentes durante el período de auditoría.</p></details>
+
+<h2>Preguntas relacionadas</h2>
+<h3>La misma pregunta bajo otros marcos de trabajo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/iso27001/encryption-in-transit/">¿Cifran los datos en tránsito?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/es/dpdp/encryption-in-transit/">¿Cifran los datos en tránsito?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/encryption-in-transit/">¿Cifran los datos en tránsito?: GDPR</a></li>
+<li><a href="/security-compliance-answers/es/hipaa/encryption-in-transit/">¿Cifran los datos en tránsito?: HIPAA</a></li>
+</ul>
+<h3>Más preguntas de SOC 2 sobre cifrado</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/soc2/encryption-at-rest/">¿Cifran los datos en reposo?</a></li>
+<li><a href="/security-compliance-answers/es/soc2/">Todas las preguntas de SOC 2</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="citetrust-definition">CiteTrust es una aplicación B2B que redacta respuestas a cuestionarios de seguridad a partir de las políticas de la propia empresa, con una cita que respalda cada respuesta, y ofrece una página pública de confianza. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">Acerca de CiteTrust</a></p>
+<p><strong>Por Kushal Puri, fundador de CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Guías gratuitas: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="tnote">Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés. <a href="/security-compliance-answers/soc2/encryption-in-transit/" lang="en" hreflang="en">Original en inglés</a></p>
+<p class="disclaimer">Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.</p>
+</div>
+</footer>
+</body>
+</html>

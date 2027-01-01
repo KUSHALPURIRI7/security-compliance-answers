@@ -1,0 +1,29 @@
+{
+ "gdpr": {
+  "asking": "GDPR Article 32 verpflichtet Verantwortliche und Auftragsverarbeiter, geeignete technische und organisatorische Maßnahmen zu treffen, um ein dem Risiko angemessenes Schutzniveau zu gewährleisten. Kunden fragen nach der Verschlüsselung gespeicherter Daten, um zu überprüfen, ob Sie die Risiken für ihre Daten bewertet und Schritte zu deren Minderung unternommen haben. Da die GDPR auf Grundsätzen beruht, gibt es keine Universallösung. Prüfer möchten sehen, dass Sie Verschlüsselung als Standardmaßnahme zum Schutz der Vertraulichkeit, Integrität und Verfügbarkeit personenbezogener Daten berücksichtigt haben und dass Sie über einen Prozess verfügen, um die Wirksamkeit dieser Maßnahmen zu testen.",
+  "requirement": "GDPR Article 32 nennt die Verschlüsselung ausdrücklich als Beispiel für eine geeignete technische Maßnahme. Gefordert wird nicht nur die Verschlüsselung selbst, sondern auch ein fortlaufender Prozess zur Bewertung und Überprüfung der Wirksamkeit der Sicherheitsmaßnahmen. Sie müssen Ihre Wahl der Verschlüsselung anhand der Risiken begründen können, die mit der Verarbeitung personenbezogener Daten verbunden sind. Dazu gehört sicherzustellen, dass die Verschlüsselung robust ist und die Schlüssel so verwaltet werden, dass unbefugter Zugriff verhindert wird. Die Organisation muss diese Maßnahmen dokumentieren und in der Lage sein, sie einer Aufsichtsbehörde oder einem Kunden im Rahmen der Überprüfung eines Auftragsverarbeitungsvertrags nachzuweisen.",
+  "template": "Wir gewährleisten ein hohes Sicherheitsniveau für personenbezogene Daten, indem wir für alle [storage systems, e.g., databases and object storage] eine Verschlüsselung gespeicherter Daten einsetzen. Wir verwenden [encryption algorithm, e.g., AES-256], um sicherzustellen, dass die Daten für Unbefugte unverständlich bleiben. Im Einklang mit GDPR Article 32 bewerten wir regelmäßig die Risiken im Zusammenhang mit unseren Verarbeitungstätigkeiten und testen die Wirksamkeit unserer Sicherheitsmaßnahmen, einschließlich unserer Verschlüsselungskonfigurationen. Wir verwalten unsere kryptografischen Schlüssel über [key management service] und stellen sicher, dass der Zugriff beschränkt ist und protokolliert wird. Wir verpflichten uns, die Vertraulichkeit und Integrität der personenbezogenen Daten zu wahren, die wir im Auftrag unserer Kunden verarbeiten.",
+  "evidence": [
+   "Verzeichnis von Verarbeitungstätigkeiten (ROPA)",
+   "Dokumentation der technisch-organisatorischen Maßnahmen (TOMs)",
+   "Auditprotokolle zur Verschlüsselungskonfiguration",
+   "Bericht zur Risikobewertung für die Datenspeicherung",
+   "Dokumentation regelmäßiger Sicherheitstests"
+  ],
+  "mistakes": [
+   "Behaupten, dass die Verschlüsselung die Daten „anonym“ macht (sie sind weiterhin pseudonymisiert)",
+   "Nicht erläutern, wie die Verschlüsselung in Ihre gesamte Bewertung der Sicherheitsrisiken eingebettet ist",
+   "Eine allgemeine Aussage wie „wir sind GDPR-konform“ ohne technische Einzelheiten machen"
+  ],
+  "faq": [
+   {
+    "q": "Schreibt die GDPR bestimmte Verschlüsselungsstandards vor?",
+    "a": "Nein. GDPR Article 32 verlangt Maßnahmen, die „dem Risiko angemessen“ sind. Wir wählen Verschlüsselungsstandards, die als bewährte Praxis in der Branche gelten, um sicherzustellen, dass wir unseren Verpflichtungen zum Schutz personenbezogener Daten während ihres gesamten Lebenszyklus nachkommen."
+   },
+   {
+    "q": "Wie können wir Ihre Verschlüsselungsmaßnahmen überprüfen?",
+    "a": "Wir stellen unsere Dokumentation der technisch-organisatorischen Maßnahmen (TOMs) als Teil unseres Auftragsverarbeitungsvertrags bereit. Dieses Dokument beschreibt unsere Sicherheitsarchitektur und die Maßnahmen, mit denen wir die fortlaufende Sicherheit Ihrer Daten gewährleisten."
+   }
+  ]
+ }
+}

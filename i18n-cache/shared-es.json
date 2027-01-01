@@ -1,0 +1,1409 @@
+{
+ "ui": {
+  "siteNameA": "Seguridad y Cumplimiento",
+  "siteNameB": "Biblioteca de Respuestas",
+  "siteName": "Biblioteca de Respuestas de Seguridad y Cumplimiento",
+  "navFrameworks": "Marcos de trabajo",
+  "byline": "Por Kushal Puri, fundador de CiteTrust",
+  "freeGuides": "Guías gratuitas:",
+  "disclaimer": "Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.",
+  "ctaH": "Responda a esto automáticamente desde sus propias políticas con CiteTrust",
+  "ctaP": "CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.",
+  "ctaBtn": "Pruebe CiteTrust para",
+  "home": "Inicio",
+  "breadcrumb": "Ruta de navegación",
+  "shortAnswer": "Respuesta corta:",
+  "shortAnswerRest": "Para {fw}, esta pregunta se evalúa principalmente frente a",
+  "asking": "Lo que realmente se quiere saber con esta pregunta",
+  "requires": "Qué requiere {fw}",
+  "thRef": "Referencia",
+  "thTitle": "Título",
+  "thCovers": "Qué cubre",
+  "primarySource": "Fuente principal:",
+  "writtenFor": "Escrito para",
+  "sample": "Plantilla de respuesta de muestra",
+  "tlabel": "PLANTILLA: REEMPLACE CADA [PLACEHOLDER]",
+  "templateNote": "Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.",
+  "evidence": "Evidencia que los revisores pueden esperar",
+  "mistakes": "Errores comunes a evitar",
+  "faq": "Preguntas frecuentes",
+  "related": "Preguntas relacionadas",
+  "sameOther": "La misma pregunta bajo otros marcos de trabajo",
+  "moreAbout": "Más preguntas de {fw} sobre {domain}",
+  "allQ": "Todas las preguntas de {fw}",
+  "hubTitle": "Respuestas a cuestionarios de seguridad de {fw}: {n} preguntas explicadas",
+  "hubDesc": "Guías en lenguaje sencillo para {n} preguntas comunes de cuestionarios de seguridad desde una perspectiva de {fw}, con referencias verificadas, plantillas de respuesta de muestra y evidencia esperada.",
+  "hubH1": "Respuestas a cuestionarios de seguridad de {fw}",
+  "hubIntro": "Estas {n} guías explican preguntas comunes de cuestionarios de seguridad desde la perspectiva de {lens}. Están escritas para {audience}.",
+  "keepInMind": "Tenga en cuenta:",
+  "otherFw": "Otros marcos de trabajo:",
+  "homeTitle": "Biblioteca de Respuestas de Seguridad y Cumplimiento: SOC 2, ISO 27001, DPDP, GDPR y HIPAA",
+  "homeDesc": "{n} guías en lenguaje sencillo para preguntas de cuestionarios de seguridad en SOC 2, ISO 27001, DPDP Act de la India, GDPR y HIPAA, con referencias verificadas, plantillas de respuesta de muestra y listas de evidencia.",
+  "homeH1": "Responda a cuestionarios de seguridad con confianza",
+  "homeHero": "{n} guías para las preguntas que los clientes hacen en las revisiones de seguridad, explicadas marco por marco: qué significa realmente la pregunta, qué dice el estándar o la ley, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.",
+  "searchLabel": "Buscar preguntas",
+  "searchPlaceholder": "Buscar, p. ej. cifrado en reposo, MFA, notificación de brechas",
+  "searchBtn": "Buscar",
+  "noMatches": "Sin coincidencias. Pruebe con una palabra más corta, como \"cifrar\" o \"copia de seguridad\".",
+  "browse": "Explorar por marco de trabajo",
+  "guidesN": "{n} guías de preguntas",
+  "popular": "Preguntas populares",
+  "questionCol": "Pregunta",
+  "notFoundTitle": "Página no encontrada",
+  "notFoundLink": "Ir a la página de inicio de la Biblioteca de Respuestas",
+  "language": "Idioma",
+  "titlePattern": "{q} Guía de respuesta de {fw}",
+  "descPattern": "Cómo responder \"{q}\" para {fw}: lo que realmente se quiere saber con la pregunta, qué requieren {refs}, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.",
+  "faqAsking": "¿Qué pregunta \"{q}\" en un contexto de {fw}?",
+  "faqRequires": "¿Qué requiere {fw} con respecto a la siguiente pregunta? «{q}»",
+  "and": "y",
+  "translationNote": "Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés.",
+  "englishOriginal": "Original en inglés"
+ },
+ "frameworks": {
+  "soc2": {
+   "full": "SOC 2 (AICPA Trust Services Criteria)",
+   "audience": "Empresas SaaS cuyos clientes comerciales solicitan un informe SOC 2 antes de firmar",
+   "lens": "un examen SOC 2, donde una firma de CPA prueba si los controles fueron diseñados adecuadamente y, en un informe Tipo 2, operaron durante un período",
+   "caveat": "Los criterios SOC 2 describen resultados, no tecnologías específicas. Un criterio puede cumplirse de diferentes maneras, y el auditor juzga si sus controles lo cumplen."
+  },
+  "iso27001": {
+   "full": "ISO/IEC 27001:2022",
+   "audience": "empresas que venden internacionalmente, donde los compradores solicitan un certificado ISO/IEC 27001",
+   "lens": "una auditoría de certificación ISO/IEC 27001 de su sistema de gestión de seguridad de la información (ISMS)",
+   "caveat": "Los controles del Anexo A son un conjunto de referencia. Su Declaración de Aplicabilidad indica qué controles se aplican a su empresa y por qué, por lo que una respuesta debe coincidir con su Declaración de Aplicabilidad."
+  },
+  "dpdp": {
+   "full": "Digital Personal Data Protection Act, 2023 (India) y DPDP Rules, 2025",
+   "audience": "empresas que procesan datos personales digitales de personas en la India, incluidos proveedores SaaS que actúan como Procesadores de Datos",
+   "lens": "el DPDP Act de la India de 2023 y las DPDP Rules de 2025, cuyas principales obligaciones comerciales se aplican a partir del 13 de mayo de 2027",
+   "caveat": "La mayoría de las obligaciones del DPDP Act y las DPDP Rules se aplican a partir del 13 de mayo de 2027. Hasta entonces, describa su preparación con precisión y no afirme que cumple de disposiciones que aún no están en vigor."
+  },
+  "gdpr": {
+   "full": "Reglamento General de Protección de Datos de la UE (Reglamento (UE) 2016/679)",
+   "audience": "empresas que procesan datos personales de personas en la UE, a menudo como procesadores para clientes de la UE",
+   "lens": "el GDPR, donde los clientes suelen actuar como controladores y sus proveedores SaaS actúan como procesadores",
+   "caveat": "El GDPR se basa en el riesgo: el Article 32 solicita medidas apropiadas al riesgo. El UK GDPR es similar pero separado, y las leyes nacionales añaden detalles."
+  },
+  "hipaa": {
+   "full": "Reglas de Seguridad, Privacidad y Notificación de Brechas de HIPAA (45 CFR Parts 160 y 164)",
+   "audience": "proveedores de tecnología sanitaria y SaaS que manejan información de salud protegida para entidades cubiertas de EE. UU., generalmente como asociados comerciales",
+   "lens": "HIPAA, donde un proveedor SaaS que maneja información de salud protegida para una entidad cubierta suele ser un asociado comercial",
+   "caveat": "Muchas especificaciones de implementación de la Regla de Seguridad de HIPAA son 'abordables', lo que significa que debe evaluar si son razonables y apropiadas, implementarlas si es así y documentar la decisión. Consulte el texto actual de la regla antes de confiar en ella."
+  }
+ },
+ "citations": {
+  "CC1.1": {
+   "title": "Integridad y valores éticos",
+   "gist": "Compromiso del liderazgo con la integridad y los valores éticos."
+  },
+  "CC1.4": {
+   "title": "Compromiso con la competencia",
+   "gist": "Prácticas de contratación, formación y evaluación que mantienen a las personas competentes para sus roles."
+  },
+  "CC2.2": {
+   "title": "Comunicación interna",
+   "gist": "Comunicación interna de objetivos y responsabilidades."
+  },
+  "CC2.3": {
+   "title": "Comunicación externa",
+   "gist": "Comunicación con partes externas como clientes y proveedores."
+  },
+  "CC3.1": {
+   "title": "Objetivos e identificación de riesgos",
+   "gist": "Objetivos especificados con suficiente claridad para identificar riesgos."
+  },
+  "CC3.2": {
+   "title": "Análisis y respuesta a riesgos",
+   "gist": "Riesgos analizados por probabilidad e impacto, con una base para la respuesta al riesgo."
+  },
+  "CC3.4": {
+   "title": "Cambio significativo",
+   "gist": "Identificación de riesgos derivados de cambios significativos."
+  },
+  "CC4.1": {
+   "title": "Evaluaciones continuas y separadas",
+   "gist": "Monitoreo continuo y evaluaciones separadas como auditorías internas."
+  },
+  "CC4.2": {
+   "title": "Comunicación de deficiencias",
+   "gist": "Evaluación y comunicación de deficiencias de control para acciones correctivas."
+  },
+  "CC5.2": {
+   "title": "Controles generales de tecnología",
+   "gist": "Controles generales sobre la tecnología."
+  },
+  "CC5.3": {
+   "title": "Políticas y procedimientos",
+   "gist": "Despliegue de actividades de control a través de políticas y procedimientos."
+  },
+  "CC6.1": {
+   "title": "Arquitectura de seguridad de acceso lógico",
+   "gist": "Software, infraestructura y arquitecturas de seguridad de acceso lógico sobre activos de información protegidos."
+  },
+  "CC6.2": {
+   "title": "Registro, autorización y desaprovisionamiento de usuarios",
+   "gist": "Registro y autorización de nuevos usuarios antes de emitir credenciales, y eliminación de credenciales cuando el acceso ya no está autorizado."
+  },
+  "CC6.3": {
+   "title": "Acceso basado en roles y menor privilegio",
+   "gist": "Autorización, modificación o eliminación de acceso basada en roles, considerando el menor privilegio y la segregación de funciones."
+  },
+  "CC6.4": {
+   "title": "Restricciones de acceso físico",
+   "gist": "Restricción del acceso físico a las instalaciones y activos de información protegidos."
+  },
+  "CC6.5": {
+   "title": "Eliminación segura de activos físicos",
+   "gist": "Interrupción de las protecciones sobre activos físicos solo después de que los datos ya no puedan ser leídos o recuperados."
+  },
+  "CC6.6": {
+   "title": "Protección contra amenazas de acceso externo",
+   "gist": "Medidas de seguridad de acceso lógico contra amenazas desde fuera de los límites del sistema."
+  },
+  "CC6.7": {
+   "title": "Protección de datos en transmisión, movimiento y eliminación",
+   "gist": "Restricción de la transmisión, movimiento y eliminación de información a usuarios y procesos autorizados, y protección durante la transmisión."
+  },
+  "CC6.8": {
+   "title": "Prevención y detección de software no autorizado o malicioso",
+   "gist": "Controles para prevenir o detectar y actuar sobre software no autorizado o malicioso."
+  },
+  "CC7.1": {
+   "title": "Configuración y detección de vulnerabilidades",
+   "gist": "Procedimientos de detección y monitoreo para cambios de configuración y nuevas vulnerabilidades."
+  },
+  "CC7.2": {
+   "title": "Monitoreo de anomalías",
+   "gist": "Monitoreo de componentes del sistema en busca de anomalías."
+  },
+  "CC7.3": {
+   "title": "Evaluación de eventos de seguridad",
+   "gist": "Evaluación de eventos detectados para decidir si son incidentes de seguridad."
+  },
+  "CC7.4": {
+   "title": "Respuesta a incidentes",
+   "gist": "Respuesta a incidentes de seguridad identificados mediante la ejecución de un programa definido de respuesta a incidentes."
+  },
+  "CC7.5": {
+   "title": "Recuperación y mejora",
+   "gist": "Recuperación de incidentes de seguridad identificados."
+  },
+  "CC8.1": {
+   "title": "Cambio autorizado",
+   "gist": "Autorización, diseño, desarrollo, prueba, aprobación y documentación de cambios."
+  },
+  "CC9.1": {
+   "title": "Actividades de mitigación de riesgos",
+   "gist": "Actividades de mitigación de riesgos para interrupciones del negocio."
+  },
+  "CC9.2": {
+   "title": "Riesgo de proveedores y socios",
+   "gist": "Evaluación y gestión de riesgos asociados con proveedores y socios comerciales."
+  },
+  "A1.1": {
+   "title": "Gestión de capacidad",
+   "gist": "Mantenimiento, monitoreo y evaluación de la capacidad para cumplir con los compromisos de disponibilidad."
+  },
+  "A1.2": {
+   "title": "Copia de seguridad y recuperación",
+   "gist": "Protecciones ambientales, software, procesos de copia de seguridad de datos e infraestructura de recuperación."
+  },
+  "A1.3": {
+   "title": "Pruebas de recuperación",
+   "gist": "Pruebas de los procedimientos del plan de recuperación que respaldan la recuperación del sistema."
+  },
+  "C1.1": {
+   "title": "Identificación y retención de información confidencial",
+   "gist": "Identificación y mantenimiento de información confidencial para cumplir con los compromisos de confidencialidad."
+  },
+  "C1.2": {
+   "title": "Eliminación de información confidencial",
+   "gist": "Eliminación de información confidencial para cumplir con los compromisos de confidencialidad."
+  },
+  "P-notice": {
+   "title": "Privacidad: aviso y comunicación",
+   "gist": "Los criterios de la categoría de Privacidad SOC 2 sobre dar aviso sobre las prácticas de privacidad."
+  },
+  "P-choice": {
+   "title": "Privacidad: elección y consentimiento",
+   "gist": "Los criterios de la categoría de Privacidad SOC 2 sobre elección y consentimiento."
+  },
+  "P-access": {
+   "title": "Privacidad: acceso",
+   "gist": "Los criterios de la categoría de Privacidad SOC 2 sobre el acceso y corrección de información personal por parte de los individuos."
+  },
+  "P-disclosure": {
+   "title": "Privacidad: divulgación a terceros",
+   "gist": "Los criterios de la categoría de Privacidad SOC 2 sobre la divulgación de información personal a terceros."
+  },
+  "P-monitor": {
+   "title": "Privacidad: monitoreo y cumplimiento",
+   "gist": "Los criterios de la categoría de Privacidad SOC 2 sobre el monitoreo del cumplimiento de la privacidad y la resolución de quejas."
+  },
+  "A.5.1": {
+   "title": "Políticas de seguridad de la información",
+   "gist": "Políticas de seguridad de la información."
+  },
+  "A.5.2": {
+   "title": "Roles y responsabilidades de seguridad de la información",
+   "gist": "Roles y responsabilidades de seguridad de la información."
+  },
+  "A.5.3": {
+   "title": "Segregación de funciones",
+   "gist": "Segregación de funciones."
+  },
+  "A.5.5": {
+   "title": "Contacto con autoridades",
+   "gist": "Contacto con autoridades."
+  },
+  "A.5.7": {
+   "title": "Inteligencia de amenazas",
+   "gist": "Inteligencia de amenazas."
+  },
+  "A.5.9": {
+   "title": "Inventario de información y otros activos asociados",
+   "gist": "Inventario de información y otros activos asociados."
+  },
+  "A.5.11": {
+   "title": "Devolución de activos",
+   "gist": "Devolución de activos."
+  },
+  "A.5.12": {
+   "title": "Clasificación de la información",
+   "gist": "Clasificación de la información."
+  },
+  "A.5.13": {
+   "title": "Etiquetado de información",
+   "gist": "Etiquetado de información."
+  },
+  "A.5.14": {
+   "title": "Transferencia de información",
+   "gist": "Transferencia de información."
+  },
+  "A.5.15": {
+   "title": "Control de acceso",
+   "gist": "Control de acceso."
+  },
+  "A.5.16": {
+   "title": "Gestión de identidad",
+   "gist": "Gestión de identidad."
+  },
+  "A.5.17": {
+   "title": "Información de autenticación",
+   "gist": "Información de autenticación."
+  },
+  "A.5.18": {
+   "title": "Derechos de acceso",
+   "gist": "Derechos de acceso."
+  },
+  "A.5.19": {
+   "title": "Seguridad de la información en las relaciones con proveedores",
+   "gist": "Seguridad de la información en las relaciones con proveedores."
+  },
+  "A.5.20": {
+   "title": "Abordar la seguridad de la información en los acuerdos con proveedores",
+   "gist": "Abordar la seguridad de la información en los acuerdos con proveedores."
+  },
+  "A.5.21": {
+   "title": "Gestión de la seguridad de la información en la cadena de suministro TIC",
+   "gist": "Gestión de la seguridad de la información en la cadena de suministro TIC."
+  },
+  "A.5.22": {
+   "title": "Monitoreo, revisión y gestión de cambios de los servicios de proveedores",
+   "gist": "Monitoreo, revisión y gestión de cambios de los servicios de proveedores."
+  },
+  "A.5.23": {
+   "title": "Seguridad de la información para el uso de servicios en la nube",
+   "gist": "Seguridad de la información para el uso de servicios en la nube."
+  },
+  "A.5.24": {
+   "title": "Planificación y preparación de la gestión de incidentes de seguridad de la información",
+   "gist": "Planificación y preparación de la gestión de incidentes de seguridad de la información."
+  },
+  "A.5.25": {
+   "title": "Evaluación y decisión sobre eventos de seguridad de la información",
+   "gist": "Evaluación y decisión sobre eventos de seguridad de la información."
+  },
+  "A.5.26": {
+   "title": "Respuesta a incidentes de seguridad de la información",
+   "gist": "Respuesta a incidentes de seguridad de la información."
+  },
+  "A.5.27": {
+   "title": "Aprendizaje de incidentes de seguridad de la información",
+   "gist": "Aprendizaje de incidentes de seguridad de la información."
+  },
+  "A.5.28": {
+   "title": "Recopilación de evidencia",
+   "gist": "Recopilación de evidencia."
+  },
+  "A.5.29": {
+   "title": "Seguridad de la información durante interrupciones",
+   "gist": "Seguridad de la información durante interrupciones."
+  },
+  "A.5.30": {
+   "title": "Preparación de las TIC para la continuidad del negocio",
+   "gist": "Preparación de las TIC para la continuidad del negocio."
+  },
+  "A.5.31": {
+   "title": "Requisitos legales, estatutarios, reglamentarios y contractuales",
+   "gist": "Requisitos legales, estatutarios, reglamentarios y contractuales."
+  },
+  "A.5.33": {
+   "title": "Protección de registros",
+   "gist": "Protección de registros."
+  },
+  "A.5.34": {
+   "title": "Privacidad y protección de PII",
+   "gist": "Privacidad y protección de PII."
+  },
+  "A.5.35": {
+   "title": "Revisión independiente de la seguridad de la información",
+   "gist": "Revisión independiente de la seguridad de la información."
+  },
+  "A.5.36": {
+   "title": "Cumplimiento de políticas, reglas y estándares de seguridad de la información",
+   "gist": "Cumplimiento de políticas, reglas y estándares de seguridad de la información."
+  },
+  "A.6.1": {
+   "title": "Selección",
+   "gist": "Selección."
+  },
+  "A.6.2": {
+   "title": "Términos y condiciones de empleo",
+   "gist": "Términos y condiciones de empleo."
+  },
+  "A.6.3": {
+   "title": "Concienciación, educación y formación en seguridad de la información",
+   "gist": "Concienciación, educación y formación en seguridad de la información."
+  },
+  "A.6.5": {
+   "title": "Responsabilidades tras la terminación o cambio de empleo",
+   "gist": "Responsabilidades tras la terminación o cambio de empleo."
+  },
+  "A.6.6": {
+   "title": "Acuerdos de confidencialidad o no divulgación",
+   "gist": "Acuerdos de confidencialidad o no divulgación."
+  },
+  "A.6.7": {
+   "title": "Trabajo remoto",
+   "gist": "Trabajo remoto."
+  },
+  "A.6.8": {
+   "title": "Reporte de eventos de seguridad de la información",
+   "gist": "Reporte de eventos de seguridad de la información."
+  },
+  "A.7.1": {
+   "title": "Perímetros de seguridad física",
+   "gist": "Perímetros de seguridad física."
+  },
+  "A.7.2": {
+   "title": "Entrada física",
+   "gist": "Entrada física."
+  },
+  "A.7.4": {
+   "title": "Monitoreo de seguridad física",
+   "gist": "Monitoreo de seguridad física."
+  },
+  "A.7.7": {
+   "title": "Escritorio limpio y pantalla limpia",
+   "gist": "Escritorio limpio y pantalla limpia."
+  },
+  "A.7.9": {
+   "title": "Seguridad de activos fuera de las instalaciones",
+   "gist": "Seguridad de activos fuera de las instalaciones."
+  },
+  "A.7.14": {
+   "title": "Eliminación o reutilización segura de equipos",
+   "gist": "Eliminación o reutilización segura de equipos."
+  },
+  "A.8.1": {
+   "title": "Dispositivos de punto final de usuario",
+   "gist": "Dispositivos de punto final de usuario."
+  },
+  "A.8.2": {
+   "title": "Derechos de acceso privilegiado",
+   "gist": "Derechos de acceso privilegiado."
+  },
+  "A.8.3": {
+   "title": "Restricción de acceso a la información",
+   "gist": "Restricción de acceso a la información."
+  },
+  "A.8.5": {
+   "title": "Autenticación segura",
+   "gist": "Autenticación segura."
+  },
+  "A.8.6": {
+   "title": "Gestión de capacidad",
+   "gist": "Gestión de capacidad."
+  },
+  "A.8.7": {
+   "title": "Protección contra malware",
+   "gist": "Protección contra malware."
+  },
+  "A.8.8": {
+   "title": "Gestión de vulnerabilidades técnicas",
+   "gist": "Gestión de vulnerabilidades técnicas."
+  },
+  "A.8.9": {
+   "title": "Gestión de configuración",
+   "gist": "Gestión de configuración."
+  },
+  "A.8.10": {
+   "title": "Eliminación de información",
+   "gist": "Eliminación de información."
+  },
+  "A.8.11": {
+   "title": "Enmascaramiento de datos",
+   "gist": "Enmascaramiento de datos."
+  },
+  "A.8.13": {
+   "title": "Copia de seguridad de información",
+   "gist": "Copia de seguridad de información."
+  },
+  "A.8.14": {
+   "title": "Redundancia de instalaciones de procesamiento de información",
+   "gist": "Redundancia de instalaciones de procesamiento de información."
+  },
+  "A.8.15": {
+   "title": "Registro",
+   "gist": "Registro."
+  },
+  "A.8.16": {
+   "title": "Actividades de monitoreo",
+   "gist": "Actividades de monitoreo."
+  },
+  "A.8.17": {
+   "title": "Sincronización de reloj",
+   "gist": "Sincronización de reloj."
+  },
+  "A.8.19": {
+   "title": "Instalación de software en sistemas operativos",
+   "gist": "Instalación de software en sistemas operativos."
+  },
+  "A.8.20": {
+   "title": "Seguridad de red",
+   "gist": "Seguridad de red."
+  },
+  "A.8.21": {
+   "title": "Seguridad de servicios de red",
+   "gist": "Seguridad de servicios de red."
+  },
+  "A.8.22": {
+   "title": "Segregación de redes",
+   "gist": "Segregación de redes."
+  },
+  "A.8.24": {
+   "title": "Uso de criptografía",
+   "gist": "Uso de criptografía."
+  },
+  "A.8.25": {
+   "title": "Ciclo de vida de desarrollo seguro",
+   "gist": "Ciclo de vida de desarrollo seguro."
+  },
+  "A.8.26": {
+   "title": "Requisitos de seguridad de aplicaciones",
+   "gist": "Requisitos de seguridad de aplicaciones."
+  },
+  "A.8.27": {
+   "title": "Principios de arquitectura e ingeniería de sistemas seguros",
+   "gist": "Principios de arquitectura e ingeniería de sistemas seguros."
+  },
+  "A.8.28": {
+   "title": "Codificación segura",
+   "gist": "Codificación segura."
+  },
+  "A.8.29": {
+   "title": "Pruebas de seguridad en desarrollo y aceptación",
+   "gist": "Pruebas de seguridad en desarrollo y aceptación."
+  },
+  "A.8.31": {
+   "title": "Separación de entornos de desarrollo, prueba y producción",
+   "gist": "Separación de entornos de desarrollo, prueba y producción."
+  },
+  "A.8.32": {
+   "title": "Gestión de cambios",
+   "gist": "Gestión de cambios."
+  },
+  "A.8.33": {
+   "title": "Información de prueba",
+   "gist": "Información de prueba."
+  },
+  "Clause 9.2": {
+   "title": "Auditoría interna",
+   "gist": "Auditoría interna."
+  },
+  "Clause 6.1.2": {
+   "title": "Evaluación de riesgos de seguridad de la información",
+   "gist": "Evaluación de riesgos de seguridad de la información."
+  },
+  "Clause 6.1.3": {
+   "title": "Tratamiento de riesgos de seguridad de la información",
+   "gist": "Tratamiento de riesgos de seguridad de la información."
+  },
+  "DPDP s.4": {
+   "title": "Motivos para el procesamiento de datos personales",
+   "gist": "Los datos personales solo pueden procesarse para un fin lícito, basado en el consentimiento o ciertos usos legítimos."
+  },
+  "DPDP s.5": {
+   "title": "Aviso",
+   "gist": "Una solicitud de consentimiento debe ir acompañada o precedida de un aviso que describa los datos personales y el propósito, cómo ejercer los derechos y cómo presentar quejas ante la Junta; el aviso debe estar disponible en inglés o en los idiomas del Octavo Anexo."
+  },
+  "DPDP s.6": {
+   "title": "Consentimiento",
+   "gist": "El consentimiento debe ser libre, específico, informado, incondicional e inequívoco, limitado a los datos necesarios para el propósito especificado, y la retirada debe ser tan fácil como dar el consentimiento."
+  },
+  "DPDP s.6(9)": {
+   "title": "Gestores de Consentimiento",
+   "gist": "Un Titular de Datos puede dar, gestionar, revisar o retirar el consentimiento a través de un Gestor de Consentimiento."
+  },
+  "DPDP s.7": {
+   "title": "Ciertos usos legítimos",
+   "gist": "El procesamiento sin consentimiento está permitido para usos legítimos especificados, como datos proporcionados voluntariamente para un propósito especificado o ciertos fines laborales."
+  },
+  "DPDP s.8(1)": {
+   "title": "Responsabilidad por el cumplimiento",
+   "gist": "El Fiduciario de Datos es responsable del cumplimiento del procesamiento realizado por él o en su nombre por un Procesador de Datos."
+  },
+  "DPDP s.8(2)": {
+   "title": "Contratación de un Procesador de Datos",
+   "gist": "Un Fiduciario de Datos puede contratar a un Procesador de Datos solo bajo un contrato válido."
+  },
+  "DPDP s.8(4)": {
+   "title": "Medidas técnicas y organizativas",
+   "gist": "El Fiduciario de Datos debe implementar medidas técnicas y organizativas apropiadas para observar la Ley."
+  },
+  "DPDP s.8(5)": {
+   "title": "Salvaguardas de seguridad razonables",
+   "gist": "El Fiduciario de Datos debe proteger los datos personales en su posesión o control, incluido el procesamiento por un Procesador de Datos, tomando salvaguardas de seguridad razonables para prevenir una brecha de datos personales."
+  },
+  "DPDP s.8(6)": {
+   "title": "Notificación de brecha",
+   "gist": "En caso de una brecha de datos personales, el Fiduciario de Datos debe notificar a la Junta y a cada Titular de Datos afectado."
+  },
+  "DPDP s.8(7)": {
+   "title": "Eliminación",
+   "gist": "A menos que la ley exija la retención, elimine los datos personales tras la retirada del consentimiento o cuando el propósito ya no se cumpla, y haga que los Procesadores de Datos los eliminen."
+  },
+  "DPDP s.8(9)": {
+   "title": "Contacto publicado",
+   "gist": "Publique la información de contacto comercial del Oficial de Protección de Datos, si corresponde, o de una persona capaz de responder preguntas sobre el procesamiento."
+  },
+  "DPDP s.9": {
+   "title": "Datos personales de niños",
+   "gist": "Obtenga consentimiento parental verificable antes de procesar los datos de un niño; ningún procesamiento perjudicial para el bienestar de un niño; ningún seguimiento, monitoreo conductual o publicidad dirigida a niños."
+  },
+  "DPDP s.10": {
+   "title": "Fiduciario de Datos Significativo",
+   "gist": "Un Fiduciario de Datos Significativo debe nombrar un Oficial de Protección de Datos con sede en la India, nombrar un auditor de datos independiente y realizar DPIA y auditorías periódicas."
+  },
+  "DPDP s.11": {
+   "title": "Derecho de acceso a la información",
+   "gist": "El Titular de Datos puede obtener un resumen de sus datos personales y su procesamiento, y las identidades de otros con quienes se compartieron."
+  },
+  "DPDP s.12": {
+   "title": "Derecho de corrección y eliminación",
+   "gist": "Derechos de corrección, finalización, actualización y eliminación de datos personales."
+  },
+  "DPDP s.16": {
+   "title": "Procesamiento fuera de la India",
+   "gist": "El Gobierno Central puede restringir la transferencia de datos personales a países o territorios notificados."
+  },
+  "DPDP Rule 3": {
+   "title": "Aviso",
+   "gist": "El aviso debe ser claro, independiente, desglosado por datos y propósito, y explicar la retirada, los derechos y las quejas ante la Junta."
+  },
+  "DPDP Rule 4": {
+   "title": "Gestores de Consentimiento",
+   "gist": "Registro y obligaciones de los Gestores de Consentimiento."
+  },
+  "DPDP Rule 6": {
+   "title": "Salvaguardas de seguridad razonables",
+   "gist": "Salvaguardas mínimas como cifrado, ofuscación, enmascaramiento o tokens virtuales; control de acceso; registro, monitoreo y revisión; copias de seguridad y continuidad; retención de registros y datos personales durante al menos un año; disposiciones contractuales con Procesadores de Datos."
+  },
+  "DPDP Rule 7": {
+   "title": "Notificación de brecha de datos personales",
+   "gist": "Notifique a cada Titular de Datos afectado sin demora, notifique a la Junta sin demora y entregue a la Junta un informe detallado dentro de las 72 horas, a menos que la Junta permita más tiempo."
+  },
+  "DPDP Rule 8": {
+   "title": "Retención y eliminación",
+   "gist": "Reglas de retención y eliminación, incluida la retención mínima de un año de ciertos datos y registros para fines especificados, y la eliminación de datos de usuarios inactivos por parte de grandes plataformas enumeradas en el Tercer Anexo."
+  },
+  "DPDP Rule 9": {
+   "title": "Información de contacto",
+   "gist": "Publique la información de contacto de la persona capaz de responder preguntas sobre el procesamiento."
+  },
+  "DPDP Rule 13": {
+   "title": "Fiduciarios de Datos Significativos",
+   "gist": "Deberes adicionales como DPIA y auditoría anuales, y localización de datos especificados."
+  },
+  "DPDP Rule 14": {
+   "title": "Derechos de los Titulares de Datos",
+   "gist": "Publique los medios para ejercer los derechos; las quejas deben abordarse dentro del período publicado, que no puede exceder los 90 días."
+  },
+  "DPDP Rule 15": {
+   "title": "Transferencia fuera de la India",
+   "gist": "Transferencias fuera de la India sujetas a los requisitos que el Gobierno Central pueda especificar."
+  },
+  "GDPR Art. 5": {
+   "title": "Principios relativos al procesamiento de datos personales",
+   "gist": "Licitud, lealtad, transparencia, limitación de la finalidad, minimización de datos, exactitud, limitación del plazo de conservación, integridad y confidencialidad, y responsabilidad proactiva."
+  },
+  "GDPR Art. 6": {
+   "title": "Licitud del procesamiento",
+   "gist": "El procesamiento necesita una base legal como consentimiento, contrato, obligación legal o intereses legítimos."
+  },
+  "GDPR Art. 7": {
+   "title": "Condiciones para el consentimiento",
+   "gist": "El controlador debe poder demostrar el consentimiento; la retirada debe ser tan fácil como dar el consentimiento."
+  },
+  "GDPR Art. 12": {
+   "title": "Información transparente y modalidades para los derechos",
+   "gist": "Las comunicaciones de información y derechos deben ser concisas, transparentes, inteligibles y de fácil acceso; responda dentro de un mes, ampliable por dos meses adicionales."
+  },
+  "GDPR Art. 13": {
+   "title": "Información cuando los datos se obtienen del interesado",
+   "gist": "Información a proporcionar en la recopilación, incluidos propósitos, destinatarios, transferencias y retención."
+  },
+  "GDPR Art. 15": {
+   "title": "Derecho de acceso del interesado",
+   "gist": "Derecho a obtener confirmación del procesamiento y acceso a los datos personales."
+  },
+  "GDPR Art. 17": {
+   "title": "Derecho de supresión",
+   "gist": "Derecho a la supresión en circunstancias especificadas."
+  },
+  "GDPR Art. 25": {
+   "title": "Protección de datos desde el diseño y por defecto",
+   "gist": "Implementar principios de protección de datos y salvaguardas necesarias desde el diseño y por defecto."
+  },
+  "GDPR Art. 28": {
+   "title": "Procesador",
+   "gist": "Utilice solo procesadores que ofrezcan garantías suficientes; procesamiento regido por un contrato; los procesadores no pueden contratar subprocesadores sin autorización y deben imponer las mismas obligaciones."
+  },
+  "GDPR Art. 28(3)": {
+   "title": "Términos del contrato del procesador",
+   "gist": "El contrato debe exigir al procesador, entre otras cosas, procesar solo bajo instrucciones documentadas, garantizar la confidencialidad, tomar medidas del Article 32, ayudar con las solicitudes de derechos y deberes de brecha, eliminar o devolver datos al final, y permitir auditorías."
+  },
+  "GDPR Art. 30": {
+   "title": "Registros de actividades de procesamiento",
+   "gist": "Los controladores y procesadores deben mantener registros de las actividades de procesamiento."
+  },
+  "GDPR Art. 32": {
+   "title": "Seguridad del procesamiento",
+   "gist": "Medidas técnicas y organizativas apropiadas, incluyendo según corresponda la seudonimización y el cifrado, confidencialidad, integridad, disponibilidad y resiliencia continuas, restauración de la disponibilidad tras un incidente, y pruebas regulares de eficacia."
+  },
+  "GDPR Art. 33": {
+   "title": "Notificación de una brecha de datos personales a la autoridad de control",
+   "gist": "Notifique a la autoridad de control sin dilación indebida y, cuando sea posible, a más tardar 72 horas después de tener conocimiento, a menos que sea improbable que resulte en un riesgo; los procesadores notifican al controlador sin dilación indebida; documente todas las brechas."
+  },
+  "GDPR Art. 34": {
+   "title": "Comunicación de una brecha de datos personales al interesado",
+   "gist": "Comunique al interesado sin dilación indebida cuando sea probable que la brecha resulte en un alto riesgo, a menos que se apliquen excepciones como el cifrado."
+  },
+  "GDPR Art. 35": {
+   "title": "Evaluación de impacto de protección de datos",
+   "gist": "DPIA requerida cuando es probable que el procesamiento resulte en un alto riesgo."
+  },
+  "GDPR Art. 37": {
+   "title": "Designación del oficial de protección de datos",
+   "gist": "DPO requerido en casos especificados, como el monitoreo regular y sistemático a gran escala."
+  },
+  "GDPR Art. 44": {
+   "title": "Principio general para las transferencias",
+   "gist": "Transferencias a terceros países solo bajo las condiciones del Capítulo V."
+  },
+  "GDPR Art. 45": {
+   "title": "Transferencias basadas en una decisión de adecuación",
+   "gist": "Transferencias permitidas cuando la Comisión ha decidido que el destino garantiza una protección adecuada."
+  },
+  "GDPR Art. 46": {
+   "title": "Transferencias sujetas a salvaguardas apropiadas",
+   "gist": "Transferencias permitidas con salvaguardas apropiadas como cláusulas contractuales estándar o normas corporativas vinculantes."
+  },
+  "HIPAA 164.308(a)(1)": {
+   "title": "Proceso de gestión de seguridad",
+   "gist": "Análisis de riesgos, gestión de riesgos, política de sanciones y revisión de la actividad del sistema de información."
+  },
+  "HIPAA 164.308(a)(1)(ii)(A)": {
+   "title": "Análisis de riesgos (Requerido)",
+   "gist": "Realizar una evaluación precisa y exhaustiva de los riesgos y vulnerabilidades para la ePHI."
+  },
+  "HIPAA 164.308(a)(1)(ii)(B)": {
+   "title": "Gestión de riesgos (Requerido)",
+   "gist": "Implementar medidas de seguridad suficientes para reducir los riesgos a un nivel razonable y apropiado."
+  },
+  "HIPAA 164.308(a)(1)(ii)(D)": {
+   "title": "Revisión de la actividad del sistema de información (Requerido)",
+   "gist": "Revisar regularmente los registros de actividad del sistema de información, como registros de auditoría e informes de acceso."
+  },
+  "HIPAA 164.308(a)(2)": {
+   "title": "Responsabilidad de seguridad asignada",
+   "gist": "Identificar al oficial de seguridad responsable de las políticas y procedimientos de seguridad."
+  },
+  "HIPAA 164.308(a)(3)": {
+   "title": "Seguridad de la fuerza laboral",
+   "gist": "Asegurar que los miembros de la fuerza laboral tengan acceso apropiado a la ePHI."
+  },
+  "HIPAA 164.308(a)(3)(ii)(C)": {
+   "title": "Procedimientos de terminación (Abordable)",
+   "gist": "Terminar el acceso a la ePHI cuando finaliza el empleo u otro acuerdo."
+  },
+  "HIPAA 164.308(a)(4)": {
+   "title": "Gestión de acceso a la información",
+   "gist": "Políticas para autorizar el acceso a la ePHI."
+  },
+  "HIPAA 164.308(a)(4)(ii)(C)": {
+   "title": "Establecimiento y modificación de acceso (Abordable)",
+   "gist": "Establecer, documentar, revisar y modificar el derecho de acceso de un usuario."
+  },
+  "HIPAA 164.308(a)(5)": {
+   "title": "Concienciación y formación en seguridad",
+   "gist": "Un programa de concienciación y formación en seguridad para todos los miembros de la fuerza laboral."
+  },
+  "HIPAA 164.308(a)(5)(ii)(B)": {
+   "title": "Protección contra software malicioso (Abordable)",
+   "gist": "Procedimientos para protegerse contra, detectar y reportar software malicioso."
+  },
+  "HIPAA 164.308(a)(5)(ii)(D)": {
+   "title": "Gestión de contraseñas (Abordable)",
+   "gist": "Procedimientos para crear, cambiar y proteger contraseñas."
+  },
+  "HIPAA 164.308(a)(6)": {
+   "title": "Procedimientos de incidentes de seguridad",
+   "gist": "Identificar y responder a incidentes de seguridad sospechosos o conocidos, mitigar el daño y documentar incidentes y resultados."
+  },
+  "HIPAA 164.308(a)(7)": {
+   "title": "Plan de contingencia",
+   "gist": "Políticas para responder a emergencias o sucesos que dañen los sistemas que contienen ePHI."
+  },
+  "HIPAA 164.308(a)(7)(ii)(A)": {
+   "title": "Plan de copia de seguridad de datos (Requerido)",
+   "gist": "Crear y mantener copias recuperables exactas de la ePHI."
+  },
+  "HIPAA 164.308(a)(7)(ii)(C)": {
+   "title": "Plan de operación en modo de emergencia (Requerido)",
+   "gist": "Procedimientos para continuar procesos críticos mientras se opera en modo de emergencia."
+  },
+  "HIPAA 164.308(a)(7)(ii)(D)": {
+   "title": "Procedimientos de prueba y revisión (Abordable)",
+   "gist": "Pruebas y revisiones periódicas de los planes de contingencia."
+  },
+  "HIPAA 164.308(a)(7)(ii)(E)": {
+   "title": "Análisis de criticidad de aplicaciones y datos (Abordable)",
+   "gist": "Evaluar la criticidad relativa de las aplicaciones y los datos."
+  },
+  "HIPAA 164.308(a)(8)": {
+   "title": "Evaluación",
+   "gist": "Evaluación técnica y no técnica periódica de las políticas y procedimientos de seguridad."
+  },
+  "HIPAA 164.308(b)": {
+   "title": "Contratos de asociados comerciales",
+   "gist": "Garantías satisfactorias, a través de un contrato escrito, de que los asociados comerciales y subcontratistas protegen la ePHI."
+  },
+  "HIPAA 164.310(a)(1)": {
+   "title": "Controles de acceso a instalaciones",
+   "gist": "Limitar el acceso físico a los sistemas de información electrónicos y a las instalaciones que los albergan."
+  },
+  "HIPAA 164.310(b)": {
+   "title": "Uso de estaciones de trabajo",
+   "gist": "Especificar las funciones y el entorno adecuados de las estaciones de trabajo que acceden a la ePHI."
+  },
+  "HIPAA 164.310(c)": {
+   "title": "Seguridad de estaciones de trabajo",
+   "gist": "Salvaguardas físicas que restringen el acceso a las estaciones de trabajo a usuarios autorizados."
+  },
+  "HIPAA 164.310(d)(1)": {
+   "title": "Controles de dispositivos y medios",
+   "gist": "Regir la recepción, eliminación y movimiento de hardware y medios que contienen ePHI."
+  },
+  "HIPAA 164.310(d)(2)(i)": {
+   "title": "Eliminación (Requerido)",
+   "gist": "Abordar la disposición final de la ePHI y los medios en los que se almacena."
+  },
+  "HIPAA 164.312(a)(1)": {
+   "title": "Control de acceso",
+   "gist": "Permitir el acceso a la ePHI solo a personas o programas con derechos de acceso otorgados."
+  },
+  "HIPAA 164.312(a)(2)(i)": {
+   "title": "Identificación de usuario única (Requerido)",
+   "gist": "Asignar un nombre o número único para identificar y rastrear la identidad del usuario."
+  },
+  "HIPAA 164.312(a)(2)(iii)": {
+   "title": "Cierre de sesión automático (Abordable)",
+   "gist": "Terminar una sesión electrónica después de un tiempo predeterminado de inactividad."
+  },
+  "HIPAA 164.312(a)(2)(iv)": {
+   "title": "Cifrado y descifrado (Abordable)",
+   "gist": "Implementar un mecanismo para cifrar y descifrar la ePHI."
+  },
+  "HIPAA 164.312(b)": {
+   "title": "Controles de auditoría",
+   "gist": "Mecanismos que registran y examinan la actividad en sistemas que contienen o utilizan ePHI."
+  },
+  "HIPAA 164.312(d)": {
+   "title": "Autenticación de persona o entidad",
+   "gist": "Verificar que una persona o entidad que busca acceso a la ePHI es quien dice ser."
+  },
+  "HIPAA 164.312(e)(1)": {
+   "title": "Seguridad de transmisión",
+   "gist": "Proteger contra el acceso no autorizado a la ePHI transmitida a través de una red de comunicaciones electrónicas."
+  },
+  "HIPAA 164.312(e)(2)(ii)": {
+   "title": "Cifrado en transmisión (Abordable)",
+   "gist": "Implementar un mecanismo para cifrar la ePHI siempre que se considere apropiado."
+  },
+  "HIPAA 164.314(a)": {
+   "title": "Contratos u otros acuerdos de asociados comerciales",
+   "gist": "Los contratos deben exigir a los asociados comerciales que cumplan con la Regla de Seguridad, vinculen a los subcontratistas y reporten incidentes de seguridad, incluidas las brechas."
+  },
+  "HIPAA 164.316(a)": {
+   "title": "Políticas y procedimientos",
+   "gist": "Implementar políticas y procedimientos razonables y apropiados."
+  },
+  "HIPAA 164.316(b)(2)(i)": {
+   "title": "Retención de documentación (Requerido)",
+   "gist": "Retener la documentación requerida durante 6 años a partir de la creación o la última fecha de vigencia, lo que ocurra más tarde."
+  },
+  "HIPAA 164.404": {
+   "title": "Notificación a los individuos",
+   "gist": "Las entidades cubiertas notifican a los individuos afectados sin demora irrazonable y a más tardar 60 días calendario después del descubrimiento."
+  },
+  "HIPAA 164.410": {
+   "title": "Notificación por un asociado comercial",
+   "gist": "Un asociado comercial notifica a la entidad cubierta de una brecha sin demora irrazonable y a más tardar 60 días calendario después del descubrimiento."
+  },
+  "HIPAA 164.502(e)": {
+   "title": "Divulgaciones a asociados comerciales",
+   "gist": "Una entidad cubierta puede divulgar PHI a un asociado comercial solo con garantías satisfactorias."
+  },
+  "HIPAA 164.504(e)": {
+   "title": "Contratos de asociados comerciales",
+   "gist": "Contenidos requeridos de los contratos de asociados comerciales, incluidas salvaguardas, informes y devolución o destrucción de PHI."
+  },
+  "HIPAA 164.520": {
+   "title": "Aviso de prácticas de privacidad",
+   "gist": "Las entidades cubiertas deben proporcionar un aviso de prácticas de privacidad."
+  },
+  "HIPAA 164.524": {
+   "title": "Acceso de los individuos a la PHI",
+   "gist": "Los individuos tienen derecho de acceso a su PHI en un conjunto de registros designado."
+  },
+  "HIPAA 164.530(c)": {
+   "title": "Salvaguardas",
+   "gist": "Las entidades cubiertas deben tener salvaguardas administrativas, técnicas y físicas apropiadas para la PHI."
+  }
+ },
+ "sources": {
+  "soc2": "AICPA Trust Services Criteria (2017, con puntos de enfoque revisados en 2022)",
+  "iso": "ISO/IEC 27001:2022, Anexo A",
+  "dpdp": "Digital Personal Data Protection Act, 2023 y DPDP Rules, 2025 (MeitY)",
+  "gdpr": "Reglamento (UE) 2016/679 (GDPR), EUR-Lex",
+  "hipaa": "Reglas de HIPAA, 45 CFR Parts 160 y 164 (eCFR)"
+ },
+ "topics": {
+  "encryption-at-rest": {
+   "q": "¿Cifran los datos en reposo?",
+   "evidence": [
+    "configuración de cifrado para bases de datos, almacenamiento de objetos, discos y copias de seguridad",
+    "configuración de gestión de claves (claves gestionadas por el proveedor o por el cliente)",
+    "documentación de cifrado del proveedor de la nube para controles heredados",
+    "política de criptografía"
+   ]
+  },
+  "encryption-in-transit": {
+   "q": "¿Cifran los datos en tránsito?",
+   "evidence": [
+    "configuración de TLS y ajustes de certificados",
+    "cumplimiento de HTTPS y ajustes de HSTS",
+    "ajustes de cifrado de API y servicios internos",
+    "política de red o criptografía"
+   ]
+  },
+  "multi-factor-authentication": {
+   "q": "¿Aplican la autenticación multifactor (MFA)?",
+   "evidence": [
+    "captura de pantalla de la política de MFA del proveedor de identidad",
+    "lista de sistemas donde se aplica MFA, incluidas consolas en la nube y repositorios de código",
+    "registro de excepciones",
+    "política de control de acceso"
+   ]
+  },
+  "access-reviews": {
+   "q": "¿Realizan revisiones periódicas de acceso de usuarios?",
+   "evidence": [
+    "registros de revisión de acceso completados con firma del revisor",
+    "tickets que muestran el acceso eliminado después de la revisión",
+    "procedimiento y frecuencia de revisión de acceso",
+    "listas de usuarios exportadas de los sistemas"
+   ]
+  },
+  "least-privilege-access": {
+   "q": "¿Siguen el principio de menor privilegio?",
+   "evidence": [
+    "definiciones de roles y matriz de permisos",
+    "lista de cuentas privilegiadas y propietarios",
+    "registros de solicitud y aprobación de acceso",
+    "política de control de acceso"
+   ]
+  },
+  "role-based-access-control": {
+   "q": "¿Utilizan control de acceso basado en roles (RBAC)?",
+   "evidence": [
+    "catálogo de roles con permisos por rol",
+    "capturas de pantalla de asignación de roles en la aplicación o proveedor de identidad",
+    "registros del proceso de incorporación y movimiento",
+    "política de control de acceso"
+   ]
+  },
+  "user-provisioning": {
+   "q": "¿Cómo aprovisionan nuevas cuentas de usuario?",
+   "evidence": [
+    "tickets de incorporación con aprobaciones de acceso",
+    "registros de aprovisionamiento del proveedor de identidad",
+    "plantillas de roles estándar para nuevos empleados",
+    "procedimiento de control de acceso"
+   ]
+  },
+  "employee-offboarding": {
+   "q": "¿Con qué rapidez eliminan el acceso cuando un empleado se va?",
+   "evidence": [
+    "lista de verificación de salida",
+    "tickets de terminación que muestran el tiempo de desaprovisionamiento",
+    "registros de devolución de activos",
+    "registros de terminación de RR. HH. conciliados con listas de cuentas"
+   ]
+  },
+  "password-policy": {
+   "q": "¿Cuál es su política de contraseñas?",
+   "evidence": [
+    "documento de política de contraseñas",
+    "ajustes de contraseña del proveedor de identidad",
+    "uso de gestor de contraseñas",
+    "enfoque de gestión de secretos"
+   ]
+  },
+  "single-sign-on": {
+   "q": "¿Soportan inicio de sesión único (SSO)?",
+   "evidence": [
+    "configuración de SSO para la identidad de la fuerza laboral",
+    "lista de protocolos SSO de clientes soportados como SAML o OIDC, si se ofrecen",
+    "documentación del proveedor de identidad",
+    "política de control de acceso"
+   ]
+  },
+  "session-timeout": {
+   "q": "¿Aplican tiempos de espera de sesión o cierre de sesión automático?",
+   "evidence": [
+    "ajustes de tiempo de espera de sesión de la aplicación",
+    "política de bloqueo de pantalla de punto final",
+    "ajustes de sesión del proveedor de identidad",
+    "capturas de pantalla de configuración"
+   ]
+  },
+  "remote-access": {
+   "q": "¿Cómo aseguran el acceso remoto a sus sistemas?",
+   "evidence": [
+    "política de trabajo remoto",
+    "configuración de VPN o acceso de confianza cero",
+    "aplicación de MFA para acceso remoto",
+    "requisitos de dispositivos para trabajadores remotos"
+   ]
+  },
+  "logging-and-monitoring": {
+   "q": "¿Registran y monitorean el acceso a sistemas y datos?",
+   "evidence": [
+    "configuración de registro para sistemas de producción",
+    "paneles de SIEM o alertas",
+    "registros de revisión de registros",
+    "política de registro y monitoreo"
+   ]
+  },
+  "log-retention": {
+   "q": "¿Cuánto tiempo conservan los registros de seguridad?",
+   "evidence": [
+    "ajustes de retención de registros en la plataforma de registro",
+    "configuración de almacenamiento y archivo de registros",
+    "calendario de retención",
+    "controles de acceso en almacenes de registros"
+   ]
+  },
+  "audit-trail": {
+   "q": "¿Mantienen una pista de auditoría de la actividad del usuario?",
+   "evidence": [
+    "entradas de muestra de registros de auditoría (redactadas)",
+    "ajustes de sincronización de reloj",
+    "protección de registros contra manipulación",
+    "ID de usuario únicos en los registros"
+   ]
+  },
+  "incident-response-plan": {
+   "q": "¿Tienen un plan de respuesta a incidentes?",
+   "evidence": [
+    "plan de respuesta a incidentes con roles y niveles de gravedad",
+    "registro o bitácora de incidentes",
+    "registros de revisión posterior al incidente",
+    "lista de contactos y rutas de escalada"
+   ]
+  },
+  "incident-response-testing": {
+   "q": "¿Prueban su plan de respuesta a incidentes?",
+   "evidence": [
+    "agenda y asistencia a ejercicios de mesa",
+    "informe de ejercicio con lecciones aprendidas",
+    "actualizaciones realizadas al plan después de las pruebas",
+    "calendario de ejercicios planificados"
+   ]
+  },
+  "breach-notification": {
+   "q": "¿Cómo y cuándo notifican a los clientes sobre una brecha de datos?",
+   "evidence": [
+    "procedimiento y plazos de notificación de brechas",
+    "cláusulas de notificación en contratos de clientes",
+    "plantillas de notificación",
+    "registros de notificaciones pasadas, si las hay"
+   ]
+  },
+  "security-event-reporting": {
+   "q": "¿Cómo pueden los empleados reportar incidentes de seguridad o actividad sospechosa?",
+   "evidence": [
+    "canal de reporte como un correo electrónico de seguridad o canal de chat",
+    "material de formación que explica cómo reportar",
+    "registros de eventos reportados",
+    "procedimiento de respuesta a incidentes"
+   ]
+  },
+  "vendor-risk-management": {
+   "q": "¿Cómo gestionan el riesgo de terceros y proveedores?",
+   "evidence": [
+    "inventario de proveedores con calificaciones de riesgo",
+    "evaluaciones de seguridad de proveedores o informes SOC 2 / ISO 27001 recopilados",
+    "política de gestión de proveedores",
+    "registros de revisión periódica de proveedores"
+   ]
+  },
+  "subprocessors": {
+   "q": "¿Utilizan subprocesadores y mantienen una lista de ellos?",
+   "evidence": [
+    "lista de subprocesadores publicada o mantenida",
+    "proceso de notificación de cambios de subprocesadores",
+    "contratos que trasladan obligaciones de seguridad",
+    "acuerdo de procesamiento de datos"
+   ]
+  },
+  "data-processing-agreement": {
+   "q": "¿Firmarán un acuerdo de procesamiento de datos (DPA)?",
+   "evidence": [
+    "plantilla estándar de DPA",
+    "DPAs ejecutados con clientes",
+    "acuerdos ejecutados con sus propios procesadores",
+    "procedimiento de revisión de contratos"
+   ]
+  },
+  "cloud-service-security": {
+   "q": "¿Cómo aseguran su uso de servicios en la nube?",
+   "evidence": [
+    "informes de cumplimiento del proveedor de la nube",
+    "entendimiento de responsabilidad compartida",
+    "líneas base de configuración de la nube",
+    "controles de acceso a cuentas en la nube"
+   ]
+  },
+  "data-retention": {
+   "q": "¿Cuánto tiempo conservan los datos de los clientes?",
+   "evidence": [
+    "calendario de retención de datos",
+    "ajustes de retención en sistemas de producción",
+    "términos de retención en contratos de clientes",
+    "política de retención y eliminación"
+   ]
+  },
+  "data-deletion": {
+   "q": "¿Cómo eliminan los datos de los clientes bajo solicitud o al finalizar el contrato?",
+   "evidence": [
+    "procedimiento de eliminación que cubre datos primarios, copias de seguridad y subprocesadores",
+    "registros o certificados de confirmación de eliminación",
+    "términos de fin de servicio del contrato",
+    "registros de eliminación de medios"
+   ]
+  },
+  "data-classification": {
+   "q": "¿Clasifican los datos por sensibilidad?",
+   "evidence": [
+    "política de clasificación de datos y sus niveles",
+    "inventario de datos o mapa de datos",
+    "reglas de manejo para cada clasificación",
+    "ejemplos de etiquetado"
+   ]
+  },
+  "data-minimization": {
+   "q": "¿Limitan la recopilación de datos personales a lo necesario?",
+   "evidence": [
+    "inventario de datos que muestra los campos recopilados y el propósito",
+    "revisiones de diseño de productos",
+    "enmascaramiento o seudonimización de datos en sistemas que no son de producción",
+    "política de privacidad"
+   ]
+  },
+  "backups": {
+   "q": "¿Realizan copias de seguridad de los datos de los clientes?",
+   "evidence": [
+    "configuración y calendario de copias de seguridad",
+    "ajustes de cifrado de copias de seguridad",
+    "ajustes de retención de copias de seguridad",
+    "política de copias de seguridad"
+   ]
+  },
+  "backup-restore-testing": {
+   "q": "¿Prueban la restauración desde copias de seguridad?",
+   "evidence": [
+    "informes de pruebas de restauración con fechas y resultados",
+    "procedimiento de restauración",
+    "problemas encontrados y solucionados",
+    "calendario de pruebas de restauración"
+   ]
+  },
+  "business-continuity-disaster-recovery": {
+   "q": "¿Tienen un plan de continuidad del negocio y recuperación ante desastres?",
+   "evidence": [
+    "planes de BCP y DR",
+    "objetivos de RTO y RPO",
+    "resultados de pruebas de DR",
+    "registros de revisión y aprobación del plan"
+   ]
+  },
+  "redundancy-and-availability": {
+   "q": "¿Cómo aseguran la alta disponibilidad y redundancia?",
+   "evidence": [
+    "diagrama de arquitectura que muestra la redundancia",
+    "monitoreo de tiempo de actividad e historial de la página de estado",
+    "monitoreo de capacidad",
+    "compromisos de SLA"
+   ]
+  },
+  "penetration-testing": {
+   "q": "¿Realizan pruebas de penetración?",
+   "evidence": [
+    "resumen del informe de prueba de penetración o carta de atestación",
+    "seguimiento de remediación para hallazgos",
+    "alcance e independencia del probador",
+    "calendario de pruebas"
+   ]
+  },
+  "vulnerability-management": {
+   "q": "¿Cómo gestionan las vulnerabilidades?",
+   "evidence": [
+    "informes de escaneo de vulnerabilidades",
+    "SLAs de remediación por gravedad",
+    "resultados de escaneo de dependencias",
+    "política de gestión de vulnerabilidades"
+   ]
+  },
+  "patch-management": {
+   "q": "¿Cómo gestionan los parches de seguridad?",
+   "evidence": [
+    "política de gestión de parches con plazos",
+    "informes de cumplimiento de parches",
+    "ajustes de la consola de gestión de puntos finales",
+    "tickets de cambio para parches"
+   ]
+  },
+  "change-management": {
+   "q": "¿Cómo controlan los cambios en los sistemas de producción?",
+   "evidence": [
+    "política de gestión de cambios",
+    "aprobaciones de solicitudes de extracción y comprobaciones de CI",
+    "registros de despliegue",
+    "registros de cambios de emergencia"
+   ]
+  },
+  "secure-software-development": {
+   "q": "¿Siguen un ciclo de vida de desarrollo de software seguro (SDLC)?",
+   "evidence": [
+    "política de SDLC",
+    "registros de revisión de código",
+    "resultados de análisis estático o escaneo de dependencias",
+    "registros de formación en seguridad para desarrolladores"
+   ]
+  },
+  "separation-of-environments": {
+   "q": "¿Están separados los entornos de desarrollo, prueba y producción?",
+   "evidence": [
+    "diagrama de arquitectura de entornos",
+    "listas de acceso por entorno",
+    "política sobre el uso de datos de producción en pruebas",
+    "ajustes de separación de red"
+   ]
+  },
+  "network-security": {
+   "q": "¿Cómo protegen sus redes?",
+   "evidence": [
+    "reglas de firewall o grupos de seguridad",
+    "diagrama de red",
+    "ajustes de VPC o segmentación de red",
+    "política de seguridad de red"
+   ]
+  },
+  "endpoint-security": {
+   "q": "¿Cómo aseguran los portátiles y puntos finales de los empleados?",
+   "evidence": [
+    "informe de cumplimiento de MDM o gestión de puntos finales",
+    "estado de cifrado de disco",
+    "cobertura de EDR o anti-malware",
+    "política de puntos finales"
+   ]
+  },
+  "malware-protection": {
+   "q": "¿Qué protección tienen contra malware?",
+   "evidence": [
+    "cobertura de despliegue de anti-malware o EDR",
+    "registros de manejo de alertas de malware",
+    "restricciones de instalación de software",
+    "política de protección contra malware"
+   ]
+  },
+  "physical-security": {
+   "q": "¿Cómo protegen el acceso físico a sistemas y oficinas?",
+   "evidence": [
+    "descripción del control de acceso a la oficina",
+    "informes de seguridad física del proveedor de la nube para centros de datos",
+    "registros de visitantes",
+    "política de seguridad física"
+   ]
+  },
+  "asset-inventory": {
+   "q": "¿Mantienen un inventario de activos de hardware, software e información?",
+   "evidence": [
+    "inventario de activos con propietarios",
+    "inventario de gestión de dispositivos",
+    "inventario de software y SaaS",
+    "procedimiento de gestión de activos"
+   ]
+  },
+  "risk-assessment": {
+   "q": "¿Realizan evaluaciones de riesgos de seguridad de la información?",
+   "evidence": [
+    "metodología de evaluación de riesgos",
+    "registro de riesgos con propietarios y planes de tratamiento",
+    "revisión de riesgos por parte de la dirección",
+    "registros de DPIA cuando sea relevante"
+   ]
+  },
+  "information-security-policies": {
+   "q": "¿Tienen políticas de seguridad de la información documentadas?",
+   "evidence": [
+    "índice de políticas con propietarios y fechas de revisión",
+    "registros de aprobación de la dirección",
+    "registros de reconocimiento de políticas",
+    "calendario de revisión de políticas"
+   ]
+  },
+  "security-awareness-training": {
+   "q": "¿Proporcionan formación de concienciación en seguridad a los empleados?",
+   "evidence": [
+    "registros de finalización de formación",
+    "esquema de contenido de formación",
+    "resultados de simulación de phishing, si se utiliza",
+    "lista de verificación de incorporación"
+   ]
+  },
+  "background-checks": {
+   "q": "¿Realizan verificaciones de antecedentes a los empleados?",
+   "evidence": [
+    "política de verificación de antecedentes",
+    "registros de finalización de selección (redactados)",
+    "condiciones de la carta de oferta",
+    "requisitos de selección de contratistas"
+   ]
+  },
+  "confidentiality-agreements": {
+   "q": "¿Firman los empleados y contratistas acuerdos de confidencialidad?",
+   "evidence": [
+    "plantilla de NDA o cláusula de confidencialidad",
+    "registro de acuerdos firmados",
+    "acuerdos de contratistas",
+    "reconocimiento del código de conducta"
+   ]
+  },
+  "internal-audit": {
+   "q": "¿Realizan auditorías internas de sus controles de seguridad?",
+   "evidence": [
+    "plan de auditoría interna",
+    "informes de auditoría interna",
+    "seguimiento de acciones correctivas",
+    "informes de revisión independiente"
+   ]
+  },
+  "data-subject-access-requests": {
+   "q": "¿Cómo manejan las solicitudes de los individuos para acceder a sus datos personales?",
+   "evidence": [
+    "procedimiento de solicitud de interesados",
+    "registro de solicitudes con fechas y resultados",
+    "pasos de verificación de identidad",
+    "cláusulas de asistencia al procesador en DPAs"
+   ]
+  },
+  "consent-management": {
+   "q": "¿Cómo obtienen y registran el consentimiento para el procesamiento de datos personales?",
+   "evidence": [
+    "pantallas de captura de consentimiento",
+    "registros de consentimiento con marcas de tiempo",
+    "mecanismo de retirada",
+    "aviso de privacidad vinculado al consentimiento"
+   ]
+  },
+  "privacy-notice": {
+   "q": "¿Proporcionan un aviso de privacidad que explique cómo se utilizan los datos personales?",
+   "evidence": [
+    "aviso o política de privacidad publicada",
+    "historial de versiones del aviso",
+    "enlaces al aviso en los puntos de recopilación",
+    "disponibilidad de idiomas"
+   ]
+  },
+  "privacy-contact-dpo": {
+   "q": "¿Quién es responsable de la privacidad y tienen un Oficial de Protección de Datos?",
+   "evidence": [
+    "detalles de contacto de privacidad publicados",
+    "nombramiento de DPO o responsable de privacidad",
+    "proceso de resolución de quejas",
+    "documento de roles y responsabilidades"
+   ]
+  },
+  "data-residency": {
+   "q": "¿Dónde se almacenan y procesan los datos de los clientes?",
+   "evidence": [
+    "configuración de la región de la nube",
+    "lista de ubicaciones de procesamiento, incluidos los equipos de soporte",
+    "ubicaciones de subprocesadores",
+    "compromisos contractuales de ubicación de datos"
+   ]
+  },
+  "cross-border-data-transfers": {
+   "q": "¿Cómo manejan las transferencias transfronterizas de datos personales?",
+   "evidence": [
+    "documentación del mecanismo de transferencia, como cláusulas contractuales estándar",
+    "evaluación de impacto de transferencia, cuando se utiliza",
+    "ubicaciones de subprocesadores",
+    "términos de transferencia en DPA"
+   ]
+  }
+ },
+ "domains": {
+  "Encryption": "Cifrado",
+  "Access Control": "Control de acceso",
+  "Logging and Monitoring": "Registro y monitoreo",
+  "Incident Response": "Respuesta a incidentes",
+  "Vendor Management": "Gestión de proveedores",
+  "Data Lifecycle": "Ciclo de vida de los datos",
+  "Privacy": "Privacidad",
+  "Resilience": "Resiliencia",
+  "Security Testing": "Pruebas de seguridad",
+  "Secure Development": "Desarrollo seguro",
+  "Infrastructure": "Infraestructura",
+  "Physical Security": "Seguridad física",
+  "Governance": "Gobernanza",
+  "People": "Personas",
+  "Data Location": "Ubicación de datos"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "Los auditores y clientes solicitan esto para verificar que su empresa pueda restaurar de manera confiable la funcionalidad de los datos y sistemas en caso de una falla o incidente de seguridad. Esta pregunta evalúa si el proceso de respaldo no es solo un mecanismo de almacenamiento pasivo, sino una capacidad de recuperación activa y probada. Al exigir pruebas de verificación, los revisores buscan la garantía de que los procedimientos de recuperación estén documentados, sean comprendidos por el personal y sean técnicamente funcionales. Esto confirma que su empresa cumple con los criterios de Disponibilidad al demostrar que puede reconstruir datos y reanudar operaciones dentro de los plazos definidos, minimizando así el impacto de una posible pérdida de datos o interrupciones del servicio en las operaciones comerciales del cliente.",
+  "requirement": "Bajo los SOC 2 Trust Services Criteria, este control se alinea con A1.2 (Backup and recovery) y A1.3 (Recovery testing). Aunque SOC 2 no exige una frecuencia específica para las pruebas, los auditores esperan que su empresa defina y siga una política formal de respaldo y recuperación. Su empresa debe demostrar que los procedimientos de recuperación se prueban periódicamente para garantizar que sigan siendo actuales y efectivos. Esto implica documentar los resultados de estas pruebas, identificar cualquier brecha técnica o procedimental e implementar acciones correctivas para abordar las deficiencias identificadas. El objetivo es proporcionar una garantía razonable de que su empresa puede mantener la disponibilidad de los servicios y datos según lo comprometido en sus acuerdos de nivel de servicio durante todo el período de examen.",
+  "template": "Realizamos pruebas de restauración periódicas para garantizar la integridad y disponibilidad de nuestros datos. Nuestro programa de pruebas [Frequency] implica restaurar datos desde [Backup Type] a un [Staging/Isolated Environment]. Estos procedimientos están documentados en nuestra [Policy Name], la cual es revisada [Frequency] por [Role]. Los resultados de estas pruebas se documentan en nuestro [Evidence Repository], y cualquier discrepancia se aborda a través de nuestro proceso formal de [Incident/Change Management]. Mantenemos registros detallados de las marcas de tiempo de restauración, el estado de éxito y los pasos de verificación realizados por nuestro equipo de [Engineering/Operations].",
+  "evidence": [
+   "Informes de las tres últimas pruebas de restauración de respaldo",
+   "Política documentada de respaldo y recuperación",
+   "Evidencia de acciones correctivas para fallas en pruebas anteriores",
+   "Entradas de calendario programadas para las próximas pruebas"
+  ],
+  "mistakes": [
+   "Proporcionar registros que solo muestran que los respaldos se completaron, no que fueron restaurados.",
+   "No documentar los resultados o los pasos de remediación de las pruebas fallidas.",
+   "Falta de alineación entre el procedimiento de recuperación documentado y los pasos técnicos reales realizados."
+  ],
+  "faq": [
+   {
+    "q": "¿Con qué frecuencia prueban sus respaldos?",
+    "a": "Realizamos pruebas de restauración de forma [Frequency]. Esta frecuencia está determinada por nuestra evaluación de riesgos interna para garantizar que nuestras capacidades de recuperación permanezcan alineadas con nuestros compromisos de disponibilidad de servicio y políticas de retención de datos."
+   },
+   {
+    "q": "¿Qué sucede si una prueba de restauración falla?",
+    "a": "Si una prueba falla, se registra como un elemento de remediación. Nuestro equipo de ingeniería investiga la causa raíz, actualiza el procedimiento de recuperación o la infraestructura según sea necesario y realiza una nueva prueba para verificar la solución."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Esta pregunta aborda la capacidad de su empresa para mantener la continuidad del negocio y garantizar la disponibilidad de la información. Sirve como validación de que su empresa ha operacionalizado su estrategia de respaldo según lo requerido por su Declaración de Aplicabilidad. Los revisores hacen esta pregunta para confirmar que su empresa no depende únicamente de scripts de respaldo automatizados, sino que verifica activamente que los datos sean utilizables. Al probar la restauración, su empresa demuestra que puede cumplir con los objetivos de tiempo y punto de recuperación necesarios para respaldar el ISMS más amplio, asegurando que los activos de información permanezcan protegidos contra pérdidas, corrupción o falta de disponibilidad durante interrupciones técnicas imprevistas.",
+  "requirement": "En el contexto de ISO/IEC 27001:2022, este control se rige por A.8.13 (Information backup) y A.5.30 (ICT readiness for business continuity). El anexo A.8.13 requiere que la información de respaldo se pruebe regularmente para garantizar que cumpla con los requisitos de disponibilidad e integridad de su empresa. El anexo A.5.30 enfatiza que la tecnología de la información y la comunicación debe estar lista para respaldar la continuidad del negocio, lo que incluye la capacidad de restaurar sistemas. Su empresa debe asegurarse de que sus procedimientos de recuperación estén integrados en su gestión de continuidad del negocio. Los auditores buscarán evidencia de que estas pruebas se realizan de acuerdo con un cronograma definido y que su empresa mantiene registros de los resultados para demostrar el cumplimiento continuo con el ISMS.",
+  "template": "Nuestra estrategia de restauración de respaldos está definida en nuestra [Policy Name] y se alinea con nuestros requisitos de continuidad del negocio. Realizamos pruebas de restauración de forma [Frequency] para verificar que los datos sigan siendo restaurables y precisos. Estas pruebas son realizadas por [Team Name] utilizando [Tool/Procedure]. Documentamos todos los resultados de las pruebas, incluidos [Metrics/Success Criteria], en nuestro [System Name]. Cualquier problema encontrado durante estas pruebas se rastrea y resuelve de acuerdo con nuestro procedimiento de [Non-conformity/Corrective Action] para garantizar la mejora continua de nuestros procesos de recuperación.",
+  "evidence": [
+   "Registros de pruebas de restauración, incluidas las fechas",
+   "Documentos de política de continuidad del negocio y respaldo",
+   "Evidencia de revisión de la gerencia sobre los resultados de las pruebas",
+   "Registros de acciones correctivas para problemas de restauración identificados"
+  ],
+  "mistakes": [
+   "Confundir el estado de finalización del respaldo con la restauración exitosa de los datos.",
+   "Carecer de una política definida que exija pruebas de restauración.",
+   "No vincular las pruebas de restauración con objetivos más amplios de continuidad del negocio."
+  ],
+  "faq": [
+   {
+    "q": "¿Sus pruebas de restauración cubren todos los datos de producción?",
+    "a": "Sí, nuestra metodología de prueba incluye una muestra representativa de los datos de producción para garantizar que nuestros procedimientos de recuperación sean efectivos en todos los almacenes de datos críticos y niveles de almacenamiento."
+   },
+   {
+    "q": "¿Los resultados de las pruebas son revisados por la gerencia?",
+    "a": "Sí, los resultados de las pruebas de restauración se incluyen en nuestras reuniones periódicas de revisión de la gerencia, asegurando que el liderazgo esté al tanto de nuestra preparación para la recuperación y cualquier asignación de recursos necesaria."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el marco DPDP, esta pregunta se relaciona con la obligación de implementar salvaguardas de seguridad razonables para proteger los datos personales. Los revisores preguntan esto para garantizar que, en caso de una falla técnica o ciberataque, su empresa pueda recuperar los datos personales que procesa en nombre de terceros. Esto es fundamental para mantener la disponibilidad de los datos personales y prevenir pérdidas no autorizadas. Al probar la restauración, su empresa demuestra que tiene la capacidad técnica para mantener la integridad y disponibilidad de los datos, lo cual es un componente fundamental de las 'salvaguardas de seguridad razonables' requeridas para proteger los derechos de los titulares de los datos.",
+  "requirement": "Las DPDP Rules, 2025, específicamente Rule 6 (Reasonable security safeguards), exigen que las organizaciones implementen medidas apropiadas, incluidos respaldos y continuidad, para proteger los datos personales. Aunque las reglas no detallan explícitamente la frecuencia o el método de las pruebas de restauración, es un componente esperado para mantener 'salvaguardas de seguridad razonables'. Su empresa debe asegurarse de que sus sistemas de respaldo sean robustos y que pueda verificar la integridad de los datos mediante la restauración. Dado que este marco se centra en la protección de datos personales, su empresa debe poder demostrar que sus procesos de recuperación no comprometen la privacidad de los datos y que están listos para cumplir con los requisitos antes de la fecha de cumplimiento de 2027.",
+  "template": "De acuerdo con nuestro compromiso con la seguridad y privacidad de los datos, mantenemos procedimientos robustos de respaldo y recuperación. Realizamos pruebas de restauración [Frequency] para verificar la disponibilidad e integridad de los datos personales dentro de nuestros sistemas. Estas pruebas se llevan a cabo siguiendo nuestro [Internal Procedure], lo que garantiza que la integridad del respaldo se mantenga sin exponer datos personales. Documentamos los resultados de estas pruebas y mantenemos registros de [Verification Steps]. Cualquier problema descubierto durante las pruebas se remedia a través de nuestro [Issue Management Process] para garantizar que sigamos cumpliendo con nuestras obligaciones de proteger los datos personales y mantener la continuidad del servicio.",
+  "evidence": [
+   "Procedimientos documentados de respaldo y restauración",
+   "Registros de actividades recientes de pruebas de restauración",
+   "Informe de auditoría interna que confirma la integridad del respaldo",
+   "Registros de acciones correctivas tomadas después de la prueba"
+  ],
+  "mistakes": [
+   "Asumir que las alertas automatizadas de respaldo son evidencia suficiente de la capacidad de restauración.",
+   "No documentar los procedimientos específicos utilizados para proteger la privacidad durante una prueba de restauración.",
+   "No tener un cronograma claro para probar la restauración como parte de las salvaguardas de seguridad."
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo protege su proceso de restauración los datos personales?",
+    "a": "Nuestras pruebas de restauración se llevan a cabo en entornos seguros y aislados. Nos aseguramos de que el acceso a los datos restaurados esté estrictamente limitado al personal autorizado y que todos los datos permanezcan cifrados según nuestros estándares de seguridad."
+   },
+   {
+    "q": "¿Su estrategia de respaldo cumple con el DPDP Act?",
+    "a": "Estamos alineando activamente nuestras salvaguardas de seguridad, incluidos nuestros procesos de respaldo y recuperación, con los requisitos de las DPDP Rules, 2025, para garantizar la preparación total antes de la fecha de cumplimiento legal."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Bajo el GDPR, esta pregunta se centra en el requisito de garantizar la disponibilidad y resiliencia continuas de los sistemas de procesamiento. Los clientes, que actúan como controladores, deben verificar que sus procesadores tengan la capacidad técnica para restaurar el acceso a los datos personales de manera oportuna después de un incidente físico o técnico. Probar la restauración es el método principal para demostrar que las 'medidas técnicas y organizativas apropiadas' de su empresa son realmente efectivas. Si un procesador no puede demostrar que puede restaurar datos, está fallando en mitigar el riesgo de pérdida permanente de datos, lo cual es una preocupación importante para cualquier organización sujeta al cumplimiento del GDPR.",
+  "requirement": "GDPR Article 32 exige explícitamente la capacidad de restaurar la disponibilidad y el acceso a los datos personales de manera oportuna en caso de un incidente físico o técnico. Además, exige 'probar, evaluar y valorar regularmente la eficacia' de estas medidas. Por lo tanto, las pruebas de restauración no son opcionales; son un requisito directo para validar la eficacia de la estrategia de resiliencia de su empresa. Su empresa debe mantener documentación que demuestre que estas pruebas ocurren y que los resultados confirman la capacidad de recuperar datos. Esta documentación es esencial durante las auditorías o al responder a consultas de los controladores de datos sobre la capacidad del procesador para mantener la disponibilidad de los datos.",
+  "template": "Implementamos medidas para garantizar la disponibilidad y resiliencia continuas de nuestros sistemas de procesamiento según lo requerido por Article 32. Nuestras pruebas de restauración [Frequency] están diseñadas para validar nuestra capacidad de recuperar datos personales rápidamente. Estas pruebas se llevan a cabo utilizando [Methodology] y se registran en nuestra [Internal Documentation]. Evaluamos la eficacia de estas medidas midiendo [Recovery Time/Success Rate]. Los resultados son revisados por nuestro [Security/Compliance Team] para identificar y abordar cualquier brecha. Estamos preparados para proporcionar evidencia de estas actividades de prueba a nuestros clientes para demostrar nuestro compromiso con la disponibilidad y seguridad de los datos.",
+  "evidence": [
+   "Informes de prueba que demuestran la recuperación de datos personales",
+   "Política que detalla la frecuencia de las pruebas de eficacia",
+   "Registros de ajustes realizados basados en los resultados de las pruebas",
+   "Documentación de los objetivos de tiempo de recuperación"
+  ],
+  "mistakes": [
+   "Definir las pruebas de restauración con una frecuencia demasiado baja para ser consideradas 'regulares'.",
+   "No vincular las pruebas de restauración con el riesgo específico de falta de disponibilidad de datos.",
+   "No tener un proceso formal para evaluar la eficacia de la restauración."
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo definen la restauración 'oportuna'?",
+    "a": "Definimos 'oportuna' en función de nuestros Objetivos de Tiempo de Recuperación (RTO), que se establecen para cada sistema crítico. Nuestras pruebas de restauración se utilizan para verificar que podemos cumplir con estos objetivos de manera consistente."
+   },
+   {
+    "q": "¿Sus pruebas de restauración son obligatorias bajo nuestro DPA?",
+    "a": "Sí, nuestro Acuerdo de Procesamiento de Datos (DPA) nos exige mantener medidas técnicas apropiadas, lo que incluye la prueba regular de nuestra capacidad para restaurar datos según lo exigido por GDPR Article 32."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Para las entidades reguladas por HIPAA, esta pregunta pertenece a los requisitos de planificación de contingencia de la Regla de Seguridad. Los asociados comerciales deben asegurarse de que pueden proteger la información de salud protegida electrónica (ePHI) incluso cuando los sistemas fallan. Los revisores preguntan esto para confirmar que su empresa tiene un mecanismo confiable para restaurar la ePHI, lo cual es esencial para la atención al paciente y el cumplimiento normativo. Si un asociado comercial no puede restaurar los datos, pone en peligro la capacidad de la entidad cubierta para proporcionar servicios. Probar la restauración proporciona la garantía necesaria de que el plan de contingencia de su empresa no es solo un documento, sino un proceso funcional y validado que protege la disponibilidad de la ePHI.",
+  "requirement": "Bajo 45 CFR 164.308(a)(7)(ii)(D), la HIPAA Security Rule incluye una especificación de implementación abordable para 'Procedimientos de prueba y revisión'. Esto requiere pruebas periódicas y revisión de los planes de contingencia, lo que incluye el respaldo y la restauración de ePHI. Debido a que este es un requisito 'abordable', su empresa debe evaluar si es razonable y apropiado implementarlo. Dada la criticidad de la ePHI, es una práctica estándar de la industria implementar esto. Su empresa debe documentar su decisión de probar y mantener los registros de prueba resultantes para mostrar que el plan de contingencia es efectivo y que su empresa está preparada para posibles fallas del sistema.",
+  "template": "Mantenemos un plan de contingencia que incluye pruebas [Frequency] de nuestros procedimientos de restauración de datos para garantizar la disponibilidad de la ePHI. Estas pruebas se llevan a cabo de acuerdo con nuestro [Contingency Plan Document]. Verificamos que nuestros respaldos estén completos y que los datos puedan restaurarse a un estado funcional dentro de nuestros [Recovery Objectives]. Todos los resultados de las pruebas, incluida la fecha de la prueba y el resultado, se documentan en nuestro [Compliance Log]. Si una prueba identifica algún problema, revisamos nuestros procedimientos según sea necesario y realizamos una prueba de seguimiento para garantizar la eficacia de nuestras capacidades de recuperación.",
+  "evidence": [
+   "Plan de contingencia documentado y cronograma de pruebas",
+   "Registros de pruebas de restauración periódicas",
+   "Documentación de las revisiones realizadas a los procedimientos de recuperación",
+   "Evaluación firmada de la abordabilidad de este control"
+  ],
+  "mistakes": [
+   "Tratar el plan de contingencia como un documento estático que nunca se prueba.",
+   "No documentar el proceso de toma de decisiones para abordar este requisito.",
+   "Descuidar la actualización del plan de contingencia después de una prueba de restauración fallida o subóptima."
+  ],
+  "faq": [
+   {
+    "q": "¿La prueba de restauración es requerida por HIPAA?",
+    "a": "HIPAA requiere pruebas periódicas de los planes de contingencia como una especificación abordable. Hemos determinado que este es un componente crítico de nuestro programa de seguridad y hemos implementado pruebas regulares para cumplir."
+   },
+   {
+    "q": "¿Qué sucede si una prueba de restauración muestra que no podemos cumplir con nuestro RTO?",
+    "a": "Si una prueba muestra que no podemos cumplir con nuestros objetivos de recuperación, documentamos formalmente la brecha, actualizamos nuestro plan de contingencia e implementamos cambios técnicos o procedimentales para mejorar nuestro rendimiento de recuperación."
+   }
+  ]
+ }
+}

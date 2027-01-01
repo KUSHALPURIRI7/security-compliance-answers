@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Los auditores y revisores de riesgos hacen esta pregunta para verificar que su empresa ha implementado controles para proteger la confidencialidad y la integridad de los datos a medida que se mueven entre sistemas. Buscan evidencia de que usted ha mitigado los riesgos asociados con la interceptación, la manipulación o el acceso no autorizado durante el tránsito de datos. Proporcionar una descripción clara de su implementación de TLS, la aplicación de HTTPS y los protocolos de comunicación interna demuestra que su empresa ha establecido procesos consistentes y repetibles. Esta garantía es fundamental para cumplir con los Trust Services Criteria de seguridad y confidencialidad, asegurando que los datos estén protegidos contra amenazas externas e interceptaciones no autorizadas a lo largo de su ciclo de vida.",
+  "requirement": "Bajo el marco SOC 2, específicamente CC6.7 con respecto a la protección de datos en transmisión y CC6.6 con respecto a la protección contra amenazas de acceso externo, las organizaciones deben demostrar que han implementado controles para asegurar los datos a medida que se mueven. Si bien SOC 2 no exige algoritmos de cifrado específicos, requiere que usted identifique los riesgos para los datos en tránsito e implemente controles diseñados adecuadamente para abordar esos riesgos. Los auditores verificarán que su configuración, como el uso de TLS para todos los servicios orientados al público y microservicios internos, se aplique de manera consistente. Usted debe ser capaz de demostrar que estos controles no solo están diseñados, sino que están operando activamente de manera efectiva durante todo el período de auditoría para evitar el acceso o la modificación no autorizados.",
+  "template": "Protegemos todos los datos en tránsito aplicando HTTPS mediante TLS 1.2 o superior para todo el tráfico externo. Utilizamos [Certificate Authority Name] para nuestros certificados SSL/TLS y aplicamos HSTS para garantizar que los navegadores solo se conecten a través de canales seguros. La comunicación interna entre servicios se cifra utilizando [Internal Encryption Method/mTLS]. Realizamos revisiones con [Frequency] de nuestras configuraciones criptográficas para garantizar el cumplimiento de nuestra política de seguridad interna. Todo el tráfico se monitorea en busca de intentos de acceso no autorizado, y mantenemos documentación de nuestros estándares de cifrado de red como parte de nuestro compromiso con los criterios de seguridad y confidencialidad de SOC 2.",
+  "evidence": [
+   "Informe de configuración actual del certificado TLS",
+   "Configuración de HSTS",
+   "Política de seguridad de red interna",
+   "Ejemplo de resultados de escaneos automatizados para versiones de TLS",
+   "Documentación de los estándares de cifrado para servicios internos"
+  ],
+  "mistakes": [
+   "Afirmar el cumplimiento de estándares específicos que no han sido auditados.",
+   "No mencionar el cifrado interno entre servicios.",
+   "Pasar por alto la necesidad de revisiones periódicas de configuración."
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require a specific encryption algorithm?",
+    "a": "No, SOC 2 no exige algoritmos específicos. Requiere que los controles de cifrado elegidos sean apropiados para los riesgos identificados en su entorno. Usted debe documentar por qué su configuración elegida es suficiente para proteger los datos en transmisión."
+   },
+   {
+    "q": "How do I prove my controls are working?",
+    "a": "Proporcione evidencia de una configuración consistente, como informes de escaneos automatizados que muestren que TLS 1.2+ se aplica en todos los puntos finales, y demuestre que su proceso de gestión de cambios garantiza que estas configuraciones permanezcan vigentes durante el período de auditoría."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Los auditores de ISO 27001 requieren evidencia de que su empresa gestiona los riesgos asociados con la transferencia de información y los servicios de red. Esta pregunta confirma que usted ha definido e implementado controles criptográficos para mantener la confidencialidad y la integridad de la información a medida que atraviesa las redes. Al demostrar que usted tiene políticas formales que rigen el uso de la criptografía y la transferencia segura de información, usted se alinea con los requisitos del ISMS para proteger los datos contra la divulgación o modificación no autorizada. Este es un componente crítico de su plan general de tratamiento de riesgos y demuestra un enfoque maduro para la gestión de la seguridad de la información.",
+  "requirement": "ISO/IEC 27001:2022 incluye varios controles que requieren el uso de cifrado para los datos en tránsito. A.8.24 (Use of cryptography) requiere que usted establezca e implemente reglas para el uso efectivo de la criptografía. A.5.14 (Information transfer) requiere que usted tenga políticas y procedimientos establecidos para proteger la información durante la transferencia, mientras que A.8.21 (Security of network services) dicta que los mecanismos de seguridad de los servicios de red deben ser identificados e incluidos en sus acuerdos de servicio. Usted debe demostrar que sus medidas criptográficas son proporcionales a los riesgos identificados y que estos controles se aplican de manera consistente en toda su infraestructura para garantizar la seguridad de sus servicios de red y flujos de datos.",
+  "template": "Nuestro ISMS exige el uso de criptografía para toda la información en tránsito para garantizar la confidencialidad y la integridad, según nuestra política [Policy Name]. Utilizamos TLS 1.2+ para todas las interfaces orientadas al público y [Encryption Protocol] para todas las transferencias de datos internas. Gestionamos nuestras claves y certificados criptográficos a través de [Key Management System]. De acuerdo con nuestra Declaración de Aplicabilidad, aplicamos los controles A.5.14, A.8.21 y A.8.24 a todo el tráfico de red. Realizamos auditorías con [Frequency] de nuestros servicios de red para verificar que el cifrado permanezca activo y que nuestros estándares criptográficos estén alineados con las mejores prácticas actuales de la industria.",
+  "evidence": [
+   "Documento de Política de Seguridad de la Información",
+   "Extracto de la Declaración de Aplicabilidad (SoA)",
+   "Diagrama de arquitectura de red que muestra los puntos de cifrado",
+   "Procedimientos de gestión de claves criptográficas",
+   "Resultados de una auditoría interna reciente sobre seguridad de red"
+  ],
+  "mistakes": [
+   "Proporcionar una respuesta que contradiga la Declaración de Aplicabilidad.",
+   "Carecer de una política formal para el uso de la criptografía.",
+   "No vincular los controles de cifrado con el ISMS más amplio."
+  ],
+  "faq": [
+   {
+    "q": "Do I need to list every encryption algorithm used?",
+    "a": "Usted debe mantener un registro de activos y estándares criptográficos como parte de su ISMS. Aunque no necesita enumerar cada algoritmo en un cuestionario, debe tener esto documentado internamente para el auditor."
+   },
+   {
+    "q": "How does this relate to A.8.21?",
+    "a": "A.8.21 se centra en la seguridad de los servicios de red. Al cifrar los datos en tránsito, usted está aplicando un mecanismo de seguridad a esos servicios, cumpliendo así con el requisito de identificar y proteger la seguridad de su infraestructura de red."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el DPDP Act y las DPDP Rules, las organizaciones deben implementar medidas de seguridad razonables para proteger los datos personales. Esta pregunta busca confirmar que su empresa comprende su responsabilidad de prevenir brechas de datos personales durante la transmisión. Como Data Fiduciary o Data Processor, se espera que usted emplee medidas técnicas como el cifrado para garantizar que los datos personales permanezcan seguros mientras se mueven a través de las redes. Demostrar estas prácticas es esencial para mostrar que usted está preparado para cumplir con las expectativas regulatorias para proteger los datos personales en su posesión o control, minimizando el riesgo de acceso no autorizado.",
+  "requirement": "El DPDP Act, 2023, Section 8(5) exige que los Data Fiduciaries implementen medidas de seguridad razonables para prevenir brechas de datos personales. Las DPDP Rules, 2025, Rule 6 aclaran además que estas medidas incluyen, entre otras, el cifrado, la ofuscación y el enmascaramiento. Usted debe asegurarse de que sus actividades de procesamiento de datos, ya sean realizadas por usted o por un procesador externo, incluyan estas protecciones para los datos en tránsito. Se espera que usted documente sus medidas técnicas de seguridad y demuestre que son apropiadas para el volumen y la sensibilidad de los datos personales procesados. No implementar estas medidas podría considerarse un incumplimiento de las obligaciones legales para la protección de datos.",
+  "template": "Implementamos medidas de seguridad razonables para proteger los datos personales en tránsito, según lo requerido por el DPDP Act, 2023. Todos los datos personales se cifran utilizando [Encryption Algorithm] durante el tránsito a través de redes públicas y privadas. Aplicamos [Additional Safeguards like masking/obfuscation] cuando es apropiado para minimizar la exposición de los datos. Mantenemos registros y monitoreo con [Frequency] de nuestros canales de transmisión de datos para detectar y prevenir posibles brechas. Nos aseguramos de que nuestros acuerdos de procesamiento de datos requieran que nuestros sub-procesadores mantengan estándares de seguridad equivalentes, garantizando que los datos personales permanezcan protegidos a lo largo de su ciclo de vida de acuerdo con nuestra política interna de protección de datos y las DPDP Rules, 2025.",
+  "evidence": [
+   "Documentación de la política de protección de datos",
+   "Especificaciones técnicas para el cifrado de datos",
+   "Lista de sub-procesadores y sus compromisos de seguridad",
+   "Informes de monitoreo y registro de incidentes de seguridad",
+   "Resumen de la Evaluación de Impacto de Protección de Datos (DPIA)"
+  ],
+  "mistakes": [
+   "Afirmar el cumplimiento antes de que las reglas del DPDP Act estén plenamente vigentes.",
+   "Ignorar el requisito de asegurar los datos procesados por sub-procesadores.",
+   "No documentar la justificación de las medidas de seguridad elegidas."
+  ],
+  "faq": [
+   {
+    "q": "What constitutes 'reasonable security safeguards'?",
+    "a": "Las DPDP Rules, 2025, definen esto como una combinación de medidas técnicas y organizativas, mencionando específicamente el cifrado, la ofuscación y el enmascaramiento. La razonabilidad se determina por la naturaleza de los datos y la escala de sus actividades de procesamiento."
+   },
+   {
+    "q": "Are sub-processors included in this requirement?",
+    "a": "Sí, la Section 8(5) establece explícitamente que el Data Fiduciary debe proteger los datos personales, incluido el procesamiento realizado por un Data Processor. Usted debe asegurarse de que sus contratos reflejen estas obligaciones de seguridad."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "GDPR Article 32 requiere que usted implemente medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Cuando los clientes preguntan sobre el cifrado en tránsito, están evaluando si usted ha tomado las medidas necesarias para proteger sus datos personales contra la interceptación. Esta es una parte central de su responsabilidad como data processor. Proporcionar una respuesta clara y honesta sobre sus estándares de cifrado ayuda a sus clientes a cumplir con sus propias obligaciones bajo GDPR Article 32, proporcionándoles la información necesaria para evaluar la seguridad del procesamiento que usted realiza en su nombre.",
+  "requirement": "Bajo GDPR Article 32, usted debe implementar medidas para proteger los datos personales, mencionando explícitamente el cifrado y la seudonimización cuando sea apropiado. El requisito se basa en el riesgo, lo que significa que usted debe evaluar la probabilidad y la gravedad de los riesgos para los derechos y libertades de los interesados. El cifrado en tránsito se considera ampliamente una medida básica para proteger los datos contra el acceso no autorizado. Usted no solo debe implementar estas medidas, sino también tener procesos establecidos para probar, evaluar y valorar regularmente la efectividad de estas medidas técnicas. Usted debe ser capaz de demostrar que sus estándares de cifrado se mantienen actualizados y son efectivos para mitigar los riesgos asociados con las actividades específicas de procesamiento de datos que usted realiza.",
+  "template": "Protegemos todos los datos personales en tránsito utilizando cifrado estándar de la industria, específicamente [Protocol/Algorithm], para garantizar la confidencialidad y la integridad. Evaluamos los riesgos asociados con nuestras actividades de procesamiento y aplicamos medidas de seguridad consistentes con GDPR Article 32. Realizamos pruebas y evaluaciones con [Frequency] de la efectividad de nuestro cifrado. Todos los canales de transmisión de datos están asegurados mediante [Security Mechanism], y mantenemos documentación de nuestras medidas de seguridad para respaldar los esfuerzos de cumplimiento de nuestros clientes. No almacenamos ni transmitimos datos personales en texto plano y nos aseguramos de que todos los flujos de datos estén protegidos contra el acceso no autorizado como parte de nuestro compromiso continuo con la seguridad de los datos.",
+  "evidence": [
+   "Documentos de evaluación de impacto de protección de datos (DPIA)",
+   "Documentación de arquitectura técnica",
+   "Registros de actividades de procesamiento (ROPA)",
+   "Informes periódicos de pruebas de seguridad y auditorías",
+   "Acuerdo de Procesamiento de Datos (DPA) firmado"
+  ],
+  "mistakes": [
+   "Proporcionar respuestas vagas sin mencionar la evaluación de riesgos.",
+   "No mencionar las pruebas periódicas de las medidas de seguridad.",
+   "Ignorar la necesidad de apoyar los propios requisitos de cumplimiento de los clientes."
+  ],
+  "faq": [
+   {
+    "q": "Does GDPR mandate a specific encryption strength?",
+    "a": "No, requiere medidas 'apropiadas al riesgo'. Usted debe documentar su evaluación de riesgos para justificar por qué el nivel de cifrado elegido es suficiente para proteger los datos personales que usted procesa."
+   },
+   {
+    "q": "How do I demonstrate 'ongoing' security?",
+    "a": "Mantenga registros de sus pruebas y evaluaciones periódicas. Esto podría incluir informes de pruebas de penetración, resultados de escaneos de vulnerabilidades o auditorías internas que verifiquen que su cifrado permanece activo y efectivo."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA requiere que las entidades cubiertas y sus business associates protejan la integridad y confidencialidad de la información de salud protegida electrónica (ePHI). Esta pregunta está diseñada para verificar que usted ha abordado los requisitos de seguridad de transmisión de la HIPAA Security Rule. Debido a que la ePHI es altamente sensible, sus clientes necesitan saber que usted ha implementado salvaguardas técnicas para evitar el acceso no autorizado mientras los datos se transmiten a través de redes abiertas. Demostrar su cumplimiento con estos estándares es un paso crítico para mantener su estatus como un business associate de confianza y garantizar que sus clientes puedan cumplir con sus propias obligaciones bajo HIPAA.",
+  "requirement": "La HIPAA Security Rule en 45 CFR 164.312(e)(1) exige que usted implemente medidas técnicas de seguridad para proteger contra el acceso no autorizado a la ePHI que se transmite a través de una red de comunicación electrónica. Además, 45 CFR 164.312(e)(2)(ii) clasifica el cifrado en la transmisión como una especificación de implementación 'addressable'. Esto significa que usted debe evaluar si el cifrado es una salvaguarda razonable y apropiada para su entorno específico. Si determina que es apropiado (lo cual es una práctica estándar para proveedores SaaS), debe implementarlo. Usted debe documentar esta evaluación y su proceso de toma de decisiones para mostrar que ha considerado cuidadosamente los riesgos para la ePHI e implementado las protecciones necesarias para garantizar su seguridad durante el tránsito.",
+  "template": "Protegemos toda la ePHI en tránsito aplicando cifrado mediante [Encryption Protocol/TLS 1.2+]. Hemos realizado una evaluación de riesgos de seguridad de acuerdo con la HIPAA Security Rule, y hemos determinado que el cifrado es una salvaguarda necesaria y apropiada para nuestro entorno. Mantenemos un monitoreo con [Frequency] de nuestros canales de transmisión y nos aseguramos de que todos los datos estén cifrados antes de que ingresen a cualquier red de comunicación electrónica. Documentamos nuestra configuración de seguridad y nuestras pruebas como parte de nuestro programa de cumplimiento de HIPAA, asegurando que cumplimos con los estándares de seguridad de transmisión y protegemos la ePHI del acceso no autorizado en todo momento.",
+  "evidence": [
+   "Evaluación de riesgos de seguridad de HIPAA documentada",
+   "Especificaciones técnicas de los protocolos de cifrado",
+   "Documentación de la configuración de seguridad de red",
+   "Evidencia de escaneos regulares de vulnerabilidades y seguridad",
+   "Documentación del Business Associate Agreement (BAA)"
+  ],
+  "mistakes": [
+   "No documentar el proceso de evaluación 'addressable'.",
+   "Asumir que el cifrado es opcional porque es 'addressable'.",
+   "No vincular el cifrado específicamente con la protección de la ePHI."
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean in this context?",
+    "a": "Addressable no significa opcional. Significa que usted debe evaluar si el requisito es razonable y apropiado para su sistema. Si lo es, debe implementarlo. Si no, debe documentar por qué e implementar una alternativa equivalente."
+   },
+   {
+    "q": "Is TLS enough to meet HIPAA requirements?",
+    "a": "TLS es un método estándar para cumplir con el requisito de seguridad de transmisión. Sin embargo, su documentación debe mostrar que usted ha evaluado el riesgo y ha concluido que este nivel de cifrado es apropiado para proteger la ePHI."
+   }
+  ]
+ }
+}

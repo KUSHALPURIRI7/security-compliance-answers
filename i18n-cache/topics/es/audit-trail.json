@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Los auditores y clientes solicitan esto para verificar que su empresa tiene suficiente visibilidad sobre la actividad del sistema para detectar accesos no autorizados o comportamientos maliciosos. Buscan asegurarse de que su arquitectura de acceso lógico sea robusta y que usted pueda identificar anomalías en la actividad de los componentes del sistema. Esta pregunta es fundamental para demostrar que sus controles de seguridad no están diseñados solo en papel, sino que se supervisan y revisan activamente para mantener la integridad y confidencialidad del sistema. Su empresa debe demostrar que puede rastrear acciones específicas hasta usuarios únicos, lo cual es esencial para la rendición de cuentas y la respuesta ante incidentes durante un examen SOC 2.",
+  "requirement": "Bajo SOC 2, este control se evalúa frente a los Common Criteria. Específicamente, CC6.1 requiere que la entidad implemente una arquitectura de seguridad de acceso lógico para restringir el acceso a los activos de información protegidos. Además, CC7.2 requiere que la entidad supervise los componentes del sistema para detectar anomalías que puedan indicar acceso no autorizado o fallos del sistema. Para satisfacer esto, sus registros de auditoría deben capturar todas las actividades críticas, estar protegidos contra modificaciones o eliminaciones no autorizadas y ser revisados periódicamente. El auditor buscará evidencia de que su infraestructura de registro es integral, que los registros están sincronizados con una fuente de tiempo confiable y que usted tiene un proceso documentado para investigar anomalías identificadas mediante el análisis de registros.",
+  "template": "Mantenemos registros de auditoría integrales de toda la actividad del sistema. Los registros se capturan en las capas de aplicación, base de datos e infraestructura. Cada entrada de registro incluye un ID de usuario único, marca de tiempo, IP de origen y la acción realizada. Los registros se reenvían a un almacenamiento centralizado e inmutable [tool] donde están protegidos contra modificaciones no autorizadas. Revisamos estos registros [frequency] para identificar anomalías según lo requerido por nuestra política de seguridad interna. La sincronización de reloj se aplica en todos los sistemas utilizando [NTP service]. El acceso a los registros de auditoría está restringido únicamente al personal de seguridad autorizado.",
+  "evidence": [
+   "Muestra redactada de registros de auditoría de la aplicación",
+   "Captura de pantalla de la configuración de registro centralizado",
+   "Documento de política sobre retención y revisión de registros",
+   "Documentación de los ajustes de configuración de NTP",
+   "Lista de control de acceso para el sistema de gestión de registros"
+  ],
+  "mistakes": [
+   "Proporcionar registros que carecen de identificadores de usuario únicos",
+   "No demostrar protección contra la manipulación de registros",
+   "Omitir evidencia de procesos regulares de revisión de registros"
+  ],
+  "faq": [
+   {
+    "q": "¿Revisan los registros regularmente?",
+    "a": "Sí. Realizamos revisiones periódicas de nuestros registros de auditoría para identificar posibles anomalías de seguridad. Estas revisiones están documentadas y cualquier problema identificado se rastrea a través de nuestro proceso de gestión de incidentes."
+   },
+   {
+    "q": "¿Cómo garantizan la integridad de los registros?",
+    "a": "Los registros se transmiten en tiempo real a un repositorio centralizado y seguro donde se almacenan en un formato de solo lectura para evitar la manipulación o eliminación no autorizada por parte de cualquier usuario."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Los auditores de ISO 27001 quieren ver que su empresa tiene un enfoque sistemático para el registro y la supervisión como parte de su ISMS. Esta pregunta aborda la necesidad de rendición de cuentas y la capacidad de reconstruir eventos tras un incidente de seguridad. El auditor evaluará si usted ha identificado qué eventos son lo suficientemente críticos como para registrarlos y si mantiene la integridad de dichos registros. No se trata solo de tener registros, sino de garantizar que el proceso de registro sea confiable, esté sincronizado y sirva como un registro verificable de la actividad dentro de sus sistemas de información.",
+  "requirement": "ISO/IEC 27001:2022 A.8.15 requiere que las instalaciones de registro y la información de registro se produzcan, mantengan y revisen regularmente. Además, A.8.17 exige que los relojes de los sistemas de procesamiento de información estén sincronizados con una fuente de tiempo de referencia única para garantizar la precisión de las pistas de auditoría. A.5.28 enfatiza la recopilación de evidencia, requiriendo que usted reúna la información adecuada para probar que sus controles funcionan. Debe demostrar que su registro cubre las actividades de los usuarios, excepciones y eventos de seguridad, y que los registros están protegidos contra manipulaciones. El auditor verificará que sus prácticas de registro sean consistentes con su Declaración de Aplicabilidad y que usted haya definido roles para la gestión de registros.",
+  "template": "Implementamos el registro en todo nuestro entorno de acuerdo con ISO 27001:2022 A.8.15. Nuestros sistemas generan registros para todo el acceso de usuarios y acciones administrativas. Cada entrada tiene una marca de tiempo utilizando una fuente de reloj sincronizada a través de [NTP service] para satisfacer A.8.17. Los registros se almacenan en un entorno seguro con acceso restringido para garantizar la integridad de la evidencia recopilada. Realizamos una supervisión rutinaria de estos registros para detectar eventos de seguridad. Nuestra configuración de registro se audita periódicamente para garantizar que permanezca alineada con nuestros requisitos de ISMS y para respaldar la recopilación de evidencia para auditorías de seguridad.",
+  "evidence": [
+   "Extracto de la política de registro del ISMS",
+   "Informe de configuración que muestra la sincronización NTP",
+   "Muestra de entradas de registro que muestran IDs de usuario únicos",
+   "Registro de la revisión de registros más reciente",
+   "Documentación de los controles de seguridad de almacenamiento de registros"
+  ],
+  "mistakes": [
+   "Sincronización de tiempo inconsistente entre servidores",
+   "Registrar datos sensibles como contraseñas o PII",
+   "Falta de roles documentados para la revisión de registros"
+  ],
+  "faq": [
+   {
+    "q": "¿Qué eventos registran?",
+    "a": "Registramos todos los intentos de autenticación exitosos y fallidos, cambios de configuración administrativa y acceso a datos sensibles, asegurando que tengamos una pista de auditoría confiable para todas las actividades críticas del sistema."
+   },
+   {
+    "q": "¿Cuánto tiempo conservan los registros?",
+    "a": "Nuestro período de retención de registros está definido en nuestra política de retención, asegurando que mantengamos suficiente historial para respaldar investigaciones de seguridad y requisitos de cumplimiento según lo descrito en nuestro ISMS."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el marco DPDP, el enfoque está en la seguridad de los datos personales. Los clientes buscan evidencia de que su empresa ha implementado salvaguardas de seguridad razonables para proteger los datos que procesa. El registro es un componente fundamental de estas salvaguardas, ya que permite la supervisión del acceso a los datos y la identificación de posibles brechas. La consulta está impulsada por la necesidad de garantizar que usted pueda dar cuenta de quién accedió a qué datos y cuándo, lo cual es crítico para cumplir con sus obligaciones como procesador de datos para mantener la integridad y confidencialidad de los datos personales.",
+  "requirement": "Las DPDP Rules, 2025, Rule 6, exigen la implementación de salvaguardas de seguridad razonables para proteger los datos personales. Esto incluye el registro, la supervisión y la revisión de la actividad del sistema. Se le requiere mantener estos registros para asegurar que pueda detectar y responder a accesos no autorizados o actividades de procesamiento de datos. Si bien las reglas enfatizan el resultado de la seguridad, mantener una pista de auditoría es una parte central del requisito de 'seguridad razonable'. Debe asegurarse de que los registros se conserven durante al menos un año y que sus prácticas de registro estén documentadas como parte de su marco general de seguridad y privacidad para demostrar el cumplimiento de estas obligaciones.",
+  "template": "Mantenemos pistas de auditoría de la actividad del usuario como parte de nuestras salvaguardas de seguridad razonables bajo las DPDP Rules, 2025. Nuestros sistemas registran todo acceso a datos personales, incluida la identidad del usuario mediante IDs únicos, la marca de tiempo y la acción específica realizada. Estos registros se almacenan de forma segura para evitar el acceso o modificación no autorizados. Realizamos una supervisión y revisiones regulares de estos registros para detectar posibles incidentes de seguridad. En línea con la guía regulatoria, conservamos estos registros de auditoría durante al menos un año. Hemos implementado [tool] para asegurar que nuestros procesos de registro y supervisión cumplan con los estándares de seguridad actuales.",
+  "evidence": [
+   "Política de retención de registros documentada (mínimo de 1 año)",
+   "Muestra de registros de acceso redactados",
+   "Política interna sobre salvaguardas de seguridad razonables",
+   "Matriz de control de acceso para datos de registro",
+   "Registro de actividades periódicas de supervisión de registros"
+  ],
+  "mistakes": [
+   "Conservar registros por menos de un año",
+   "No vincular los registros a usuarios únicos específicos",
+   "Falta de evidencia con respecto a los procedimientos de supervisión de registros"
+  ],
+  "faq": [
+   {
+    "q": "¿Sus registros contienen datos personales?",
+    "a": "Nos aseguramos de que nuestros registros de auditoría contengan solo los identificadores necesarios para rastrear la actividad, como IDs de usuario únicos, evitando la captura de datos personales sensibles dentro de los registros mismos."
+   },
+   {
+    "q": "¿Son estos registros accesibles para los auditores?",
+    "a": "Sí. Nuestros registros de auditoría se mantienen en un formato estructurado y seguro que puede ser presentado para revisión por partes autorizadas o por la Data Protection Board según lo requiera la ley."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Los revisores centrados en GDPR están preocupados por los principios de integridad, confidencialidad y rendición de cuentas. Preguntan sobre las pistas de auditoría para garantizar que su empresa, como procesador de datos, pueda proporcionar transparencia sobre cómo se manejan los datos personales. El núcleo de esta consulta se basa en el riesgo: ¿puede demostrar que sus medidas de registro son apropiadas para el riesgo del procesamiento? Quieren verificar que usted tiene la capacidad de detectar accesos no autorizados a datos personales y que responsabiliza a sus usuarios por sus acciones dentro de su sistema, apoyando así las propias obligaciones de cumplimiento del controlador.",
+  "requirement": "Bajo el GDPR Article 5, debe garantizar la integridad y confidencialidad de los datos personales. Mantener una pista de auditoría es una medida técnica necesaria para proporcionar rendición de cuentas y demostrar que el procesamiento se realiza de acuerdo con la ley. Si bien el GDPR no dicta una tecnología de registro específica, requiere que implemente medidas apropiadas al riesgo. Esto significa que sus registros de auditoría deben ser suficientes para identificar quién accedió a los datos personales y qué hizo con ellos. Debe asegurarse de que estos registros estén protegidos, sean precisos y estén disponibles para apoyar al controlador en caso de una evaluación de impacto de protección de datos o un posible incidente de seguridad.",
+  "template": "Mantenemos pistas de auditoría de toda la actividad del usuario para garantizar la integridad y confidencialidad de los datos personales, según lo requerido por el GDPR Article 5. Cada interacción con nuestros sistemas se registra con un ID de usuario único y una marca de tiempo precisa. Estos registros se almacenan en un entorno centralizado y seguro [tool] para evitar manipulaciones. Revisamos estos registros [frequency] para supervisar actividades sospechosas y mantener nuestras obligaciones de rendición de cuentas. Nuestras prácticas de registro están diseñadas para ser proporcionales a los riesgos asociados con nuestras actividades de procesamiento, asegurando que podamos proporcionar la transparencia necesaria a nuestros clientes con respecto al acceso a los datos.",
+  "evidence": [
+   "Documentación de evaluación de impacto de privacidad",
+   "Archivo de registro de muestra que muestra el ID de usuario y la acción",
+   "Política de seguridad con respecto a la integridad de los datos",
+   "Lista de personal autorizado con acceso a registros",
+   "Registro de revisiones periódicas de supervisión de seguridad"
+  ],
+  "mistakes": [
+   "Registrar datos personales excesivos dentro de la pista de auditoría",
+   "Almacenar registros en una ubicación insegura y expuesta al público",
+   "Carecer de un proceso para informar brechas detectadas por registros"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo ayudan los registros con el cumplimiento del GDPR?",
+    "a": "Los registros proporcionan la rendición de cuentas necesaria para demostrar que el acceso a los datos está restringido a fines autorizados, ayudándonos a mantener la integridad y confidencialidad de los datos que procesamos para nuestros clientes."
+   },
+   {
+    "q": "¿Supervisan el acceso no autorizado?",
+    "a": "Sí. Supervisamos activamente nuestros registros de auditoría para detectar cualquier intento no autorizado de acceder o procesar datos personales, lo que nos permite responder rápidamente a posibles amenazas de seguridad."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Los revisores de HIPAA solicitan esto para verificar que su empresa ha implementado los controles de auditoría necesarios para proteger la información de salud protegida electrónica (ePHI). Debido a que usted actúa como un socio comercial (business associate), su cliente necesita saber que usted está rastreando el acceso a sus datos. La preocupación principal es la capacidad de identificar quién accedió a la ePHI, cuándo y qué cambió. Este es un requisito obligatorio para cualquier sistema que maneje ePHI, y el revisor esperará ver que sus controles sean lo suficientemente robustos como para respaldar sus propias obligaciones de cumplimiento de HIPAA y notificación de brechas.",
+  "requirement": "45 CFR 164.312(b) requiere que implemente mecanismos de hardware, software o procedimientos que registren y examinen la actividad en los sistemas de información que contienen o utilizan ePHI. Esta es una especificación 'abordable' (addressable), lo que significa que debe implementarla si es razonable y apropiada, o documentar por qué ha elegido una alternativa. Además, 45 CFR 164.312(a)(2)(i) requiere una identificación de usuario única para garantizar que pueda rastrear la identidad de cada usuario que accede a la ePHI. Sus registros deben ser lo suficientemente detallados para reconstruir eventos y deben estar protegidos contra el acceso no autorizado. Debe documentar su proceso de toma de decisiones para estos controles y asegurarse de que sus mecanismos de registro se apliquen de manera consistente en todos los sistemas que tocan la ePHI.",
+  "template": "Mantenemos controles de auditoría de acuerdo con 45 CFR 164.312(b) para todos los sistemas que procesan ePHI. A cada usuario se le asigna un identificador único según lo requerido por 45 CFR 164.312(a)(2)(i), y toda la actividad del sistema se registra en una pista de auditoría inmutable. Estos registros capturan el ID de usuario, la marca de tiempo y la naturaleza de la actividad. Los registros se almacenan de forma segura dentro de [tool] y se revisan [frequency] para garantizar el cumplimiento e identificar el acceso no autorizado. Hemos documentado nuestro enfoque para estos controles de auditoría como parte de nuestro programa de cumplimiento de HIPAA, asegurando que nuestros mecanismos de registro sean apropiados para la protección de la ePHI.",
+  "evidence": [
+   "Documentación de cumplimiento de HIPAA para controles de auditoría",
+   "Registros de auditoría de muestra que muestran identificadores de usuario únicos",
+   "Política de control de acceso para sistemas de ePHI",
+   "Programa y procedimiento de revisión de registros",
+   "Documentación de las protecciones de integridad de registros"
+  ],
+  "mistakes": [
+   "Usar cuentas compartidas en lugar de IDs de usuario únicos",
+   "No documentar la implementación del control de auditoría",
+   "Ignorar los requisitos de revisión de registros para sistemas de ePHI"
+  ],
+  "faq": [
+   {
+    "q": "¿Sus controles de auditoría están siempre activos?",
+    "a": "Sí. Mantenemos controles de auditoría activos para todos los sistemas que contienen o utilizan ePHI, asegurando que tengamos un registro continuo de todo acceso y modificación a la información de salud."
+   },
+   {
+    "q": "¿Pueden rastrear quién accedió a registros de pacientes específicos?",
+    "a": "Sí. Nuestros registros de auditoría capturan identificadores de usuario únicos para cada evento de acceso, lo que nos permite rastrear la actividad hasta individuos específicos que han interactuado con la ePHI dentro de nuestro sistema."
+   }
+  ]
+ }
+}

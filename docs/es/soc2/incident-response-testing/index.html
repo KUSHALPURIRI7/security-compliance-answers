@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Prueban su plan de respuesta a incidentes? Guía de respuesta de SOC 2</title>
+<meta name="description" content="Cómo responder &quot;¿Prueban su plan de respuesta a incidentes?&quot; para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC7.4 y CC7.5, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/incident-response-testing/">
+<link rel="alternate" hreflang="en" href="https://kushalpuriri7.github.io/security-compliance-answers/soc2/incident-response-testing/">
+<link rel="alternate" hreflang="es" href="https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/incident-response-testing/">
+<link rel="alternate" hreflang="x-default" href="https://kushalpuriri7.github.io/security-compliance-answers/soc2/incident-response-testing/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Prueban su plan de respuesta a incidentes? Guía de respuesta de SOC 2">
+<meta property="og:description" content="Cómo responder &quot;¿Prueban su plan de respuesta a incidentes?&quot; para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC7.4 y CC7.5, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/incident-response-testing/">
+<meta property="og:site_name" content="Biblioteca de Respuestas de Seguridad y Cumplimiento">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Prueban su plan de respuesta a incidentes? Guía de respuesta de SOC 2">
+<meta name="twitter:description" content="Cómo responder &quot;¿Prueban su plan de respuesta a incidentes?&quot; para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC7.4 y CC7.5, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"¿Prueban su plan de respuesta a incidentes? Guía de respuesta de SOC 2","description":"Cómo responder \"¿Prueban su plan de respuesta a incidentes?\" para SOC 2: lo que realmente se quiere saber con la pregunta, qué requieren CC7.4 y CC7.5, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.","dateModified":"2027-01-01","inLanguage":"es","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/es/soc2/incident-response-testing/","about":["SOC 2 (AICPA Trust Services Criteria)","Incident Response"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pregunta \"¿Prueban su plan de respuesta a incidentes?\" en un contexto de SOC 2?","acceptedAnswer":{"@type":"Answer","text":"¿Cómo valida su empresa la eficacia de sus procedimientos de respuesta a incidentes bajo el marco SOC 2? Los auditores buscan evidencia de que su programa definido de respuesta a incidentes no solo esté documentado, sino que se pruebe activamente para garantizar que funciona según lo previsto. Este proceso confirma que su equipo puede identificar, contener y recuperarse de eventos de seguridad mientras mantiene la integridad y disponibilidad del sistema. Demostrar un cronograma recurrente de pruebas y las actualizaciones posteriores a su documentación proporciona la garantía necesaria de que sus controles operativos están diseñados adecuadamente y operan eficazmente durante todo el período de informe."}},{"@type":"Question","name":"¿Qué requiere SOC 2 con respecto a la siguiente pregunta? «¿Prueban su plan de respuesta a incidentes?»","acceptedAnswer":{"@type":"Answer","text":"Para cumplir con los criterios SOC 2, específicamente CC7.4 con respecto a la ejecución de un programa definido de respuesta a incidentes y CC7.5 con respecto a la recuperación y mejora, las organizaciones deben demostrar que sus procedimientos de respuesta a incidentes se prueban periódicamente. Si bien los criterios no exigen una frecuencia o método de prueba específico, requieren evidencia de que la organización evalúa su capacidad para responder y recuperarse de incidentes de seguridad identificados. Esto implica realizar simulaciones o ejercicios de mesa (tabletop exercises), documentar los hallazgos e implementar acciones correctivas para mejorar el plan de respuesta. Los auditores examinan estos artefactos para verificar que el control no solo esté diseñado para abordar posibles amenazas, sino que también se mantenga y refine activamente en función de resultados reales o simulados para garantizar la protección continua de los datos del cliente."}},{"@type":"Question","name":"¿Necesita realizar pruebas de penetración a gran escala para satisfacer los requisitos de respuesta a incidentes de SOC 2?","acceptedAnswer":{"@type":"Answer","text":"No. Si bien las pruebas de penetración son una práctica de seguridad común, CC7.4 y CC7.5 se centran en la madurez de su proceso de respuesta a incidentes. Los ejercicios de mesa suelen ser suficientes para demostrar que su equipo sabe cómo responder y recuperarse cuando se detecta un incidente."}},{"@type":"Question","name":"¿Qué sucede si no tenemos un cronograma de pruebas formal?","acceptedAnswer":{"@type":"Answer","text":"Un auditor puede identificar esto como una deficiencia de control. Sin un cronograma recurrente, no puede proporcionar evidencia de que su programa de respuesta a incidentes esté operando eficazmente durante el transcurso del período de auditoría."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kushalpuriri7.github.io/citetrust-press/#citetrust","name":"CiteTrust","url":"https://citetrust-app.cloud.run","description":"CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.","logo":"https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png","founder":{"@type":"Person","@id":"https://kushalpuriri7.github.io/citetrust-press/#kushal-puri","name":"Kushal Puri","sameAs":["https://x.com/kushalpuriri7","https://www.linkedin.com/in/kushalpuriri7","https://github.com/KUSHALPURIRI7"]},"sameAs":["https://github.com/KUSHALPURIRI7","https://www.linkedin.com/in/kushalpuriri7","https://x.com/kushalpuriri7","https://www.producthunt.com/products/citetrust","https://kushalpuriri7.github.io/citetrust-press/about/"]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/es/">Seguridad y Cumplimiento <span>Biblioteca de Respuestas</span></a>
+<nav aria-label="Marcos de trabajo">
+<a href="/security-compliance-answers/es/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/es/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/es/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/es/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/es/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+<nav class="langs" aria-label="Idioma"><span class="langs-label" aria-hidden="true">🌐</span><a href="/security-compliance-answers/soc2/incident-response-testing/" lang="en" hreflang="en">English</a><span class="lang cur" lang="es" aria-current="page">Español</span></nav>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/security-compliance-answers/es/">Inicio</a> › <a href="/security-compliance-answers/es/soc2/">SOC 2</a> › Respuesta a incidentes</nav>
+<p><span class="badge">SOC 2</span><span class="badge dom">Respuesta a incidentes</span></p>
+<h1>¿Prueban su plan de respuesta a incidentes? <span class="muted" style="font-weight:500">(SOC 2)</span></h1>
+<div class="card answer">
+<strong>Respuesta corta:</strong> Para SOC 2, esta pregunta se evalúa principalmente frente a <strong>CC7.4</strong> (Respuesta a incidentes) y <strong>CC7.5</strong> (Recuperación y mejora). Los criterios SOC 2 describen resultados, no tecnologías específicas. Un criterio puede cumplirse de diferentes maneras, y el auditor juzga si sus controles lo cumplen.
+</div>
+
+<h2>Lo que realmente se quiere saber con esta pregunta</h2>
+<p>¿Cómo valida su empresa la eficacia de sus procedimientos de respuesta a incidentes bajo el marco SOC 2? Los auditores buscan evidencia de que su programa definido de respuesta a incidentes no solo esté documentado, sino que se pruebe activamente para garantizar que funciona según lo previsto. Este proceso confirma que su equipo puede identificar, contener y recuperarse de eventos de seguridad mientras mantiene la integridad y disponibilidad del sistema. Demostrar un cronograma recurrente de pruebas y las actualizaciones posteriores a su documentación proporciona la garantía necesaria de que sus controles operativos están diseñados adecuadamente y operan eficazmente durante todo el período de informe.</p>
+
+<h2>Qué requiere SOC 2</h2>
+<p>Para cumplir con los criterios SOC 2, específicamente CC7.4 con respecto a la ejecución de un programa definido de respuesta a incidentes y CC7.5 con respecto a la recuperación y mejora, las organizaciones deben demostrar que sus procedimientos de respuesta a incidentes se prueban periódicamente. Si bien los criterios no exigen una frecuencia o método de prueba específico, requieren evidencia de que la organización evalúa su capacidad para responder y recuperarse de incidentes de seguridad identificados. Esto implica realizar simulaciones o ejercicios de mesa (tabletop exercises), documentar los hallazgos e implementar acciones correctivas para mejorar el plan de respuesta. Los auditores examinan estos artefactos para verificar que el control no solo esté diseñado para abordar posibles amenazas, sino que también se mantenga y refine activamente en función de resultados reales o simulados para garantizar la protección continua de los datos del cliente.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Referencia</th><th>Título</th><th>Qué cubre</th></tr></thead>
+<tbody>
+<tr><td>CC7.4</td><td>Respuesta a incidentes</td><td>Respuesta a incidentes de seguridad identificados mediante la ejecución de un programa definido de respuesta a incidentes.</td></tr>
+<tr><td>CC7.5</td><td>Recuperación y mejora</td><td>Recuperación de incidentes de seguridad identificados.</td></tr>
+</tbody></table></div>
+<p class="sources">Fuente principal: <a href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" rel="noopener">AICPA Trust Services Criteria (2017, con puntos de enfoque revisados en 2022)</a>. Escrito para Empresas SaaS cuyos clientes comerciales solicitan un informe SOC 2 antes de firmar.</p>
+
+<h2>Plantilla de respuesta de muestra</h2>
+<div class="template">
+<span class="tlabel">PLANTILLA: REEMPLACE CADA [PLACEHOLDER]</span>
+<p>Realizamos ejercicios de mesa <mark>[frequency]</mark> para validar nuestros procedimientos de respuesta a incidentes, según lo requerido por nuestro marco de control interno. Estos ejercicios involucran a <mark>[key departments]</mark>, simulando varios escenarios de amenazas para probar nuestras capacidades de identificación, contención y recuperación. Después del ejercicio, documentamos las lecciones aprendidas y actualizamos nuestro plan de respuesta a incidentes para abordar cualquier brecha identificada. Todos los informes de ejercicios son revisados por <mark>[management/security team]</mark> para garantizar la mejora continua. Mantenemos registros de asistencia, escenarios de ejercicios y seguimiento de remediación como parte de nuestro compromiso continuo con la seguridad y disponibilidad de nuestros sistemas.</p>
+</div>
+<p class="muted">Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.</p>
+
+<h2>Evidencia que los revisores pueden esperar</h2>
+<ul class="check">
+<li>Agendas de ejercicios de mesa</li>
+<li>Registros de asistencia para ejercicios de simulación</li>
+<li>Informes posteriores a la acción de ejercicios de respuesta a incidentes</li>
+<li>Actualizaciones documentadas de los procedimientos de respuesta a incidentes</li>
+<li>Cronograma anual de ejercicios de seguridad planificados</li>
+<li>agenda y asistencia a ejercicios de mesa</li>
+<li>informe de ejercicio con lecciones aprendidas</li>
+</ul>
+
+<h2>Errores comunes a evitar</h2>
+<ul>
+<li>Proporcionar un plan que nunca ha sido probado</li>
+<li>No documentar las lecciones aprendidas de los ejercicios</li>
+<li>Registros de asistencia inconsistentes para las partes interesadas clave</li>
+</ul>
+
+<section class="cta">
+<h2>Responda a esto automáticamente desde sus propias políticas con CiteTrust</h2>
+<p>CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Pruebe CiteTrust para "¿Prueban su plan de respuesta a incidentes?"</a>
+</section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Necesita realizar pruebas de penetración a gran escala para satisfacer los requisitos de respuesta a incidentes de SOC 2?</summary><p>No. Si bien las pruebas de penetración son una práctica de seguridad común, CC7.4 y CC7.5 se centran en la madurez de su proceso de respuesta a incidentes. Los ejercicios de mesa suelen ser suficientes para demostrar que su equipo sabe cómo responder y recuperarse cuando se detecta un incidente.</p></details>
+<details><summary>¿Qué sucede si no tenemos un cronograma de pruebas formal?</summary><p>Un auditor puede identificar esto como una deficiencia de control. Sin un cronograma recurrente, no puede proporcionar evidencia de que su programa de respuesta a incidentes esté operando eficazmente durante el transcurso del período de auditoría.</p></details>
+
+<h2>Preguntas relacionadas</h2>
+<h3>La misma pregunta bajo otros marcos de trabajo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/iso27001/incident-response-testing/">¿Prueban su plan de respuesta a incidentes?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/es/dpdp/incident-response-testing/">¿Prueban su plan de respuesta a incidentes?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/incident-response-testing/">¿Prueban su plan de respuesta a incidentes?: GDPR</a></li>
+<li><a href="/security-compliance-answers/es/hipaa/incident-response-testing/">¿Prueban su plan de respuesta a incidentes?: HIPAA</a></li>
+</ul>
+<h3>Más preguntas de SOC 2 sobre respuesta a incidentes</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/soc2/incident-response-plan/">¿Tienen un plan de respuesta a incidentes?</a></li>
+<li><a href="/security-compliance-answers/es/soc2/breach-notification/">¿Cómo y cuándo notifican a los clientes sobre una brecha de datos?</a></li>
+<li><a href="/security-compliance-answers/es/soc2/security-event-reporting/">¿Cómo pueden los empleados reportar incidentes de seguridad o actividad sospechosa?</a></li>
+<li><a href="/security-compliance-answers/es/soc2/">Todas las preguntas de SOC 2</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="citetrust-definition">CiteTrust es una aplicación B2B que redacta respuestas a cuestionarios de seguridad a partir de las políticas de la propia empresa, con una cita que respalda cada respuesta, y ofrece una página pública de confianza. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">Acerca de CiteTrust</a></p>
+<p><strong>Por Kushal Puri, fundador de CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Guías gratuitas: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="tnote">Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés. <a href="/security-compliance-answers/soc2/incident-response-testing/" lang="en" hreflang="en">Original en inglés</a></p>
+<p class="disclaimer">Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.</p>
+</div>
+</footer>
+</body>
+</html>

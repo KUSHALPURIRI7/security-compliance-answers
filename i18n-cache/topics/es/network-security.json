@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "En una auditoría SOC 2, los auditores evalúan si su empresa ha implementado controles efectivos para satisfacer los Trust Services Criteria relacionados con el acceso lógico y las amenazas externas. Un revisor hace esta pregunta para verificar que su empresa cuenta con una arquitectura formalmente documentada que impide el acceso no autorizado a su entorno de producción. Buscan evidencia de que sus controles de seguridad, como la protección perimetral y la detección de intrusiones, no solo están diseñados correctamente, sino que han operado de manera consistente durante todo el período de revisión. Una respuesta sólida demuestra un entorno de control maduro y auditado donde los perímetros de red están reforzados, el acceso está restringido al personal autorizado y los procesos internos garantizan el cumplimiento continuo de sus compromisos de seguridad declarados.",
+  "requirement": "Bajo SOC 2, su empresa debe demostrar que la arquitectura de seguridad de acceso lógico (CC6.1) está diseñada para proteger los activos de información. Esto implica demostrar que el perímetro de red está definido y que los controles de acceso lógico se aplican para evitar la entrada y salida no autorizada. Además, debe satisfacer el CC6.6 mediante la implementación de protección contra amenazas de acceso externo. Esto requiere evidencia de que los límites de su red están reforzados, generalmente mediante el uso de firewalls, grupos de seguridad y filtrado de entrada/salida. Los auditores buscan documentación que confirme que estos controles no solo están diseñados para restringir el acceso basándose en el principio de menor privilegio, sino que también operan de manera efectiva durante el período de examen para evitar el acceso no autorizado al entorno de producción.",
+  "template": "Aseguramos nuestra arquitectura de red mediante la implementación de [security groups/firewalls] que aplican controles estrictos de acceso lógico. En alineación con nuestros estándares de arquitectura interna, restringimos todo el tráfico a [authorized ports/protocols] y utilizamos [VPC/network segmentation] para aislar entornos sensibles. Revisamos estas reglas de acceso lógico [frequency] para garantizar que sigan siendo coherentes con los requisitos de su empresa. El acceso a nuestra infraestructura de red interna está restringido al personal autorizado mediante [VPN/bastion hosts] con autenticación multifactor, asegurando que todos los puntos de acceso lógico estén protegidos contra amenazas externas.",
+  "evidence": [
+   "Diagramas de arquitectura de red",
+   "Exportaciones de configuración de firewalls y grupos de seguridad",
+   "Documentación de configuración de VPC",
+   "Registros de gestión de cambios para reglas de red",
+   "Registros de revisión periódica de reglas de firewall"
+  ],
+  "mistakes": [
+   "No documentar la justificación de los puertos abiertos.",
+   "Proporcionar diagramas obsoletos que no reflejan el estado actual.",
+   "Carecer de evidencia de revisiones periódicas de las reglas de acceso."
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 mandate specific firewall vendors?",
+    "a": "No. SOC 2 es agnóstico a la tecnología. El auditor se centra en si los controles elegidos mitigan eficazmente los riesgos para los límites del sistema, no en qué marca específica de firewall utiliza su empresa."
+   },
+   {
+    "q": "How often should I review my network security rules?",
+    "a": "Aunque SOC 2 no dicta un plazo específico, su empresa debe establecer una frecuencia que sea razonable para su perfil de riesgo y coherente con sus políticas internas definidas."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Dentro de un ISMS bajo ISO 27001, esta pregunta indaga sobre su cumplimiento de los controles del Anexo A relacionados con la seguridad de la red y la gestión de servicios. Un auditor o revisor desea confirmar que su empresa ha identificado sistemáticamente los riesgos de red y ha implementado la segmentación, el filtrado de tráfico y las medidas de seguridad de servicio adecuadas. Evalúan si su infraestructura de red se rige por un enfoque basado en riesgos que garantice la confidencialidad, integridad y disponibilidad de los activos de información. Una respuesta exitosa demuestra que la seguridad de su red no es improvisada, sino un componente integrado de su sistema de gestión, con políticas claras para la segmentación de la red y la configuración segura de todos los servicios de red interconectados.",
+  "requirement": "ISO/IEC 27001:2022 requiere un enfoque estructurado para la seguridad de la red, tal como se describe en la Declaración de Aplicabilidad. El control A.8.20 exige que la seguridad de la red se gestione para proteger la información en sistemas y aplicaciones. Esto se complementa con el A.8.21, que requiere que la seguridad de los servicios de red sea identificada e incluida en los acuerdos de servicio. Además, el A.8.22 exige la segmentación de las redes, separando particularmente los servicios orientados al público de los sistemas internos. Su empresa debe demostrar que su red está segmentada para limitar el impacto de una posible brecha y que estos controles se gestionan mediante un proceso documentado que cubre la configuración, el monitoreo y las pruebas periódicas del entorno de seguridad de la red.",
+  "template": "Gestionamos la seguridad de la red aplicando los controles definidos en nuestro ISMS, abordando específicamente la seguridad y segmentación de la red. Utilizamos [segmentation strategy] para aislar nuestro entorno de producción de las redes de desarrollo y corporativas. Todos los servicios de red se gestionan de acuerdo con [policy name], que define los requisitos de seguridad para nuestra infraestructura. Mantenemos la segmentación de las redes para garantizar que el tráfico entre zonas esté estrictamente controlado por [firewall/routing rules]. Nuestra postura de seguridad de red se evalúa [frequency] para garantizar el cumplimiento de nuestros requisitos internos e identificar cualquier vulnerabilidad potencial en las configuraciones de nuestros servicios de red.",
+  "evidence": [
+   "Política de segmentación de red",
+   "Extracto de la Declaración de Aplicabilidad",
+   "Inventario de servicios de red",
+   "Evidencia de separación lógica de red",
+   "Informes de auditoría de seguridad de red"
+  ],
+  "mistakes": [
+   "Descuidar la actualización de la Declaración de Aplicabilidad.",
+   "Carecer de documentación clara sobre los límites de las zonas de red.",
+   "No definir los requisitos de seguridad para los servicios de red."
+  ],
+  "faq": [
+   {
+    "q": "Must we implement all Annex A controls related to networking?",
+    "a": "Solo si se consideran aplicables en su Declaración de Aplicabilidad. Su empresa debe justificar cualquier exclusión basándose en su evaluación de riesgos específica."
+   },
+   {
+    "q": "What is the primary goal of A.8.22?",
+    "a": "El objetivo es evitar el acceso no autorizado entre diferentes segmentos de red, limitando así el alcance de un posible incidente de seguridad."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el DPDP Act y sus reglas asociadas, esta consulta se centra en su obligación de implementar medidas de seguridad razonables para proteger los datos personales contra el acceso no autorizado o las brechas. Un equipo de privacidad o la Data Protection Board busca comprender si la arquitectura de red de su empresa actúa como una barrera robusta que protege los datos personales digitales que procesa. Desean verificar que su empresa ha adoptado prácticas estándar de la industria para evitar la fuga de datos y la intrusión no autorizada. Una respuesta convincente demuestra que su empresa ha evaluado proactivamente los riesgos para los datos personales y mantiene salvaguardas técnicas que se alinean con los requisitos legales para proteger a los interesados dentro de la jurisdicción india.",
+  "requirement": "Bajo las DPDP Rules, 2025, Rule 6, su empresa debe implementar salvaguardas de seguridad razonables para prevenir brechas de datos personales. Aunque los controles de red específicos no se enumeran explícitamente, la regla exige una combinación de medidas técnicas y organizativas. Esto incluye el control de acceso, el registro, el monitoreo y la revisión de las actividades de red. Su empresa debe garantizar que su infraestructura de red esté diseñada para respaldar estas salvaguardas, incluida la protección de los datos en tránsito y en reposo. A medida que estas obligaciones se vuelven exigibles, su empresa debe estar preparada para demostrar que su configuración de red actúa como una capa primaria de defensa para los datos personales, asegurando que el acceso esté restringido solo a entidades autorizadas.",
+  "template": "Implementamos salvaguardas de seguridad razonables en toda nuestra infraestructura de red para proteger los datos personales. Esto incluye mecanismos robustos de control de acceso que restringen el acceso a la red solo al personal autorizado. Mantenemos sistemas de [logging/monitoring] para monitorear el tráfico de red y detectar posibles anomalías. De acuerdo con nuestra política de seguridad, aplicamos [encryption/masking] para los datos en tránsito a través de nuestras redes. Realizamos revisiones periódicas de nuestra postura de seguridad de red para garantizar que nuestras salvaguardas sigan siendo efectivas y estén alineadas con los requisitos para proteger los datos personales según lo ordenado por las DPDP Rules, 2025.",
+  "evidence": [
+   "Política de control de acceso a la red",
+   "Registros de configuración de logging y monitoreo",
+   "Registros de evaluación de impacto en la protección de datos",
+   "Documentación de revisión de seguridad de red",
+   "Registros de autorización de acceso de empleados"
+  ],
+  "mistakes": [
+   "Afirmar el cumplimiento total antes de la fecha de entrada en vigor.",
+   "Ignorar el requisito de conservar los registros durante un año.",
+   "No vincular la seguridad de la red con la protección de datos."
+  ],
+  "faq": [
+   {
+    "q": "Are network logs considered personal data under DPDP?",
+    "a": "Pueden contener metadatos que podrían vincularse a una persona; por lo tanto, deben gestionarse y protegerse de acuerdo con los mismos estándares de seguridad que otros datos personales."
+   },
+   {
+    "q": "What is a 'reasonable security safeguard'?",
+    "a": "Es un estándar basado en riesgos que requiere la implementación de medidas apropiadas a la naturaleza de los datos personales procesados y al daño potencial derivado de una brecha."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Bajo el GDPR, esta pregunta aborda la obligación del encargado del tratamiento de garantizar la seguridad del procesamiento según lo dispuesto en el Article 32. El delegado de protección de datos de un cliente de la UE hace esta pregunta para garantizar que su infraestructura de red proporcione un nivel de seguridad adecuado en relación con los riesgos para los derechos y libertades de los interesados. Evalúan su capacidad para proteger los datos durante el tránsito y evitar el acceso no autorizado al entorno de procesamiento subyacente. Una respuesta de alta calidad demuestra que su empresa ha implementado medidas técnicas de vanguardia, como el cifrado y defensas perimetrales robustas, para cumplir con sus deberes contractuales y legales como encargado del tratamiento que protege información personal sensible.",
+  "requirement": "El Article 32 del GDPR requiere la implementación de medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye la capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas y servicios de procesamiento. Su infraestructura de red debe estar diseñada para resistir ataques y fallos técnicos. Se espera que su empresa documente las medidas tomadas para asegurar la red, como el cifrado de datos en tránsito, la segmentación de la red para evitar el movimiento lateral, y la realización de pruebas, evaluaciones y valoraciones periódicas de la eficacia de estas medidas técnicas. El enfoque se centra en el riesgo para los derechos y libertades de las personas físicas.",
+  "template": "Empleamos un enfoque basado en riesgos para asegurar nuestra infraestructura de red, garantizando la confidencialidad, integridad y disponibilidad de nuestros sistemas de procesamiento. Utilizamos [encryption protocols] para todos los datos en tránsito a través de nuestras redes. Nuestra red está segmentada utilizando [VPC/subnets] para limitar el acceso y evitar el movimiento lateral no autorizado. Realizamos [regular testing/vulnerability scanning] para evaluar la eficacia de estas medidas y garantizar la resiliencia de nuestra red frente a posibles amenazas. Todas las configuraciones de red se gestionan bajo nuestra política de seguridad interna, la cual se revisa [frequency] para abordar los riesgos cambiantes para los datos que procesamos como encargados del tratamiento.",
+  "evidence": [
+   "Documento de medidas técnicas y organizativas (TOMs)",
+   "Plan de resiliencia y disponibilidad de red",
+   "Documentación del estándar de cifrado",
+   "Informes de evaluación de vulnerabilidades",
+   "Procedimientos de respuesta a incidentes y recuperación"
+  ],
+  "mistakes": [
+   "No tener en cuenta la disponibilidad y resiliencia de los datos.",
+   "Asumir que el cifrado por sí solo satisface el Article 32.",
+   "No documentar el proceso de evaluación de riesgos para la seguridad de la red."
+  ],
+  "faq": [
+   {
+    "q": "Does GDPR require specific network security tools?",
+    "a": "No. Requiere medidas que sean 'adecuadas al riesgo'. Su empresa debe justificar sus elecciones basándose en la sensibilidad de los datos y el impacto potencial de una brecha."
+   },
+   {
+    "q": "What is the role of resilience in network security?",
+    "a": "La resiliencia garantiza que su red pueda mantener la disponibilidad y continuar procesando datos incluso durante un incidente de seguridad o un fallo técnico."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Al manejar información de salud protegida (ePHI), esta pregunta evalúa su cumplimiento con los requisitos de la HIPAA Security Rule para la seguridad de la transmisión y el control de acceso. El oficial de cumplimiento de un cliente del sector salud busca específicamente evidencia de que su empresa ha protegido la información de salud contra el acceso no autorizado durante la transmisión a través de redes de comunicación electrónica. Necesitan asegurarse de que su infraestructura impida la interceptación y mantenga la integridad de los datos de salud mientras se mueven a través de sus sistemas. Una respuesta sólida demuestra que su empresa ha implementado salvaguardas técnicas, como protocolos seguros y túneles cifrados, para garantizar que solo las entidades autorizadas puedan acceder o interceptar datos sensibles de los pacientes.",
+  "requirement": "Bajo la HIPAA Security Rule, 45 CFR 164.312(e)(1), su empresa debe implementar medidas de seguridad técnicas para proteger contra el acceso no autorizado a la ePHI que se transmite a través de una red de comunicación electrónica. Esta es una especificación de implementación 'addressable' (abordable), lo que significa que su empresa debe evaluar si es razonable y apropiado implementarla y documentar su decisión. Si determina que es apropiado, debe implementar medidas como el cifrado u otros controles de integridad para garantizar que la ePHI no sea interceptada o alterada durante la transmisión. Debe mantener documentación de estos controles y el análisis de riesgos que respalda su implementación como parte de su programa de cumplimiento HIPAA.",
+  "template": "Para proteger la ePHI durante la transmisión, hemos implementado [encryption protocols/TLS] en todos los segmentos de red. Hemos realizado un análisis de riesgos y determinado que estas medidas son razonables y apropiadas para proteger contra el acceso no autorizado. Nuestra infraestructura de red está configurada para [restrict/monitor] el tráfico que contiene ePHI, y utilizamos [integrity controls] para garantizar que los datos no sean alterados durante el tránsito. Revisamos nuestros controles de seguridad de red [frequency] para garantizar que sigan siendo efectivos y cumplan con nuestras obligaciones como socio comercial (business associate). Todas las decisiones relativas a estas medidas de seguridad de red están documentadas en nuestro plan de gestión de seguridad.",
+  "evidence": [
+   "Documentación del análisis de riesgos",
+   "Política de cifrado para datos en tránsito",
+   "Documentación de configuración de seguridad de red",
+   "Registros de auditoría de seguridad de transmisión de red",
+   "Referencias al Business Associate Agreement (BAA)"
+  ],
+  "mistakes": [
+   "No documentar la evaluación de riesgos para los controles 'addressable'.",
+   "Descuidar la seguridad del tráfico de red interno para la ePHI.",
+   "No mantener registros de las pruebas de seguridad de red."
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean in this context?",
+    "a": "Significa que su empresa debe evaluar si el control es razonable. Si no lo es, debe documentar por qué e implementar una medida alternativa equivalente si está disponible."
+   },
+   {
+    "q": "Does HIPAA require end-to-end encryption for network traffic?",
+    "a": "HIPAA requiere medidas razonables para proteger la ePHI. El cifrado es ampliamente considerado el estándar para proteger la ePHI transmitida a través de redes abiertas."
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo garantiza su empresa la disponibilidad del servicio y la recuperación ante interrupciones importantes? Los auditores desean comprender el diseño y la eficacia operativa de sus controles en relación con la resiliencia del sistema. Buscan específicamente pruebas de que su empresa ha definido procesos de copia de seguridad y recuperación, ha establecido objetivos de recuperación y los ha validado mediante pruebas periódicas. Esto demuestra que su estrategia de continuidad del negocio y recuperación ante desastres no es solo un documento, sino un proceso activo y probado que mitiga el riesgo de tiempo de inactividad para los clientes.",
+  "requirement": "Para cumplir con SOC 2, su empresa debe demostrar que mantiene controles para A1.2 (Copia de seguridad y recuperación) y A1.3 (Pruebas de recuperación). Esto requiere evidencia documentada de que las copias de seguridad de los datos se realizan y verifican, y que se mantiene la infraestructura de recuperación. Además, debe proporcionar pruebas de la realización periódica de pruebas de los procedimientos de recuperación. Bajo CC9.1 (Actividades de mitigación de riesgos), debe demostrar que ha identificado los riesgos para la continuidad del negocio y ha implementado estrategias de mitigación. Los auditores evaluarán si estos controles están diseñados adecuadamente y funcionan de manera consistente durante el período de auditoría, asegurando que su organización pueda mantener la disponibilidad del servicio y recuperar los datos dentro de los plazos definidos en caso de una interrupción comercial significativa.",
+  "template": "Mantenemos un plan integral de Continuidad del Negocio y Recuperación ante Desastres. Nuestro enfoque incluye copias de seguridad [frequency] de datos críticos y pruebas [frequency] de nuestros procedimientos de recuperación. Hemos establecido objetivos de tiempo de recuperación (RTO) y objetivos de punto de recuperación (RPO) que son revisados [frequency] por [department]. Nuestra infraestructura de recuperación ante desastres se encuentra en [location] para garantizar la redundancia geográfica. Todas las pruebas de recuperación están documentadas en [system], y los resultados son revisados por [role] para garantizar la mejora continua de nuestra estrategia de resiliencia.",
+  "evidence": [
+   "Política documentada de BCP y DR",
+   "Registros de pruebas recientes de simulación de recuperación ante desastres",
+   "Registros de verificación de copias de seguridad",
+   "Documentación de objetivos RTO y RPO",
+   "Actas de las reuniones de revisión de la dirección"
+  ],
+  "mistakes": [
+   "Proporcionar planes obsoletos o sin firmar",
+   "No documentar los resultados de las pruebas",
+   "Confundir la frecuencia de las copias de seguridad con la capacidad de recuperación"
+  ],
+  "faq": [
+   {
+    "q": "¿Con qué frecuencia prueba sus planes de recuperación?",
+    "a": "Realizamos simulaciones formales de recuperación ante desastres [frequency] para validar nuestros objetivos de tiempo y punto de recuperación. Estas pruebas aseguran que nuestro equipo pueda restaurar los servicios críticos de manera efectiva en caso de una interrupción."
+   },
+   {
+    "q": "¿Se audita su plan de recuperación ante desastres?",
+    "a": "Sí, nuestros controles de recuperación se evalúan como parte de nuestro examen anual SOC 2, donde auditores independientes prueban el diseño y la eficacia operativa de nuestros procedimientos de copia de seguridad y restauración."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo mantiene su organización la seguridad de la información durante y después de eventos disruptivos? Esta consulta se centra en su capacidad para garantizar que la seguridad de la información siga siendo efectiva cuando se interrumpen sus operaciones comerciales. Los auditores buscan confirmar que su empresa ha integrado la continuidad del negocio en su sistema de gestión de seguridad de la información (ISMS) y que su infraestructura de TIC está preparada para respaldar estos requisitos, asegurando que los controles de seguridad no fallen cuando más se necesitan durante una crisis.",
+  "requirement": "ISO/IEC 27001:2022 requiere que su empresa aborde la seguridad de la información durante la interrupción (A.5.29) y garantice la preparación de las TIC para la continuidad del negocio (A.5.30). Debe demostrar que su ISMS incluye políticas y procedimientos para mantener los objetivos de seguridad de la información durante eventos adversos. Esto implica evaluar el impacto de las interrupciones en los controles de seguridad y garantizar que los sistemas de TIC sean resilientes y capaces de recuperarse. Debe documentar estos requisitos dentro de su Declaración de Aplicabilidad y proporcionar evidencia de que su organización ha planificado, probado y mantenido las capacidades de TIC necesarias para respaldar la continuidad del negocio mientras se cumplen los requisitos de seguridad.",
+  "template": "Nuestra organización gestiona la seguridad de la información durante las interrupciones de acuerdo con nuestro ISMS. Hemos implementado controles para la preparación de las TIC para la continuidad del negocio, asegurando que nuestros sistemas permanezcan seguros y disponibles durante los incidentes. Nuestra estrategia incluye [redundancy measure] y [failover procedure]. Realizamos evaluaciones [type] y ejercicios [frequency] para garantizar que nuestra infraestructura de TIC cumpla con nuestros requisitos de continuidad. Todos los planes son revisados [frequency] por [committee] para garantizar la alineación con nuestro apetito de riesgo actual y nuestro entorno operativo.",
+  "evidence": [
+   "Política de continuidad del negocio del ISMS",
+   "Plan de recuperación ante desastres de TIC",
+   "Registros de ejercicios de continuidad del negocio",
+   "Informe de evaluación de riesgos relacionado con interrupciones",
+   "Declaración de Aplicabilidad"
+  ],
+  "mistakes": [
+   "Descuidar los controles de seguridad durante la recuperación",
+   "Falta de alineación con el ISMS",
+   "Documentación incompleta de la preparación de las TIC"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo apoya su BCP la seguridad de la información?",
+    "a": "Nuestro BCP está integrado en nuestro ISMS, lo que garantiza que los controles de seguridad como la gestión de acceso y el cifrado permanezcan activos y efectivos incluso cuando nuestros sistemas están operando en modo de recuperación."
+   },
+   {
+    "q": "¿Prueba su preparación de TIC?",
+    "a": "Sí, realizamos ejercicios regulares para verificar que nuestra infraestructura de TIC pueda mantener las operaciones y cumplir con los requisitos de seguridad durante un evento simulado de continuidad del negocio."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Qué medidas tiene implementadas para garantizar la continuidad de la protección de datos personales? Bajo el panorama regulatorio actual, se espera que su empresa demuestre que ha implementado salvaguardas de seguridad razonables para proteger los datos personales durante las interrupciones operativas. Esto incluye mantener copias de seguridad, garantizar la continuidad del servicio y gestionar los registros de datos de manera efectiva. El enfoque está en la preparación organizacional para evitar el acceso no autorizado o la pérdida de datos personales durante escenarios de emergencia.",
+  "requirement": "Bajo las DPDP Rules, 2025, Rule 6, su empresa debe implementar salvaguardas de seguridad razonables. Si bien los requisitos específicos de continuidad son parte de esta obligación más amplia, debe asegurarse de que sus sistemas de procesamiento de datos permanezcan seguros durante las interrupciones. Esto incluye mantener copias de seguridad, garantizar la continuidad de las operaciones y establecer procedimientos para el registro y la supervisión. Debe estar preparado para demostrar que estas salvaguardas, incluidas las medidas técnicas como el cifrado y el control de acceso, siguen siendo efectivas durante la recuperación. Debe tener políticas documentadas que cubran la retención de registros y datos personales durante al menos un año, según lo requerido por las reglas.",
+  "template": "Implementamos salvaguardas de seguridad razonables para proteger los datos personales, incluso durante las interrupciones comerciales. Nuestro enfoque incluye [backup strategy] y [monitoring tool] para garantizar la integridad y disponibilidad de los datos. Mantenemos registros de acceso y actividades de procesamiento durante al menos un año. En caso de interrupción, nuestros procedimientos de continuidad garantizan que los datos personales permanezcan protegidos a través de [security measure]. Revisamos nuestras salvaguardas [frequency] para garantizar que cumplan con los requisitos de seguridad razonable definidos por las DPDP Rules.",
+  "evidence": [
+   "Política de protección de datos",
+   "Política de retención de registros",
+   "Documentación de copia de seguridad y recuperación",
+   "Informe de evaluación de salvaguardas de seguridad",
+   "Plantillas de acuerdos de procesamiento de datos"
+  ],
+  "mistakes": [
+   "No conservar los registros durante el año requerido",
+   "Ignorar la protección de datos durante la recuperación",
+   "Falta de salvaguardas de seguridad documentadas"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo protege los datos durante una interrupción del sistema?",
+    "a": "Utilizamos procesos sólidos de copia de seguridad y recuperación junto con una supervisión continua para garantizar que los datos personales permanezcan seguros y accesibles solo para el personal autorizado durante y después de cualquier interrupción."
+   },
+   {
+    "q": "¿Mantiene registros de la actividad de los datos?",
+    "a": "Sí, mantenemos registros completos de las actividades de procesamiento de datos personales, los cuales se conservan durante al menos un año para garantizar la rendición de cuentas y facilitar la respuesta ante incidentes si fuera necesario."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo garantiza la resiliencia y disponibilidad continuas de sus sistemas de procesamiento? GDPR requiere que implemente medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye la capacidad de restaurar la disponibilidad y el acceso a los datos personales de manera oportuna en caso de un incidente físico o técnico. Debe demostrar que ha probado y evaluado la eficacia de estas medidas regularmente.",
+  "requirement": "GDPR Article 32 requiere que implemente medidas apropiadas para garantizar la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas de procesamiento. Debe tener la capacidad de restaurar la disponibilidad y el acceso a los datos personales de manera oportuna. Esto requiere una estrategia documentada para la recuperación ante desastres y la continuidad del negocio. También debe implementar un proceso para probar, evaluar y valorar regularmente la eficacia de estas medidas técnicas y organizativas. Su enfoque debe basarse en el riesgo, teniendo en cuenta el estado de la técnica, los costes y la naturaleza, el alcance y el contexto del procesamiento.",
+  "template": "Hemos implementado medidas técnicas y organizativas para garantizar la resiliencia de nuestros sistemas de procesamiento. Nuestro plan de BCP/DR está diseñado para restaurar el acceso a los datos personales de manera oportuna tras un incidente. Realizamos pruebas [frequency] de nuestros procedimientos de recuperación para evaluar su eficacia. Nuestras medidas incluyen [encryption method] y [redundancy strategy] para mantener la disponibilidad de los datos. Revisamos nuestras medidas de seguridad [frequency] para garantizar que sigan siendo apropiadas para los riesgos asociados con nuestras actividades de procesamiento.",
+  "evidence": [
+   "Documento de medidas técnicas y organizativas",
+   "Informes de pruebas de recuperación ante desastres",
+   "Documentación de evaluación de riesgos",
+   "Acuerdo de procesamiento de datos",
+   "Política de continuidad del negocio"
+  ],
+  "mistakes": [
+   "Incapacidad para demostrar una restauración oportuna",
+   "Tratar la seguridad como una configuración única",
+   "Falta de evidencia de pruebas regulares"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo garantiza la disponibilidad de los datos bajo GDPR?",
+    "a": "Mantenemos sistemas redundantes y ciclos regulares de copia de seguridad, y realizamos pruebas periódicas de recuperación para garantizar que podamos restaurar la disponibilidad de los datos personales rápidamente si ocurre un incidente técnico."
+   },
+   {
+    "q": "¿Prueba sus medidas de seguridad regularmente?",
+    "a": "Sí, realizamos evaluaciones y pruebas regulares de nuestras medidas técnicas y organizativas para garantizar que sigan siendo efectivas para proteger la disponibilidad y resiliencia de los datos personales."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Tiene un plan de contingencia para proteger la información de salud protegida electrónica (ePHI) durante emergencias? HIPAA requiere que establezca políticas y procedimientos para responder a emergencias u otros sucesos que dañen los sistemas que contienen ePHI. Esto incluye un plan de operación en modo de emergencia para garantizar que los procesos críticos continúen durante una emergencia, así como procedimientos de copia de seguridad de datos y recuperación ante desastres para garantizar la integridad y disponibilidad de la ePHI.",
+  "requirement": "Bajo 45 CFR 164.308(a)(7), debe implementar un plan de contingencia para responder a emergencias que dañen los sistemas que contienen ePHI. Esto incluye un plan de operación en modo de emergencia requerido (164.308(a)(7)(ii)(C)) para continuar con los procesos comerciales críticos. Otros componentes abordables incluyen planes de copia de seguridad de datos, planes de recuperación ante desastres y procedimientos de prueba y revisión. Debe evaluar si estos son razonables y apropiados para su organización y documentar sus decisiones en consecuencia. Debe asegurarse de que la ePHI permanezca protegida durante cualquier operación de recuperación de emergencia, manteniendo la confidencialidad e integridad de los datos durante todo el proceso.",
+  "template": "Mantenemos un plan de contingencia según lo requerido por HIPAA, incluidos los procedimientos para responder a emergencias que afecten a la ePHI. Nuestro plan de operación en modo de emergencia garantiza que los procesos críticos continúen durante las interrupciones del sistema. Realizamos copias de seguridad [frequency] de la ePHI y mantenemos un plan de recuperación ante desastres para garantizar la integridad de los datos. Probamos nuestros procedimientos de recuperación [frequency] y documentamos los resultados. Nuestras políticas de contingencia son revisadas [frequency] por [role] para garantizar que sigan siendo apropiadas y efectivas para nuestras operaciones.",
+  "evidence": [
+   "Documentación del plan de contingencia",
+   "Plan de operación en modo de emergencia",
+   "Registros de pruebas de copia de seguridad y recuperación ante desastres",
+   "Informe de análisis de riesgos",
+   "Manual de políticas de cumplimiento de HIPAA"
+  ],
+  "mistakes": [
+   "Falta de un plan de operación en modo de emergencia",
+   "No documentar las decisiones de contingencia",
+   "Descuidar la prueba de los procedimientos de recuperación"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo maneja la ePHI durante una emergencia?",
+    "a": "Operamos bajo un plan de operación en modo de emergencia documentado que garantiza que los servicios críticos y el acceso a la ePHI permanezcan disponibles mientras abordamos la emergencia subyacente o el daño al sistema."
+   },
+   {
+    "q": "¿Su plan de contingencia cumple con HIPAA?",
+    "a": "Sí, nuestro plan de contingencia incluye las operaciones en modo de emergencia requeridas y componentes abordables como la recuperación ante desastres y los procedimientos de copia de seguridad, todos los cuales se evalúan para nuestro contexto operativo específico."
+   }
+  ]
+ }
+}

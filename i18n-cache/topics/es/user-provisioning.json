@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "En una auditoría SOC 2, el auditor evalúa si su empresa mantiene controles eficaces para restringir el acceso al sistema a usuarios autorizados. Esta pregunta analiza su cumplimiento de los Common Criteria, específicamente CC6.2, que requiere que los procesos de registro de usuarios estén documentados, aprobados y aplicados lógicamente. El auditor busca evidencia de que el acceso se otorga basándose en el principio de menor privilegio y que cada cuenta está vinculada a un identificador único. Una respuesta sólida demuestra que su empresa cuenta con un proceso formal y repetible para la incorporación (onboarding), asegurando que los derechos de acceso sean verificados por la gerencia antes de la activación, manteniendo así la integridad y disponibilidad del sistema durante todo el período de auditoría.",
+  "requirement": "Bajo SOC 2, específicamente CC6.2, la organización debe demostrar que los procesos de registro y autorización de usuarios están claramente definidos. El requisito se centra en garantizar que el acceso se otorgue solo después de la debida autorización y que el proceso se aplique de manera consistente a todos los nuevos usuarios. Los auditores buscan evidencia que pruebe que la identidad del usuario fue verificada y que el acceso otorgado se alinea con la función laboral del usuario. Este control asegura que la organización mantenga la supervisión de su base de usuarios, evitando el acceso no autorizado y garantizando que las credenciales del sistema solo se emitan a personas que han sido formalmente examinadas y aprobadas por la gerencia.",
+  "template": "En [Company Name], el aprovisionamiento de nuevos usuarios sigue nuestro procedimiento documentado de control de acceso. Las solicitudes de acceso se inician a través de [Ticketing System] y requieren la aprobación del gerente del usuario. Una vez aprobado, el equipo de TI aprovisiona las cuentas a través de nuestro [Identity Provider], asignando a los usuarios roles basados en el principio de menor privilegio. Utilizamos plantillas de roles estándar para garantizar niveles de acceso consistentes para los nuevos empleados. Todas las acciones de aprovisionamiento se registran dentro de la pista de auditoría de [Identity Provider] para su revisión periódica.",
+  "evidence": [
+   "Tickets de solicitud de acceso de incorporación firmados",
+   "Registros de aprovisionamiento del proveedor de identidad",
+   "Plantillas de acceso basadas en roles estándar",
+   "Política de control de acceso documentada"
+  ],
+  "mistakes": [
+   "No documentar la aprobación del gerente",
+   "Otorgar acceso antes de la incorporación formal",
+   "Uso de cuentas compartidas para nuevos usuarios"
+  ],
+  "faq": [
+   {
+    "q": "¿Se requiere la aprobación del gerente para cada cuenta?",
+    "a": "Sí, todas las solicitudes de acceso deben ser aprobadas formalmente por el gerente directo del usuario o el propietario del sistema para garantizar que la autorización esté documentada de acuerdo con CC6.2."
+   },
+   {
+    "q": "¿Cómo se asegura de que el acceso sea apropiado?",
+    "a": "Utilizamos plantillas de roles predefinidas que asignan derechos de acceso específicos a las funciones laborales, asegurando que los usuarios reciban solo el acceso necesario para su rol."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Para una certificación ISO/IEC 27001:2022, el auditor busca verificar que su ISMS incluya un ciclo de vida de gestión de identidad riguroso. Bajo los controles A.5.16 y A.5.18, la organización debe demostrar que los derechos de acceso se aprovisionan sistemáticamente para evitar la exposición no autorizada de los activos de información. El revisor está evaluando si su empresa ha definido roles, responsabilidades y flujos de trabajo de autorización formal que eviten el acceso no autorizado o excesivo. Una respuesta exitosa demuestra que su proceso de aprovisionamiento no es meramente ad-hoc, sino que está integrado en su marco de gestión de riesgos más amplio, asegurando que solo el personal examinado reciba acceso acorde con sus requisitos laborales y las políticas de seguridad de la organización.",
+  "requirement": "ISO/IEC 27001:2022 requiere un enfoque estructurado para la gestión de identidad (A.5.16) y los derechos de acceso (A.5.18). La organización debe implementar un proceso formal para otorgar y revocar el acceso a la información y a las instalaciones de procesamiento de información. Esto requiere que los derechos de acceso se asignen en función de los requisitos comerciales y el principio de menor privilegio. El proceso debe garantizar que las identidades se identifiquen de forma única y que el acceso esté estrictamente controlado desde el punto de registro. Al mantener estos controles, la organización asegura que los derechos de acceso se gestionen durante todo el ciclo de vida del usuario, mitigando el riesgo de acceso no autorizado o excesivo a activos de información sensibles.",
+  "template": "Gestionamos el aprovisionamiento de usuarios a través de un proceso formal de gestión de identidad alineado con nuestro ISMS. Tras la contratación, [Department] envía una solicitud de acceso a través de [System]. Tras la aprobación, los administradores aprovisionan las cuentas utilizando nuestro [Identity Provider] de acuerdo con las plantillas de acceso basadas en roles definidas. Según nuestra política de derechos de acceso, nos aseguramos de que cada usuario esté identificado de forma única y se le otorgue acceso solo a los sistemas requeridos para su función laboral específica. Todas las actividades de aprovisionamiento se registran en nuestros registros de auditoría para su revisión por parte de la gerencia.",
+  "evidence": [
+   "Política de gestión de identidad",
+   "Registros de asignación de derechos de acceso",
+   "Documentación del flujo de trabajo de aprovisionamiento",
+   "Registros de acceso de usuarios"
+  ],
+  "mistakes": [
+   "Otorgar acceso general a nuevos usuarios",
+   "Falta de una política de derechos de acceso documentada",
+   "Aprovisionamiento inconsistente entre departamentos"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se aplica el principio de menor privilegio?",
+    "a": "Lo aplicamos utilizando plantillas de acceso basadas en roles que restringen los permisos de un usuario al mínimo necesario para sus funciones laborales documentadas."
+   },
+   {
+    "q": "¿Se rastrean todas las acciones de aprovisionamiento?",
+    "a": "Sí, todas las acciones de creación de cuentas y asignación de permisos se capturan en nuestros registros centralizados del proveedor de identidad para garantizar una responsabilidad total."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el DPDP Act y las 2025 Rules, el enfoque cambia hacia las 'reasonable security safeguards' requeridas para proteger los datos personales contra el acceso no autorizado. Un revisor de privacidad pregunta esto para determinar si su proceso de aprovisionamiento actúa como un guardián de la integridad y confidencialidad de los datos. Necesitan confirmar que su empresa ha implementado medidas técnicas y organizativas para garantizar que solo el personal autorizado pueda procesar datos personales, evitando así fugas o uso indebido. Una respuesta sólida demuestra que su flujo de trabajo de aprovisionamiento incluye principios de privacidad desde el diseño, asegurando que el acceso esté estrictamente limitado, auditado y alineado con las obligaciones del fiduciario de datos para proteger los datos personales digitales de los titulares de los datos.",
+  "requirement": "En preparación para las DPDP Rules, 2025, Rule 6, las organizaciones deben implementar reasonable security safeguards con respecto al control de acceso. Esto implica garantizar que solo el personal autorizado tenga acceso a los sistemas que contienen datos personales. Si bien las reglas enfatizan las medidas técnicas y organizativas, el aprovisionamiento debe incluir controles de acceso estrictos para evitar el acceso no autorizado a los datos. Esto incluye el registro, la supervisión y la revisión periódica de los derechos de acceso. Al establecer un proceso de aprovisionamiento sólido, la organización garantiza que el acceso a los datos personales se limite al personal necesario, manteniendo así la integridad y confidencialidad de los datos personales según lo requerido por el próximo marco regulatorio.",
+  "template": "Nuestro proceso de aprovisionamiento de usuarios está diseñado para respaldar los requisitos de seguridad de las DPDP Rules, 2025. Implementamos el control de acceso requiriendo autorización formal para todas las cuentas nuevas. El acceso se otorga a través de nuestro [Identity Provider] utilizando plantillas basadas en roles. Mantenemos registros de todos los eventos de aprovisionamiento para monitorear el acceso a los sistemas. Como parte de nuestro compromiso con las reasonable security safeguards, realizamos revisiones periódicas del acceso de los usuarios para garantizar que los permisos sigan siendo apropiados para las responsabilidades actuales del usuario y para proteger los datos personales que procesamos.",
+  "evidence": [
+   "Documento de procedimiento de control de acceso",
+   "Registros de aprovisionamiento de cuentas",
+   "Registros de revisión de acceso de usuarios",
+   "Configuración de acceso basada en roles"
+  ],
+  "mistakes": [
+   "Falta de registro de acceso",
+   "Otorgar acceso administrativo permanente",
+   "Falta de revisión periódica de los permisos de acceso"
+  ],
+  "faq": [
+   {
+    "q": "¿Su proceso de aprovisionamiento protege los datos personales?",
+    "a": "Sí, implementamos controles de acceso estrictos y monitoreamos los registros de aprovisionamiento para garantizar que solo los usuarios autorizados puedan acceder a los sistemas que contienen datos personales."
+   },
+   {
+    "q": "¿Cómo maneja las revisiones de acceso?",
+    "a": "Realizamos revisiones periódicas de todos los derechos de acceso de los usuarios para garantizar que los permisos sigan alineados con las necesidades comerciales actuales y los requisitos de seguridad."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Bajo el GDPR, los clientes que actúan como controladores de datos deben asegurarse de que sus procesadores mantengan una seguridad de procesamiento adecuada según lo requerido por el Article 32. Esta pregunta está diseñada para confirmar que su empresa ha implementado medidas técnicas y organizativas apropiadas para evitar el acceso no autorizado a los datos personales. El revisor busca la garantía de que su proceso de aprovisionamiento de usuarios sea seguro, auditable y restrinja el acceso a los datos solo a aquellos empleados que estrictamente lo requieran para realizar sus funciones. Una buena respuesta demuestra que su empresa trata el control de acceso como un elemento fundamental de la protección de datos, asegurando que pueda dar cuenta de cada individuo con acceso a datos personales en todo momento.",
+  "requirement": "Bajo el GDPR Article 32, las organizaciones deben implementar medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo del procesamiento. El aprovisionamiento de nuevas cuentas de usuario es una medida organizativa crítica para garantizar la confidencialidad e integridad continuas de los sistemas. El proceso debe garantizar que el acceso esté estrictamente controlado, documentado y alineado con el rol del usuario para minimizar el riesgo de procesamiento no autorizado. Al implementar un aprovisionamiento estructurado, la organización demuestra que ha tomado medidas proactivas para asegurar el entorno de procesamiento, garantizando que solo las personas autorizadas puedan acceder a los datos personales y que el acceso se revoque cuando ya no sea necesario.",
+  "template": "Gestionamos el aprovisionamiento de usuarios para mantener la seguridad del procesamiento requerida por el GDPR Article 32. La creación de nuevas cuentas sigue un proceso documentado que requiere la aprobación del gerente y la alineación con el principio de menor privilegio. Utilizamos [Identity Provider] para gestionar el acceso, asignando roles basados en requisitos laborales específicos. Todas las acciones de aprovisionamiento se registran y realizamos revisiones periódicas para garantizar que el acceso siga siendo apropiado. Estas medidas ayudan a garantizar la confidencialidad e integridad continuas de nuestros sistemas y de los datos personales que procesamos en nombre de nuestros clientes.",
+  "evidence": [
+   "Política de seguridad de acceso",
+   "Registros de aprobación de aprovisionamiento",
+   "Registros de revisión de acceso",
+   "Matriz de acceso basada en roles"
+  ],
+  "mistakes": [
+   "Otorgar permisos excesivos",
+   "Falta de pistas de auditoría de aprobación",
+   "Falta de revisiones periódicas de acceso"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo respalda el aprovisionamiento el cumplimiento del GDPR?",
+    "a": "Garantiza que el acceso a los datos personales se limite al personal autorizado, respaldando nuestra obligación de mantener la confidencialidad e integridad de los datos procesados."
+   },
+   {
+    "q": "¿Se auditan los derechos de acceso?",
+    "a": "Sí, realizamos revisiones de acceso periódicas para verificar que los permisos de los usuarios sigan siendo necesarios y apropiados para su rol actual."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Dentro del contexto de HIPAA, esta pregunta aborda los requisitos de seguridad de la fuerza laboral y gestión de acceso a la información exigidos por 45 CFR 164.308. Un cliente del sector salud necesita asegurarse de que su empresa, como socio comercial, tenga controles estrictos sobre quién puede acceder a la Protected Health Information (PHI). El oficial de cumplimiento está evaluando su capacidad para evitar que personas no autorizadas vean o modifiquen datos médicos sensibles. Una respuesta sólida demuestra que su proceso de aprovisionamiento incluye autorización formal, verificación de identidad y la asignación de niveles de acceso basados en funciones laborales específicas y documentadas, asegurando que cumpla con las salvaguardas técnicas necesarias para proteger la confidencialidad e integridad de la ePHI.",
+  "requirement": "Bajo la HIPAA Security Rule, específicamente 45 CFR 164.308(a)(3) y 164.308(a)(4), las entidades cubiertas y los socios comerciales deben implementar la seguridad de la fuerza laboral y la gestión del acceso a la información. Esto requiere procedimientos claros para autorizar el acceso a la información de salud protegida electrónica (ePHI). La organización debe garantizar que solo los miembros autorizados de la fuerza laboral tengan acceso a la ePHI y que este acceso se base en el rol del usuario y la necesidad de conocer. Los procesos de aprovisionamiento deben estar documentados y aplicarse de manera consistente, asegurando que los derechos de acceso se otorguen, modifiquen y rastreen. Esto garantiza que la organización mantenga la seguridad e integridad de la ePHI durante todo el ciclo de vida del usuario.",
+  "template": "Nuestro proceso de aprovisionamiento cumple con los requisitos de la HIPAA Security Rule para la gestión del acceso a la información. Mantenemos un proceso formal donde el acceso a los sistemas que contienen ePHI se otorga solo después de la verificación del rol y la necesidad comercial del usuario. Utilizamos [Identity Provider] para asignar el acceso basado en plantillas de roles estandarizadas. Todas las actividades de aprovisionamiento están documentadas y registradas. Realizamos revisiones periódicas para garantizar que los derechos de acceso sigan siendo consistentes con las responsabilidades del usuario, asegurando que solo los miembros autorizados de la fuerza laboral accedan a la ePHI de acuerdo con nuestras políticas de seguridad.",
+  "evidence": [
+   "Política de seguridad de la fuerza laboral",
+   "Registros de autorización de acceso",
+   "Registros de auditoría de aprovisionamiento",
+   "Documentación de control de acceso basado en roles"
+  ],
+  "mistakes": [
+   "Otorgar acceso sin verificar la necesidad",
+   "Falta de documentación de la autorización",
+   "Revocación de acceso inconsistente"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se restringe el acceso a la ePHI?",
+    "a": "Restringimos el acceso a la ePHI asignando permisos basados en funciones laborales específicas, asegurando que los usuarios solo accedan a los datos necesarios para su rol."
+   },
+   {
+    "q": "¿Cómo garantiza el cumplimiento de HIPAA en el aprovisionamiento?",
+    "a": "Seguimos procedimientos documentados para autorizar y rastrear todo el acceso a las cuentas, asegurando que cada usuario sea examinado adecuadamente y que los permisos se revisen periódicamente."
+   }
+  ]
+ }
+}

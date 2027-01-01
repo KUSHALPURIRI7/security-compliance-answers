@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo garantiza su empresa que la recopilación de datos personales se limite a lo estrictamente necesario para las operaciones comerciales? Los auditores buscan pruebas de que las configuraciones de su sistema y sus prácticas de manejo de datos se alinean con sus compromisos de privacidad declarados. Esta consulta es esencial para demostrar que ha identificado la información confidencial y restringido su procesamiento para cumplir con sus compromisos de servicio y requisitos del sistema, tal como se describe en los AICPA Trust Services Criteria. Específicamente, demuestre cómo identifica y mantiene la información confidencial para cumplir con sus compromisos de confidencialidad, asegurando que solo se recopilen y retengan dentro de su entorno de producción los datos requeridos para la prestación del servicio.",
+  "requirement": "Bajo el marco SOC 2, específicamente C1.1: Identification and retention of confidential information, las organizaciones deben demostrar que han identificado la información que están obligadas a proteger y han establecido controles para asegurar que la recopilación se limite a esos fines específicos. Si bien SOC 2 no exige herramientas técnicas específicas, requiere un proceso formal para definir qué datos son necesarios para el servicio y asegurar que los sistemas estén configurados para respaldar estos límites. Los auditores esperan ver documentación de sus políticas de clasificación de datos, evidencia de revisiones periódicas de los esquemas de datos y pruebas de que los controles de acceso están alineados con el principio de menor privilegio, asegurando que la recopilación de datos no exceda el alcance de los compromisos de servicio acordados.",
+  "template": "[Company Name] mantiene un inventario de datos que asigna todos los campos de datos recopilados a un propósito comercial específico definido en nuestros acuerdos de servicio. Realizamos revisiones de diseño de producto [frequency] para asegurar que la implementación de cualquier nueva funcionalidad no recopile datos personales más allá de lo estrictamente necesario. Nuestros esquemas de base de datos son revisados por el equipo de ingeniería para evitar la recopilación de campos extraños. Utilizamos [tool] para monitorear y eliminar atributos de datos innecesarios de nuestro entorno de producción. Nuestra política interna prohíbe estrictamente la recopilación de datos que no sean explícitamente necesarios para la prestación de nuestros servicios a nuestros clientes.",
+  "evidence": [
+   "Política de clasificación de datos",
+   "Mapa de inventario de datos",
+   "Minutas de reuniones de revisión de diseño de producto",
+   "Documentación del esquema de base de datos",
+   "Registros de control de acceso"
+  ],
+  "mistakes": [
+   "No documentar el propósito comercial de cada campo recopilado.",
+   "Depender excesivamente de herramientas automatizadas sin supervisión manual.",
+   "Recopilar datos 'por si acaso' para futuras funcionalidades."
+  ],
+  "faq": [
+   {
+    "q": "¿Exige SOC 2 una política de retención de datos específica?",
+    "a": "SOC 2 requiere que identifique y mantenga la información confidencial para cumplir con sus compromisos. Si bien una política de retención formal no se menciona explícitamente como un control único, es un componente crítico para demostrar que gestiona los datos de acuerdo con sus objetivos declarados de privacidad y confidencialidad."
+   },
+   {
+    "q": "¿Con qué frecuencia debemos revisar nuestras prácticas de recopilación de datos?",
+    "a": "La frecuencia depende de su evaluación de riesgos y de la tasa de cambio en su producto. Por lo general, las revisiones deben ocurrir durante la fase de diseño de cualquier nueva funcionalidad o cambio en el sistema para asegurar que la recopilación de datos permanezca alineada con sus compromisos de servicio."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo gestiona el ciclo de vida de los datos personales para asegurar que la recopilación se limite al mínimo necesario para sus actividades de procesamiento definidas? Los auditores de ISO 27001 evalúan su capacidad para proteger la información de identificación personal (PII) y asegurar que las prácticas de manejo de datos sean consistentes con su Declaración de Aplicabilidad. Esto implica demostrar que ha implementado controles para limitar la recopilación de datos, proteger la PII durante el procesamiento y aplicar salvaguardas técnicas como el enmascaramiento de datos en entornos que no son de producción para reducir el riesgo de exposición no autorizada o acumulación excesiva de datos en todo su sistema de gestión de seguridad de la información.",
+  "requirement": "ISO/IEC 27001:2022 requiere que una organización aborde la privacidad y la protección de la PII a través de controles como A.5.34: Privacy and protection of PII y A.8.11: Data masking. Estos controles exigen que identifique la PII que procesa e implemente medidas para asegurar que la recopilación de datos se limite a lo necesario para el propósito declarado. El marco requiere que trate la privacidad como una parte integral de su ISMS, asegurando que se apliquen controles técnicos como el enmascaramiento o la seudonimización cuando sea apropiado para minimizar el impacto de la exposición de datos. Debe demostrar que sus prácticas de recopilación de datos están documentadas, revisadas y alineadas con sus políticas de seguridad organizacional.",
+  "template": "Nos adherimos a los estándares ISO/IEC 27001:2022 manteniendo un inventario de datos integral que identifica toda la PII recopilada. De acuerdo con nuestra política de seguridad, realizamos revisiones [frequency] para asegurar que los campos de datos sigan siendo necesarios para el procesamiento actual. Implementamos A.8.11 aplicando técnicas de enmascaramiento de datos en nuestros sistemas de [environment type] para asegurar que la PII no se exponga innecesariamente. Nuestro ciclo de vida de desarrollo incluye una evaluación de impacto en la privacidad para todas las nuevas funcionalidades para asegurar el cumplimiento con A.5.34. Cualquier dato que se considere no esencial se elimina de nuestros sistemas de acuerdo con nuestros procedimientos establecidos de retención y eliminación de datos.",
+  "evidence": [
+   "Documento de Declaración de Aplicabilidad",
+   "Inventario de datos PII",
+   "Registros de configuración de enmascaramiento de datos",
+   "Informes de evaluación de impacto en la privacidad",
+   "Registros de eliminación de datos"
+  ],
+  "mistakes": [
+   "Aplicar el enmascaramiento de datos solo a la producción en lugar de a los entornos que no son de producción.",
+   "Carecer de un vínculo claro entre el inventario de datos y los controles de seguridad.",
+   "Descuidar la actualización del inventario cuando cambian las funcionalidades del producto."
+  ],
+  "faq": [
+   {
+    "q": "¿Es obligatorio el enmascaramiento de datos bajo ISO 27001?",
+    "a": "El enmascaramiento de datos aparece como un control del Anexo A (A.8.11). Aunque no es obligatorio para todas las organizaciones, debe evaluar su aplicabilidad según su perfil de riesgo. Si procesa PII, se espera que implemente dichos controles para proteger los datos."
+   },
+   {
+    "q": "¿Cómo se relaciona A.5.34 con la minimización de datos?",
+    "a": "A.5.34 se centra en la privacidad y la protección de la PII. Implícitamente requiere que maneje la PII de una manera que respete los principios de privacidad, lo que incluye recopilar solo lo necesario para cumplir con sus obligaciones de procesamiento."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Cómo garantiza su empresa el cumplimiento de los requisitos de consentimiento y procesamiento legal con respecto a la recopilación de datos personales? Bajo la DPDP Act, 2023, los fiduciarios de datos deben asegurar que los datos personales se recopilen solo para un propósito legal y que el consentimiento sea específico, informado y limitado a los datos necesarios para ese propósito. Debe ser capaz de demostrar que sus prácticas de recopilación de datos son transparentes y que los usuarios pueden retirar fácilmente su consentimiento. Esto implica mantener registros claros de los propósitos para los cuales se recopilan los datos y asegurar que no se procesen datos extraños más allá de lo requerido para el servicio especificado.",
+  "requirement": "La DPDP Act, 2023, específicamente Section 4 y Section 6, establece que los datos personales solo pueden procesarse para un propósito legal y que el consentimiento debe ser libre, específico, informado, incondicional e inequívoco. Esto exige que las organizaciones limiten su recopilación de datos solo a lo necesario para el propósito especificado. Debe implementar mecanismos para asegurar que los datos recopilados coincidan con el aviso proporcionado al titular de los datos. La ley enfatiza que el consentimiento es la base principal para el procesamiento y que el fiduciario de datos es responsable de asegurar que la recopilación permanezca estrictamente dentro de los límites del propósito para el cual el usuario proporcionó su consentimiento.",
+  "template": "En [Company Name], aseguramos que toda la recopilación de datos personales se limite al mínimo necesario para nuestros servicios especificados, según lo requerido por la DPDP Act, 2023. Proporcionamos avisos claros a los titulares de los datos detallando el propósito de la recopilación, asegurando que el consentimiento sea específico e informado. Nuestros sistemas están diseñados para recopilar solo los campos esenciales para la prestación del servicio. Mantenemos un registro del consentimiento obtenido para cada actividad de procesamiento. Los usuarios pueden retirar su consentimiento en cualquier momento a través de [mechanism], y aseguramos que el procesamiento cese para ese propósito tras la retirada. Realizamos auditorías [frequency] para confirmar que nuestra recopilación de datos se alinea con nuestros propósitos declarados.",
+  "evidence": [
+   "Registros de la plataforma de gestión de consentimiento",
+   "Plantillas de aviso de privacidad",
+   "Documento de mapeo de propósitos de datos",
+   "Flujo de trabajo de retirada de consentimiento",
+   "Informes de auditoría de cumplimiento interno"
+  ],
+  "mistakes": [
+   "Agrupar el consentimiento para múltiples propósitos en una sola casilla de verificación.",
+   "Recopilar datos 'opcionales' sin un propósito claro y declarado.",
+   "No proporcionar un método sencillo para la retirada del consentimiento."
+  ],
+  "faq": [
+   {
+    "q": "¿Qué constituye un 'propósito legal' bajo la DPDP Act?",
+    "a": "Un propósito legal es aquel que está claramente definido, es transparente y está alineado con los servicios para los cuales el titular de los datos ha proporcionado su consentimiento. Excluye la recopilación de datos para propósitos no especificados o secundarios sin consentimiento adicional."
+   },
+   {
+    "q": "¿La minimización de datos es requerida explícitamente por la DPDP Act?",
+    "a": "Sí, la Section 6 requiere explícitamente que el consentimiento debe limitarse a los datos necesarios para el propósito especificado, lo que efectivamente exige un enfoque de minimización de datos para asegurar que el procesamiento no exceda el alcance del consentimiento otorgado."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo aplica los principios de minimización de datos y privacidad desde el diseño para asegurar que la recopilación de datos personales se limite a lo necesario? Bajo el GDPR, se espera que demuestre que procesa solo los datos requeridos para propósitos específicos, explícitos y legítimos. Esta consulta busca verificar que ha implementado medidas técnicas y organizativas para evitar la recopilación de datos excesivos y que su ciclo de vida de desarrollo de productos respeta intrínsecamente estos principios de privacidad. Debe ser capaz de dar cuenta de cada campo de datos recopilado y justificar su necesidad en relación con los servicios proporcionados al responsable del tratamiento.",
+  "requirement": "El GDPR Article 5 requiere que los datos personales sean adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados. El Article 25 exige además la protección de datos desde el diseño y por defecto, requiriendo que implemente medidas técnicas y organizativas apropiadas para asegurar que, por defecto, solo se procesen los datos personales que sean necesarios para cada fin específico del tratamiento. Esto requiere un enfoque proactivo donde la privacidad se considere desde el inicio de cualquier nueva funcionalidad. Debe mantener documentación de sus actividades de procesamiento y estar preparado para demostrar que sus prácticas de recopilación de datos están estrictamente alineadas con sus propósitos documentados.",
+  "template": "Nos adherimos a los principios de minimización de datos y privacidad desde el diseño del GDPR. [Company Name] mantiene un registro completo de las actividades de procesamiento que justifica la necesidad de cada campo de datos recopilado. Durante nuestras revisiones de diseño de producto [frequency], evaluamos si las nuevas funcionalidades requieren datos adicionales y aseguramos que cualquier recopilación se limite al mínimo necesario para el servicio. Hemos configurado nuestros sistemas para recopilar solo los campos esenciales por defecto. Realizamos evaluaciones de impacto de privacidad periódicas para identificar y mitigar los riesgos relacionados con el procesamiento de datos. Nuestros acuerdos de procesamiento de datos con los clientes definen claramente el alcance y el propósito de nuestras actividades de recopilación de datos.",
+  "evidence": [
+   "Registro de Actividades de Tratamiento (ROPA)",
+   "Política de privacidad desde el diseño",
+   "Informes de evaluación de impacto de protección de datos (DPIA)",
+   "Documento de justificación de necesidad de campos de datos",
+   "Acuerdo de procesamiento de datos del cliente"
+  ],
+  "mistakes": [
+   "Recopilar datos para 'uso futuro' sin un propósito definido actual.",
+   "Carecer de un vínculo claro entre los campos de datos y el ROPA.",
+   "No documentar el resultado de las revisiones de privacidad desde el diseño."
+  ],
+  "faq": [
+   {
+    "q": "¿Qué significa 'por defecto' bajo el Article 25?",
+    "a": "Significa que sus sistemas deben estar configurados de manera que el usuario no tenga que realizar ninguna acción para proteger su privacidad. La configuración debe establecerse en el nivel más restrictivo, recopilando solo los datos estrictamente necesarios para el servicio."
+   },
+   {
+    "q": "¿Cómo justificamos la necesidad de los campos de datos ante un auditor?",
+    "a": "Debe mantener un inventario de datos que asigne cada campo a una función comercial o requisito de servicio específico. Si un campo no puede vincularse a una función necesaria, debe eliminarse para satisfacer el principio de minimización de datos."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Cómo asegura que la recopilación y el manejo de información de salud protegida (PHI) se limiten a lo necesario para su rol como asociado comercial? Bajo HIPAA, debe asegurar que solo accede, utiliza o divulga PHI según lo permitido por su acuerdo de asociado comercial con la entidad cubierta. Esto implica implementar salvaguardas apropiadas para asegurar que sus sistemas estén configurados para limitar el acceso a la PHI a lo mínimo necesario para realizar sus funciones. Debe demostrar que ha evaluado sus prácticas de manejo de datos e implementado medidas razonables para evitar la recopilación no autorizada o excesiva de PHI durante la prestación de sus servicios.",
+  "requirement": "Bajo 45 CFR 164.502(e), un asociado comercial debe proporcionar garantías satisfactorias de que protegerá adecuadamente la PHI que recibe. Si bien la HIPAA Security Rule incluye especificaciones de implementación abordables, debe evaluar si limitar la recopilación de datos es razonable y apropiado para sus operaciones. Se le exige implementar controles técnicos y organizativos para asegurar que la PHI se maneje de acuerdo con el estándar de mínimo necesario. Esto incluye evaluar sus flujos de trabajo de almacenamiento, transmisión y procesamiento de datos para asegurar que solo se recopile la PHI esencial para los servicios de asociado comercial y que el acceso esté restringido según el principio de menor privilegio, tal como se documenta en su análisis de riesgos de seguridad.",
+  "template": "Como asociado comercial, [Company Name] restringe la recopilación y el procesamiento de PHI al mínimo necesario para cumplir con nuestras obligaciones bajo nuestros acuerdos de asociado comercial. Realizamos revisiones [frequency] de nuestros procesos de entrada de datos para asegurar que no se recopile PHI extraña. Nuestro análisis de riesgos de seguridad documenta las salvaguardas técnicas que hemos implementado para proteger la PHI, incluyendo el cifrado y los controles de acceso. Aseguramos que nuestro personal solo acceda a la PHI requerida para sus funciones laborales específicas. Cualquier PHI recibida de una entidad cubierta se procesa estrictamente dentro de los parámetros definidos en nuestro contrato, y no utilizamos la PHI para ningún propósito no autorizado.",
+  "evidence": [
+   "Acuerdo de Asociado Comercial (BAA)",
+   "Informe de análisis de riesgos de seguridad",
+   "Políticas de control de acceso para PHI",
+   "Registros de capacitación en privacidad para empleados",
+   "Documentación del flujo de trabajo de entrada de datos"
+  ],
+  "mistakes": [
+   "Acceder a PHI para depuración o soporte sin una necesidad clara.",
+   "No realizar un análisis de riesgos formal de los puntos de recopilación de datos.",
+   "Almacenar PHI en búferes temporales no cifrados o no seguros."
+  ],
+  "faq": [
+   {
+    "q": "¿Cuál es el estándar de 'mínimo necesario' para los asociados comerciales?",
+    "a": "El estándar requiere que realice esfuerzos razonables para limitar el uso o la divulgación de PHI a lo mínimo necesario para lograr el propósito previsto del servicio proporcionado a la entidad cubierta."
+   },
+   {
+    "q": "¿Estamos obligados a documentar nuestras decisiones de minimización de datos?",
+    "a": "Sí, bajo la HIPAA Security Rule, debe documentar su evaluación de las especificaciones de implementación abordables. Si determina que un control específico es razonable y apropiado, documentarlo es esencial para demostrar el cumplimiento durante una auditoría."
+   }
+  ]
+ }
+}

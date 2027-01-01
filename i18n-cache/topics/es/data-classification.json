@@ -1,0 +1,29 @@
+{
+ "gdpr": {
+  "asking": "El revisor está evaluando su cumplimiento de los requisitos del GDPR para el tratamiento seguro de datos. Al preguntar sobre la clasificación de datos, busca evidencia de que usted ha identificado los tipos de datos personales que trata y ha aplicado medidas de seguridad adecuadas conforme al Article 32. Esto ayuda al cliente, como responsable del tratamiento, a verificar que usted, como encargado del tratamiento, cuenta con la madurez organizativa necesaria para mantener la seguridad, la integridad y la confidencialidad de sus datos. Es una comprobación fundamental para garantizar que gestiona el riesgo de manera eficaz y que puede mantener los registros de actividades de tratamiento exigidos por el reglamento.",
+  "requirement": "El GDPR Article 32 exige que los encargados del tratamiento apliquen medidas técnicas y organizativas adecuadas para garantizar un nivel de seguridad adecuado al riesgo. La clasificación de datos es un componente esencial de ello, ya que permite identificar qué datos requieren mayores niveles de protección, como el cifrado o la seudonimización. Además, el Article 30 exige que tanto los responsables como los encargados del tratamiento mantengan registros de las actividades de tratamiento. Un sistema de clasificación sólido respalda estos registros al categorizar los flujos de datos y los riesgos asociados. Los auditores y las autoridades de protección de datos buscan evidencia de que usted ha analizado los datos que trata y ha aplicado medidas de seguridad proporcionales a la sensibilidad y al perfil de riesgo de los datos personales implicados.",
+  "template": "En [Company Name], damos prioridad a la seguridad de los datos personales de acuerdo con el GDPR Article 32. Mantenemos un sistema interno de clasificación que categoriza los datos en función de su sensibilidad y del riesgo para los interesados. Esta clasificación está integrada en nuestros registros de actividades de tratamiento (ROPA). Aplicamos medidas técnicas como [Encryption/Pseudonymization] específicamente a los datos identificados como de mayor riesgo. Nuestro proceso de gestión del ciclo de vida de los datos garantiza que todos los datos se manejen, almacenen y eliminen de acuerdo con su clasificación. Probamos periódicamente la eficacia de estas medidas para garantizar que sigan siendo adecuadas a los riesgos asociados con nuestras actividades de tratamiento como encargado del tratamiento.",
+  "evidence": [
+   "Registros de actividades de tratamiento (ROPA)",
+   "Documento de medidas técnicas y organizativas (TOMs)",
+   "Informes de evaluación de impacto relativa a la protección de datos (DPIA)",
+   "Resultados de pruebas de seguridad (por ejemplo, pruebas de penetración)",
+   "Política de conservación y eliminación de datos"
+  ],
+  "mistakes": [
+   "Tratar todos los datos personales como si tuvieran el mismo perfil de riesgo.",
+   "No actualizar el ROPA cuando cambian las actividades de tratamiento de datos.",
+   "Aplicar medidas de seguridad sin considerar el riesgo específico para los interesados."
+  ],
+  "faq": [
+   {
+    "q": "¿El GDPR exige explícitamente la clasificación de datos?",
+    "a": "Aunque no se utiliza explícitamente el término 'clasificación de datos', es necesario realizar la evaluación de riesgos exigida por el Article 32. Clasificar los datos es una forma habitual de determinar las medidas técnicas y organizativas 'adecuadas'."
+   },
+   {
+    "q": "¿Cómo ayuda la clasificación con los registros del Article 30?",
+    "a": "Clasificar sus datos le permite ofrecer una descripción más precisa y estructurada de las categorías de datos personales que se tratan, lo cual es un requisito fundamental para mantener sus registros de actividades de tratamiento."
+   }
+  ]
+ }
+}

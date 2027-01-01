@@ -1,0 +1,29 @@
+{
+ "gdpr": {
+  "asking": "O GDPR Article 32 exige que controladores e operadores implementem medidas técnicas e organizacionais adequadas para garantir um nível de segurança apropriado ao risco. Os clientes perguntam sobre a criptografia de dados em repouso para verificar se você avaliou os riscos aos seus dados e tomou medidas para mitigá-los. Como o GDPR é baseado em princípios, não existe uma solução única para todos os casos. Os avaliadores querem ver que você considerou a criptografia como uma medida padrão para proteger a confidencialidade, a integridade e a disponibilidade dos dados pessoais e que possui um processo para testar a eficácia dessas medidas.",
+  "requirement": "O GDPR Article 32 menciona explicitamente a criptografia como exemplo de medida técnica adequada. O requisito não é apenas criptografar, mas manter um processo contínuo de avaliação e teste da eficácia das medidas de segurança. Você deve ser capaz de justificar sua escolha de criptografia com base nos riscos associados ao tratamento de dados pessoais. Isso inclui garantir que a criptografia seja robusta e que as chaves sejam gerenciadas de forma a impedir o acesso não autorizado. A organização deve documentar essas medidas e estar preparada para demonstrá-las a uma autoridade de controle ou a um cliente durante a análise de um acordo de processamento de dados.",
+  "template": "Mantemos um alto nível de segurança para dados pessoais implementando criptografia em repouso em todos os [storage systems, e.g., databases and object storage]. Usamos [encryption algorithm, e.g., AES-256] para garantir que os dados permaneçam ininteligíveis para partes não autorizadas. Em conformidade com o GDPR Article 32, avaliamos regularmente os riscos associados às nossas atividades de tratamento e testamos a eficácia das nossas medidas de segurança, incluindo nossas configurações de criptografia. Gerenciamos nossas chaves criptográficas por meio de [key management service], garantindo que o acesso seja restrito e registrado. Estamos comprometidos em manter a confidencialidade e a integridade dos dados pessoais que tratamos em nome dos nossos clientes.",
+  "evidence": [
+   "Registro das Atividades de Tratamento (ROPA)",
+   "Documento de Medidas Técnicas e Organizacionais (TOMs)",
+   "Logs de auditoria da configuração de criptografia",
+   "Relatório de avaliação de riscos para armazenamento de dados",
+   "Documentação de testes periódicos de segurança"
+  ],
+  "mistakes": [
+   "Afirmar que a criptografia torna os dados 'anônimos' (eles continuam pseudonimizados)",
+   "Deixar de explicar como a criptografia se encaixa na sua avaliação geral de riscos de segurança",
+   "Fornecer uma declaração genérica de que 'estamos em conformidade com o GDPR' sem detalhes técnicos"
+  ],
+  "faq": [
+   {
+    "q": "O GDPR determina padrões específicos de criptografia?",
+    "a": "Não. O GDPR Article 32 exige medidas 'apropriadas ao risco'. Selecionamos padrões de criptografia considerados as melhores práticas do setor para garantir o cumprimento das nossas obrigações de proteger os dados pessoais durante todo o seu ciclo de vida."
+   },
+   {
+    "q": "Como podemos verificar suas medidas de criptografia?",
+    "a": "Fornecemos nosso documento de Medidas Técnicas e Organizacionais (TOMs) como parte do nosso acordo de processamento de dados. Este documento descreve nossa arquitetura de segurança e as medidas que adotamos para garantir a segurança contínua dos seus dados."
+   }
+  ]
+ }
+}

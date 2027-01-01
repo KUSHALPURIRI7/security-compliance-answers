@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "En el contexto de una auditoría SOC 2, esta pregunta evalúa su cumplimiento de los criterios comunes relativos al acceso lógico. Un auditor o revisor está comprobando si su empresa ha implementado controles internos eficaces para garantizar que el acceso de los usuarios se revoque puntualmente tras la finalización de su relación laboral. Desean verificar que sus procesos de desaprovisionamiento no son solo políticas documentadas, sino actividades operativas ejecutadas de forma coherente. Una respuesta sólida demuestra que su empresa mantiene un registro de auditoría fiable de la eliminación de accesos, lo que prueba que se mitiga el riesgo de acceso no autorizado por parte de antiguo personal, respaldando así la integridad y seguridad generales del sistema durante todo el periodo de informe.",
+  "requirement": "Bajo SOC 2 CC6.2 y CC6.3, la organización debe demostrar un proceso eficaz para el desaprovisionamiento del acceso de los usuarios. El requisito se centra en la eliminación oportuna de credenciales y derechos de autorización para evitar el acceso no autorizado por parte de antiguo personal. Esto implica un flujo de trabajo formal en el que RR. HH. notifica a los equipos de TI o seguridad tras la finalización del contrato, lo que desencadena una revocación inmediata del acceso en todos los entornos de producción y sistemas internos. El proceso debe aplicarse de forma coherente para garantizar que los derechos de acceso sigan siendo acordes con el rol actual y el estado laboral del usuario. Los auditores buscan pruebas de que estos procedimientos no solo están diseñados para ser oportunos, sino que también funcionan de forma coherente según lo previsto durante todo el periodo de examen.",
+  "template": "Tras la finalización del contrato de un empleado o contratista, [Company Name] sigue un procedimiento de baja documentado. RR. HH. envía una solicitud de baja al equipo de TI a través de [tool], lo que desencadena la suspensión inmediata de todas las credenciales del sistema, incluyendo [SSO provider] y [production environment]. El acceso se revoca en un plazo de [timeframe] a partir de la fecha efectiva de finalización. Mantenemos un [registry] centralizado para realizar un seguimiento de la eliminación de accesos y realizamos revisiones periódicas del acceso de los usuarios con una [frequency] para garantizar que no queden cuentas huérfanas. Este proceso se valida mediante auditorías internas y revisiones de la dirección para garantizar el cumplimiento constante de nuestras políticas internas de control de acceso y los objetivos de seguridad de la organización.",
+  "evidence": [
+   "Política de baja documentada",
+   "Registros de tickets de finalización de contrato",
+   "Pruebas de desaprovisionamiento de cuentas",
+   "Registros de revisión de acceso",
+   "Registros de notificación de RR. HH. a TI"
+  ],
+  "mistakes": [
+   "No documentar la hora exacta del desaprovisionamiento",
+   "Depender de procesos manuales sin una lista de verificación central",
+   "Descuidar la revocación del acceso a herramientas SaaS secundarias"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo verifican la eficacia de su proceso de baja?",
+    "a": "Realizamos revisiones periódicas del acceso de los usuarios para comparar las listas de usuarios activos con los registros actuales de empleados. Cualquier discrepancia encontrada durante estas revisiones se investiga, se corrige y se documenta para garantizar que nuestros controles de acceso sigan siendo eficaces."
+   },
+   {
+    "q": "¿El proceso de baja está automatizado?",
+    "a": "Utilizamos flujos de trabajo automatizados para los proveedores de identidad principales para garantizar la suspensión inmediata del acceso, complementados con listas de verificación manuales para sistemas especializados que no admiten el desaprovisionamiento automatizado."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Para el cumplimiento de ISO/IEC 27001, esta pregunta aborda el requisito fundamental de mantener la seguridad de la información durante todo el ciclo de vida laboral. Un auditor busca pruebas de que su Sistema de Gestión de Seguridad de la Información (ISMS) incluye procedimientos sólidos para la finalización inmediata de los derechos de acceso y la recuperación de activos físicos y lógicos. Buscan confirmar que su empresa ha definido responsabilidades claras para que los departamentos de RR. HH. y TI sincronicen sus acciones cuando un empleado se marcha. Proporcionar un proceso claro y repetible demuestra que su empresa gestiona de forma proactiva los riesgos relacionados con el personal, garantizando que los derechos de acceso se revoquen de acuerdo con sus políticas de seguridad establecidas y su apetito de riesgo organizacional.",
+  "requirement": "ISO/IEC 27001:2022 requiere que las organizaciones gestionen la transición del acceso del personal como parte de su sistema de gestión de seguridad de la información. Según A.5.18, los derechos de acceso deben eliminarse tras la finalización del contrato. Además, A.5.11 enfatiza la devolución física y lógica de todos los activos corporativos, mientras que A.6.5 exige que las responsabilidades tras los cambios laborales estén claramente definidas. La organización debe garantizar que el acceso no solo se revoque, sino que todos los activos de información, incluidos hardware y software, se recuperen y aseguren. Este proceso debe integrarse en el ISMS más amplio para garantizar que los cambios en el estado laboral no creen vulnerabilidades o brechas en la protección de los activos de información.",
+  "template": "En [Company Name], gestionamos las transiciones de personal de acuerdo con nuestra política de seguridad interna. Tras la finalización del contrato, ejecutamos nuestra lista de verificación de baja, que exige la devolución de [hardware assets] y la revocación inmediata de todos los derechos de acceso al sistema. Verificamos la devolución de los activos y confirmamos el cierre de las cuentas en [system] en un plazo de [timeframe]. Los derechos de acceso se gestionan a través de [tool], garantizando que los permisos se ajusten o eliminen en consonancia con el cambio de rol o la salida del individuo. Todas las actividades se registran en nuestro [tracking system] para proporcionar un registro de auditoría para la verificación del cumplimiento y garantizar que no quede ningún acceso residual.",
+  "evidence": [
+   "Formularios de acuse de recibo de devolución de activos",
+   "Registros de la lista de verificación de baja",
+   "Registros de modificación de derechos de acceso",
+   "Correos electrónicos de notificación de cambios de personal",
+   "Registro de auditoría de cierre de cuentas"
+  ],
+  "mistakes": [
+   "Olvidar recoger los tokens o llaves de seguridad física",
+   "No actualizar el registro de activos tras la devolución",
+   "Aplicación incoherente de la baja para contratistas remotos"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se realiza el seguimiento de la devolución de activos?",
+    "a": "Mantenemos un inventario de activos que rastrea el ciclo de vida de todos los equipos emitidos por la empresa. Tras la finalización del contrato, la devolución de los artículos es firmada por el empleado y verificada por el departamento de TI."
+   },
+   {
+    "q": "¿Qué ocurre si un empleado cambia de rol en lugar de marcharse?",
+    "a": "Seguimos un proceso formal de cambio de empleo donde los derechos de acceso existentes se revisan y modifican para adaptarse al nuevo rol, garantizando que se mantenga el principio de menor privilegio."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el DPDP Act y sus reglas asociadas, esta consulta se centra en su obligación de implementar salvaguardas de seguridad razonables para proteger los datos personales. Un revisor o la Data Protection Board está evaluando si su empresa dispone de las medidas técnicas y organizativas necesarias para evitar el acceso no autorizado a los datos personales que contienen sus sistemas. Desean garantizar que el acceso se finalice inmediatamente tras el cese de la relación laboral para evitar posibles brechas de datos o procesamiento no autorizado. Una respuesta sólida indica que su empresa prioriza la protección de los datos personales, minimizando así el riesgo de responsabilidad y garantizando el cumplimiento del deber legal de proteger la integridad de los datos.",
+  "requirement": "Las DPDP Rules, 2025, específicamente Rule 6, exigen que las organizaciones implementen salvaguardas de seguridad razonables para proteger los datos personales. Esto incluye mecanismos sólidos de control de acceso para garantizar que solo el personal autorizado tenga acceso a los datos. Cuando un empleado se marcha, la organización debe garantizar que su acceso a los datos personales se finalice inmediatamente para evitar el procesamiento no autorizado o la fuga de datos. Aunque las disposiciones específicas forman parte de un mandato de seguridad más amplio, la intención es mantener la integridad y confidencialidad de los datos personales durante todo su ciclo de vida. Las organizaciones deben mantener registros y supervisión adecuados para demostrar que los controles de acceso siguen siendo eficaces y que el acceso a los datos se limita únicamente a personas autorizadas.",
+  "template": "Para proteger los datos personales, [Company Name] aplica políticas estrictas de control de acceso. Tras la conclusión de un contrato laboral, revocamos inmediatamente el acceso del individuo a todos los sistemas que contienen datos personales. Esto se gestiona a través de [tool], que centraliza nuestra gestión de identidades. Mantenemos registros de todos los cambios de acceso para garantizar el cumplimiento de nuestras salvaguardas de seguridad. El acceso se concede según la necesidad de conocer, y tras la salida, todos los derechos administrativos o de nivel de usuario se finalizan. Nos comprometemos a mantener estas medidas de seguridad de acuerdo con las DPDP Rules, 2025, garantizando que los datos personales estén protegidos contra el acceso y procesamiento no autorizados en todo momento.",
+  "evidence": [
+   "Documentación de la política de control de acceso",
+   "Registros del sistema que muestran la suspensión de cuentas",
+   "Registros de finalización de contrato de personal",
+   "Procedimientos documentados de revisión de acceso",
+   "Pruebas de formación en concienciación sobre seguridad"
+  ],
+  "mistakes": [
+   "Retrasar la suspensión de la cuenta hasta el final de la jornada laboral",
+   "Permitir cuentas compartidas que persisten tras la salida del empleado",
+   "No auditar los registros de acceso en busca de acceso no autorizado a datos"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo garantizan que los registros se conserven durante el periodo requerido?",
+    "a": "Mantenemos registros de auditoría de todos los cambios de acceso y de cuenta durante un mínimo de un año, tal como exigen nuestras políticas internas de retención de datos y las DPDP Rules."
+   },
+   {
+    "q": "¿Sus salvaguardas de seguridad se actualizan regularmente?",
+    "a": "Sí, realizamos revisiones periódicas de nuestras salvaguardas de seguridad y configuraciones de control de acceso para garantizar que sigan siendo eficaces frente a los riesgos cambiantes para los datos personales."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Bajo el GDPR, esta pregunta se centra en su rol como procesador de datos y su obligación de garantizar la seguridad del procesamiento según lo requerido por el Article 32. El delegado de protección de datos de un cliente de la UE está evaluando si sus medidas técnicas son suficientes para evitar el acceso no autorizado a los datos personales. Buscan pruebas de que usted tiene un proceso de baja formal y rápido para garantizar que los antiguos empleados ya no tengan la capacidad de acceder, procesar o exponer datos sensibles. Una respuesta sólida proporciona al cliente la seguridad de que usted está cumpliendo con sus deberes contractuales y reglamentarios para proteger a sus interesados de los riesgos de acceso no autorizado.",
+  "requirement": "El GDPR Article 32 requiere la implementación de medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye la capacidad de garantizar la confidencialidad e integridad continuas de los sistemas de procesamiento. Eliminar el acceso a los empleados que se marchan es una medida organizativa fundamental para evitar el acceso no autorizado a los datos personales. La organización debe demostrar que tiene un proceso sistemático para el desaprovisionamiento de usuarios y que estas medidas se prueban regularmente para verificar su eficacia. Al garantizar que el acceso se revoque puntualmente, la organización mitiga el riesgo de brechas de datos y demuestra su compromiso con la seguridad del procesamiento según lo exigido por el reglamento.",
+  "template": "En [Company Name], tratamos la seguridad de los datos personales como una prioridad. En línea con nuestras medidas organizativas bajo el GDPR, hemos establecido un proceso de baja obligatorio. Cuando un empleado se marcha, su acceso a todos los sistemas que procesan datos personales es revocado inmediatamente por nuestro equipo de TI. Utilizamos [tool] para gestionar el acceso y garantizar que no queden cuentas huérfanas. Estos procesos están sujetos a pruebas periódicas y revisiones internas para confirmar su eficacia. Mantenemos documentación de estos procedimientos para demostrar nuestro cumplimiento de los requisitos de seguridad y garantizar que solo el personal autorizado tenga acceso a los datos personales que procesamos.",
+  "evidence": [
+   "Política de control de acceso documentada",
+   "Registros de desaprovisionamiento de cuentas",
+   "Informes de auditoría interna sobre controles de acceso",
+   "Pruebas de pruebas de seguridad periódicas",
+   "Lista de verificación de baja de empleados"
+  ],
+  "mistakes": [
+   "Depender de la comunicación informal o verbal para la finalización del contrato",
+   "No auditar el acceso al almacenamiento en la nube",
+   "Descuidar la eliminación del acceso a integraciones de terceros"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo definen las medidas de seguridad 'apropiadas'?",
+    "a": "Evaluamos los riesgos para los datos personales en función de la naturaleza, el alcance y el contexto del procesamiento. Nuestros controles de acceso están diseñados para mitigar los riesgos identificados, garantizando la confidencialidad e integridad."
+   },
+   {
+    "q": "¿Prueban la eficacia de su control de acceso?",
+    "a": "Sí, realizamos evaluaciones de seguridad periódicas y auditorías internas para probar la eficacia de nuestras medidas técnicas y organizativas, incluida la gestión del acceso de los usuarios."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Dentro del marco HIPAA, esta pregunta aborda el requisito específico de los procedimientos de finalización de contrato para asegurar la Información de Salud Protegida (PHI). El responsable de cumplimiento de un cliente del sector sanitario está verificando que usted ha implementado medidas abordables para garantizar que el acceso a la PHI electrónica se deshabilite inmediatamente cuando un miembro del personal abandona la organización. Están evaluando su capacidad para evitar que personas no autorizadas vean o modifiquen datos de salud sensibles, lo cual es crítico para mantener la confidencialidad del paciente. Una respuesta sólida demuestra que sus procedimientos de finalización son eficaces, están bien documentados y se aplican estrictamente, proporcionando la seguridad de que usted está salvaguardando la información del paciente de acuerdo con las normas federales de seguridad.",
+  "requirement": "La HIPAA Security Rule, específicamente 45 CFR 164.308(a)(3)(ii)(C), requiere la implementación de procedimientos para finalizar el acceso a la ePHI cuando finaliza el empleo u otros acuerdos. Esta es una especificación de implementación abordable, lo que significa que la organización debe evaluar si es razonable y apropiado implementarla. Dada la sensibilidad de la ePHI, es una práctica estándar implementar procedimientos de finalización sólidos. Esto implica garantizar que todo acceso lógico a los sistemas que contienen ePHI se elimine inmediatamente tras la finalización de la relación laboral. La organización debe documentar estos procedimientos y mantener registros que demuestren que el acceso se finalizó con éxito para cumplir con las normas de seguridad de HIPAA.",
+  "template": "Para los sistemas que contienen ePHI, [Company Name] sigue estrictos procedimientos de finalización para garantizar la seguridad de la información de salud. Tras la finalización del periodo de un empleado, ejecutamos un flujo de trabajo de baja formal que incluye la revocación inmediata de todas las credenciales para los sistemas que almacenan o procesan ePHI. Este proceso está documentado en nuestro [policy manual] y verificado a través de nuestro [tracking system]. Nos aseguramos de que el acceso se finalice puntualmente para evitar cualquier exposición no autorizada de ePHI. Todas las actividades de desaprovisionamiento se registran y revisan para mantener el cumplimiento de nuestras políticas internas de seguridad HIPAA y garantizar la protección continua de los datos de salud.",
+  "evidence": [
+   "Procedimientos de finalización documentados",
+   "Registros de revocación de acceso para sistemas de ePHI",
+   "Listas de verificación de baja firmadas",
+   "Informes de auditoría de cumplimiento de HIPAA interna",
+   "Registros de revisión de acceso para ePHI"
+  ],
+  "mistakes": [
+   "No documentar la justificación de los procedimientos de finalización",
+   "Dejar el acceso activo durante un periodo de preaviso sin supervisión",
+   "Ignorar la eliminación de acceso para contratistas con acceso al sistema"
+  ],
+  "faq": [
+   {
+    "q": "¿Es obligatorio el procedimiento de finalización bajo HIPAA?",
+    "a": "Los procedimientos de finalización son una especificación de implementación abordable. Hemos determinado que son necesarios y apropiados para nuestro entorno con el fin de proteger la ePHI del acceso no autorizado."
+   },
+   {
+    "q": "¿Cómo garantizan que no se acceda a ninguna ePHI tras la salida?",
+    "a": "Utilizamos herramientas de gestión de identidad y acceso para garantizar la revocación inmediata. También realizamos auditorías periódicas de los registros de acceso para verificar que ningún antiguo empleado ha accedido a nuestros sistemas."
+   }
+  ]
+ }
+}

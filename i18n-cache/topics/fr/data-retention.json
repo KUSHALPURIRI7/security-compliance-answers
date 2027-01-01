@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Les auditeurs et les clients veulent savoir comment vous vous assurez que les données confidentielles des clients ne sont pas conservées indéfiniment. Ils recherchent des éléments prouvant que vos pratiques de conservation correspondent aux finalités professionnelles que vous avez déclarées et à vos engagements de confidentialité. Cette question vise à vérifier que vous disposez de politiques définies, documentées et appliquées régissant le cycle de vie des données, afin de garantir leur destruction lorsqu’elles ne sont plus nécessaires pour répondre à des exigences opérationnelles ou légales.",
+  "requirement": "Selon les SOC 2 Trust Services Criteria, en particulier C1.1, les organisations doivent identifier et conserver les informations confidentielles afin de respecter leurs engagements de confidentialité. SOC 2 n’impose pas de durées de conservation précises, mais exige que vos contrôles de conservation soient conçus de manière adéquate et fonctionnent efficacement pour respecter les engagements pris envers les clients dans vos contrats de service. Vous devez démontrer que vous disposez d’une politique de conservation définie, que cette politique est communiquée au personnel concerné et que des contrôles techniques, tels que des scripts de suppression automatisée ou des configurations de bases de données, sont en place pour garantir la suppression des données conformément aux calendriers définis.",
+  "template": "Conformément à notre politique de conservation et d’élimination des données, [Company Name] conserve les données des clients uniquement aussi longtemps que nécessaire pour fournir les services définis dans nos contrats clients. À la résiliation du contrat ou à la suite d’une demande formelle de suppression, nous lançons les processus de suppression des données dans un délai de [number] jours. Nous utilisons [tool] pour automatiser la suppression des données de nos bases de données de production et de nos sauvegardes. Les durées de conservation sont réexaminées [frequency] afin de garantir leur adéquation avec nos engagements de confidentialité et nos besoins opérationnels.",
+  "evidence": [
+   "Politique de conservation et d’élimination des données",
+   "Configuration des scripts de suppression automatisée",
+   "Clause de l’accord de niveau de service (SLA)",
+   "Journaux de destruction des données",
+   "Dossiers de formation des employés sur le traitement des données"
+  ],
+  "mistakes": [
+   "Déclarer une conservation indéfinie sans justification professionnelle.",
+   "Ne pas aligner la politique de conservation sur la mise en œuvre technique réelle.",
+   "Omettre la procédure de traitement des données à la résiliation du contrat."
+  ],
+  "faq": [
+   {
+    "q": "SOC 2 exige-t-il des durées de conservation précises ?",
+    "a": "Non. SOC 2 s’attache à déterminer si vos contrôles sont conçus pour respecter les engagements que vous avez déclarés. Vous devez définir vos propres durées de conservation en fonction des besoins de l’entreprise et des obligations légales, puis démontrer que vous les appliquez de manière constante."
+   },
+   {
+    "q": "Comment prouver que mes contrôles de conservation fonctionnent ?",
+    "a": "Fournissez la documentation de votre politique ainsi que des éléments de preuve techniques, tels que les journaux des tâches de suppression automatisée ou les paramètres de base de données qui imposent les durées de conservation, montrant à l’auditeur que les données sont supprimées comme prévu."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Les évaluateurs vérifient votre conformité au système de management de la sécurité de l’information (ISMS) en ce qui concerne le cycle de vie des enregistrements. Ils veulent confirmer que vous avez établi des processus pour protéger les informations et les supprimer en temps voulu. Il s’agit d’une vérification courante visant à s’assurer que vous n’accumulez pas de données inutiles, ce qui augmenterait votre niveau de risque de sécurité et l’impact potentiel d’une violation.",
+  "requirement": "ISO/IEC 27001:2022 exige que vous gériez le cycle de vie des informations en fonction de leur classification et de leur valeur pour l’entreprise. A.5.33 (Protection des enregistrements) exige que les enregistrements soient protégés contre la perte, la destruction et l’accès non autorisé, tandis que A.8.10 (Suppression des informations) impose la suppression des informations lorsqu’elles ne sont plus nécessaires. Vous devez définir formellement ces exigences dans la documentation de votre ISMS et dans votre déclaration d’applicabilité. L’objectif est de garantir que les données ne sont conservées qu’aussi longtemps que nécessaire pour les besoins de l’entreprise et le respect des obligations légales, avec des procédures claires pour la destruction sécurisée des actifs numériques à la fin de ce cycle de vie.",
+  "template": "Conformément à notre ISMS, [Company Name] tient à jour un calendrier formel de conservation des données aligné sur ISO/IEC 27001:2022 A.8.10. Les données des clients sont conservées pendant toute la durée de l’abonnement actif, puis pendant [number] jours supplémentaires à des fins de récupération. Nous appliquons [method] pour garantir la suppression sécurisée des données à l’expiration de la période de conservation. Nos paramètres de conservation sont gérés au moyen de [system/tool] et audités [frequency] afin de garantir le respect continu de nos politiques internes de sécurité de l’information.",
+  "evidence": [
+   "Politique de classification et de conservation des informations",
+   "Déclaration d’applicabilité (SoA)",
+   "Document décrivant la procédure d’élimination sécurisée",
+   "Rapport d’audit interne sur la suppression des données",
+   "Captures d’écran de la configuration du système"
+  ],
+  "mistakes": [
+   "Absence de calendrier de conservation défini dans l’ISMS.",
+   "Application incohérente des politiques de suppression entre les environnements.",
+   "Absence de documentation justifiant certaines durées de conservation."
+  ],
+  "faq": [
+   {
+    "q": "Quel est le lien entre ISO 27001 et la conservation des données ?",
+    "a": "ISO 27001 vous impose de définir, documenter et mettre en œuvre des contrôles pour protéger et supprimer les enregistrements. Vous devez justifier vos durées de conservation dans le cadre de votre évaluation des risques et des processus de votre ISMS."
+   },
+   {
+    "q": "Quels éléments de preuve sont nécessaires pour un audit ?",
+    "a": "Vous devez disposer de votre politique de conservation, de preuves que cette politique a été communiquée et de preuves techniques montrant que vos systèmes sont configurés pour supprimer les données conformément à cette politique."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Les autorités de régulation indiennes et les grandes entreprises clientes évaluent votre degré de préparation au DPDP Act et aux DPDP Rules. Ils veulent connaître le mécanisme par lequel vous respectez le « droit à l’effacement » et la manière dont vous gérez le cycle de vie des données personnelles. Cela est essentiel pour garantir que vous ne stockez pas les données au-delà de la durée nécessaire à la finalité pour laquelle elles ont été collectées, comme l’exige le cadre réglementaire en évolution en Inde.",
+  "requirement": "Le DPDP Act, 2023, Section 8(7) exige que vous effaciez les données personnelles une fois la finalité du traitement remplie ou en cas de retrait du consentement, sauf si la loi impose leur conservation. En outre, les DPDP Rules, 2025, Rule 8 fournissent des indications précises sur la conservation et l’effacement, notamment des exigences relatives à la conservation de certains journaux. En tant que sous-traitant, vous devez vous assurer que vos systèmes permettent de traiter les demandes d’effacement du responsable du traitement. Vous devez être en mesure de démontrer que votre gestion du cycle de vie des données est prête à respecter ces obligations avant l’échéance du 13 mai 2027, en veillant à ce que les données des utilisateurs inactifs soient supprimées comme requis.",
+  "template": "Dans le cadre de notre préparation au DPDP Act, [Company Name] a mis en œuvre un processus de gestion du cycle de vie des données afin d’assurer la conformité à Section 8(7). Nous conservons les données personnelles uniquement pendant la durée nécessaire à la finalité du service. En cas de retrait du consentement ou de résiliation du contrat, nous déclenchons des processus d’effacement dans un délai de [number] jours. Nous conservons les journaux d’audit conformément à Rule 8 des DPDP Rules, 2025. Notre [tool] garantit que les données personnelles sont systématiquement identifiées et supprimées, empêchant ainsi le stockage non autorisé à long terme des informations des utilisateurs.",
+  "evidence": [
+   "Modèles d’accords de traitement des données (DPA)",
+   "Journal des mises à jour de la politique de confidentialité",
+   "Registre des activités de traitement (ROPA)",
+   "Conception du système pour les demandes d’effacement",
+   "Documentation de la politique de minimisation des données"
+  ],
+  "mistakes": [
+   "Déclarer une conformité totale aux règles de 2025 avant qu’elles ne soient pleinement applicables.",
+   "Ignorer l’obligation d’informer les sous-traitants ultérieurs qu’ils doivent effacer les données.",
+   "Ne pas conserver les journaux requis relatifs à l’effacement des données."
+  ],
+  "faq": [
+   {
+    "q": "Quel est l’objectif principal des règles de conservation du DPDP ?",
+    "a": "L’objectif est de garantir que les données ne sont pas stockées indéfiniment. Vous devez effacer les données personnelles une fois que la finalité initiale de leur collecte est remplie ou que le consentement est retiré."
+   },
+   {
+    "q": "Le DPDP impose-t-il des durées de conservation précises ?",
+    "a": "Oui, pour certains journaux et enregistrements, les DPDP Rules, 2025 imposent des durées minimales de conservation. Sinon, la conservation doit être limitée à la finalité du traitement."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Les clients de l’UE exigent l’assurance que vous respectez le principe de limitation de la conservation. Ils doivent savoir que vous ne conservez pas les données personnelles sous une forme permettant l’identification des personnes concernées plus longtemps que nécessaire au regard des finalités pour lesquelles elles sont traitées. Il s’agit d’une exigence fondamentale pour démontrer la responsabilité et la minimisation des données au regard du droit européen de la protection des données.",
+  "requirement": "Selon GDPR Article 5, vous devez respecter le principe de limitation de la conservation et veiller à ce que les données ne soient conservées qu’aussi longtemps que nécessaire. En outre, Article 30 exige que vous teniez des registres détaillés de vos activités de traitement, qui doivent inclure les délais d’effacement des différentes catégories de données. En tant que sous-traitant, vous devez disposer des capacités techniques nécessaires pour répondre aux demandes d’effacement de vos responsables du traitement. Vous devez documenter vos durées de conservation et démontrer qu’elles sont justifiées par les finalités précises du traitement, en veillant à ce que les données soient supprimées de manière sécurisée et en temps voulu.",
+  "template": "Conformément à GDPR Article 5, [Company Name] applique des principes stricts de limitation de la conservation. Nous conservons les données personnelles des clients uniquement pendant la durée du contrat de service. À l’expiration du contrat, nous accordons un délai de grâce de [number] jours avant la suppression définitive. Nous tenons des registres des activités de traitement conformément à Article 30, dans lesquels nos calendriers de conservation sont documentés. Notre [tool] nous permet d’automatiser la suppression des données, afin de respecter nos obligations envers nos responsables du traitement d’effacer ou de restituer les données personnelles sur demande.",
+  "evidence": [
+   "Registre des activités de traitement (ROPA)",
+   "Calendrier de conservation des données",
+   "Accord de traitement des données (DPA)",
+   "Documentation du processus de suppression automatisée",
+   "Analyse d’impact relative à la protection des données"
+  ],
+  "mistakes": [
+   "Conserver les données indéfiniment « au cas où ».",
+   "Ne pas fournir de calendrier de conservation clair aux responsables du traitement.",
+   "Ne pas disposer de mécanisme permettant de répondre aux demandes de suppression des personnes concernées."
+  ],
+  "faq": [
+   {
+    "q": "Que dit le GDPR au sujet de la conservation ?",
+    "a": "Le GDPR impose la « limitation de la conservation », ce qui signifie que vous ne pouvez pas conserver des données personnelles plus longtemps que nécessaire au regard de la finalité pour laquelle elles ont été collectées."
+   },
+   {
+    "q": "Dois-je documenter les durées de conservation ?",
+    "a": "Oui, Article 30 exige que les sous-traitants tiennent des registres des activités de traitement, qui doivent inclure les délais d’effacement des différentes catégories de données."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Les clients du secteur de la santé doivent s’assurer que leurs associés commerciaux respectent la règle de sécurité HIPAA. Ils s’intéressent en particulier à la manière dont vous gérez la conservation de la documentation et des informations de santé protégées (PHI) que vous traitez. Comme vous êtes une extension de leur programme de conformité, ils doivent vérifier que vos pratiques relatives au cycle de vie des données ne les exposent pas à des risques inutiles et ne violent pas les exigences réglementaires en matière de conservation des enregistrements.",
+  "requirement": "Selon 45 CFR 164.316(b)(2)(i), vous devez conserver la documentation de vos politiques et procédures de sécurité pendant 6 ans à compter de la date de leur création ou de la date à laquelle elles étaient en vigueur pour la dernière fois. Bien que HIPAA ne fixe pas de durée de conservation précise pour les PHI elles-mêmes, vous devez veiller à ce que vos pratiques de conservation soient raisonnables et appropriées dans le cadre de votre processus de gestion de la sécurité. Vous devez documenter vos décisions concernant la conservation des données dans votre plan de gestion des risques et veiller à ce que vos contrôles techniques répondent efficacement à ces exigences, en empêchant tout accès non autorisé aux PHI ou leur perte accidentelle.",
+  "template": "En tant qu’associé commercial, [Company Name] conserve la documentation de nos politiques de sécurité pendant 6 ans, conformément à 45 CFR 164.316(b)(2)(i). Concernant les PHI des clients, nous conservons les données pendant la période stipulée dans notre accord d’associé commercial (BAA). Nous utilisons [tool] pour gérer le cycle de vie des PHI, en veillant à ce que les données soient protégées et supprimées de manière sécurisée à la fin de l’accord. Nos décisions de conservation sont documentées dans notre plan de gestion de la sécurité, qui est réexaminé [frequency] afin de garantir qu’il reste raisonnable et approprié à notre environnement.",
+  "evidence": [
+   "Accord d’associé commercial (BAA)",
+   "Documentation des politiques de sécurité (conservée 6 ans)",
+   "Plan de gestion des risques",
+   "Politique d’élimination des données",
+   "Journaux d’audit des opérations de suppression des données"
+  ],
+  "mistakes": [
+   "Confondre la règle de conservation de la documentation pendant 6 ans avec la durée de conservation des PHI.",
+   "Ne pas signer de BAA précisant les obligations de conservation et d’élimination.",
+   "Négliger de documenter les raisons des durées de conservation dans l’évaluation des risques."
+  ],
+  "faq": [
+   {
+    "q": "HIPAA m’oblige-t-il à conserver les PHI pendant 6 ans ?",
+    "a": "Non. L’obligation de 6 ans s’applique à votre documentation de sécurité, telle que les politiques et les procédures. La conservation des PHI doit être définie par votre BAA et par vos besoins professionnels."
+   },
+   {
+    "q": "Quels sont les éléments de preuve les plus importants pour HIPAA ?",
+    "a": "Les éléments de preuve les plus importants sont votre accord d’associé commercial signé et vos politiques de sécurité documentées, qui doivent être conservés pendant au moins 6 ans."
+   }
+  ]
+ }
+}

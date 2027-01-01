@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "En el contexto de una auditoría SOC 2, esta pregunta evalúa el cumplimiento de su empresa con los Trust Services Criteria relacionados con el acceso lógico, específicamente cómo mitigan las amenazas externas a su entorno de producción. Un revisor está evaluando si sus controles están diseñados adecuadamente para prevenir el ingreso no autorizado, garantizando al mismo tiempo que los datos permanezcan protegidos durante la transmisión y las sesiones remotas. Desean ver evidencia documentada de que su empresa aplica una autenticación estricta, como la autenticación de múltiples factores (MFA), y túneles cifrados seguros para todas las conexiones remotas. Una respuesta sólida demuestra que sus controles de acceso remoto no son solo políticas en papel, sino que operan de manera consistente y efectiva para mantener la confidencialidad e integridad del sistema durante todo el período de auditoría.",
+  "requirement": "La organización debe implementar controles de acceso lógico para mitigar las amenazas provenientes de entornos externos, cumpliendo con el CC6.6 (Protección contra amenazas de acceso externo). Esto implica aplicar protocolos de transmisión seguros y mecanismos de autenticación para proteger los datos en movimiento, alineándose con el CC6.7 (Protección de datos en transmisión, movimiento y eliminación). Los auditores evalúan si el diseño de estos controles restringe efectivamente el acceso solo a usuarios autorizados, asegurando que las conexiones remotas no eludan los límites de seguridad internos. Su empresa debe demostrar que el acceso remoto está restringido a sesiones autenticadas, generalmente a través de túneles cifrados, y que estos controles se monitorean constantemente para prevenir el acceso no autorizado al entorno del sistema.",
+  "template": "Todo acceso remoto a los sistemas de [Company name] se enruta a través de una solución segura y cifrada de [VPN or Zero-Trust Access]. Aplicamos la autenticación de múltiples factores (MFA) para cada sesión remota. El acceso se otorga basándose en el principio de menor privilegio, y todos los endpoints remotos deben cumplir con nuestra línea base de seguridad mínima, incluyendo [disk encryption] y [endpoint protection software]. Revisamos los registros de acceso [frequency] para asegurar que solo el personal autorizado interactúe con nuestro entorno de producción.",
+  "evidence": [
+   "Política de acceso remoto",
+   "Capturas de pantalla de la configuración de VPN/Zero-Trust",
+   "Registros de aplicación de MFA",
+   "Documentación de la línea base de seguridad de endpoints",
+   "Registros de revisión de acceso"
+  ],
+  "mistakes": [
+   "No mencionar cómo se asegura la transmisión.",
+   "Describir herramientas sin explicar la política de control de acceso.",
+   "Omitir evidencia de revisiones periódicas de acceso."
+  ],
+  "faq": [
+   {
+    "q": "¿Realizan revisiones periódicas del acceso remoto?",
+    "a": "Sí, realizamos revisiones de acceso con una frecuencia de [frequency] para confirmar que los permisos de acceso remoto sigan siendo apropiados para la función laboral de cada usuario y que se haya revocado el acceso a los empleados que han dejado la empresa."
+   },
+   {
+    "q": "¿Es obligatorio el MFA para todas las conexiones remotas?",
+    "a": "Sí, la autenticación de múltiples factores se aplica a todo acceso remoto a nuestros sistemas de producción, asegurando que verifiquemos la identidad del usuario antes de establecer una sesión."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Para un SGSI bajo ISO 27001, esta pregunta indaga sobre su capacidad para gestionar los riesgos asociados con el trabajo remoto y la seguridad de los dispositivos endpoint de los usuarios. Un auditor está verificando que su empresa haya establecido, implementado y mantenido un enfoque sistemático para asegurar el acceso remoto como parte de su plan de tratamiento de riesgos más amplio. Buscan evidencia de que han definido requisitos de seguridad para el acceso remoto, incluyendo conectividad segura y endurecimiento (hardening) de endpoints, para prevenir el acceso no autorizado a sus activos de información. Una buena respuesta demuestra que han integrado estas medidas técnicas en su sistema de gestión, asegurando que el acceso remoto permanezca alineado con las políticas de seguridad y el apetito de riesgo de su organización.",
+  "requirement": "Bajo la norma ISO/IEC 27001:2022, el acceso remoto se aborda a través de los controles A.6.7 (Trabajo remoto) y A.8.1 (Dispositivos endpoint de usuario). La organización debe definir e implementar medidas para asegurar el entorno de trabajo remoto, garantizando que la información a la que se accede de forma remota permanezca protegida. Esto incluye gestionar la seguridad de los dispositivos endpoint utilizados para el trabajo remoto, asegurando que estén configurados según los estándares corporativos y protegidos contra el acceso no autorizado. Los controles deben abarcar medidas de seguridad físicas y lógicas que reflejen los riesgos asociados con los entornos remotos, asegurando que las prácticas de trabajo remoto no comprometan la confidencialidad, integridad o disponibilidad de los activos de información de la organización.",
+  "template": "Hemos establecido una política de trabajo remoto que exige el uso de dispositivos seguros y gestionados por la empresa para todo acceso remoto. Según nuestros requisitos A.8.1, todos los endpoints están equipados con [security controls] y están sujetos a la supervisión de [management software]. Las conexiones remotas se establecen a través de [secure gateway], lo cual requiere [MFA]. Proporcionamos capacitación al personal sobre el uso seguro de estos dispositivos en ubicaciones remotas, tal como se describe en nuestros procedimientos A.6.7, para asegurar la protección de los activos de información fuera del perímetro de la oficina.",
+  "evidence": [
+   "Política de trabajo remoto",
+   "Estándar de endurecimiento de dispositivos endpoint",
+   "Configuración de gestión de dispositivos (MDM)",
+   "Registros de capacitación en acceso remoto",
+   "Registros de control de acceso"
+  ],
+  "mistakes": [
+   "Ignorar los requisitos de seguridad para el dispositivo endpoint en sí mismo.",
+   "Confundir el acceso remoto con las políticas generales de acceso de usuario.",
+   "No documentar los procedimientos de trabajo remoto."
+  ],
+  "faq": [
+   {
+    "q": "¿Se permiten dispositivos personales para el trabajo remoto?",
+    "a": "No, prohibimos estrictamente el uso de dispositivos personales para acceder a los sistemas de producción. Todo trabajo remoto debe realizarse en dispositivos emitidos por la empresa que cumplan con nuestros estándares de endurecimiento de seguridad."
+   },
+   {
+    "q": "¿Cómo gestionan la seguridad de los endpoints remotos?",
+    "a": "Utilizamos la gestión de dispositivos móviles (MDM) para aplicar configuraciones de seguridad, como el cifrado de disco y actualizaciones automáticas, en todas las computadoras portátiles emitidas por la empresa utilizadas para el trabajo remoto."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el DPDP Act, esta pregunta aborda la obligación de su organización de implementar salvaguardas de seguridad razonables para proteger los datos personales contra el acceso o procesamiento no autorizado. Un revisor o regulador está evaluando si su arquitectura de acceso remoto es lo suficientemente robusta para prevenir brechas de datos que podrían causar daños significativos a las personas. Desean saber si han implementado medidas técnicas y organizativas adecuadas para asegurar el entorno digital donde se accede a los datos personales de forma remota. Una respuesta exitosa demuestra que su postura de seguridad es proporcional a la sensibilidad de los datos manejados, asegurando que el acceso remoto esté estrictamente controlado y monitoreado para cumplir con los requisitos legales.",
+  "requirement": "Las DPDP Rules, 2025, Rule 6 (Salvaguardas de seguridad razonables) exigen que las organizaciones implementen medidas técnicas y organizativas robustas para proteger los datos personales. Para el acceso remoto, esto incluye la implementación de control de acceso, cifrado y monitoreo. Las organizaciones deben asegurar que los datos a los que se accede de forma remota estén protegidos contra el procesamiento no autorizado. Si bien estas reglas formalizan los requisitos, el enfoque está en mantener la integridad y confidencialidad de los datos personales a través de salvaguardas técnicas. Su empresa debe estar preparada para demostrar que el acceso remoto se gestiona con controles de seguridad que previenen la fuga de datos y permiten la retención de registros, asegurando que todo acceso a sistemas que contengan datos personales esté documentado y revisado.",
+  "template": "Para asegurar el cumplimiento con la Rule 6, implementamos [encryption] para todos los datos en tránsito durante las sesiones remotas. El acceso se gestiona a través de [identity provider] con MFA obligatorio. Mantenemos registros detallados de todos los intentos de acceso remoto, los cuales se revisan [frequency] para detectar posibles anomalías. Nuestra política de acceso remoto exige que los empleados sigan prácticas seguras de manejo de datos, y utilizamos [technology] para prevenir la exfiltración no autorizada de datos. Estamos comprometidos a mantener estas salvaguardas de seguridad para proteger los datos personales procesados a través de nuestros sistemas.",
+  "evidence": [
+   "Política de seguridad de la información (alineada con la Rule 6)",
+   "Registros de control de acceso",
+   "Documentación de configuración de cifrado",
+   "Política de retención y registro de datos",
+   "Informes de auditoría de acceso remoto"
+  ],
+  "mistakes": [
+   "Reclamar el cumplimiento total antes de la fecha de entrada en vigor.",
+   "No mencionar la retención de registros para el monitoreo de seguridad.",
+   "Descuidar el cifrado para la transmisión remota."
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo manejan la retención de registros para el acceso remoto?",
+    "a": "Mantenemos registros completos de todas las actividades de acceso remoto y procesamiento de datos. De acuerdo con las mejores prácticas y las expectativas regulatorias, conservamos estos registros durante al menos un año."
+   },
+   {
+    "q": "¿Qué salvaguardas existen para los datos a los que se accede de forma remota?",
+    "a": "Utilizamos cifrado para todas las transmisiones de datos remotas e implementamos controles de acceso estrictos para asegurar que solo el personal autorizado pueda acceder a los datos personales procesados dentro de nuestros sistemas."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "En un contexto de GDPR, donde su empresa actúa como procesador para un controlador de la UE, esta pregunta evalúa su cumplimiento con el requisito de garantizar un nivel de seguridad adecuado al riesgo del procesamiento. Un delegado de protección de datos busca garantías de que sus mecanismos de acceso remoto protejan la confidencialidad, integridad y disponibilidad de los datos personales. Desean ver que han implementado medidas técnicas de vanguardia, como VPNs seguras y una gestión de identidad sólida, para prevenir el acceso remoto no autorizado a los datos del controlador. Una respuesta de alta calidad demuestra su compromiso con la protección de datos desde el diseño, minimizando efectivamente el riesgo de procesamiento no autorizado durante las operaciones remotas.",
+  "requirement": "El GDPR Article 32 (Seguridad del tratamiento) requiere la implementación de medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Al proporcionar acceso remoto, esto incluye asegurar la confidencialidad, integridad y disponibilidad continuas de los sistemas y servicios. Su empresa debe demostrar que ha evaluado los riesgos asociados con el acceso remoto y ha implementado medidas como cifrado, autenticación sólida y pruebas de efectividad de seguridad. El enfoque está en la protección de los datos personales contra el acceso no autorizado o la pérdida accidental, asegurando que los entornos de trabajo remoto no se conviertan en un eslabón débil en la estrategia general de protección de datos.",
+  "template": "Protegemos el acceso remoto a través de [encryption protocols] y la [multi-factor authentication] obligatoria. Realizamos evaluaciones de riesgo periódicas para asegurar que nuestras medidas de acceso remoto sigan siendo apropiadas para los riesgos identificados, según lo requerido por el Article 32. Nuestros empleados cuentan con dispositivos seguros y monitoreados, y reciben capacitación sobre los requisitos de protección de datos para entornos remotos. Probamos regularmente la efectividad de estos controles mediante [vulnerability scanning or penetration testing] para asegurar que nuestra infraestructura de acceso remoto permanezca resiliente contra amenazas de procesamiento no autorizado.",
+  "evidence": [
+   "Informe de evaluación de riesgos",
+   "Resumen de pruebas de penetración",
+   "Documentación del estándar de cifrado",
+   "Registros de capacitación en seguridad para empleados",
+   "Evidencia de configuración de MFA"
+  ],
+  "mistakes": [
+   "Centrarse solo en la herramienta en lugar del enfoque basado en riesgos.",
+   "Omitir el requisito de pruebas periódicas de la efectividad del control.",
+   "No mencionar la capacitación en protección de datos para el personal remoto."
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo aseguran que el acceso remoto permanezca seguro a lo largo del tiempo?",
+    "a": "Realizamos evaluaciones de riesgo periódicas y pruebas técnicas, como pruebas de penetración, para verificar la efectividad de nuestros controles de acceso remoto y asegurar que continúen mitigando las amenazas actuales."
+   },
+   {
+    "q": "¿Son sus medidas de acceso remoto adecuadas para proteger los datos personales?",
+    "a": "Sí, implementamos cifrado y controles de acceso estrictos diseñados específicamente para proteger la confidencialidad e integridad de los datos personales durante el procesamiento remoto, en alineación con el Article 32."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Dentro del marco de HIPAA, esta pregunta se centra en sus responsabilidades como socio comercial (business associate) para salvaguardar la información de salud protegida (PHI) a la que se accede fuera de una instalación segura. Un oficial de cumplimiento está evaluando su implementación de salvaguardas técnicas, específicamente cómo verifican la identidad de las personas que acceden a la PHI y cómo aseguran las estaciones de trabajo utilizadas en entornos remotos. Buscan pruebas de que han implementado una identificación de usuario única y procedimientos de cierre de sesión automático para prevenir el acceso no autorizado a la PHI electrónica. Una respuesta sólida demuestra que sus políticas de acceso remoto cumplen estrictamente con la regla de seguridad, asegurando que la PHI permanezca protegida contra la divulgación, alteración o destrucción no autorizada.",
+  "requirement": "Bajo HIPAA, asegurar el acceso remoto implica abordar el 45 CFR 164.312(d) (Autenticación de persona o entidad) y el 45 CFR 164.310(b) (Uso de estaciones de trabajo). Su empresa debe implementar procedimientos para verificar que cualquier persona que busque acceso a sistemas que contengan información de salud protegida electrónica (ePHI) sea quien dice ser. Además, debe definir las funciones y entornos adecuados para las estaciones de trabajo que acceden a la ePHI, incluso en entornos remotos. Estos requisitos son 'abordables' (addressable), lo que significa que debe documentar la justificación de los controles específicos elegidos para mitigar los riesgos para la ePHI. Su estrategia de acceso remoto debe asegurar que la ePHI no sea accesible para personas no autorizadas y que el acceso esté estrictamente controlado.",
+  "template": "Verificamos la identidad de todos los usuarios que acceden a la ePHI a través de [identity provider] con autenticación de múltiples factores obligatoria, cumpliendo con los requisitos del 45 CFR 164.312(d). Con respecto al 45 CFR 164.310(b), nuestra política de trabajo remoto exige que las estaciones de trabajo utilizadas para acceder a la ePHI estén configuradas con [full disk encryption] y [automatic screen locking]. Los empleados están capacitados para asegurar que sus estaciones de trabajo remotas se mantengan en entornos seguros y privados para evitar la visualización no autorizada. Hemos documentado estas medidas en nuestro plan de gestión de seguridad para asegurar que nuestro enfoque sobre el uso de estaciones de trabajo remotas sea razonable y apropiado para proteger la ePHI.",
+  "evidence": [
+   "Política de seguridad de estaciones de trabajo",
+   "Documentación de implementación de MFA",
+   "Análisis de riesgos para el acceso remoto",
+   "Registros de capacitación en seguridad",
+   "Evidencia de cifrado de disco en endpoints"
+  ],
+  "mistakes": [
+   "No documentar la justificación para elegir controles abordables.",
+   "Ignorar el requisito de 'uso de estaciones de trabajo' para ubicaciones remotas.",
+   "No mencionar explícitamente la verificación de identidad para usuarios remotos."
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo verifican la identidad de los usuarios remotos que acceden a la ePHI?",
+    "a": "Utilizamos la autenticación de múltiples factores para cada sesión remota, asegurando que verifiquemos la identidad de la persona que busca acceso a la ePHI, tal como lo requiere el 45 CFR 164.312(d)."
+   },
+   {
+    "q": "¿Cuáles son sus requisitos para las estaciones de trabajo remotas que acceden a la ePHI?",
+    "a": "Exigimos que todas las estaciones de trabajo remotas utilicen cifrado de disco y cierres de sesión automáticos, e instruimos al personal a mantener entornos seguros y privados para proteger la ePHI del acceso no autorizado."
+   }
+  ]
+ }
+}

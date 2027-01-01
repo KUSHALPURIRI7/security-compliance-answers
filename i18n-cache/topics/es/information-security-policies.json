@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "En el contexto de una auditoría SOC 2, los auditores evalúan si su empresa ha definido, documentado y comunicado sus políticas de seguridad de la información. Este proceso garantiza que las expectativas de la dirección sobre la seguridad estén formalizadas y que los empleados comprendan sus responsabilidades específicas. El auditor busca evidencia de que las políticas no son solo documentos estáticos, sino que son gestionadas activamente, revisadas periódicamente y aprobadas por la dirección. Esta consulta tiene como objetivo verificar que su empresa ha establecido una estructura de gobernanza que respalda los Trust Services Criteria, asegurando específicamente que los objetivos de seguridad se comuniquen en toda la organización y que las actividades de control se desplieguen eficazmente para mitigar los riesgos identificados para el sistema.",
+  "requirement": "Bajo el marco SOC 2, específicamente CC5.3 y CC2.2, su empresa debe demostrar que ha desplegado actividades de control a través de políticas y procedimientos documentados. Este requisito no se refiere a una tecnología específica, sino a la madurez del proceso de gobernanza. Su empresa debe garantizar que las políticas estén diseñadas adecuadamente para cumplir con los Trust Services Criteria aplicables. Además, CC2.2 enfatiza la importancia de la comunicación interna, requiriendo que los objetivos de seguridad y las responsabilidades individuales se difundan claramente a todo el personal relevante. Los auditores esperan ver un ciclo de vida de políticas formal, que incluya revisiones periódicas, aprobación de la dirección y evidencia de que estas políticas han sido comunicadas y reconocidas por la fuerza laboral para garantizar un comportamiento operativo consistente en toda la organización.",
+  "template": "En [Company Name], mantenemos un conjunto integral de políticas de seguridad de la información que definen nuestros estándares operativos. Estas políticas están alojadas en nuestro [Document Management System] y se revisan al menos [Frequency]. Cada política se somete a la aprobación formal de [Management Role] para garantizar la alineación con nuestros objetivos comerciales. Los nuevos empleados y los empleados existentes deben revisar y reconocer estas políticas a través de [Tool] durante la incorporación y ante cualquier actualización significativa. Nuestro índice de políticas rastrea al propietario, la fecha de la última revisión y el historial de versiones de cada documento para garantizar el cumplimiento continuo y la transparencia operativa en todos los departamentos.",
+  "evidence": [
+   "Índice centralizado de políticas con propietarios designados",
+   "Registros de aprobación formal de la dirección",
+   "Registros de reconocimiento de políticas por parte de los empleados",
+   "Calendario documentado de revisión de políticas"
+  ],
+  "mistakes": [
+   "No documentar la fecha de revisión anual",
+   "Falta de firmas de la alta dirección",
+   "Políticas que no son accesibles para el personal"
+  ],
+  "faq": [
+   {
+    "q": "¿Con qué frecuencia se revisan sus políticas de seguridad?",
+    "a": "Nuestras políticas se revisan al menos anualmente o ante cambios significativos en nuestro entorno técnico o procesos comerciales. Esto garantiza que sigan siendo efectivas y estén alineadas con nuestro perfil de riesgo actual."
+   },
+   {
+    "q": "¿Quién es responsable de aprobar las nuevas políticas de seguridad?",
+    "a": "Todas las políticas de seguridad de la información deben ser revisadas y aprobadas formalmente por [Management Role] antes de ser publicadas y comunicadas a toda la organización."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "ISO/IEC 27001:2022 requiere que las organizaciones establezcan un Sistema de Gestión de Seguridad de la Información (ISMS) formal respaldado por políticas documentadas. Esta consulta se centra en cómo su empresa define su postura de seguridad a través de su Declaración de Aplicabilidad y la documentación de respaldo. Los auditores evalúan si su empresa ha establecido políticas claras para la seguridad de la información como se describe en A.5.1 y si mantiene mecanismos para garantizar el cumplimiento de estas reglas como se especifica en A.5.36. El objetivo es verificar que su empresa tiene un enfoque estructurado para gestionar los riesgos de seguridad de la información, asegurando que las políticas no solo estén escritas, sino que estén integradas en las operaciones comerciales diarias y sujetas a una supervisión regular.",
+  "requirement": "El marco ISO/IEC 27001:2022 exige un enfoque sistemático de gobernanza. Según A.5.1, su empresa debe definir, aprobar y comunicar políticas de seguridad de la información, asegurando que estén adaptadas al contexto y entorno de riesgo específicos de la organización. Además, A.5.36 requiere que su empresa supervise el cumplimiento de estas políticas, reglas y estándares establecidos. Esto implica que la documentación debe estar actualizada, autorizada y aplicada activamente. Su empresa debe demostrar que sus políticas están alineadas con su Declaración de Aplicabilidad y que existe un proceso claro para mantener la integridad de estos documentos, incluyendo revisiones periódicas y comunicación a todas las partes interesadas, incluidos los empleados y las partes externas relevantes.",
+  "template": "Mantenemos un Sistema de Gestión de Seguridad de la Información (ISMS) regido por un conjunto de políticas según lo definido en nuestra Declaración de Aplicabilidad. Estas políticas, alineadas con ISO/IEC 27001:2022 A.5.1, se mantienen en nuestro [Document Repository]. Cada política se asigna a un [Department Head] quien asegura que siga siendo relevante a través de un ciclo de revisión de [Frequency]. El cumplimiento de estas políticas se supervisa según A.5.36, con evaluaciones internas regulares para identificar brechas. Todos los empleados deben leer y reconocer nuestro manual de políticas de seguridad al ser contratados y al menos [Frequency] después para garantizar la adhesión constante a nuestras reglas de seguridad establecidas.",
+  "evidence": [
+   "Manual de Políticas de Seguridad de la Información",
+   "Documento de Declaración de Aplicabilidad",
+   "Registros de supervisión del cumplimiento de políticas",
+   "Repositorio de documentos con control de versiones"
+  ],
+  "mistakes": [
+   "Políticas que contradicen la Declaración de Aplicabilidad",
+   "Falta de evidencia que demuestre la aplicación de las políticas",
+   "Políticas obsoletas que no han sido revisadas"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo garantizan el cumplimiento de sus políticas de seguridad?",
+    "a": "Supervisamos el cumplimiento a través de revisiones internas periódicas y auditorías de nuestros controles de seguridad. Cualquier desviación se documenta y se aborda a través de nuestro proceso formal de no conformidad y acción correctiva."
+   },
+   {
+    "q": "¿Están sus políticas alineadas con los requisitos de ISO 27001?",
+    "a": "Sí, nuestro marco de políticas está diseñado para abordar los controles enumerados en nuestra Declaración de Aplicabilidad, asegurando la alineación con los requisitos de ISO/IEC 27001:2022."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "La Digital Personal Data Protection Act (DPDP), 2023, requiere que los Data Fiduciaries implementen medidas técnicas y organizativas sólidas para garantizar la protección de los datos personales. A medida que las principales obligaciones comerciales de la ley entran en vigor el 13 de mayo de 2027, esta consulta busca comprender la preparación actual y la madurez de gobernanza de su empresa. El enfoque está en si su empresa ha establecido el marco de políticas necesario para cumplir con los requisitos de la Ley, específicamente la Section 8(4), que exige la implementación de medidas apropiadas para observar la Ley. Esto incluye demostrar que la gobernanza interna está estructurada para gestionar los datos personales de forma segura y legal una vez que las disposiciones completas de la Ley estén en vigor.",
+  "requirement": "Bajo la DPDP Act, 2023, Section 8(4), un Data Fiduciary tiene la tarea de implementar medidas técnicas y organizativas apropiadas. Si bien las obligaciones específicas con respecto a la documentación de estas medidas son amplias, la Ley requiere una postura de gobernanza proactiva. Las organizaciones deben mantener políticas internas documentadas que detallen cómo pretenden observar los requisitos de la Ley con respecto al procesamiento de datos, la seguridad y la notificación de brechas. Estas políticas sirven como base para las medidas organizativas requeridas por la ley. A medida que se acerca la fecha de aplicación de 2027, es esencial que estas políticas no solo se redacten, sino que también se integren en el ciclo de vida operativo, asegurando que la protección de datos esté integrada en las prácticas estándar de su empresa.",
+  "template": "En preparación para la DPDP Act, 2023, [Company Name] está desarrollando un marco integral de gobernanza de datos. Mantenemos políticas internas que describen nuestras medidas técnicas y organizativas para proteger los datos personales, de acuerdo con la Section 8(4). Estas políticas son revisadas por nuestro [Privacy Team] de forma [Frequency] para garantizar que reflejen nuestras actividades actuales de procesamiento de datos. Estamos mapeando activamente nuestros controles internos con los requisitos de la Ley para garantizar la preparación para la fecha de aplicación de 2027. Todos los empleados reciben capacitación sobre estas políticas para garantizar que los datos personales se manejen de acuerdo con nuestros estándares internos y las obligaciones legales aplicables.",
+  "evidence": [
+   "Hoja de ruta de la política de protección de datos",
+   "Registros internos de actividades de procesamiento de datos",
+   "Informes de finalización de capacitación en privacidad",
+   "Actas de las reuniones del comité de gobernanza"
+  ],
+  "mistakes": [
+   "Afirmar el cumplimiento total antes de la fecha límite de 2027",
+   "Ignorar el requisito de medidas organizativas",
+   "Falta de documentación sobre el manejo de datos"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se están preparando para la DPDP Act?",
+    "a": "Actualmente estamos realizando un análisis de brechas de nuestras operaciones de procesamiento de datos frente a los requisitos de la Ley y actualizando nuestras políticas internas para garantizar que todas las medidas técnicas y organizativas necesarias estén implementadas."
+   },
+   {
+    "q": "¿Están sus políticas actualmente en vigor?",
+    "a": "Nuestras políticas de seguridad existentes están actualmente en vigor, y las estamos actualizando sistemáticamente para incorporar los requisitos específicos de la DPDP Act antes de la fecha de aplicación de 2027."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Bajo el GDPR, las organizaciones que actúan como procesadores de datos deben implementar medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo, según lo requerido por el Article 32. Esta consulta solicita evidencia de que su empresa ha documentado estas medidas dentro de sus políticas de seguridad. Un revisor desea ver que su empresa no solo confía en prácticas de seguridad ad-hoc, sino que ha formalizado su enfoque hacia la protección de datos. Esto incluye políticas que cubren áreas como el cifrado, la resiliencia del sistema y la respuesta a incidentes, que son esenciales para demostrar que el procesador está cumpliendo con sus obligaciones ante el controlador con respecto a la seguridad de los datos personales.",
+  "requirement": "El Article 32 del GDPR requiere que los procesadores implementen medidas técnicas y organizativas apropiadas para garantizar la seguridad del procesamiento. Esto incluye la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas y servicios de procesamiento. Las políticas documentadas son el medio principal para demostrar el cumplimiento de este requisito. Estas políticas deben probarse y actualizarse periódicamente para reflejar el panorama de amenazas en evolución. Su empresa debe demostrar que tiene un enfoque de seguridad basado en políticas, donde los procedimientos están documentados, aprobados por la dirección y comunicados al personal. Esto garantiza que todo el personal comprenda sus funciones en el mantenimiento de la seguridad de los datos personales y que su empresa pueda demostrar su compromiso con el cumplimiento del GDPR durante las auditorías.",
+  "template": "En [Company Name], mantenemos un conjunto de políticas de seguridad que satisfacen los requisitos del Article 32 del GDPR. Estas políticas definen nuestras medidas técnicas y organizativas, incluyendo [Security Measures like encryption or access control]. Nuestras políticas se gestionan en [System Name] y están sujetas a revisiones [Frequency] para garantizar que aborden los riesgos actuales. Mantenemos registros de la aprobación de la dirección y el reconocimiento de los empleados para todas las políticas principales. Estos documentos sirven como evidencia de nuestro compromiso de mantener la confidencialidad, integridad y disponibilidad de los datos personales, según lo requerido bajo nuestros acuerdos de procesamiento de datos con nuestros clientes.",
+  "evidence": [
+   "Medidas técnicas y organizativas documentadas",
+   "Registros de revisión y aprobación de políticas",
+   "Registros de capacitación en concienciación sobre seguridad para empleados",
+   "Política de respuesta a incidentes y resiliencia"
+  ],
+  "mistakes": [
+   "No vincular las políticas con la evaluación de riesgos",
+   "Falta de documentación sobre pruebas periódicas",
+   "Políticas que no se revisan después de incidentes"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo abordan sus políticas la seguridad del procesamiento?",
+    "a": "Nuestras políticas definen las medidas técnicas y organizativas específicas que empleamos, como el cifrado y los controles de acceso, para proteger los datos personales a lo largo de su ciclo de vida de acuerdo con el Article 32."
+   },
+   {
+    "q": "¿Prueban regularmente la efectividad de sus políticas?",
+    "a": "Sí, realizamos evaluaciones de seguridad periódicas y auditorías internas para probar la efectividad de nuestras políticas documentadas y garantizar que nuestras medidas de seguridad sigan siendo adecuadas a los riesgos identificados."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA requiere que las entidades cubiertas y sus asociados comerciales mantengan políticas y procedimientos razonables y apropiados para cumplir con la Security Rule. Esta consulta se centra en 45 CFR 164.316(a), que exige que las organizaciones documenten sus políticas y procedimientos de seguridad. El objetivo es garantizar que su empresa tenga un marco formal y escrito para proteger la Protected Health Information (PHI). Los revisores buscan evidencia de que estas políticas no solo se crean, sino que también se mantienen, actualizan y conservan durante el período requerido, asegurando que su empresa tenga un enfoque consistente y defendible para el cumplimiento de HIPAA.",
+  "requirement": "Bajo 45 CFR 164.316(a), las organizaciones deben implementar políticas y procedimientos razonables y apropiados para cumplir con la HIPAA Security Rule. Este es un requisito fundamental para cualquier asociado comercial. Además, 45 CFR 164.316(b)(2)(i) establece un estricto requisito de retención de documentación, exigiendo que la documentación requerida se conserve durante seis años a partir de la fecha de su creación o la fecha en que estuvo vigente por última vez, lo que ocurra más tarde. Las organizaciones deben demostrar que tienen un proceso formal para la creación, revisión y retención de políticas. Esta documentación debe ser accesible para los responsables de implementar los procedimientos y debe actualizarse periódicamente para reflejar los cambios en el entorno de la organización o en las regulaciones de HIPAA.",
+  "template": "En [Company Name], mantenemos un conjunto integral de políticas y procedimientos de seguridad que cumplen con HIPAA, según lo requerido por 45 CFR 164.316(a). Estas políticas cubren todos los aspectos de nuestro manejo de PHI, desde controles de acceso hasta registros de auditoría. Todas las políticas son aprobadas por [Compliance Officer] y se revisan [Frequency]. Mantenemos un registro formal de todas las versiones y actualizaciones de las políticas, asegurando que cumplimos con el requisito de retención de seis años especificado en 45 CFR 164.316(b)(2)(i). Nuestros empleados reciben capacitación sobre estas políticas al ser contratados y anualmente a partir de entonces, y mantenemos documentación de estas sesiones de capacitación para demostrar el cumplimiento continuo con la HIPAA Security Rule.",
+  "evidence": [
+   "Manual de políticas de seguridad específico para HIPAA",
+   "Historial de versiones de políticas y registros de retención",
+   "Registros de capacitación y reconocimiento de los empleados",
+   "Registros de aprobación de la dirección para todas las políticas"
+  ],
+  "mistakes": [
+   "No conservar las políticas durante los seis años requeridos",
+   "No actualizar las políticas después de cambios en el sistema",
+   "Falta de documentación de las revisiones de políticas"
+  ],
+  "faq": [
+   {
+    "q": "¿Cuánto tiempo conservan sus políticas de seguridad?",
+    "a": "Conservamos nuestras políticas de seguridad y toda la documentación relacionada durante al menos seis años a partir de la fecha de creación o la fecha en que estuvieron vigentes por última vez, según 45 CFR 164.316(b)(2)(i)."
+   },
+   {
+    "q": "¿Se revisan sus políticas para el cumplimiento de HIPAA?",
+    "a": "Sí, nuestras políticas se revisan [Frequency] para garantizar que sigan siendo razonables y apropiadas para proteger la PHI y continúen alineadas con los requisitos de la HIPAA Security Rule."
+   }
+  ]
+ }
+}

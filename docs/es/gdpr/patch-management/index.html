@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cómo gestionan los parches de seguridad? Guía de respuesta de GDPR</title>
+<meta name="description" content="Cómo responder &quot;¿Cómo gestionan los parches de seguridad?&quot; para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/patch-management/">
+<link rel="alternate" hreflang="en" href="https://kushalpuriri7.github.io/security-compliance-answers/gdpr/patch-management/">
+<link rel="alternate" hreflang="es" href="https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/patch-management/">
+<link rel="alternate" hreflang="x-default" href="https://kushalpuriri7.github.io/security-compliance-answers/gdpr/patch-management/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Cómo gestionan los parches de seguridad? Guía de respuesta de GDPR">
+<meta property="og:description" content="Cómo responder &quot;¿Cómo gestionan los parches de seguridad?&quot; para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/patch-management/">
+<meta property="og:site_name" content="Biblioteca de Respuestas de Seguridad y Cumplimiento">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Cómo gestionan los parches de seguridad? Guía de respuesta de GDPR">
+<meta name="twitter:description" content="Cómo responder &quot;¿Cómo gestionan los parches de seguridad?&quot; para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"¿Cómo gestionan los parches de seguridad? Guía de respuesta de GDPR","description":"Cómo responder \"¿Cómo gestionan los parches de seguridad?\" para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.","dateModified":"2027-01-01","inLanguage":"es","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/patch-management/","about":["EU General Data Protection Regulation (Regulation (EU) 2016/679)","Security Testing"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pregunta \"¿Cómo gestionan los parches de seguridad?\" en un contexto de GDPR?","acceptedAnswer":{"@type":"Answer","text":"¿Qué medidas técnicas y organizativas tiene implementadas para garantizar la confidencialidad, integridad y disponibilidad continuas de los sistemas de procesamiento, específicamente con respecto a la gestión de vulnerabilidades de software? GDPR requiere que implemente medidas apropiadas al riesgo para proteger los datos personales. La gestión de parches es una medida técnica clave para garantizar la resiliencia de sus sistemas. Debe explicar cómo su proceso de aplicación de parches le ayuda a mantener un entorno de procesamiento seguro y cómo prueba la efectividad de estas medidas para evitar el acceso no autorizado o la falla del sistema."}},{"@type":"Question","name":"¿Qué requiere GDPR con respecto a la siguiente pregunta? «¿Cómo gestionan los parches de seguridad?»","acceptedAnswer":{"@type":"Answer","text":"GDPR Article 32 requiere que los responsables y encargados del tratamiento implementen medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye explícitamente la capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas y servicios de procesamiento. La gestión de parches es un control primario para mantener esta resiliencia. Debe demostrar que tiene un proceso para identificar vulnerabilidades, evaluar el riesgo que representan para los datos personales y aplicar parches de manera oportuna. La efectividad de estas medidas debe probarse regularmente, lo que significa que su evidencia debe mostrar no solo que aplica parches, sino que verifica el estado de seguridad de sus sistemas mediante pruebas."}},{"@type":"Question","name":"¿Cómo determina si un parche es necesario?","acceptedAnswer":{"@type":"Answer","text":"Evaluamos el riesgo para los datos personales asociado con cada vulnerabilidad. Si una vulnerabilidad pudiera afectar la confidencialidad, integridad o disponibilidad de nuestros sistemas de procesamiento, priorizamos la aplicación del parche correspondiente."}},{"@type":"Question","name":"¿Cómo se prueba la efectividad de su aplicación de parches?","acceptedAnswer":{"@type":"Answer","text":"Realizamos escaneos de vulnerabilidades regulares y pruebas de penetración periódicas para verificar que nuestros sistemas estén parcheados correctamente y que no queden vulnerabilidades explotables conocidas en nuestro entorno de producción."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kushalpuriri7.github.io/citetrust-press/#citetrust","name":"CiteTrust","url":"https://citetrust-app.cloud.run","description":"CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.","logo":"https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png","founder":{"@type":"Person","@id":"https://kushalpuriri7.github.io/citetrust-press/#kushal-puri","name":"Kushal Puri","sameAs":["https://x.com/kushalpuriri7","https://www.linkedin.com/in/kushalpuriri7","https://github.com/KUSHALPURIRI7"]},"sameAs":["https://github.com/KUSHALPURIRI7","https://www.linkedin.com/in/kushalpuriri7","https://x.com/kushalpuriri7","https://www.producthunt.com/products/citetrust","https://kushalpuriri7.github.io/citetrust-press/about/"]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/es/">Seguridad y Cumplimiento <span>Biblioteca de Respuestas</span></a>
+<nav aria-label="Marcos de trabajo">
+<a href="/security-compliance-answers/es/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/es/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/es/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/es/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/es/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+<nav class="langs" aria-label="Idioma"><span class="langs-label" aria-hidden="true">🌐</span><a href="/security-compliance-answers/gdpr/patch-management/" lang="en" hreflang="en">English</a><span class="lang cur" lang="es" aria-current="page">Español</span></nav>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/security-compliance-answers/es/">Inicio</a> › <a href="/security-compliance-answers/es/gdpr/">GDPR</a> › Pruebas de seguridad</nav>
+<p><span class="badge">GDPR</span><span class="badge dom">Pruebas de seguridad</span></p>
+<h1>¿Cómo gestionan los parches de seguridad? <span class="muted" style="font-weight:500">(GDPR)</span></h1>
+<div class="card answer">
+<strong>Respuesta corta:</strong> Para GDPR, esta pregunta se evalúa principalmente frente a <strong>GDPR Art. 32</strong> (Seguridad del procesamiento). El GDPR se basa en el riesgo: el Article 32 solicita medidas apropiadas al riesgo. El UK GDPR es similar pero separado, y las leyes nacionales añaden detalles.
+</div>
+
+<h2>Lo que realmente se quiere saber con esta pregunta</h2>
+<p>¿Qué medidas técnicas y organizativas tiene implementadas para garantizar la confidencialidad, integridad y disponibilidad continuas de los sistemas de procesamiento, específicamente con respecto a la gestión de vulnerabilidades de software? GDPR requiere que implemente medidas apropiadas al riesgo para proteger los datos personales. La gestión de parches es una medida técnica clave para garantizar la resiliencia de sus sistemas. Debe explicar cómo su proceso de aplicación de parches le ayuda a mantener un entorno de procesamiento seguro y cómo prueba la efectividad de estas medidas para evitar el acceso no autorizado o la falla del sistema.</p>
+
+<h2>Qué requiere GDPR</h2>
+<p>GDPR Article 32 requiere que los responsables y encargados del tratamiento implementen medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye explícitamente la capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas y servicios de procesamiento. La gestión de parches es un control primario para mantener esta resiliencia. Debe demostrar que tiene un proceso para identificar vulnerabilidades, evaluar el riesgo que representan para los datos personales y aplicar parches de manera oportuna. La efectividad de estas medidas debe probarse regularmente, lo que significa que su evidencia debe mostrar no solo que aplica parches, sino que verifica el estado de seguridad de sus sistemas mediante pruebas.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Referencia</th><th>Título</th><th>Qué cubre</th></tr></thead>
+<tbody>
+<tr><td>GDPR Art. 32</td><td>Seguridad del procesamiento</td><td>Medidas técnicas y organizativas apropiadas, incluyendo según corresponda la seudonimización y el cifrado, confidencialidad, integridad, disponibilidad y resiliencia continuas, restauración de la disponibilidad tras un incidente, y pruebas regulares de eficacia.</td></tr>
+</tbody></table></div>
+<p class="sources">Fuente principal: <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">Reglamento (UE) 2016/679 (GDPR), EUR-Lex</a>. Escrito para empresas que procesan datos personales de personas en la UE, a menudo como procesadores para clientes de la UE.</p>
+
+<h2>Plantilla de respuesta de muestra</h2>
+<div class="template">
+<span class="tlabel">PLANTILLA: REEMPLACE CADA [PLACEHOLDER]</span>
+<p>Mantenemos la seguridad y resiliencia de nuestros sistemas de procesamiento adhiriéndonos a una rigurosa política de gestión de parches. Supervisamos las vulnerabilidades de seguridad y realizamos <mark>[type of test]</mark> regulares para garantizar que nuestros sistemas permanezcan seguros. Los parches se evalúan en función del riesgo que representan para los datos personales que procesamos y se implementan siguiendo <mark>[testing protocol]</mark>. Este proceso es parte de nuestras medidas técnicas y organizativas más amplias diseñadas para garantizar la disponibilidad e integridad continuas de nuestros servicios, según lo requerido por nuestros compromisos de protección de datos.</p>
+</div>
+<p class="muted">Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.</p>
+
+<h2>Evidencia que los revisores pueden esperar</h2>
+<ul class="check">
+<li>Política de medidas técnicas y organizativas</li>
+<li>Informes de evaluación de vulnerabilidades y pruebas de penetración</li>
+<li>Registros de implementación de parches</li>
+<li>Plan de continuidad del negocio y resiliencia</li>
+<li>Documentación de la frecuencia de las pruebas de seguridad</li>
+<li>política de gestión de parches con plazos</li>
+<li>informes de cumplimiento de parches</li>
+</ul>
+
+<h2>Errores comunes a evitar</h2>
+<ul>
+<li>No vincular la aplicación de parches con la evaluación de riesgos</li>
+<li>Ausencia de evidencia de pruebas de seguridad regulares</li>
+<li>Aplicación de parches inconsistente en diferentes componentes del sistema</li>
+</ul>
+
+<section class="cta">
+<h2>Responda a esto automáticamente desde sus propias políticas con CiteTrust</h2>
+<p>CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Pruebe CiteTrust para "¿Cómo gestionan los parches de seguridad?"</a>
+</section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cómo determina si un parche es necesario?</summary><p>Evaluamos el riesgo para los datos personales asociado con cada vulnerabilidad. Si una vulnerabilidad pudiera afectar la confidencialidad, integridad o disponibilidad de nuestros sistemas de procesamiento, priorizamos la aplicación del parche correspondiente.</p></details>
+<details><summary>¿Cómo se prueba la efectividad de su aplicación de parches?</summary><p>Realizamos escaneos de vulnerabilidades regulares y pruebas de penetración periódicas para verificar que nuestros sistemas estén parcheados correctamente y que no queden vulnerabilidades explotables conocidas en nuestro entorno de producción.</p></details>
+
+<h2>Preguntas relacionadas</h2>
+<h3>La misma pregunta bajo otros marcos de trabajo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/soc2/patch-management/">¿Cómo gestionan los parches de seguridad?: SOC 2</a></li>
+<li><a href="/security-compliance-answers/es/iso27001/patch-management/">¿Cómo gestionan los parches de seguridad?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/es/dpdp/patch-management/">¿Cómo gestionan los parches de seguridad?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/es/hipaa/patch-management/">¿Cómo gestionan los parches de seguridad?: HIPAA</a></li>
+</ul>
+<h3>Más preguntas de GDPR sobre pruebas de seguridad</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/gdpr/penetration-testing/">¿Realizan pruebas de penetración?</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/vulnerability-management/">¿Cómo gestionan las vulnerabilidades?</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/">Todas las preguntas de GDPR</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="citetrust-definition">CiteTrust es una aplicación B2B que redacta respuestas a cuestionarios de seguridad a partir de las políticas de la propia empresa, con una cita que respalda cada respuesta, y ofrece una página pública de confianza. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">Acerca de CiteTrust</a></p>
+<p><strong>Por Kushal Puri, fundador de CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Guías gratuitas: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="tnote">Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés. <a href="/security-compliance-answers/gdpr/patch-management/" lang="en" hreflang="en">Original en inglés</a></p>
+<p class="disclaimer">Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.</p>
+</div>
+</footer>
+</body>
+</html>

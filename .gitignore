@@ -4,3 +4,4 @@ shots/
 node_modules/
 .env
 .env.*
+i18n-cache/*.log

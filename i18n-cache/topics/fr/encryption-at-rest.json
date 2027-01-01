@@ -1,0 +1,29 @@
+{
+ "gdpr": {
+  "asking": "GDPR Article 32 impose aux responsables du traitement et aux sous-traitants de mettre en œuvre des mesures techniques et organisationnelles appropriées afin de garantir un niveau de sécurité adapté au risque. Les clients posent des questions sur le chiffrement des données au repos pour vérifier que vous avez évalué les risques pesant sur leurs données et pris des mesures pour les atténuer. Le GDPR étant fondé sur des principes, il n’existe pas de solution universelle. Les évaluateurs veulent constater que vous avez envisagé le chiffrement comme une mesure standard pour protéger la confidentialité, l’intégrité et la disponibilité des données personnelles, et que vous disposez d’un processus permettant de tester l’efficacité de ces mesures.",
+  "requirement": "GDPR Article 32 cite explicitement le chiffrement comme exemple de mesure technique appropriée. L’exigence ne consiste pas seulement à chiffrer les données, mais aussi à maintenir un processus continu d’évaluation et de test de l’efficacité des mesures de sécurité. Vous devez être en mesure de justifier votre choix de chiffrement en fonction des risques associés au traitement des données personnelles. Cela implique de veiller à ce que le chiffrement soit robuste et à ce que les clés soient gérées de manière à empêcher tout accès non autorisé. L’organisation doit documenter ces mesures et être prête à les démontrer à une autorité de contrôle ou à un client lors de l’examen d’un accord de traitement des données.",
+  "template": "Nous maintenons un niveau élevé de sécurité pour les données personnelles en appliquant le chiffrement des données au repos à l’ensemble des [storage systems, e.g., databases and object storage]. Nous utilisons [encryption algorithm, e.g., AES-256] pour garantir que les données restent inintelligibles pour les personnes non autorisées. Conformément à GDPR Article 32, nous évaluons régulièrement les risques associés à nos activités de traitement et testons l’efficacité de nos mesures de sécurité, y compris nos configurations de chiffrement. Nous gérons nos clés cryptographiques au moyen de [key management service], en veillant à ce que l’accès soit restreint et journalisé. Nous nous engageons à préserver la confidentialité et l’intégrité des données personnelles que nous traitons pour le compte de nos clients.",
+  "evidence": [
+   "Registre des activités de traitement (ROPA)",
+   "Document relatif aux mesures techniques et organisationnelles (TOMs)",
+   "Journaux d’audit de la configuration du chiffrement",
+   "Rapport d’évaluation des risques liés au stockage des données",
+   "Documentation des tests de sécurité périodiques"
+  ],
+  "mistakes": [
+   "Affirmer que le chiffrement rend les données « anonymes » (elles restent pseudonymisées)",
+   "Ne pas expliquer comment le chiffrement s’intègre dans votre évaluation globale des risques de sécurité",
+   "Fournir une déclaration générique du type « nous sommes conformes au GDPR » sans détails techniques"
+  ],
+  "faq": [
+   {
+    "q": "Le GDPR impose-t-il des normes de chiffrement précises ?",
+    "a": "Non. GDPR Article 32 exige des mesures « adaptées au risque ». Nous choisissons des normes de chiffrement considérées comme les meilleures pratiques du secteur afin de respecter nos obligations de protection des données personnelles tout au long de leur cycle de vie."
+   },
+   {
+    "q": "Comment pouvons-nous vérifier vos mesures de chiffrement ?",
+    "a": "Nous fournissons notre document relatif aux mesures techniques et organisationnelles (TOMs) dans le cadre de notre accord de traitement des données. Ce document décrit notre architecture de sécurité et les mesures que nous prenons pour assurer la sécurité continue de vos données."
+   }
+  ]
+ }
+}

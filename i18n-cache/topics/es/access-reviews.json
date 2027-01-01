@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "El revisor está indagando sobre los mecanismos implementados para garantizar que el acceso al sistema siga siendo apropiado a lo largo del tiempo. En el contexto de SOC 2, esto se centra en si su empresa mantiene un control constante sobre la autorización y la desaprovisionamiento de usuarios para evitar el acceso no autorizado. El revisor desea verificar que su empresa no simplemente otorgue acceso y se olvide de ello, sino que mantenga un proceso continuo para validar que los permisos asignados se alineen con las responsabilidades laborales actuales y el principio de menor privilegio, tal como lo requieren los Common Criteria.",
+  "requirement": "Para satisfacer los criterios de SOC 2, específicamente CC6.2 y CC6.3, su empresa debe demostrar que los derechos de acceso se revisan sistemáticamente. CC6.2 requiere el desaprovisionamiento de credenciales cuando el acceso ya no está autorizado, mientras que CC6.3 se centra en la modificación del acceso basada en roles y el menor privilegio. Para un examen SOC 2, el auditor busca evidencia de que el acceso se revisa periódicamente para garantizar que los usuarios solo conserven los permisos necesarios para su rol actual. Este proceso debe estar documentado, y cualquier discrepancia identificada, como un acceso excesivo o innecesario, debe remediarse de inmediato. Su empresa debe mantener registros de estas revisiones, incluyendo la fecha de la revisión, la identidad del revisor y un registro de cualquier modificación de acceso realizada como resultado del proceso.",
+  "template": "Realizamos revisiones de acceso de usuarios [frequency] para garantizar la alineación con el principio de menor privilegio. Las listas de acceso se exportan desde [system name] y son revisadas por [role] para confirmar que todas las cuentas activas permanecen autorizadas. Cualquier cuenta identificada que ya no requiera acceso o que requiera un ajuste de privilegios se remedia dentro de [timeframe] a través de nuestro [ticketing system]. Mantenemos documentación de estas revisiones, incluyendo la firma del revisor y evidencia de cualquier cambio de acceso resultante, para respaldar nuestro entorno de control interno y demostrar el cumplimiento de nuestras políticas de gestión de acceso.",
+  "evidence": [
+   "Registros de revisión de acceso completados con firma de la gerencia fechada",
+   "Tickets que documentan la eliminación o modificación de acceso",
+   "Política y procedimiento de revisión de acceso documentados",
+   "Informes de acceso de usuarios generados por el sistema",
+   "Evidencia de tickets de baja para empleados terminados"
+  ],
+  "mistakes": [
+   "No documentar el proceso de revisión",
+   "Frecuencia de revisión inconsistente en diferentes sistemas",
+   "Falta de evidencia de remediación para problemas de acceso identificados"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle access changes between scheduled reviews?",
+    "a": "Utilizamos un proceso de aprovisionamiento automatizado activado por cambios en el estado de RR. HH. Cualquier cambio ad-hoc en los roles se maneja a través de nuestro sistema de tickets interno, asegurando que el acceso se ajuste de inmediato en lugar de esperar al siguiente ciclo de revisión periódica."
+   },
+   {
+    "q": "What is the scope of your access reviews?",
+    "a": "Nuestras revisiones cubren todos los sistemas y entornos de producción donde se procesan datos confidenciales. Esto incluye la infraestructura en la nube, el acceso a nivel de aplicación y las interfaces administrativas para garantizar una cobertura integral de nuestro entorno de control de acceso."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "El revisor está evaluando su cumplimiento con la gestión de seguridad de la información con respecto al acceso de los usuarios. Bajo ISO 27001:2022, la gestión de acceso es un componente fundamental del ISMS. El revisor desea confirmar que ha establecido procesos para gestionar los derechos de acceso de manera efectiva, asegurando que solo las personas autorizadas puedan acceder a los activos de información. Esto es crítico para mantener la confidencialidad e integridad, como se describe en los controles del Anexo A que rigen cómo se gestionan y supervisan los derechos de acceso estándar y privilegiados a lo largo de su ciclo de vida.",
+  "requirement": "ISO/IEC 27001:2022 requiere que su empresa implemente controles para los derechos de acceso según lo definido en A.5.18 y los derechos de acceso privilegiado en A.8.2. Estos controles requieren un enfoque estructurado para el aprovisionamiento, la revisión y la eliminación del acceso. Su empresa debe mantener un inventario preciso de los derechos de acceso y realizar revisiones periódicas para garantizar que estos derechos sigan siendo apropiados para la función laboral actual del usuario. El proceso de revisión debe abordar específicamente el acceso privilegiado, que conlleva un mayor riesgo. La evidencia de estas revisiones, como informes firmados o registros del sistema, es esencial para demostrar que su empresa gestiona activamente los riesgos de acceso y cumple con sus políticas de seguridad de la información declaradas y los requisitos del ISMS.",
+  "template": "De acuerdo con nuestras políticas de ISMS, realizamos revisiones periódicas de los derechos de acceso de los usuarios cada [frequency]. Estas revisiones evalúan tanto el acceso estándar como el privilegiado para garantizar que sigan siendo consistentes con el principio de menor privilegio. Utilizamos [tool] para generar informes de acceso, que son revisados por [role] para verificar que el acceso sigue siendo necesario. Cualquier anomalía identificada, como permisos excesivos o cuentas inactivas, se aborda de inmediato. Todas las actividades de revisión y las modificaciones de acceso posteriores se documentan dentro de nuestro [system] para mantener una pista de auditoría clara para nuestros procesos de gestión de seguridad.",
+  "evidence": [
+   "Informes de evaluación de revisión de acceso firmados",
+   "Registros de auditorías de derechos de acceso privilegiado",
+   "Documentación de la política de control de acceso",
+   "Registros de acceso al sistema que muestran la verificación periódica",
+   "Tickets de gestión de cambios para la revocación de acceso"
+  ],
+  "mistakes": [
+   "Excluir cuentas privilegiadas del alcance de la revisión",
+   "Falta de una propiedad clara para el proceso de revisión",
+   "Falla al documentar la justificación para mantener un acceso específico"
+  ],
+  "faq": [
+   {
+    "q": "Does this process cover third-party access?",
+    "a": "Sí, nuestro proceso de revisión de acceso abarca a todos los usuarios, incluidos contratistas externos y proveedores de servicios. Aplicamos los mismos estándares de verificación rigurosos a las cuentas externas que al personal interno para mitigar los riesgos de acceso no autorizado."
+   },
+   {
+    "q": "How is privileged access handled differently?",
+    "a": "El acceso privilegiado está sujeto a una revisión más frecuente y granular. Validamos específicamente que los derechos administrativos estén restringidos al personal autorizado y que estos derechos se eliminen de inmediato cuando ya no sean necesarios para tareas administrativas específicas."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "El revisor está verificando su preparación para las obligaciones de seguridad bajo la DPDP Act, 2023 de la India y las Rules, 2025 asociadas. La consulta se centra en si ha implementado las salvaguardas técnicas y organizativas necesarias para proteger los datos personales. Específicamente, buscan evidencia de control de acceso, monitoreo y mecanismos de revisión que actúen como 'salvaguardas de seguridad razonables'. Esto es parte del requisito más amplio para prevenir brechas de datos personales y demostrar responsabilidad en el manejo de datos como Fiduciario de Datos o Procesador.",
+  "requirement": "Bajo la DPDP Act, 2023, Section 8(5), un Fiduciario de Datos debe implementar salvaguardas de seguridad razonables para proteger los datos personales. Las DPDP Rules, 2025, Rule 6, enumeran explícitamente el control de acceso y la revisión de la actividad del sistema como componentes esenciales de estas salvaguardas. Si bien estas disposiciones serán plenamente aplicables en 2027, se espera que las organizaciones demuestren preparación estableciendo procesos formales para la gestión de acceso de usuarios. Esto incluye realizar revisiones periódicas para garantizar que el acceso a los datos personales esté restringido solo al personal autorizado. La documentación de estas revisiones, junto con los registros de la actividad del sistema, sirve como evidencia de que su empresa está tomando medidas proactivas para prevenir brechas y mantener la seguridad de los datos personales.",
+  "template": "Hemos implementado medidas de control de acceso en alineación con nuestro compromiso con la protección de datos. Realizamos revisiones periódicas del acceso de los usuarios a todos los sistemas que contienen datos personales en un intervalo de [frequency]. Estas revisiones son realizadas por [role] para verificar que el acceso sigue siendo necesario y proporcional. Mantenemos registros de estas revisiones y cualquier modificación de acceso asociada como parte de nuestras salvaguardas de seguridad razonables. Estamos madurando activamente nuestros controles internos para garantizar la alineación total con los requisitos establecidos en la DPDP Act, 2023 y las DPDP Rules, 2025 mientras nos preparamos para el cronograma de implementación de 2027.",
+  "evidence": [
+   "Documentación de los procedimientos de control de acceso",
+   "Registros de revisiones periódicas de acceso",
+   "Registros de modificaciones de acceso de usuarios",
+   "Informes de auditoría de seguridad interna",
+   "Registros de monitoreo de actividad del sistema"
+  ],
+  "mistakes": [
+   "Afirmar el cumplimiento total con reglas que aún no están en vigor",
+   "No vincular los controles de acceso a la protección de datos personales",
+   "Falta de documentación para el proceso de revisión"
+  ],
+  "faq": [
+   {
+    "q": "How does this review process protect personal data?",
+    "a": "Al revisar el acceso regularmente, minimizamos el riesgo de exposición no autorizada. Nos aseguramos de que solo los usuarios con una necesidad comercial legítima puedan acceder a los sistemas que contienen datos personales, cumpliendo así con nuestra obligación de implementar salvaguardas de seguridad razonables."
+   },
+   {
+    "q": "Are you compliant with the 2025 Rules today?",
+    "a": "Actualmente estamos alineando nuestras prácticas operativas con los requisitos de la DPDP Act y las 2025 Rules. Nuestro programa de gestión de acceso está diseñado para cumplir con el estándar de salvaguardas de seguridad razonables exigido por la legislación."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "El revisor está evaluando sus medidas técnicas y organizativas para garantizar la seguridad del procesamiento de datos personales, según lo requerido por el GDPR. La pregunta tiene como objetivo verificar que ha implementado un monitoreo continuo del acceso para garantizar que se respeten los principios de protección de datos. Esta es una consulta basada en el riesgo: el revisor desea confirmar que no solo está asegurando los datos en el punto de entrada, sino que también está probando y evaluando regularmente la efectividad de sus controles de acceso para proteger los derechos de los interesados.",
+  "requirement": "GDPR Article 32 requiere la implementación de medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Probar y evaluar regularmente la efectividad de estas medidas es un requisito clave. Además, Article 25 exige la protección de datos desde el diseño y por defecto, lo que requiere que el acceso a los datos personales se limite a lo necesario para el propósito de procesamiento específico. Las revisiones periódicas de acceso son una medida organizativa estándar utilizada para satisfacer estos requisitos. Al documentar estas revisiones, su empresa demuestra que gestiona activamente la seguridad del procesamiento y garantiza que los derechos de acceso sigan alineados con los principios de protección de datos.",
+  "template": "Implementamos medidas técnicas y organizativas para asegurar los datos personales, incluyendo revisiones periódicas del acceso de los usuarios. Cada [frequency], realizamos una revisión de los permisos de los usuarios dentro de nuestros sistemas para garantizar que sigan siendo consistentes con el principio de protección de datos desde el diseño y por defecto. [Role] supervisa este proceso, verificando que el acceso se limite al mínimo necesario para las actividades de procesamiento relevantes. Mantenemos registros de estas revisiones para demostrar la efectividad de nuestras medidas de seguridad, asegurando que nuestras prácticas de gestión de acceso continúen mitigando los riesgos para los derechos y libertades de los interesados.",
+  "evidence": [
+   "Documentos de política y procedimiento de revisión de acceso",
+   "Registros de verificación periódica de acceso",
+   "Evidencia de revocación de acceso para usuarios inactivos",
+   "Informes de auditoría interna sobre seguridad de acceso",
+   "Registros de configuración del sistema"
+  ],
+  "mistakes": [
+   "Ignorar el principio de 'desde el diseño y por defecto'",
+   "Falta de evidencia que muestre pruebas regulares de los controles",
+   "No documentar la evaluación de riesgos detrás de los niveles de acceso"
+  ],
+  "faq": [
+   {
+    "q": "How does this review process support data minimization?",
+    "a": "Nuestras revisiones de acceso están diseñadas específicamente para identificar y eliminar permisos innecesarios. Al garantizar que los usuarios solo tengan acceso a los datos requeridos para sus tareas actuales, aplicamos el principio de minimización de datos del GDPR."
+   },
+   {
+    "q": "Do you provide evidence of these reviews to controllers?",
+    "a": "Previa solicitud, proporcionamos resúmenes de nuestros procedimientos de gestión de acceso y evidencia de que las revisiones se realizan como parte de nuestro compromiso continuo con la seguridad del procesamiento bajo nuestros acuerdos de procesamiento de datos."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "El revisor está indagando sobre su cumplimiento con la HIPAA Security Rule con respecto a la gestión del acceso a la Información de Salud Protegida (PHI). Quieren confirmar que ha establecido, documentado y revisado los derechos de acceso de los usuarios para garantizar que la PHI permanezca segura. Este es un control crítico para que los asociados comerciales eviten el acceso no autorizado a datos de salud confidenciales. El revisor busca específicamente evidencia de que realiza tanto la implementación 'abordable' de la modificación de acceso como la revisión 'requerida' de la actividad del sistema de información.",
+  "requirement": "Bajo 45 CFR 164.308(a)(4)(ii)(C), las organizaciones deben implementar procedimientos para establecer, documentar, revisar y modificar el derecho de acceso de un usuario a los sistemas que contienen PHI. Esta es una especificación de implementación abordable, lo que significa que debe evaluarse e implementarse si es razonable. Además, 45 CFR 164.308(a)(1)(ii)(D) requiere la revisión regular de la actividad del sistema de información, como registros de auditoría e informes de acceso. Juntos, estos requisitos exigen un proceso formal para gestionar el acceso de los usuarios y auditar ese acceso periódicamente. La documentación de estas revisiones es esencial para demostrar que su empresa ha evaluado sus riesgos y ha implementado salvaguardas apropiadas para proteger la confidencialidad, integridad y disponibilidad de la PHI.",
+  "template": "Mantenemos estrictos controles de acceso para proteger la PHI, en alineación con la HIPAA Security Rule. Realizamos revisiones periódicas de los derechos de acceso de los usuarios cada [frequency] para garantizar que todo acceso siga siendo apropiado y autorizado. Estas revisiones incluyen una evaluación de los registros de actividad del sistema según lo requerido por nuestros procedimientos de seguridad. [Role] es responsable de documentar estas revisiones y garantizar que cualquier modificación de acceso necesaria se complete de inmediato. Mantenemos estos registros como parte de nuestro programa de cumplimiento de HIPAA en curso para demostrar nuestro compromiso con la salvaguarda de la PHI y el mantenimiento de la seguridad de nuestros sistemas de información.",
+  "evidence": [
+   "Registros de revisión de acceso firmados",
+   "Informes de actividad del sistema y auditoría",
+   "Procedimientos documentados de control y modificación de acceso",
+   "Registros de auditorías de acceso al sistema",
+   "Tickets que muestran la remediación de acceso no autorizado"
+  ],
+  "mistakes": [
+   "No documentar la justificación para las implementaciones abordables",
+   "Descuidar la revisión de los registros de auditoría junto con las listas de acceso",
+   "Revisión inconsistente de cuentas administrativas frente a cuentas de usuario"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle audit logs during reviews?",
+    "a": "Como parte de nuestra revisión de la actividad del sistema de información, analizamos los registros de auditoría para identificar patrones inusuales o intentos de acceso no autorizado. Este proceso está integrado con nuestras revisiones periódicas de acceso de usuarios para garantizar una supervisión integral."
+   },
+   {
+    "q": "Is this process documented for HIPAA auditors?",
+    "a": "Sí, nuestra política de revisión de acceso y los registros resultantes de las revisiones completadas se mantienen como parte de nuestra documentación de cumplimiento de HIPAA, la cual está disponible para su revisión durante auditorías de cumplimiento o evaluaciones de seguridad."
+   }
+  ]
+ }
+}

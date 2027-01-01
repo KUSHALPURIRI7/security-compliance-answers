@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Los auditores de SOC 2 y los equipos de riesgo de proveedores de los clientes preguntan esto para determinar cómo su empresa formaliza las obligaciones de protección de datos. Bajo los criterios de servicios de confianza (Trust Services Criteria) de SOC 2, específicamente CC9.2, las organizaciones deben identificar y gestionar los riesgos asociados con sus proveedores y socios comerciales. Cuando su cliente actúa como responsable del tratamiento de datos, requiere la garantía de que usted, como proveedor de servicios, ha establecido términos claros y exigibles para el procesamiento de sus datos. Firmar un DPA es una actividad de control estándar que proporciona la evidencia necesaria para demostrar que su empresa ha aceptado formalmente la responsabilidad de proteger la información del cliente de acuerdo con sus compromisos de confidencialidad descritos en C1.1.",
+  "requirement": "Para satisfacer los requisitos de SOC 2, su organización debe demostrar que ha implementado un proceso para gestionar los riesgos legales y de cumplimiento relacionados con el manejo de datos por parte de terceros. Aunque SOC 2 no exige un título de contrato específico, el DPA sirve como el mecanismo de control principal para abordar CC9.2, que requiere evaluar y gestionar los riesgos asociados con proveedores y socios. Además, el DPA garantiza que su organización mantenga la confidencialidad de la información del cliente según lo requerido por C1.1. Debe demostrar que estos acuerdos no solo están firmados, sino que sus procedimientos internos aseguran que los términos se apliquen de manera consistente en todas sus ofertas de servicios. El auditor buscará evidencia de que su equipo legal o de cumplimiento revisa estos acuerdos para asegurar que se alineen con sus controles de seguridad operativos.",
+  "template": "Sí, [Company Name] firma un Data Processing Agreement. Nuestro DPA estándar describe nuestras obligaciones con respecto a la protección, el manejo y la seguridad de los datos del cliente. Nos aseguramos de que estos términos sean coherentes con nuestras políticas y procedimientos de seguridad internos. Estamos preparados para ejecutar un DPA con su organización bajo petición. Por favor, envíe su plantilla a [email address] para que nuestro equipo legal la revise, o podemos proporcionar nuestra plantilla de DPA estándar para su consideración. Nos aseguramos de que todas las actividades de procesamiento se rijan por los términos establecidos en nuestros acuerdos firmados, los cuales se revisan [frequency] para garantizar el cumplimiento continuo de nuestros compromisos de servicio.",
+  "evidence": [
+   "Plantilla de DPA estándar",
+   "Lista de DPA ejecutados con clientes",
+   "Acuerdos ejecutados con subprocesadores",
+   "Documento de procedimiento de revisión de contratos",
+   "Evidencia de revisión legal para contratos de proveedores"
+  ],
+  "mistakes": [
+   "No proporcionar una plantilla de DPA bajo petición",
+   "Falta de un proceso de aprobación interna para cambios en los contratos",
+   "Inconsistencia entre los términos del DPA y las prácticas operativas reales"
+  ],
+  "faq": [
+   {
+    "q": "¿Firman los DPA proporcionados por el cliente?",
+    "a": "Sí, revisamos y firmamos regularmente los DPA proporcionados por los clientes. Nuestro equipo legal evalúa los términos para asegurar que se alineen con nuestros controles de seguridad y capacidades operativas antes de la ejecución."
+   },
+   {
+    "q": "¿Un informe SOC 2 reemplaza a un DPA?",
+    "a": "No. Un informe SOC 2 proporciona evidencia de sus controles de seguridad, pero no es un contrato legal. Un DPA es un instrumento legal necesario para definir las obligaciones de procesamiento."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Los auditores de ISO 27001 y los revisores de seguridad preguntan esto para verificar que su empresa ha establecido controles formales para las relaciones con proveedores. Bajo ISO/IEC 27001:2022 A.5.20, se requiere que las organizaciones aborden la seguridad de la información dentro de los acuerdos con proveedores para garantizar que los requisitos de seguridad estén claramente definidos y comunicados. Además, A.5.34 exige que las organizaciones mantengan la privacidad y protección de la PII. Al firmar un DPA, usted proporciona evidencia documentada de que su organización se ha comprometido formalmente con estos requisitos de seguridad y privacidad, asegurando que su sistema de gestión de seguridad de la información (ISMS) extienda sus protecciones a los datos manejados en nombre de sus clientes.",
+  "requirement": "Para cumplir con los requisitos de ISO 27001, su organización debe incluir disposiciones de seguridad de la información en todos los acuerdos con proveedores. Esto se aborda directamente en A.5.20, que requiere que defina los requisitos de seguridad en los contratos con proveedores. Además, A.5.34 requiere que implemente controles para la privacidad y protección de la PII. Su DPA actúa como el vehículo contractual para hacer cumplir estos requisitos. Debe ser capaz de demostrar que estos acuerdos se gestionan dentro de su ISMS, que están sujetos a revisiones periódicas y que se alinean con el plan de tratamiento de riesgos definido en su Declaración de Aplicabilidad. El auditor verificará que sus contratos estén actualizados y que usted tenga un proceso para gestionar las actualizaciones de estos acuerdos.",
+  "template": "Sí, [Company Name] firma un Data Processing Agreement. Nuestro DPA incorpora obligaciones específicas de seguridad de la información y privacidad para garantizar la protección de los datos del cliente, de manera coherente con nuestro ISMS. Abordamos los requisitos para los acuerdos con proveedores definiendo claramente el alcance del procesamiento de datos y las medidas de seguridad que mantenemos. Estaremos encantados de revisar su plantilla o proporcionar la nuestra para su evaluación. Por favor, envíe su solicitud a [department] para su procesamiento. Nos aseguramos de que todos los DPA firmados se mantengan en nuestro repositorio central de contratos y estén sujetos a una revisión periódica por parte de nuestro equipo de cumplimiento.",
+  "evidence": [
+   "Plantilla de DPA estándar",
+   "Referencia de la Declaración de Aplicabilidad a los controles de proveedores",
+   "DPA ejecutados con clientes clave",
+   "Política de gestión de proveedores",
+   "Registros de revisión de contratos"
+  ],
+  "mistakes": [
+   "No incluir requisitos de seguridad en el DPA",
+   "No actualizar los DPA cuando cambian las prácticas de seguridad",
+   "Falta de alineación entre el DPA y el ISMS"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo manejan la privacidad en los acuerdos con proveedores?",
+    "a": "Nos aseguramos de que la privacidad y la seguridad se aborden incluyendo cláusulas específicas en nuestros DPA, según lo requerido por nuestro ISMS y los controles de ISO 27001 sobre la gestión de relaciones con proveedores."
+   },
+   {
+    "q": "¿Sus DPA son revisados por auditores?",
+    "a": "Sí, nuestros auditores externos de ISO 27001 revisan una muestra de nuestros acuerdos con clientes para verificar que los requisitos de seguridad estén correctamente documentados y aplicados."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo la DPDP Act, 2023 y las DPDP Rules, 2025 de la India, se espera que las entidades comerciales formalicen sus relaciones con los procesadores de datos para garantizar la rendición de cuentas. La sección 8(2) de la Ley requiere explícitamente que un Data Fiduciary solo pueda contratar a un Data Processor bajo un contrato válido. Además, la Rule 6 de las DPDP Rules describe la necesidad de salvaguardas de seguridad razonables, incluidas las disposiciones contractuales con los procesadores. Los clientes preguntan esto para confirmar que usted está preparado para cumplir con estas obligaciones legales, asegurando que sus actividades de procesamiento de datos estén legalmente ancladas y que sus medidas de seguridad sean contractualmente vinculantes según lo requerido por el marco regulatorio próximo.",
+  "requirement": "Para alinearse con la DPDP Act, 2023, debe asegurarse de que sus acuerdos de procesamiento de datos se rijan por un contrato válido según la sección 8(2). Este contrato debe definir las obligaciones del procesador, particularmente con respecto a la implementación de salvaguardas de seguridad razonables como se detalla en la Rule 6, tales como cifrado, controles de acceso y registro de eventos. Aunque las obligaciones principales se aplican a partir del 13 de mayo de 2027, debe estar preparado para demostrar que sus plantillas de DPA existentes se están actualizando para incorporar estos requisitos específicos. Su organización debe mostrar que tiene un proceso formal para gestionar estos contratos y que sus prácticas de seguridad están documentadas y listas para cumplir con los estándares legales de protección de datos.",
+  "template": "Sí, [Company Name] firma un Data Processing Agreement. Nuestro DPA está diseñado para cumplir con los requisitos de los acuerdos contractuales entre Data Fiduciaries y Data Processors. Nos comprometemos a implementar salvaguardas de seguridad razonables, incluyendo cifrado y controles de acceso, de acuerdo con los estándares requeridos por la DPDP Act. Estamos preparados para revisar su DPA o proporcionar nuestra plantilla estándar para la revisión de su equipo legal. Por favor, contacte a [department] para iniciar el proceso. Estamos monitoreando activamente los cronogramas de implementación de las DPDP Rules para asegurar que nuestros acuerdos y prácticas operativas sigan siendo totalmente conformes con las regulaciones de privacidad de la India en evolución.",
+  "evidence": [
+   "Plantilla de DPA estándar",
+   "Documentación interna de salvaguardas de seguridad",
+   "Registros de revisiones de contratos",
+   "Registro de procesamiento de datos",
+   "Política de privacidad interna"
+  ],
+  "mistakes": [
+   "Ignorar el requisito de un contrato válido",
+   "No documentar las salvaguardas de seguridad en el contrato",
+   "Representar erróneamente el estado de cumplimiento actual antes de la fecha de vigencia de 2027"
+  ],
+  "faq": [
+   {
+    "q": "¿Cumplen actualmente con la DPDP?",
+    "a": "Estamos preparando nuestros sistemas y plantillas contractuales para cumplir con los requisitos de la DPDP Act para la fecha límite de 2027, asegurando que todo el procesamiento se rija por contratos válidos."
+   },
+   {
+    "q": "¿Qué medidas de seguridad incluyen en su DPA?",
+    "a": "Nuestro DPA incluye disposiciones para salvaguardas de seguridad razonables según lo requerido por las DPDP Rules, tales como cifrado, controles de acceso y monitoreo de incidentes."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Los clientes de la UE preguntan esto porque el Article 28 del GDPR requiere que el procesamiento por parte de un procesador se rija por un contrato. Como proveedor, usted es un procesador y su cliente es el responsable del tratamiento (controller). El responsable del tratamiento está legalmente obligado a utilizar solo procesadores que proporcionen 'garantías suficientes' para implementar medidas técnicas y organizativas apropiadas. Un DPA firmado es el mecanismo legal principal que proporciona estas garantías y asegura que las actividades de procesamiento cumplan con los requisitos del reglamento, incluidos los mandatos específicos enumerados en el Article 28(3) con respecto a las instrucciones, la confidencialidad y la asistencia con los derechos de los interesados.",
+  "requirement": "Para cumplir con el GDPR, su organización debe asegurarse de que cada relación con el cliente que involucre datos personales esté cubierta por un DPA que cumpla con los requisitos del Article 28(3). Esto incluye cláusulas que obligan al procesador a tratar los datos solo bajo instrucciones documentadas, garantizar la confidencialidad, implementar medidas de seguridad apropiadas según el Article 32, asistir al responsable del tratamiento con las solicitudes de derechos de los interesados y gestionar las autorizaciones de los subprocesadores. Debe estar preparado para proporcionar este DPA bajo petición y asegurarse de que sus procesos internos para el manejo de datos estén alineados con los compromisos asumidos en el contrato. No contar con un DPA válido puede generar una exposición regulatoria significativa tanto para el responsable del tratamiento como para el procesador.",
+  "template": "Sí, [Company Name] firma un Data Processing Agreement. Nuestro DPA está redactado para abordar el Article 28 del GDPR e incluye todas las disposiciones obligatorias, como instrucciones documentadas, obligaciones de confidencialidad y soporte para los derechos de los interesados. Nos aseguramos de que nuestras medidas técnicas y organizativas, según lo requerido por el Article 32, estén claramente referenciadas. Estaremos encantados de revisar su DPA o proporcionar nuestra plantilla estándar para la revisión de su equipo de cumplimiento. Por favor, envíe su solicitud a [email address]. Mantenemos un registro de todos los DPA firmados y nos aseguramos de que nuestros subprocesadores estén sujetos a obligaciones equivalentes.",
+  "evidence": [
+   "Plantilla de DPA estándar",
+   "Lista de subprocesadores autorizados",
+   "DPA ejecutados con clientes de la UE",
+   "Registro de actividades de procesamiento de datos",
+   "Procedimiento para gestionar las solicitudes de los interesados"
+  ],
+  "mistakes": [
+   "Falta de cláusulas obligatorias del Article 28(3)",
+   "Falta de listar u obtener autorización para los subprocesadores",
+   "Definiciones inconsistentes de datos personales"
+  ],
+  "faq": [
+   {
+    "q": "¿Incluyen las Cláusulas Contractuales Tipo (SCCs)?",
+    "a": "Sí, si el procesamiento implica transferencias internacionales de datos, incorporamos las SCCs necesarias en nuestro DPA para garantizar un mecanismo de transferencia válido bajo el GDPR."
+   },
+   {
+    "q": "¿Podemos auditar sus medidas de seguridad?",
+    "a": "Sí, nuestro DPA incluye una cláusula de auditoría que permite a los clientes verificar nuestro cumplimiento con las medidas del Article 32 a través de evidencia documentada o, cuando sea necesario, auditorías."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Los clientes del sector salud preguntan esto porque son 'entidades cubiertas' bajo HIPAA, y usted, como proveedor que maneja Información de Salud Protegida (PHI), es un 'asociado comercial' (business associate). Bajo 45 CFR 164.504(e), las entidades cubiertas deben celebrar un Business Associate Agreement (BAA) con sus asociados comerciales. Este acuerdo es esencial para garantizar que usted, como asociado comercial, proporcione garantías satisfactorias de que salvaguardará adecuadamente la PHI que recibe o crea. El BAA es un requisito legal que lo vincula a los requisitos de la HIPAA Security Rule y la Privacy Rule, asegurando la confidencialidad, integridad y disponibilidad de la PHI.",
+  "requirement": "Para satisfacer los requisitos de HIPAA, su organización debe ejecutar un BAA que cumpla con los requisitos de 45 CFR 164.504(e) y 45 CFR 164.314(a). El BAA debe exigir explícitamente que usted implemente salvaguardas administrativas, físicas y técnicas para proteger la PHI, informar incidentes de seguridad y vincular a cualquier subcontratista a las mismas restricciones. También debe tener un proceso para asegurar que cumple con las especificaciones de implementación de la Security Rule, que a menudo son 'abordables' (addressable), lo que significa que debe documentar la justificación de las medidas de seguridad elegidas. Su organización debe estar preparada para demostrar que estas protecciones están implementadas y que el BAA está firmado antes de que se procese cualquier PHI.",
+  "template": "Sí, [Company Name] firma un Business Associate Agreement (BAA). Nuestro BAA describe nuestras responsabilidades como asociado comercial, incluyendo nuestro compromiso de implementar las salvaguardas de seguridad requeridas para proteger la PHI según lo exigido por HIPAA. Nos aseguramos de que nuestras prácticas de seguridad internas se alineen con los requisitos de la Security Rule. Estaremos encantados de revisar su BAA o proporcionar nuestra plantilla estándar para la revisión de su equipo de cumplimiento. Por favor, envíe su solicitud a [email address]. Mantenemos una copia firmada del BAA en nuestros registros de cumplimiento y revisamos nuestras prácticas de seguridad [frequency] para garantizar el cumplimiento continuo.",
+  "evidence": [
+   "Plantilla de BAA firmada",
+   "Documentación de implementación de la Security Rule",
+   "Política de respuesta a incidentes",
+   "Registros de acuerdos con subcontratistas",
+   "Registros de control de acceso a la PHI"
+  ],
+  "mistakes": [
+   "No incluir obligaciones de notificación de incidentes",
+   "No vincular a los subcontratistas a las mismas reglas de seguridad",
+   "No documentar las decisiones de seguridad abordables"
+  ],
+  "faq": [
+   {
+    "q": "¿Es un BAA lo mismo que un DPA?",
+    "a": "Aunque ambos son acuerdos legales, un BAA es específico para HIPAA y la protección de la PHI, mientras que un DPA se utiliza normalmente para datos personales generales bajo regulaciones como el GDPR."
+   },
+   {
+    "q": "¿Reportan los incidentes de seguridad?",
+    "a": "Sí, nuestro BAA nos exige explícitamente informar cualquier incidente de seguridad, incluidas las posibles brechas de PHI, a nuestros clientes de acuerdo con los requisitos de HIPAA."
+   }
+  ]
+ }
+}

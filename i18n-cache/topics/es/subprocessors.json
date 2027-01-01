@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Utiliza subprocesadores y mantiene una lista de ellos? Esta pregunta tiene como objetivo verificar cómo su empresa gestiona el riesgo asociado con proveedores de servicios externos que manejan datos de clientes. Los auditores y clientes desean asegurarse de que usted tenga visibilidad sobre su cadena de suministro y que mantenga la supervisión de cualquier entidad que pueda afectar la seguridad o disponibilidad de sus servicios. Buscan evidencia de que usted ha identificado a estos proveedores, evaluado su postura de seguridad y establecido un mecanismo para monitorearlos durante toda la duración del compromiso para satisfacer los requisitos de gestión de riesgos de proveedores.",
+  "requirement": "Bajo SOC 2, este requisito se aborda a través de los Common Criteria. Específicamente, CC9.2 (Vendor and partner risk) requiere que la organización evalúe y gestione los riesgos asociados con proveedores y socios comerciales. Esto incluye la identificación de subprocesadores y la evaluación de sus controles de seguridad. Además, CC2.3 (External communication) exige que la organización comunique información relevante a partes externas, lo que incluye mantener la transparencia con respecto al uso de subprocesadores. Si bien SOC 2 no exige un formato específico para una lista de subprocesadores, la organización debe demostrar que cuenta con un proceso formal para evaluar, aprobar y monitorear a estos terceros para garantizar que cumplan con los compromisos de seguridad y privacidad de la organización según se definen en la descripción del sistema.",
+  "template": "Sí. [Company name] mantiene una lista completa de subprocesadores que procesan datos de clientes. Esta lista se actualiza periódicamente y los clientes pueden suscribirse a notificaciones sobre cambios en nuestra lista de subprocesadores a través de [link/portal]. Todos los subprocesadores son evaluados a través de nuestro programa de gestión de riesgos de proveedores, el cual evalúa sus controles de seguridad antes de la contratación. Mantenemos acuerdos por escrito con todos los subprocesadores que les exigen implementar medidas de seguridad consistentes con nuestras propias obligaciones. La lista actual de nuestros subprocesadores autorizados está disponible en [URL].",
+  "evidence": [
+   "Registro interno de subprocesadores",
+   "Informes de evaluación de riesgos de proveedores",
+   "Acuerdos de procesamiento de datos firmados",
+   "Registro de notificaciones de cambios de subprocesadores",
+   "Política de gestión de proveedores"
+  ],
+  "mistakes": [
+   "No actualizar la lista después de agregar un nuevo proveedor",
+   "Omitir el proceso para notificar a los clientes sobre cambios",
+   "Carecer de contratos firmados para subprocesadores menores"
+  ],
+  "faq": [
+   {
+    "q": "¿Con qué frecuencia actualiza su lista de subprocesadores?",
+    "a": "Revisamos nuestra lista de subprocesadores de forma [frequency] o siempre que ocurre un cambio material. Proporcionamos notificaciones a los clientes al menos [number] días antes de agregar un nuevo subprocesador que maneje datos de clientes."
+   },
+   {
+    "q": "¿Evalúa la seguridad de sus subprocesadores?",
+    "a": "Sí. Realizamos una evaluación de riesgos para cada subprocesador antes de su incorporación para garantizar que sus prácticas de seguridad se alineen con nuestros estándares internos y compromisos de SOC 2."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Utiliza subprocesadores y mantiene una lista de ellos? Esta consulta evalúa su cumplimiento con los requisitos de seguridad de la información para las relaciones con proveedores. Los clientes necesitan confirmar que usted mantiene el control sobre su cadena de suministro y que su ISMS incluye disposiciones específicas para la gestión segura de servicios en la nube y proveedores externos. El objetivo es garantizar que su organización haya evaluado a estas entidades y que los requisitos de seguridad de la información estén claramente definidos, documentados y aplicados dentro de sus acuerdos contractuales con todos los proveedores externos.",
+  "requirement": "ISO/IEC 27001:2022 aborda esto a través de los controles del Anexo A. A.5.19 (Information security in supplier relationships) requiere que la organización defina e implemente procesos para gestionar los riesgos de seguridad asociados con el uso de proveedores. Esto incluye mantener una lista de proveedores y garantizar que se acuerden los requisitos de seguridad. Además, A.5.23 (Information security for use of cloud services) requiere específicamente que se gestione la seguridad de los servicios en la nube, lo que a menudo implica identificar subprocesadores y garantizar que se adhieran a las políticas de seguridad de la información de la organización. La organización debe demostrar que ha establecido, implementado y mantenido un proceso para gestionar estas relaciones, asegurando que las obligaciones de seguridad se trasladen a todos los subprocesadores externos relevantes.",
+  "template": "Sí. [Company name] mantiene un registro formal de todos los subprocesadores como parte de nuestro proceso de gestión de proveedores. De acuerdo con nuestro ISMS, evaluamos los riesgos de seguridad de cada proveedor antes de la contratación. Nos aseguramos de que nuestros requisitos de seguridad de la información estén documentados en nuestros contratos con proveedores. Monitoreamos a nuestros subprocesadores para garantizar que sigan cumpliendo con nuestros estándares de seguridad. Nuestra lista actual de subprocesadores, incluidos sus roles y ubicaciones, se mantiene internamente y se proporciona a los clientes bajo solicitud a través de [method].",
+  "evidence": [
+   "Registro/inventario de proveedores",
+   "Registros de evaluación de riesgos de proveedores",
+   "Contratos con cláusulas de seguridad",
+   "Procedimiento de gestión de proveedores del ISMS",
+   "Evidencia de revisión periódica de proveedores"
+  ],
+  "mistakes": [
+   "Mantener una lista que no está alineada con la Declaración de Aplicabilidad",
+   "No documentar los requisitos de seguridad para los proveedores de la nube",
+   "Falta de evidencia que demuestre el monitoreo regular de proveedores"
+  ],
+  "faq": [
+   {
+    "q": "¿Sus subprocesadores son auditados en materia de seguridad?",
+    "a": "Requerimos que nuestros subprocesadores proporcionen evidencia de su postura de seguridad, como informes SOC 2 o certificaciones ISO 27001, como parte de nuestro proceso de evaluación de riesgos de proveedores inicial y continuo."
+   },
+   {
+    "q": "¿Cómo se asegura de que los subprocesadores protejan nuestros datos?",
+    "a": "Incluimos obligaciones específicas de seguridad de la información en nuestros contratos con todos los subprocesadores, exigiéndoles que implementen medidas técnicas y organizativas apropiadas para proteger los datos."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Utiliza subprocesadores y mantiene una lista de ellos? Esta pregunta se refiere a su preparación para la DPDP Act, 2023. Los clientes buscan la garantía de que usted tiene una comprensión clara de las entidades involucradas en sus actividades de procesamiento de datos. Bajo el próximo marco regulatorio, la capacidad de dar cuenta de todas las partes que manejan datos personales es esencial para la transparencia y la rendición de cuentas. Usted debe estar preparado para demostrar que cuenta con las salvaguardas contractuales necesarias con cualquier procesador externo para cumplir con las obligaciones relativas al procesamiento de datos personales.",
+  "requirement": "La DPDP Act, 2023, establece requisitos para la contratación de terceros. Section 8(2) (Engaging a Data Processor) exige que un Data Fiduciary solo pueda contratar a un Data Processor bajo un contrato válido. Esto implica que la organización debe tener visibilidad sobre todos los subprocesadores para garantizar que cada compromiso esté legalmente regulado. Además, Section 11 (Right to access information) otorga a los Data Principals el derecho a obtener las identidades de las entidades con las que se han compartido sus datos personales. Por lo tanto, mantener una lista precisa y actualizada de subprocesadores es un componente crítico de su preparación para cumplir con estas obligaciones de transparencia y demostrar el cumplimiento de los requisitos de la Ley para los acuerdos de procesamiento de datos.",
+  "template": "Sí. [Company name] mantiene un registro de todos los subprocesadores involucrados en el procesamiento de datos personales. Nos aseguramos de que cada subprocesador sea contratado bajo un contrato válido que exija el cumplimiento de nuestras obligaciones de protección de datos. A medida que nos preparamos para la implementación completa de la DPDP Act, mantenemos este registro para garantizar la transparencia. Bajo solicitud, proporcionamos a nuestros clientes información sobre los subprocesadores involucrados en el procesamiento de sus datos de acuerdo con nuestros compromisos contractuales y los requisitos legales aplicables.",
+  "evidence": [
+   "Registro de actividades de procesamiento",
+   "Plantilla de acuerdo de procesamiento de datos",
+   "Lista de subprocesadores autorizados",
+   "Política interna de evaluación de proveedores",
+   "Procedimiento para responder a las solicitudes de los interesados"
+  ],
+  "mistakes": [
+   "Afirmar el cumplimiento total con las DPDP Rules antes de su fecha de entrada en vigor",
+   "No mapear el intercambio de datos a subprocesadores específicos",
+   "Carecer de un proceso formal para los contratos de subprocesadores"
+  ],
+  "faq": [
+   {
+    "q": "¿Nos informarán si cambian de subprocesadores?",
+    "a": "Sí. Mantenemos un proceso para notificar a nuestros clientes sobre cualquier cambio material en nuestra lista de subprocesadores, asegurando que usted permanezca informado sobre las entidades que procesan sus datos."
+   },
+   {
+    "q": "¿Sus contratos con subprocesadores cumplen con los requisitos de la DPDP?",
+    "a": "Estamos actualizando activamente nuestros términos contractuales estándar para garantizar que se alineen con los requisitos de la DPDP Act, 2023, específicamente con respecto a la contratación de procesadores de datos."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Utiliza subprocesadores y mantiene una lista de ellos? Esta es una pregunta fundamental para el cumplimiento del GDPR. Como procesador, usted debe mantener altos estándares de transparencia con respecto a las entidades que contrata para ayudar con sus servicios. Los clientes, que actúan como controladores, necesitan verificar que usted tiene subprocesadores autorizados y que cuenta con los mecanismos contractuales necesarios para garantizar que estos subprocesadores ofrezcan garantías suficientes para proteger los datos personales según lo requerido por el reglamento.",
+  "requirement": "GDPR Article 28 (Processor) es el requisito principal aquí. Estipula que un procesador no debe contratar a otro procesador sin la autorización previa por escrito, específica o general, del controlador. Si usted contrata a un subprocesador, debe imponer al mismo las mismas obligaciones de protección de datos que las establecidas en el contrato entre el controlador y el procesador. Esto requiere que el procesador mantenga una lista de subprocesadores para garantizar la visibilidad y la rendición de cuentas. El procesador debe ser capaz de demostrar que ha realizado la debida diligencia sobre estos subprocesadores y que la transferencia contractual de las obligaciones de seguridad y privacidad se implementa efectivamente para proteger los derechos de los interesados.",
+  "template": "Sí. [Company name] utiliza subprocesadores para respaldar la prestación de nuestros servicios. Mantenemos una lista actualizada de estos subprocesadores, la cual está disponible en [URL]. Todos los subprocesadores son evaluados por sus capacidades de seguridad y privacidad. Celebramos acuerdos de procesamiento de datos por escrito con cada subprocesador, los cuales contienen obligaciones contractuales equivalentes a las de nuestros acuerdos con clientes, garantizando la protección de los datos personales de acuerdo con GDPR Article 28. Notificamos a nuestros clientes sobre cualquier cambio previsto con respecto a la adición o sustitución de subprocesadores, brindando la oportunidad de objetar.",
+  "evidence": [
+   "Lista de subprocesadores accesible públicamente",
+   "Plantilla de acuerdo de subprocesador",
+   "Documentación de debida diligencia",
+   "Acuerdo de procesamiento de datos (DPA)",
+   "Política de notificación de cambios de subprocesadores"
+  ],
+  "mistakes": [
+   "Utilizar subprocesadores sin la autorización previa del controlador",
+   "No imponer obligaciones de protección de datos equivalentes",
+   "No proporcionar un mecanismo para que los clientes objeten a nuevos subprocesadores"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo puedo objetar a un nuevo subprocesador?",
+    "a": "Si anunciamos un nuevo subprocesador, proporcionamos un período de notificación de [number] días. Usted puede objetar la adición contactando a [email address], y discutiremos las preocupaciones o posibles remediaciones."
+   },
+   {
+    "q": "¿Sus subprocesadores están ubicados fuera del EEE?",
+    "a": "Sí, algunos subprocesadores están ubicados a nivel mundial. Nos aseguramos de que existan mecanismos de transferencia apropiados, como las Cláusulas Contractuales Tipo, para mantener el cumplimiento con los requisitos del GDPR."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Utiliza subprocesadores y mantiene una lista de ellos? En el contexto de HIPAA, los subprocesadores que manejan información de salud protegida (PHI) se consideran asociados comerciales. Los clientes, que son entidades cubiertas, deben asegurarse de que usted tenga garantías satisfactorias de que estos subcontratistas protegerán adecuadamente toda la ePHI. Esta pregunta está diseñada para confirmar que usted ha identificado todas las entidades que tienen acceso a PHI y que ha establecido las salvaguardas contractuales requeridas para mantener la seguridad, integridad y confidencialidad de la información de salud confiada a su organización.",
+  "requirement": "HIPAA requiere que los asociados comerciales obtengan garantías satisfactorias de sus subcontratistas. 45 CFR 164.308(b) (Business associate contracts) exige que usted obtenga una garantía por escrito de que sus subcontratistas protegerán la ePHI. Además, 45 CFR 164.314(a) (Business associate contracts or other arrangements) requiere que estos contratos vinculen al subcontratista a las mismas restricciones y condiciones que se le aplican a usted como asociado comercial. Esto incluye el requisito de informar cualquier incidente de seguridad o brecha que involucre PHI. Mantener una lista de estos subprocesadores es una parte esencial de su programa de cumplimiento, ya que le permite demostrar que ha gestionado y contratado correctamente a todas las partes que manejan información de pacientes.",
+  "template": "Sí. [Company name] mantiene una lista de todos los subprocesadores que actúan como asociados comerciales y manejan PHI. Hemos realizado una evaluación de riesgos sobre estas entidades para garantizar que protejan la ePHI de acuerdo con la HIPAA Security Rule. Hemos ejecutado Acuerdos de Asociado Comercial (BAA) con todos estos subprocesadores, los cuales les exigen implementar salvaguardas administrativas, físicas y técnicas apropiadas. Estos acuerdos también exigen que nuestros subprocesadores nos informen de inmediato sobre cualquier incidente de seguridad o brecha. Nuestra lista de estos subprocesadores se revisa [frequency] para garantizar el cumplimiento continuo.",
+  "evidence": [
+   "Acuerdos de Asociado Comercial (BAA) ejecutados",
+   "Documentación de evaluación de riesgos de subprocesadores",
+   "Mapa interno de flujo de datos de PHI",
+   "Política de respuesta a incidentes de seguridad",
+   "Registros de capacitación en cumplimiento de HIPAA"
+  ],
+  "mistakes": [
+   "No firmar un BAA con un subprocesador que maneja PHI",
+   "Descuidar la inclusión de requisitos de notificación de incidentes en los contratos de subprocesadores",
+   "No contabilizar todos los servicios en la nube de terceros que almacenan PHI"
+  ],
+  "faq": [
+   {
+    "q": "¿Exigen BAA a todos sus subprocesadores?",
+    "a": "Requerimos un Acuerdo de Asociado Comercial firmado de cualquier subprocesador que tenga acceso a, o maneje, información de salud protegida en nuestro nombre."
+   },
+   {
+    "q": "¿Qué sucede si un subprocesador tiene una brecha de datos?",
+    "a": "Nuestros contratos exigen que los subprocesadores nos informen de inmediato sobre cualquier incidente de seguridad o brecha, lo que nos permite cumplir con nuestras obligaciones de notificación a nuestros clientes y autoridades pertinentes."
+   }
+  ]
+ }
+}

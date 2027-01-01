@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "En una auditoría SOC 2, el auditor evalúa si su empresa mantiene un compromiso con la competencia asegurándose de que el personal posea los conocimientos necesarios para cumplir con sus responsabilidades. Esta pregunta evalúa sus controles internos con respecto a los Common Criteria, específicamente si ha establecido un proceso consistente para comunicar las expectativas de seguridad a los empleados. Una respuesta sólida demuestra que la concienciación sobre seguridad no es simplemente una actividad ad-hoc, sino un control formal y documentado que se ejecuta de manera consistente. Al validar que su equipo comprende sus roles de seguridad, usted proporciona al auditor evidencia de que su empresa mitiga eficazmente los riesgos centrados en el factor humano, lo cual es esencial para obtener un informe SOC 2 sin salvedades.",
+  "requirement": "Bajo el marco SOC 2, específicamente los criterios CC1.4 (Compromiso con la competencia) y CC2.2 (Comunicación interna), una organización debe demostrar que identifica las habilidades requeridas para que el personal desempeñe sus funciones de forma segura y proporciona la formación necesaria para mantener dichas habilidades. Además, la organización debe comunicar sus objetivos de seguridad y las responsabilidades individuales a todos los empleados. Los auditores buscan evidencia de que la formación no es un evento único, sino un proceso continuo integrado en el ciclo de vida laboral. Esto incluye procesos de incorporación que establecen expectativas claras y formación recurrente que mantiene al personal informado sobre las amenazas en evolución, asegurando que el entorno de control siga siendo efectivo y que el personal sea responsable de sus deberes relacionados con la seguridad.",
+  "template": "[Company Name] exige formación en concienciación sobre seguridad para todos los empleados durante la incorporación y con una [frequency] posterior. Nuestro programa, gestionado a través de [Tool Name], cubre [list of topics]. Comunicamos los objetivos de seguridad a través de nuestra [Policy Name] interna y actualizaciones periódicas en [Communication Channel]. La finalización es rastreada y revisada por la dirección para garantizar el cumplimiento de nuestro compromiso con la competencia y los estándares de comunicación interna.",
+  "evidence": [
+   "Lista de verificación de incorporación de nuevos empleados",
+   "Registros de finalización de formación",
+   "Registros de reconocimiento de políticas de seguridad",
+   "Esquema del plan de estudios de formación",
+   "Documentación de evaluaciones de desempeño"
+  ],
+  "mistakes": [
+   "No documentar la formación para contratistas",
+   "Falta de registros de finalización para roles específicos",
+   "Falta de evidencia de supervisión por parte de la dirección"
+  ],
+  "faq": [
+   {
+    "q": "¿Con qué frecuencia se lleva a cabo la formación?",
+    "a": "Realizamos una formación integral en concienciación sobre seguridad durante el proceso de incorporación para todos los nuevos empleados. Además, todos los empleados deben completar una formación de actualización con una [frequency] para asegurar que se mantengan al día sobre las expectativas de seguridad y las amenazas emergentes."
+   },
+   {
+    "q": "¿Cómo realizan el seguimiento de la finalización de la formación?",
+    "a": "Utilizamos [Tool Name] para asignar, realizar el seguimiento e informar sobre la finalización de la formación. Este sistema proporciona notificaciones automatizadas a los empleados y genera informes listos para auditoría que revisamos para asegurar el 100% de cumplimiento en toda la organización."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Bajo ISO/IEC 27001, esta pregunta indaga sobre la efectividad de su Sistema de Gestión de Seguridad de la Información (ISMS) con respecto a la competencia de su fuerza laboral. El auditor busca evidencia de que ha implementado programas estructurados de concienciación, educación y formación para asegurar que todo el personal sea consciente de las políticas de seguridad de la información de la organización y de sus deberes específicos. Una respuesta exitosa demuestra que la formación es un proceso recurrente y medible adaptado al panorama de amenazas. Al mostrar que la concienciación sobre seguridad está integrada en su cultura operativa, usted demuestra que su organización gestiona proactivamente el elemento humano de la seguridad en alineación con los estándares internacionales.",
+  "requirement": "ISO/IEC 27001:2022, específicamente el control A.6.3 del Anexo A, requiere que la concienciación, educación y formación en seguridad de la información estén disponibles para todo el personal. La organización debe asegurar que el personal sea consciente de sus responsabilidades en seguridad de la información y de la importancia de su contribución a la efectividad del sistema de gestión de seguridad de la información (ISMS). Este control tiene como objetivo reducir el riesgo de error humano y amenazas internas. La organización debe establecer un proceso para identificar las necesidades de formación, entregar contenido apropiado para el rol del personal y mantener registros de participación. Este es un control fundamental para mantener una cultura de seguridad sólida y asegurar que las políticas de seguridad sean comprendidas e implementadas por todos los miembros de la fuerza laboral.",
+  "template": "De acuerdo con nuestro ISMS, [Company Name] proporciona formación en concienciación sobre seguridad de la información a todo el personal. La formación se imparte en la incorporación y con una [frequency]. El contenido incluye [Topics] y está diseñado para satisfacer los requisitos de ISO/IEC 27001:2022 A.6.3. Mantenemos registros de finalización de la formación para todo el personal, incluidos los contratistas, y evaluamos la efectividad de nuestro programa de formación a través de [Method, e.g., phishing simulations or knowledge assessments].",
+  "evidence": [
+   "Documento de política de formación en seguridad",
+   "Plan de estudios de formación y diapositivas de presentación",
+   "Registros de asistencia a la formación firmados",
+   "Resultados de las evaluaciones de conocimientos de seguridad",
+   "Registros de campañas de simulación de phishing"
+  ],
+  "mistakes": [
+   "No incluir a los contratistas en el alcance de la formación",
+   "Falta de evidencia de actualizaciones del contenido de formación",
+   "No vincular la formación con el ISMS"
+  ],
+  "faq": [
+   {
+    "q": "¿Es obligatoria la formación para todo el personal?",
+    "a": "Sí, la formación en concienciación sobre seguridad es un requisito obligatorio para todos los empleados y contratistas en [Company Name]. La participación es rastreada, y el incumplimiento de completar la formación dentro del plazo designado se escala a la dirección."
+   },
+   {
+    "q": "¿Cómo se mantiene relevante el contenido de la formación?",
+    "a": "Revisamos nuestros materiales de formación con una [frequency] para incorporar actualizaciones basadas en nuestra evaluación de riesgos interna, cambios en el panorama de amenazas y lecciones aprendidas de auditorías internas o incidentes de seguridad."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Esta consulta evalúa su cumplimiento con las medidas técnicas y organizativas requeridas por el DPDP Act, 2023. Como fiduciario o procesador de datos, usted está obligado a asegurar que las personas que manejan datos personales estén bien versadas en sus responsabilidades legales y en la protección de los sujetos de los datos. Una respuesta sólida demuestra que su programa de formación cubre específicamente los mandatos legales del Act, incluidos los derechos individuales y las obligaciones de notificación de incidentes. Los revisores buscan confirmar que su organización ha fomentado una cultura de administración de datos, lo cual es crítico para minimizar el riesgo de brechas de datos y asegurar la rendición de cuentas bajo el marco regulatorio próximo.",
+  "requirement": "Bajo el DPDP Act, 2023, Section 8(4), se requiere que un Data Fiduciary implemente medidas técnicas y organizativas apropiadas para asegurar la observancia del Act. Aunque el Act no exige explícitamente un plan de estudios de 'formación' específico, el requisito de implementar medidas organizativas hace necesario que los empleados que manejan datos personales estén adecuadamente formados para comprender sus responsabilidades bajo la ley. A medida que las DPDP Rules 2025 entren en vigor, las organizaciones deben demostrar que han tomado medidas para prevenir brechas de datos a través de personal informado y capaz. Esto implica establecer una gobernanza interna, programas de formación que aborden los principios de privacidad y asegurar que el personal esté equipado para manejar datos en cumplimiento con los requisitos del Act.",
+  "template": "[Company Name] implementa medidas organizativas para proteger los datos personales según lo requerido por el DPDP Act, 2023. Proporcionamos formación a todos los empleados sobre principios de protección de datos, obligaciones de privacidad y procedimientos de respuesta ante incidentes. Esta formación se lleva a cabo con una [frequency] para asegurar que nuestro personal mantenga la conciencia de sus deberes como manejadores de datos. Mantenemos documentación de estas iniciativas de formación como parte de nuestro marco de cumplimiento técnico y organizativo más amplio.",
+  "evidence": [
+   "Programa del módulo de formación en privacidad",
+   "Reconocimiento de la política de privacidad del empleado",
+   "Informes de finalización de formación en protección de datos",
+   "Directrices internas de manejo de datos",
+   "Registros de talleres enfocados en privacidad"
+  ],
+  "mistakes": [
+   "Tratar la formación en privacidad como opcional",
+   "No incluir las obligaciones específicas del DPDP",
+   "Falta de documentación sobre la eficacia de la formación"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se preparan para el cumplimiento del DPDP?",
+    "a": "Hemos establecido un marco de gobernanza de privacidad que incluye formación regular para todos los empleados sobre los requisitos del DPDP Act, asegurando que la protección de datos esté integrada en nuestros procesos operativos."
+   },
+   {
+    "q": "¿La formación cubre la notificación de brechas de datos?",
+    "a": "Sí, nuestro programa de formación incluye módulos específicos sobre la identificación y notificación de posibles brechas de datos para asegurar que podamos cumplir con nuestras obligaciones bajo el DPDP Act y las reglas asociadas."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Cuando un cliente pregunta esto bajo GDPR, está evaluando su rol como procesador de datos y su capacidad para implementar medidas técnicas y organizativas apropiadas para asegurar un nivel de seguridad adecuado al riesgo. El revisor quiere confirmar que su personal está adecuadamente formado para manejar datos personales de forma segura, protegiendo así los derechos y libertades de los sujetos de los datos. Una respuesta sólida confirma que la formación en concienciación es un proceso continuo que aborda los principios de protección de datos, confidencialidad y respuesta ante brechas. Esto demuestra al controlador que usted gestiona activamente el factor de riesgo humano, lo cual es vital para cumplir con sus obligaciones contractuales de procesamiento de datos.",
+  "requirement": "Bajo GDPR Article 32, los controladores y procesadores deben implementar medidas técnicas y organizativas apropiadas para asegurar un nivel de seguridad adecuado al riesgo. La formación es una medida organizativa crítica para asegurar que el procesamiento de datos personales sea seguro y que el personal comprenda sus obligaciones con respecto a la confidencialidad, integridad y disponibilidad. Aunque el GDPR no dicta una frecuencia de formación específica, requiere que la efectividad de estas medidas sea probada y monitoreada. Las organizaciones deben demostrar que han tomado medidas activas para educar a su fuerza laboral para prevenir el acceso no autorizado o la pérdida accidental, cumpliendo así con su deber de mantener la seguridad de las actividades de procesamiento como parte de su postura de cumplimiento.",
+  "template": "Para cumplir con nuestras obligaciones de seguridad bajo GDPR Article 32, [Company Name] lleva a cabo formación obligatoria en seguridad y protección de datos para todo el personal. Nuestro programa cubre [Topics] y es completado por los empleados en la incorporación y con una [frequency]. Monitoreamos la efectividad de estas medidas a través de [Method] y mantenemos registros de finalización de la formación para demostrar nuestro compromiso con las prácticas de procesamiento seguro.",
+  "evidence": [
+   "Plan de estudios de formación en protección de datos",
+   "Registros de asistencia y finalización de la formación",
+   "Documentación de políticas internas de seguridad y privacidad",
+   "Registros de evaluaciones de efectividad de la formación",
+   "Materiales de formación sobre respuesta ante incidentes"
+  ],
+  "mistakes": [
+   "Asumir que los controles técnicos reemplazan la formación",
+   "No actualizar la formación después de brechas",
+   "Formación inconsistente para trabajadores remotos"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo apoya la formación el cumplimiento del GDPR?",
+    "a": "La formación es un componente central de nuestras medidas organizativas bajo GDPR Article 32. Asegura que nuestro personal sea consciente de los riesgos involucrados en el procesamiento de datos y siga los protocolos establecidos para mantener la confidencialidad de los datos."
+   },
+   {
+    "q": "¿Proporcionan formación sobre los derechos de los sujetos de los datos?",
+    "a": "Sí, nuestra formación en privacidad incluye orientación específica sobre cómo reconocer y manejar las solicitudes de los sujetos de los datos para asegurar que podamos responder de manera rápida y precisa de acuerdo con los requisitos del GDPR."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Para el cumplimiento de HIPAA, esta pregunta aborda la salvaguarda administrativa obligatoria para la concienciación y formación en seguridad. Como socio comercial, usted debe demostrar que ha implementado un programa para proporcionar recordatorios periódicos de seguridad, protección contra software malicioso y monitoreo de inicios de sesión a todo el personal que maneja información de salud protegida. El revisor está verificando que su organización forme activamente a los empleados sobre las políticas específicas de privacidad y seguridad requeridas para proteger datos de salud sensibles. Una respuesta integral muestra que usted mantiene evidencia documentada de la formación, probando que su personal comprende la importancia crítica de salvaguardar la información del paciente contra el acceso o divulgación no autorizados.",
+  "requirement": "La HIPAA Security Rule, específicamente 45 CFR 164.308(a)(5), exige que una entidad cubierta o socio comercial implemente un programa de concienciación y formación en seguridad para todos los miembros de la fuerza laboral. Esto incluye actualizaciones periódicas de seguridad, procedimientos para protegerse contra, detectar y reportar software malicioso, monitoreo de inicios de sesión y gestión de contraseñas. Esta es una especificación de implementación requerida. Las organizaciones deben documentar la formación proporcionada para asegurar que puedan probar el cumplimiento durante una auditoría. El programa debe estar adaptado a los roles específicos de los miembros de la fuerza laboral y actualizarse regularmente para abordar nuevas amenazas o cambios en las políticas de seguridad internas, asegurando la protección continua de la información de salud protegida (PHI).",
+  "template": "[Company Name] mantiene un programa formal de concienciación y formación en seguridad para todos los miembros de la fuerza laboral en cumplimiento con 45 CFR 164.308(a)(5). Realizamos formación al contratar y proporcionamos actualizaciones con una [frequency]. Nuestro plan de estudios incluye formación sobre [Topics, e.g., PHI handling, malicious software, and incident reporting]. Rastreamos la finalización para todos los empleados y contratistas para asegurar el cumplimiento total de nuestras políticas de seguridad alineadas con HIPAA.",
+  "evidence": [
+   "Plan de estudios de formación en concienciación sobre seguridad",
+   "Registros de finalización de formación para todo el personal",
+   "Documentación de recordatorios de seguridad",
+   "Materiales de concienciación sobre software malicioso",
+   "Documentación de la política de gestión de contraseñas"
+  ],
+  "mistakes": [
+   "No incluir actualizaciones periódicas de seguridad",
+   "Falta de documentación de la finalización de la formación",
+   "No adaptar la formación al manejo de PHI"
+  ],
+  "faq": [
+   {
+    "q": "¿Su formación cubre la protección de PHI?",
+    "a": "Sí, nuestro programa de formación está diseñado específicamente para abordar los requisitos de la HIPAA Security Rule, incluido el manejo, almacenamiento y transmisión seguros de la información de salud protegida (PHI)."
+   },
+   {
+    "q": "¿Cómo manejan la formación sobre software malicioso?",
+    "a": "Nuestra formación incluye procedimientos específicos para que los empleados se protejan contra, detecten y reporten software malicioso, asegurando que nuestra fuerza laboral esté preparada para prevenir y responder a amenazas que podrían comprometer la PHI."
+   }
+  ]
+ }
+}

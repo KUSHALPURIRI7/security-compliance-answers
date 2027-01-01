@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Siguen el principio de menor privilegio? Guía de respuesta de GDPR</title>
+<meta name="description" content="Cómo responder &quot;¿Siguen el principio de menor privilegio?&quot; para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 25 y GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/least-privilege-access/">
+<link rel="alternate" hreflang="en" href="https://kushalpuriri7.github.io/security-compliance-answers/gdpr/least-privilege-access/">
+<link rel="alternate" hreflang="es" href="https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/least-privilege-access/">
+<link rel="alternate" hreflang="x-default" href="https://kushalpuriri7.github.io/security-compliance-answers/gdpr/least-privilege-access/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Siguen el principio de menor privilegio? Guía de respuesta de GDPR">
+<meta property="og:description" content="Cómo responder &quot;¿Siguen el principio de menor privilegio?&quot; para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 25 y GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/least-privilege-access/">
+<meta property="og:site_name" content="Biblioteca de Respuestas de Seguridad y Cumplimiento">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Siguen el principio de menor privilegio? Guía de respuesta de GDPR">
+<meta name="twitter:description" content="Cómo responder &quot;¿Siguen el principio de menor privilegio?&quot; para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 25 y GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"¿Siguen el principio de menor privilegio? Guía de respuesta de GDPR","description":"Cómo responder \"¿Siguen el principio de menor privilegio?\" para GDPR: lo que realmente se quiere saber con la pregunta, qué requieren GDPR Art. 25 y GDPR Art. 32, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.","dateModified":"2027-01-01","inLanguage":"es","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/es/gdpr/least-privilege-access/","about":["EU General Data Protection Regulation (Regulation (EU) 2016/679)","Access Control"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pregunta \"¿Siguen el principio de menor privilegio?\" en un contexto de GDPR?","acceptedAnswer":{"@type":"Answer","text":"¿Cómo implementa la protección de datos desde el diseño y por defecto, y qué medidas técnicas y organizativas tiene implementadas para garantizar la seguridad del tratamiento? El revisor está evaluando su rol como encargado del tratamiento y si sus controles de acceso son apropiados al riesgo, según lo requerido por el GDPR."}},{"@type":"Question","name":"¿Qué requiere GDPR con respecto a la siguiente pregunta? «¿Siguen el principio de menor privilegio?»","acceptedAnswer":{"@type":"Answer","text":"Para cumplir con el Reglamento General de Protección de Datos de la UE (Reglamento (UE) 2016/679), debe implementar medidas técnicas y organizativas que reflejen un enfoque basado en el riesgo. Bajo el Art. 25 del GDPR, debe garantizar la protección de datos desde el diseño y por defecto, lo que incluye limitar el tratamiento de datos a lo estrictamente necesario mediante el principio de privilegio mínimo. Además, el Art. 32 del GDPR requiere que mantenga la confidencialidad, integridad y resiliencia continuas de los sistemas de tratamiento. Se espera que demuestre que los procesos de gestión de acceso están diseñados para restringir el acceso a los datos solo al personal autorizado. Estas medidas de seguridad deben probarse y verificarse regularmente para asegurar que el nivel de protección siga siendo apropiado a los riesgos identificados, reconociendo que las leyes nacionales pueden proporcionar requisitos adicionales."}},{"@type":"Question","name":"¿Cómo garantizan la protección de datos desde el diseño?","acceptedAnswer":{"@type":"Answer","text":"Integramos la protección de datos en nuestro ciclo de vida de desarrollo, asegurando que los controles de acceso se definan antes de que se despliegue cualquier nuevo sistema o funcionalidad, minimizando así el riesgo para los datos personales desde el inicio."}},{"@type":"Question","name":"¿Se prueban sus medidas de seguridad?","acceptedAnswer":{"@type":"Answer","text":"Sí, realizamos pruebas de seguridad regulares y auditorías internas para verificar la efectividad de nuestras medidas técnicas y organizativas, asegurando que sigan siendo apropiadas para los riesgos identificados en nuestras actividades de tratamiento."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kushalpuriri7.github.io/citetrust-press/#citetrust","name":"CiteTrust","url":"https://citetrust-app.cloud.run","description":"CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.","logo":"https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png","founder":{"@type":"Person","@id":"https://kushalpuriri7.github.io/citetrust-press/#kushal-puri","name":"Kushal Puri","sameAs":["https://x.com/kushalpuriri7","https://www.linkedin.com/in/kushalpuriri7","https://github.com/KUSHALPURIRI7"]},"sameAs":["https://github.com/KUSHALPURIRI7","https://www.linkedin.com/in/kushalpuriri7","https://x.com/kushalpuriri7","https://www.producthunt.com/products/citetrust","https://kushalpuriri7.github.io/citetrust-press/about/"]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/es/">Seguridad y Cumplimiento <span>Biblioteca de Respuestas</span></a>
+<nav aria-label="Marcos de trabajo">
+<a href="/security-compliance-answers/es/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/es/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/es/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/es/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/es/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+<nav class="langs" aria-label="Idioma"><span class="langs-label" aria-hidden="true">🌐</span><a href="/security-compliance-answers/gdpr/least-privilege-access/" lang="en" hreflang="en">English</a><span class="lang cur" lang="es" aria-current="page">Español</span></nav>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/security-compliance-answers/es/">Inicio</a> › <a href="/security-compliance-answers/es/gdpr/">GDPR</a> › Control de acceso</nav>
+<p><span class="badge">GDPR</span><span class="badge dom">Control de acceso</span></p>
+<h1>¿Siguen el principio de menor privilegio? <span class="muted" style="font-weight:500">(GDPR)</span></h1>
+<div class="card answer">
+<strong>Respuesta corta:</strong> Para GDPR, esta pregunta se evalúa principalmente frente a <strong>GDPR Art. 25</strong> (Protección de datos desde el diseño y por defecto) y <strong>GDPR Art. 32</strong> (Seguridad del procesamiento). El GDPR se basa en el riesgo: el Article 32 solicita medidas apropiadas al riesgo. El UK GDPR es similar pero separado, y las leyes nacionales añaden detalles.
+</div>
+
+<h2>Lo que realmente se quiere saber con esta pregunta</h2>
+<p>¿Cómo implementa la protección de datos desde el diseño y por defecto, y qué medidas técnicas y organizativas tiene implementadas para garantizar la seguridad del tratamiento? El revisor está evaluando su rol como encargado del tratamiento y si sus controles de acceso son apropiados al riesgo, según lo requerido por el GDPR.</p>
+
+<h2>Qué requiere GDPR</h2>
+<p>Para cumplir con el Reglamento General de Protección de Datos de la UE (Reglamento (UE) 2016/679), debe implementar medidas técnicas y organizativas que reflejen un enfoque basado en el riesgo. Bajo el Art. 25 del GDPR, debe garantizar la protección de datos desde el diseño y por defecto, lo que incluye limitar el tratamiento de datos a lo estrictamente necesario mediante el principio de privilegio mínimo. Además, el Art. 32 del GDPR requiere que mantenga la confidencialidad, integridad y resiliencia continuas de los sistemas de tratamiento. Se espera que demuestre que los procesos de gestión de acceso están diseñados para restringir el acceso a los datos solo al personal autorizado. Estas medidas de seguridad deben probarse y verificarse regularmente para asegurar que el nivel de protección siga siendo apropiado a los riesgos identificados, reconociendo que las leyes nacionales pueden proporcionar requisitos adicionales.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Referencia</th><th>Título</th><th>Qué cubre</th></tr></thead>
+<tbody>
+<tr><td>GDPR Art. 25</td><td>Protección de datos desde el diseño y por defecto</td><td>Implementar principios de protección de datos y salvaguardas necesarias desde el diseño y por defecto.</td></tr>
+<tr><td>GDPR Art. 32</td><td>Seguridad del procesamiento</td><td>Medidas técnicas y organizativas apropiadas, incluyendo según corresponda la seudonimización y el cifrado, confidencialidad, integridad, disponibilidad y resiliencia continuas, restauración de la disponibilidad tras un incidente, y pruebas regulares de eficacia.</td></tr>
+</tbody></table></div>
+<p class="sources">Fuente principal: <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">Reglamento (UE) 2016/679 (GDPR), EUR-Lex</a>. Escrito para empresas que procesan datos personales de personas en la UE, a menudo como procesadores para clientes de la UE.</p>
+
+<h2>Plantilla de respuesta de muestra</h2>
+<div class="template">
+<span class="tlabel">PLANTILLA: REEMPLACE CADA [PLACEHOLDER]</span>
+<p>Cumplimos con los Artículos 25 y 32 del GDPR integrando la protección de datos desde el diseño en nuestra gestión de acceso. El acceso se restringe al mínimo necesario para las actividades de tratamiento. Empleamos <mark>[technical measure, e.g., pseudonymization]</mark> para minimizar la exposición de datos. Nuestras medidas organizativas incluyen auditorías <mark>[frequency]</mark> de los derechos de acceso y capacitación obligatoria en seguridad. Aseguramos la confidencialidad e integridad continuas de los datos restringiendo el acceso administrativo a <mark>[number]</mark> personal. Todo acceso se registra y se somete a revisiones <mark>[frequency]</mark> para asegurar que nuestras medidas de seguridad sigan siendo apropiadas a los riesgos identificados y que los datos se traten únicamente según las instrucciones del responsable del tratamiento.</p>
+</div>
+<p class="muted">Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.</p>
+
+<h2>Evidencia que los revisores pueden esperar</h2>
+<ul class="check">
+<li>Evaluación de Impacto de Protección de Datos (EIPD)</li>
+<li>Política de Control de Acceso</li>
+<li>Registro de Actividades de Tratamiento (RAT)</li>
+<li>Informes de pruebas de seguridad y auditoría</li>
+<li>Registro de autorización de acceso</li>
+<li>definiciones de roles y matriz de permisos</li>
+<li>lista de cuentas privilegiadas y propietarios</li>
+</ul>
+
+<h2>Errores comunes a evitar</h2>
+<ul>
+<li>No documentar la evaluación de riesgos detrás de los controles de acceso</li>
+<li>Asumir que el cumplimiento del GDPR es responsabilidad exclusiva del responsable del tratamiento</li>
+<li>Falta de evidencia sobre las pruebas de las medidas de seguridad</li>
+</ul>
+
+<section class="cta">
+<h2>Responda a esto automáticamente desde sus propias políticas con CiteTrust</h2>
+<p>CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Pruebe CiteTrust para "¿Siguen el principio de menor privilegio?"</a>
+</section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cómo garantizan la protección de datos desde el diseño?</summary><p>Integramos la protección de datos en nuestro ciclo de vida de desarrollo, asegurando que los controles de acceso se definan antes de que se despliegue cualquier nuevo sistema o funcionalidad, minimizando así el riesgo para los datos personales desde el inicio.</p></details>
+<details><summary>¿Se prueban sus medidas de seguridad?</summary><p>Sí, realizamos pruebas de seguridad regulares y auditorías internas para verificar la efectividad de nuestras medidas técnicas y organizativas, asegurando que sigan siendo apropiadas para los riesgos identificados en nuestras actividades de tratamiento.</p></details>
+
+<h2>Preguntas relacionadas</h2>
+<h3>La misma pregunta bajo otros marcos de trabajo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/soc2/least-privilege-access/">¿Siguen el principio de menor privilegio?: SOC 2</a></li>
+<li><a href="/security-compliance-answers/es/iso27001/least-privilege-access/">¿Siguen el principio de menor privilegio?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/es/dpdp/least-privilege-access/">¿Siguen el principio de menor privilegio?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/es/hipaa/least-privilege-access/">¿Siguen el principio de menor privilegio?: HIPAA</a></li>
+</ul>
+<h3>Más preguntas de GDPR sobre control de acceso</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/gdpr/multi-factor-authentication/">¿Aplican la autenticación multifactor (MFA)?</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/access-reviews/">¿Realizan revisiones periódicas de acceso de usuarios?</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/role-based-access-control/">¿Utilizan control de acceso basado en roles (RBAC)?</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/user-provisioning/">¿Cómo aprovisionan nuevas cuentas de usuario?</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/">Todas las preguntas de GDPR</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="citetrust-definition">CiteTrust es una aplicación B2B que redacta respuestas a cuestionarios de seguridad a partir de las políticas de la propia empresa, con una cita que respalda cada respuesta, y ofrece una página pública de confianza. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">Acerca de CiteTrust</a></p>
+<p><strong>Por Kushal Puri, fundador de CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Guías gratuitas: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="tnote">Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés. <a href="/security-compliance-answers/gdpr/least-privilege-access/" lang="en" hreflang="en">Original en inglés</a></p>
+<p class="disclaimer">Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.</p>
+</div>
+</footer>
+</body>
+</html>

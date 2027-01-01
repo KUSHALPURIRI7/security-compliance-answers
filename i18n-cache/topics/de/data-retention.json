@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditoren und Kunden möchten wissen, wie Sie sicherstellen, dass vertrauliche Kundendaten nicht unbegrenzt aufbewahrt werden. Sie suchen nach Nachweisen dafür, dass Ihre Aufbewahrungspraktiken mit Ihren angegebenen Geschäftszwecken und Vertraulichkeitsverpflichtungen übereinstimmen. Mit dieser Frage soll überprüft werden, ob Sie definierte, dokumentierte und durchgesetzte Richtlinien für den Lebenszyklus von Daten haben, die sicherstellen, dass Daten vernichtet werden, wenn sie für betriebliche oder rechtliche Anforderungen nicht mehr benötigt werden.",
+  "requirement": "Gemäß den SOC 2 Trust Services Criteria, insbesondere C1.1, müssen Organisationen vertrauliche Informationen identifizieren und aufbewahren, um Vertraulichkeitsverpflichtungen zu erfüllen. SOC 2 schreibt zwar keine bestimmten Aufbewahrungsfristen vor, verlangt aber, dass Ihre Kontrollen zur Aufbewahrung geeignet konzipiert sind und wirksam funktionieren, um die Zusagen zu erfüllen, die Sie Kunden in Ihren Dienstleistungsvereinbarungen gemacht haben. Sie müssen nachweisen, dass Sie eine definierte Aufbewahrungsrichtlinie haben, dass diese den zuständigen Mitarbeitern mitgeteilt wurde und dass technische Kontrollen – etwa automatisierte Löschskripte oder Datenbankkonfigurationen – vorhanden sind, um sicherzustellen, dass Daten gemäß diesen festgelegten Fristen gelöscht werden.",
+  "template": "Gemäß unserer Richtlinie zur Aufbewahrung und Entsorgung von Daten bewahrt [Company Name] Kundendaten nur so lange auf, wie es zur Erbringung der in unseren Kundenvereinbarungen definierten Leistungen erforderlich ist. Bei Vertragsbeendigung oder einer formellen Löschanfrage leiten wir innerhalb von [number] Tagen Prozesse zur Entfernung der Daten ein. Wir verwenden [tool], um das Löschen von Daten aus unseren Produktionsdatenbanken und Sicherungskopien zu automatisieren. Die Aufbewahrungsfristen werden [frequency] überprüft, um sicherzustellen, dass sie mit unseren Vertraulichkeitsverpflichtungen und betrieblichen Anforderungen übereinstimmen.",
+  "evidence": [
+   "Richtlinie zur Aufbewahrung und Entsorgung von Daten",
+   "Konfiguration automatisierter Löschskripte",
+   "Klausel einer Dienstleistungsvereinbarung (SLA)",
+   "Protokolle über die Datenvernichtung",
+   "Nachweise über Mitarbeiterschulungen zum Umgang mit Daten"
+  ],
+  "mistakes": [
+   "Eine unbegrenzte Aufbewahrung ohne geschäftliche Begründung angeben.",
+   "Die Aufbewahrungsrichtlinie nicht an die tatsächliche technische Umsetzung anpassen.",
+   "Das Verfahren zum Umgang mit Daten bei Vertragsbeendigung nicht erwähnen."
+  ],
+  "faq": [
+   {
+    "q": "Verlangt SOC 2 bestimmte Aufbewahrungsfristen?",
+    "a": "Nein. SOC 2 konzentriert sich darauf, ob Ihre Kontrollen so konzipiert sind, dass sie Ihre angegebenen Verpflichtungen erfüllen. Sie müssen Ihre eigenen Aufbewahrungsfristen anhand geschäftlicher Erfordernisse und rechtlicher Verpflichtungen festlegen und anschließend nachweisen, dass Sie diese konsequent einhalten."
+   },
+   {
+    "q": "Wie kann ich nachweisen, dass meine Kontrollen zur Aufbewahrung funktionieren?",
+    "a": "Legen Sie neben der Dokumentation Ihrer Richtlinie technische Nachweise vor, etwa Protokolle automatisierter Löschvorgänge oder Datenbankeinstellungen, die Aufbewahrungsfristen durchsetzen, um dem Auditor zu zeigen, dass Daten planmäßig entfernt werden."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Prüfer kontrollieren, ob Sie hinsichtlich des Lebenszyklus von Aufzeichnungen die Anforderungen Ihres Informationssicherheits-Managementsystems (ISMS) einhalten. Sie möchten bestätigen, dass Sie Prozesse zum Schutz und zur rechtzeitigen Löschung von Informationen eingerichtet haben. Dies ist eine übliche Prüfung, um sicherzustellen, dass Sie keine unnötigen Daten ansammeln, die Ihr Sicherheitsrisiko und die möglichen Auswirkungen einer Datenschutzverletzung erhöhen.",
+  "requirement": "ISO/IEC 27001:2022 verlangt, dass Sie den Lebenszyklus von Informationen auf Grundlage ihrer Klassifizierung und ihres geschäftlichen Werts verwalten. A.5.33 (Schutz von Aufzeichnungen) verlangt, dass Aufzeichnungen vor Verlust, Vernichtung und unbefugtem Zugriff geschützt werden, während A.8.10 (Löschung von Informationen) vorschreibt, dass Informationen gelöscht werden, wenn sie nicht mehr benötigt werden. Sie müssen diese Anforderungen formell in Ihrer ISMS-Dokumentation und Ihrer Erklärung zur Anwendbarkeit festlegen. Ziel ist es, sicherzustellen, dass Daten nur so lange aufbewahrt werden, wie es für Geschäftszwecke und die Einhaltung gesetzlicher Vorschriften erforderlich ist, und dass klare Verfahren für die sichere Vernichtung digitaler Werte am Ende dieses Lebenszyklus bestehen.",
+  "template": "Im Einklang mit unserem ISMS führt [Company Name] einen formellen Aufbewahrungsplan für Daten, der ISO/IEC 27001:2022 A.8.10 entspricht. Kundendaten werden für die Dauer des aktiven Abonnements sowie zusätzlich [number] Tage zu Wiederherstellungszwecken aufbewahrt. Wir wenden [method] an, um die sichere Löschung der Daten nach Ablauf der Aufbewahrungsfrist sicherzustellen. Unsere Aufbewahrungseinstellungen werden über [system/tool] verwaltet und [frequency] geprüft, um die fortlaufende Einhaltung unserer internen Informationssicherheitsrichtlinien sicherzustellen.",
+  "evidence": [
+   "Richtlinie zur Klassifizierung und Aufbewahrung von Informationen",
+   "Erklärung zur Anwendbarkeit (SoA)",
+   "Dokumentiertes Verfahren zur sicheren Entsorgung",
+   "Interner Auditbericht zur Datenlöschung",
+   "Screenshots der Systemkonfiguration"
+  ],
+  "mistakes": [
+   "Im ISMS ist kein Aufbewahrungsplan definiert.",
+   "Löschrichtlinien werden in verschiedenen Umgebungen uneinheitlich angewendet.",
+   "Die Begründung bestimmter Aufbewahrungsfristen wird nicht dokumentiert."
+  ],
+  "faq": [
+   {
+    "q": "Welchen Bezug hat ISO 27001 zur Datenaufbewahrung?",
+    "a": "ISO 27001 schreibt vor, dass Sie Kontrollen zum Schutz und zur Löschung von Aufzeichnungen definieren, dokumentieren und umsetzen. Sie müssen Ihre Aufbewahrungsfristen im Rahmen Ihrer Risikobewertung und Ihrer ISMS-Prozesse begründen."
+   },
+   {
+    "q": "Welche Nachweise werden für ein Audit benötigt?",
+    "a": "Sie benötigen Ihre Aufbewahrungsrichtlinie, Nachweise dafür, dass die Richtlinie kommuniziert wurde, und den technischen Nachweis, dass Ihre Systeme so konfiguriert sind, dass sie Daten gemäß dieser Richtlinie löschen."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Indische Aufsichtsbehörden und Unternehmenskunden bewerten, wie gut Sie auf den DPDP Act und die DPDP Rules vorbereitet sind. Sie möchten wissen, mit welchem Mechanismus Sie das „Recht auf Vergessenwerden“ wahren und wie Sie den Lebenszyklus personenbezogener Daten verwalten. Dies ist entscheidend, um sicherzustellen, dass Sie Daten nicht länger speichern, als es der Zweck erfordert, für den sie erhoben wurden, wie es die sich weiterentwickelnden regulatorischen Vorgaben in Indien verlangen.",
+  "requirement": "Der DPDP Act, 2023, Section 8(7) verlangt, dass Sie personenbezogene Daten löschen, sobald der Verarbeitungszweck erfüllt ist oder die Einwilligung widerrufen wird, sofern keine gesetzliche Aufbewahrungspflicht besteht. Darüber hinaus enthalten die DPDP Rules, 2025, Rule 8 konkrete Vorgaben zur Aufbewahrung und Löschung, einschließlich Anforderungen an die Aufbewahrung bestimmter Protokolle. Als Datenverarbeiter müssen Sie sicherstellen, dass Ihre Systeme die Löschanfragen des Verantwortlichen unterstützen. Sie müssen in der Lage sein nachzuweisen, dass Ihre Verwaltung des Datenlebenszyklus bis zur Frist am 13. Mai 2027 bereit ist, diese Verpflichtungen zu erfüllen, und sicherstellen, dass Daten inaktiver Nutzer wie vorgeschrieben gelöscht werden.",
+  "template": "Zur Vorbereitung auf den DPDP Act hat [Company Name] einen Prozess zur Verwaltung des Datenlebenszyklus eingeführt, um die Einhaltung von Section 8(7) sicherzustellen. Wir bewahren personenbezogene Daten nur für die Dauer des Dienstleistungszwecks auf. Beim Widerruf der Einwilligung oder bei Vertragsbeendigung lösen wir innerhalb von [number] Tagen Löschabläufe aus. Wir führen Auditprotokolle, wie von Rule 8 der DPDP Rules, 2025 verlangt. Unser [tool] stellt sicher, dass personenbezogene Daten systematisch erkannt und entfernt werden, wodurch eine unbefugte langfristige Speicherung von Nutzerinformationen verhindert wird.",
+  "evidence": [
+   "Vorlagen für Auftragsverarbeitungsverträge (DPA)",
+   "Aktualisierungsprotokoll der Datenschutzrichtlinie",
+   "Verzeichnis von Verarbeitungstätigkeiten (ROPA)",
+   "Systemkonzeption für Löschanfragen",
+   "Dokumentation der Richtlinie zur Datenminimierung"
+  ],
+  "mistakes": [
+   "Vollständige Einhaltung der Regeln von 2025 behaupten, bevor diese vollständig durchsetzbar sind.",
+   "Die Anforderung missachten, Unterauftragsverarbeiter zur Löschung von Daten aufzufordern.",
+   "Die erforderlichen Protokolle zur Datenlöschung nicht führen."
+  ],
+  "faq": [
+   {
+    "q": "Was ist das Hauptziel der DPDP-Aufbewahrungsregeln?",
+    "a": "Ziel ist es, sicherzustellen, dass Daten nicht unbegrenzt gespeichert werden. Sie müssen personenbezogene Daten löschen, sobald der ursprüngliche Erhebungszweck erfüllt ist oder die Einwilligung widerrufen wird."
+   },
+   {
+    "q": "Schreibt DPDP bestimmte Aufbewahrungsdauern vor?",
+    "a": "Ja, für bestimmte Protokolle und Aufzeichnungen schreiben die DPDP Rules, 2025 Mindestaufbewahrungsfristen vor. Im Übrigen muss die Aufbewahrung auf den Zweck der Verarbeitung beschränkt sein."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "EU-Kunden verlangen die Gewissheit, dass Sie den Grundsatz der Speicherbegrenzung einhalten. Sie müssen wissen, dass Sie personenbezogene Daten nicht länger in einer Form speichern, die die Identifizierung der betroffenen Personen ermöglicht, als es für die Zwecke erforderlich ist, für die sie verarbeitet werden. Dies ist eine grundlegende Voraussetzung, um nach europäischem Datenschutzrecht Rechenschaftspflicht und Datenminimierung nachzuweisen.",
+  "requirement": "Gemäß GDPR Article 5 müssen Sie den Grundsatz der Speicherbegrenzung einhalten und sicherstellen, dass Daten nur so lange wie nötig aufbewahrt werden. Zusätzlich verlangt Article 30, dass Sie detaillierte Verzeichnisse Ihrer Verarbeitungstätigkeiten führen, die die Fristen für die Löschung der verschiedenen Datenkategorien enthalten sollten. Als Auftragsverarbeiter müssen Sie technisch in der Lage sein, Löschanfragen Ihrer Verantwortlichen umzusetzen. Sie müssen Ihre Aufbewahrungsfristen dokumentieren und nachweisen, dass diese durch die konkreten Verarbeitungszwecke gerechtfertigt sind, und sicherstellen, dass Daten sicher und rechtzeitig gelöscht werden.",
+  "template": "Gemäß GDPR Article 5 hält sich [Company Name] an strenge Grundsätze der Speicherbegrenzung. Wir bewahren personenbezogene Daten von Kunden nur für die Dauer des Dienstleistungsvertrags auf. Nach Ablauf des Vertrags gewähren wir vor der endgültigen Löschung eine Übergangsfrist von [number] Tagen. Wir führen gemäß Article 30 Verzeichnisse von Verarbeitungstätigkeiten, in denen unsere Aufbewahrungspläne dokumentiert sind. Unser [tool] ermöglicht es uns, die Entfernung von Daten zu automatisieren, sodass wir unsere Verpflichtungen gegenüber unseren Verantwortlichen erfüllen, personenbezogene Daten auf Anfrage zu löschen oder zurückzugeben.",
+  "evidence": [
+   "Verzeichnis von Verarbeitungstätigkeiten (ROPA)",
+   "Aufbewahrungsplan für Daten",
+   "Auftragsverarbeitungsvertrag (DPA)",
+   "Dokumentation des automatisierten Löschprozesses",
+   "Datenschutz-Folgenabschätzung"
+  ],
+  "mistakes": [
+   "Daten „für alle Fälle“ unbegrenzt aufbewahren.",
+   "Den Verantwortlichen keinen klaren Aufbewahrungsplan bereitstellen.",
+   "Über keinen Mechanismus verfügen, um Anfragen betroffener Personen auf Löschung zu erfüllen."
+  ],
+  "faq": [
+   {
+    "q": "Was sagt die GDPR zur Aufbewahrung?",
+    "a": "Die GDPR schreibt die „Speicherbegrenzung“ vor. Das bedeutet, dass Sie personenbezogene Daten nicht länger aufbewahren dürfen, als es für den Zweck erforderlich ist, zu dem sie erhoben wurden."
+   },
+   {
+    "q": "Muss ich Aufbewahrungsfristen dokumentieren?",
+    "a": "Ja, Article 30 verlangt, dass Auftragsverarbeiter Verzeichnisse von Verarbeitungstätigkeiten führen, die die Fristen für die Löschung der verschiedenen Datenkategorien enthalten müssen."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Kunden aus dem Gesundheitswesen müssen sicherstellen, dass ihre Geschäftspartner die HIPAA Security Rule einhalten. Sie interessieren sich insbesondere dafür, wie Sie die Aufbewahrung der Dokumentation und der geschützten Gesundheitsinformationen (PHI) handhaben, die Sie verarbeiten. Da Sie eine Erweiterung ihres Compliance-Programms sind, müssen sie überprüfen, dass Ihre Praktiken zum Datenlebenszyklus sie keinem unnötigen Risiko aussetzen und nicht gegen die regulatorischen Anforderungen an die Aufbewahrung von Aufzeichnungen verstoßen.",
+  "requirement": "Gemäß 45 CFR 164.316(b)(2)(i) müssen Sie die Dokumentation Ihrer Sicherheitsrichtlinien und -verfahren 6 Jahre ab dem Datum der Erstellung oder ab dem Datum ihrer letzten Gültigkeit aufbewahren. HIPAA legt zwar keine bestimmte Aufbewahrungsfrist für die PHI selbst fest, dennoch müssen Sie im Rahmen Ihres Sicherheitsmanagementprozesses sicherstellen, dass Ihre Aufbewahrungspraktiken angemessen und geeignet sind. Sie müssen Ihre Entscheidungen zur Datenaufbewahrung in Ihrem Risikomanagementplan dokumentieren und sicherstellen, dass Ihre technischen Kontrollen diese Anforderungen wirksam unterstützen und unbefugten Zugriff auf PHI oder deren versehentlichen Verlust verhindern.",
+  "template": "Als Geschäftspartner bewahrt [Company Name] die Dokumentation unserer Sicherheitsrichtlinien im Einklang mit 45 CFR 164.316(b)(2)(i) 6 Jahre lang auf. In Bezug auf PHI von Kunden bewahren wir die Daten für den in unserer Business Associate Agreement (BAA) festgelegten Zeitraum auf. Wir verwenden [tool], um den Lebenszyklus von PHI zu verwalten und sicherzustellen, dass Daten geschützt und bei Beendigung der Vereinbarung sicher gelöscht werden. Unsere Entscheidungen zur Aufbewahrung sind in unserem Sicherheitsmanagementplan dokumentiert, der [frequency] überprüft wird, um sicherzustellen, dass er für unsere Umgebung weiterhin angemessen und geeignet ist.",
+  "evidence": [
+   "Business Associate Agreement (BAA)",
+   "Dokumentation der Sicherheitsrichtlinien (6 Jahre aufbewahrt)",
+   "Risikomanagementplan",
+   "Richtlinie zur Datenentsorgung",
+   "Auditprotokolle über Datenlöschungen"
+  ],
+  "mistakes": [
+   "Die 6-Jahres-Regel für Dokumentation mit der Aufbewahrungsfrist für PHI verwechseln.",
+   "Keine BAA unterzeichnen, die Pflichten zur Aufbewahrung und Entsorgung festlegt.",
+   "Die Gründe für Aufbewahrungsfristen nicht in der Risikobewertung dokumentieren."
+  ],
+  "faq": [
+   {
+    "q": "Verlangt HIPAA, dass ich PHI 6 Jahre lang aufbewahre?",
+    "a": "Nein. Die 6-Jahres-Anforderung gilt für Ihre Sicherheitsdokumentation, beispielsweise Richtlinien und Verfahren. Die Aufbewahrung von PHI sollte durch Ihre BAA und Ihre geschäftlichen Anforderungen festgelegt werden."
+   },
+   {
+    "q": "Welcher Nachweis ist für HIPAA am wichtigsten?",
+    "a": "Die wichtigsten Nachweise sind Ihre unterzeichnete Business Associate Agreement und Ihre dokumentierten Sicherheitsrichtlinien, die mindestens 6 Jahre lang aufbewahrt werden müssen."
+   }
+  ]
+ }
+}

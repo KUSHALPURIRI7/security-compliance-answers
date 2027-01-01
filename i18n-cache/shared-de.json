@@ -1,0 +1,333 @@
+{
+ "ui": {
+  "siteNameA": "Sicherheit & Compliance",
+  "siteNameB": "Antwortbibliothek",
+  "siteName": "Antwortbibliothek für Sicherheit & Compliance",
+  "navFrameworks": "Frameworks",
+  "byline": "Von Kushal Puri, Gründer von CiteTrust",
+  "freeGuides": "Kostenlose Leitfäden:",
+  "disclaimer": "Haftungsausschluss: Diese Bibliothek bietet allgemeine Informationen für Sicherheits- und Compliance-Teams und stellt keine Rechtsberatung dar. Die Anforderungen der Frameworks hängen von Ihrem Anwendungsbereich, Ihren Verträgen und Ihren Umständen ab. Prüfen Sie die offiziellen Quellen und wenden Sie sich an eine qualifizierte Fachperson, bevor Sie sich auf eine Antwort verlassen. Musterantworten sind Vorlagen mit Platzhaltern und keine Aussagen über ein bestimmtes Unternehmen.",
+  "ctaH": "Beantworten Sie dies automatisch anhand Ihrer eigenen Richtlinien mit CiteTrust",
+  "ctaP": "CiteTrust erstellt Entwürfe für Antworten auf Sicherheitsfragebögen auf Grundlage der eigenen Richtlinien Ihres Unternehmens, sodass jede Antwort auf den Richtlinientext verweisen kann, der sie belegt. Prüfen Sie jeden Entwurf, bevor Sie ihn versenden.",
+  "ctaBtn": "CiteTrust ausprobieren für",
+  "home": "Startseite",
+  "breadcrumb": "Navigationspfad",
+  "shortAnswer": "Kurze Antwort:",
+  "shortAnswerRest": "Für {fw} wird diese Frage hauptsächlich anhand der folgenden Vorgaben bewertet:",
+  "asking": "Was diese Frage wirklich klären soll",
+  "requires": "Anforderungen von {fw}",
+  "thRef": "Referenz",
+  "thTitle": "Titel",
+  "thCovers": "Inhalt",
+  "primarySource": "Primärquelle:",
+  "writtenFor": "Verfasst für",
+  "sample": "Vorlage für eine Musterantwort",
+  "tlabel": "VORLAGE: ERSETZEN SIE JEDEN [PLACEHOLDER]",
+  "templateNote": "Dies ist eine Vorlage und keine Aussage über ein bestimmtes Unternehmen. Behalten Sie nur bei, was auf Sie zutrifft, ersetzen Sie jeden Platzhalter durch Ihre tatsächlichen Tools, Rollen und Zeiträume und nennen Sie die Richtlinie, die die Antwort belegt.",
+  "evidence": "Nachweise, die Prüfer erwarten können",
+  "mistakes": "Häufige Fehler, die Sie vermeiden sollten",
+  "faq": "Häufig gestellte Fragen",
+  "related": "Verwandte Fragen",
+  "sameOther": "Dieselbe Frage bei anderen Frameworks",
+  "moreAbout": "Weitere {fw}-Fragen zum Thema {domain}",
+  "allQ": "Alle {fw}-Fragen",
+  "hubTitle": "{fw}: Antworten für Sicherheitsfragebögen – Anzahl der erläuterten Fragen: {n}",
+  "hubDesc": "Leicht verständliche Erläuterungen zu häufigen Fragen aus Sicherheitsfragebögen aus Sicht von {fw} (Anzahl: {n}), mit geprüften Referenzen, Vorlagen für Musterantworten und erwarteten Nachweisen.",
+  "hubH1": "{fw}: Antworten für Sicherheitsfragebögen",
+  "hubIntro": "Häufige Fragen aus Sicherheitsfragebögen werden hier erläutert (Anzahl der Leitfäden: {n}), und zwar mit Blick auf {lens}. Adressaten sind {audience}.",
+  "keepInMind": "Bitte beachten:",
+  "otherFw": "Andere Frameworks:",
+  "homeTitle": "Antwortbibliothek für Sicherheit & Compliance: SOC 2, ISO 27001, DPDP, GDPR und HIPAA",
+  "homeDesc": "Leicht verständliche Erläuterungen zu Fragen aus Sicherheitsfragebögen zu SOC 2, ISO 27001, dem indischen DPDP Act, GDPR und HIPAA (Anzahl der Leitfäden: {n}), mit geprüften Referenzen, Vorlagen für Musterantworten und Listen von Nachweisen.",
+  "homeH1": "Sicherheitsfragebögen sicher beantworten",
+  "homeHero": "In dieser Bibliothek werden die Fragen, die Kunden bei Sicherheitsprüfungen stellen, für jedes Framework erläutert (Anzahl der Leitfäden: {n}): was die Frage wirklich bedeutet, was der Standard oder das Gesetz sagt, eine Vorlage für eine Musterantwort und die Nachweise, die Prüfer erwarten.",
+  "searchLabel": "Fragen durchsuchen",
+  "searchPlaceholder": "Suchen, z. B. Verschlüsselung gespeicherter Daten, MFA, Meldung von Datenschutzverletzungen",
+  "searchBtn": "Suchen",
+  "noMatches": "Keine Treffer. Versuchen Sie es mit einem kürzeren Wort, zum Beispiel „Verschlüsselung“ oder „Backup“.",
+  "browse": "Nach Framework durchsuchen",
+  "guidesN": "Fragenleitfäden: {n}",
+  "popular": "Beliebte Fragen",
+  "questionCol": "Frage",
+  "notFoundTitle": "Seite nicht gefunden",
+  "notFoundLink": "Zur Startseite der Antwortbibliothek",
+  "language": "Sprache",
+  "titlePattern": "{q} – {fw}-Antworthilfe",
+  "descPattern": "So beantworten Sie „{q}“ für {fw}: worauf die Frage wirklich abzielt, was {refs} verlangt, eine Vorlage für eine Musterantwort und die Nachweise, die Prüfer erwarten.",
+  "faqAsking": "Worauf zielt „{q}“ im Kontext von {fw} ab?",
+  "faqRequires": "Was verlangt {fw} zu folgender Frage: {q}",
+  "and": "und",
+  "translationNote": "Diese Seite ist eine Übersetzung des englischen Originals. Bei Abweichungen gilt die englische Fassung.",
+  "englishOriginal": "Englisches Original"
+ },
+ "frameworks": {
+  "soc2": {
+   "full": "SOC 2 (AICPA Trust Services Criteria)",
+   "audience": "SaaS-Unternehmen, deren Geschäftskunden vor Vertragsabschluss einen SOC 2-Bericht verlangen",
+   "lens": "eine SOC 2-Prüfung, bei der eine CPA-Wirtschaftsprüfungsgesellschaft testet, ob die Kontrollen geeignet konzipiert sind und, bei einem Type-2-Bericht, über einen Zeitraum hinweg wirksam betrieben wurden",
+   "caveat": "Die SOC 2-Kriterien beschreiben Ergebnisse, keine bestimmten Technologien. Ein Kriterium kann auf unterschiedliche Weise erfüllt werden, und der Prüfer beurteilt, ob Ihre Kontrollen es erfüllen."
+  },
+  "iso27001": {
+   "full": "ISO/IEC 27001:2022",
+   "audience": "international tätige Anbieter, deren Käufer ein ISO/IEC 27001-Zertifikat verlangen",
+   "lens": "ein ISO/IEC 27001-Zertifizierungsaudit Ihres Informationssicherheits-Managementsystems (ISMS)",
+   "caveat": "Die Kontrollen in Annex A sind ein Referenzkatalog. Ihre Erklärung zur Anwendbarkeit (Statement of Applicability) gibt an, welche Kontrollen für Sie gelten und warum. Eine Antwort sollte daher mit Ihrer Erklärung zur Anwendbarkeit übereinstimmen."
+  },
+  "dpdp": {
+   "full": "Digital Personal Data Protection Act, 2023 (Indien) und DPDP Rules, 2025",
+   "audience": "Unternehmen, die digitale personenbezogene Daten von Personen in Indien verarbeiten, einschließlich SaaS-Anbietern, die als Datenverarbeiter tätig sind",
+   "lens": "den indischen DPDP Act, 2023 und die DPDP Rules, 2025, deren wichtigste Pflichten für Unternehmen ab dem 13. Mai 2027 gelten",
+   "caveat": "Die meisten Pflichten aus dem DPDP Act und den DPDP Rules gelten ab dem 13. Mai 2027. Beschreiben Sie bis dahin Ihren Vorbereitungsstand zutreffend und behaupten Sie nicht, Bestimmungen einzuhalten, die noch nicht in Kraft sind."
+  },
+  "gdpr": {
+   "full": "Datenschutz-Grundverordnung der EU (Verordnung (EU) 2016/679)",
+   "audience": "Unternehmen, die personenbezogene Daten von Personen in der EU verarbeiten, häufig als Auftragsverarbeiter für EU-Kunden",
+   "lens": "die GDPR, bei der Kunden in der Regel als Verantwortliche und ihre SaaS-Anbieter als Auftragsverarbeiter handeln",
+   "caveat": "Die GDPR ist risikobasiert: Article 32 verlangt Maßnahmen, die dem Risiko angemessen sind. Die UK GDPR ist ähnlich, aber eigenständig, und nationale Gesetze regeln weitere Einzelheiten."
+  },
+  "hipaa": {
+   "full": "HIPAA Security, Privacy and Breach Notification Rules (45 CFR Parts 160 und 164)",
+   "audience": "Healthtech- und SaaS-Anbieter, die geschützte Gesundheitsinformationen für US-amerikanische betroffene Einrichtungen verarbeiten, in der Regel als Geschäftspartner",
+   "lens": "HIPAA, nach dem ein SaaS-Anbieter, der geschützte Gesundheitsinformationen für eine betroffene Einrichtung verarbeitet, in der Regel ein Geschäftspartner (Business Associate) ist",
+   "caveat": "Viele Umsetzungsspezifikationen der HIPAA Security Rule sind „addressable“ (abwägbar). Das bedeutet, dass Sie prüfen müssen, ob sie angemessen und geeignet sind, sie in diesem Fall umsetzen und die Entscheidung dokumentieren müssen. Prüfen Sie den aktuellen Wortlaut der Regelung, bevor Sie sich darauf verlassen."
+  }
+ },
+ "citations": {
+  "C1.1": {
+   "title": "Identifizierung und Aufbewahrung vertraulicher Informationen",
+   "gist": "Identifizierung und Aufbewahrung vertraulicher Informationen zur Erfüllung von Vertraulichkeitsverpflichtungen."
+  },
+  "A.5.33": {
+   "title": "Schutz von Aufzeichnungen",
+   "gist": "Schutz von Aufzeichnungen."
+  },
+  "A.8.10": {
+   "title": "Löschung von Informationen",
+   "gist": "Löschung von Informationen."
+  },
+  "DPDP s.8(7)": {
+   "title": "Löschung",
+   "gist": "Sofern keine gesetzliche Aufbewahrungspflicht besteht, sind personenbezogene Daten beim Widerruf der Einwilligung oder wenn der Zweck nicht mehr erfüllt wird, zu löschen; auch Data Processors sind zur Löschung zu veranlassen."
+  },
+  "DPDP Rule 8": {
+   "title": "Aufbewahrung und Löschung",
+   "gist": "Regeln für Aufbewahrung und Löschung, einschließlich der mindestens einjährigen Aufbewahrung bestimmter Daten und Protokolle für festgelegte Zwecke sowie der Löschung von Daten inaktiver Nutzer durch große Plattformen, die im Third Schedule aufgeführt sind."
+  },
+  "GDPR Art. 5": {
+   "title": "Grundsätze für die Verarbeitung personenbezogener Daten",
+   "gist": "Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz, Zweckbindung, Datenminimierung, Richtigkeit, Speicherbegrenzung, Integrität und Vertraulichkeit sowie Rechenschaftspflicht."
+  },
+  "GDPR Art. 30": {
+   "title": "Verzeichnis von Verarbeitungstätigkeiten",
+   "gist": "Verantwortliche und Auftragsverarbeiter müssen Verzeichnisse von Verarbeitungstätigkeiten führen."
+  },
+  "HIPAA 164.316(b)(2)(i)": {
+   "title": "Aufbewahrung der Dokumentation (verpflichtend)",
+   "gist": "Bewahren Sie die vorgeschriebene Dokumentation 6 Jahre ab ihrer Erstellung oder ab ihrem letzten Gültigkeitsdatum auf, je nachdem, welcher Zeitpunkt später liegt."
+  },
+  "GDPR Art. 32": {
+   "title": "Sicherheit der Verarbeitung",
+   "gist": "Geeignete technische und organisatorische Maßnahmen, gegebenenfalls einschließlich Pseudonymisierung und Verschlüsselung, fortlaufende Vertraulichkeit, Integrität, Verfügbarkeit und Belastbarkeit, Wiederherstellung der Verfügbarkeit nach einem Zwischenfall sowie regelmäßige Überprüfung der Wirksamkeit."
+  }
+ },
+ "sources": {
+  "soc2": "AICPA Trust Services Criteria (2017, mit überarbeiteten Schwerpunktbereichen 2022)",
+  "iso": "ISO/IEC 27001:2022, Annex A",
+  "dpdp": "Digital Personal Data Protection Act, 2023 und DPDP Rules, 2025 (MeitY)",
+  "gdpr": "Verordnung (EU) 2016/679 (GDPR), EUR-Lex",
+  "hipaa": "HIPAA Rules, 45 CFR Parts 160 und 164 (eCFR)"
+ },
+ "topics": {
+  "encryption-at-rest": {
+   "q": "Verschlüsseln Sie gespeicherte Daten?",
+   "evidence": [
+    "Verschlüsselungskonfiguration für Datenbanken, Objektspeicher, Festplatten und Sicherungskopien",
+    "Einstellungen zur Schlüsselverwaltung (vom Anbieter oder vom Kunden verwaltete Schlüssel)",
+    "Verschlüsselungsdokumentation des Cloud-Anbieters für übernommene Kontrollen",
+    "Kryptografierichtlinie"
+   ]
+  },
+  "encryption-in-transit": {
+   "q": "Verschlüsseln Sie Daten während der Übertragung?"
+  },
+  "multi-factor-authentication": {
+   "q": "Erzwingen Sie eine Multi-Faktor-Authentifizierung (MFA)?"
+  },
+  "access-reviews": {
+   "q": "Überprüfen Sie regelmäßig die Zugriffsrechte der Benutzer?"
+  },
+  "least-privilege-access": {
+   "q": "Befolgen Sie das Prinzip der minimalen Rechtevergabe?"
+  },
+  "role-based-access-control": {
+   "q": "Verwenden Sie rollenbasierte Zugriffskontrolle (RBAC)?"
+  },
+  "user-provisioning": {
+   "q": "Wie richten Sie neue Benutzerkonten ein?"
+  },
+  "employee-offboarding": {
+   "q": "Wie schnell entziehen Sie einem Mitarbeiter den Zugriff, wenn er das Unternehmen verlässt?"
+  },
+  "password-policy": {
+   "q": "Wie lautet Ihre Passwortrichtlinie?"
+  },
+  "single-sign-on": {
+   "q": "Unterstützen Sie Single Sign-On (SSO)?"
+  },
+  "session-timeout": {
+   "q": "Erzwingen Sie Sitzungszeitüberschreitungen oder eine automatische Abmeldung?"
+  },
+  "remote-access": {
+   "q": "Wie sichern Sie den Fernzugriff auf Ihre Systeme?"
+  },
+  "logging-and-monitoring": {
+   "q": "Protokollieren und überwachen Sie den Zugriff auf Systeme und Daten?"
+  },
+  "log-retention": {
+   "q": "Wie lange bewahren Sie Sicherheitsprotokolle auf?"
+  },
+  "audit-trail": {
+   "q": "Führen Sie einen Prüfpfad (Audit Trail) über Benutzeraktivitäten?"
+  },
+  "incident-response-plan": {
+   "q": "Haben Sie einen Plan zur Reaktion auf Sicherheitsvorfälle?"
+  },
+  "incident-response-testing": {
+   "q": "Testen Sie Ihren Plan zur Reaktion auf Sicherheitsvorfälle?"
+  },
+  "breach-notification": {
+   "q": "Wie und wann benachrichtigen Sie Kunden über eine Datenschutzverletzung?"
+  },
+  "security-event-reporting": {
+   "q": "Wie können Mitarbeiter Sicherheitsvorfälle oder verdächtige Aktivitäten melden?"
+  },
+  "vendor-risk-management": {
+   "q": "Wie steuern Sie Risiken durch Dritte und Lieferanten?"
+  },
+  "subprocessors": {
+   "q": "Setzen Sie Unterauftragsverarbeiter ein und führen Sie eine Liste von ihnen?"
+  },
+  "data-processing-agreement": {
+   "q": "Sind Sie bereit, einen Auftragsverarbeitungsvertrag (DPA) zu unterzeichnen?"
+  },
+  "cloud-service-security": {
+   "q": "Wie sichern Sie Ihre Nutzung von Cloud-Diensten?"
+  },
+  "data-retention": {
+   "q": "Wie lange bewahren Sie Kundendaten auf?",
+   "evidence": [
+    "Aufbewahrungsplan für Daten",
+    "Aufbewahrungseinstellungen in Produktionssystemen",
+    "Aufbewahrungsbedingungen in Kundenverträgen",
+    "Richtlinie für Aufbewahrung und Löschung"
+   ]
+  },
+  "data-deletion": {
+   "q": "Wie löschen Sie Kundendaten auf Anfrage oder bei Vertragsende?"
+  },
+  "data-classification": {
+   "q": "Klassifizieren Sie Daten nach ihrer Sensibilität?"
+  },
+  "data-minimization": {
+   "q": "Beschränken Sie die Erhebung personenbezogener Daten auf das notwendige Maß?"
+  },
+  "backups": {
+   "q": "Erstellen Sie Sicherungskopien der Kundendaten?"
+  },
+  "backup-restore-testing": {
+   "q": "Testen Sie die Wiederherstellung aus Sicherungskopien?"
+  },
+  "business-continuity-disaster-recovery": {
+   "q": "Haben Sie einen Plan für Betriebskontinuität und Notfallwiederherstellung?"
+  },
+  "redundancy-and-availability": {
+   "q": "Wie gewährleisten Sie Hochverfügbarkeit und Redundanz?"
+  },
+  "penetration-testing": {
+   "q": "Führen Sie Penetrationstests durch?"
+  },
+  "vulnerability-management": {
+   "q": "Wie verwalten Sie Sicherheitslücken?"
+  },
+  "patch-management": {
+   "q": "Wie verwalten Sie Sicherheitspatches?"
+  },
+  "change-management": {
+   "q": "Wie kontrollieren Sie Änderungen an Produktionssystemen?"
+  },
+  "secure-software-development": {
+   "q": "Befolgen Sie einen sicheren Softwareentwicklungszyklus (SDLC)?"
+  },
+  "separation-of-environments": {
+   "q": "Sind Entwicklungs-, Test- und Produktionsumgebungen voneinander getrennt?"
+  },
+  "network-security": {
+   "q": "Wie schützen Sie Ihre Netzwerke?"
+  },
+  "endpoint-security": {
+   "q": "Wie sichern Sie Laptops und Endgeräte Ihrer Mitarbeiter?"
+  },
+  "malware-protection": {
+   "q": "Welchen Schutz haben Sie gegen Schadsoftware?"
+  },
+  "physical-security": {
+   "q": "Wie schützen Sie den physischen Zugang zu Systemen und Büros?"
+  },
+  "asset-inventory": {
+   "q": "Führen Sie ein Inventar Ihrer Hardware, Software und Informationswerte?"
+  },
+  "risk-assessment": {
+   "q": "Führen Sie Risikobewertungen zur Informationssicherheit durch?"
+  },
+  "information-security-policies": {
+   "q": "Haben Sie dokumentierte Richtlinien zur Informationssicherheit?"
+  },
+  "security-awareness-training": {
+   "q": "Bieten Sie Ihren Mitarbeitern Schulungen zum Sicherheitsbewusstsein an?"
+  },
+  "background-checks": {
+   "q": "Führen Sie Hintergrundüberprüfungen bei Mitarbeitern durch?"
+  },
+  "confidentiality-agreements": {
+   "q": "Unterzeichnen Mitarbeiter und Auftragnehmer Vertraulichkeitsvereinbarungen?"
+  },
+  "internal-audit": {
+   "q": "Führen Sie interne Audits Ihrer Sicherheitskontrollen durch?"
+  },
+  "data-subject-access-requests": {
+   "q": "Wie gehen Sie mit Anfragen von Personen auf Auskunft über ihre personenbezogenen Daten um?"
+  },
+  "consent-management": {
+   "q": "Wie holen Sie Einwilligungen zur Verarbeitung personenbezogener Daten ein und wie dokumentieren Sie diese?"
+  },
+  "privacy-notice": {
+   "q": "Stellen Sie eine Datenschutzerklärung bereit, die erläutert, wie personenbezogene Daten verwendet werden?"
+  },
+  "privacy-contact-dpo": {
+   "q": "Wer ist für den Datenschutz verantwortlich, und haben Sie einen Datenschutzbeauftragten?"
+  },
+  "data-residency": {
+   "q": "Wo werden Kundendaten gespeichert und verarbeitet?"
+  },
+  "cross-border-data-transfers": {
+   "q": "Wie handhaben Sie grenzüberschreitende Übermittlungen personenbezogener Daten?"
+  }
+ },
+ "domains": {
+  "Encryption": "Verschlüsselung",
+  "Access Control": "Zugriffskontrolle",
+  "Logging and Monitoring": "Protokollierung und Überwachung",
+  "Incident Response": "Reaktion auf Sicherheitsvorfälle",
+  "Vendor Management": "Lieferantenmanagement",
+  "Data Lifecycle": "Datenlebenszyklus",
+  "Privacy": "Datenschutz",
+  "Resilience": "Ausfallsicherheit",
+  "Security Testing": "Sicherheitstests",
+  "Secure Development": "Sichere Entwicklung",
+  "Infrastructure": "Infrastruktur",
+  "Physical Security": "Physische Sicherheit",
+  "Governance": "Governance",
+  "People": "Personal",
+  "Data Location": "Datenspeicherort"
+ }
+}

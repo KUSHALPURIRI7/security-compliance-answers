@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Los auditores de SOC 2 investigan si su empresa ha diseñado e implementado controles efectivos para garantizar la disponibilidad de los datos de los clientes. Buscan evidencia de que los procesos de respaldo no solo estén documentados, sino que se ejecuten y supervisen de manera consistente. Este enfoque se deriva de los Trust Services Criteria relacionados con la disponibilidad, específicamente A1.2, que enfatiza la necesidad de una infraestructura sólida de respaldo y recuperación. Los revisores desean ver que su empresa ha definido una estrategia clara para proteger los datos contra pérdidas accidentales o fallas del sistema, asegurando que su empresa pueda recuperar los servicios dentro de los plazos definidos para cumplir con sus compromisos de nivel de servicio ante los clientes.",
+  "requirement": "Para satisfacer los criterios de SOC 2 para la disponibilidad, específicamente A1.2, su empresa debe demostrar que ha establecido, documentado y probado procedimientos de respaldo y recuperación. Este requisito no se trata de opciones tecnológicas específicas, sino de probar que los controles que ha diseñado son efectivos para proteger la integridad de los datos y garantizar la disponibilidad. Debe demostrar que los respaldos se realizan con una frecuencia que se alinea con sus objetivos de recuperación, que estos respaldos se almacenan de forma segura y que se prueban periódicamente para verificar que puedan restaurarse con éxito. La documentación debe incluir la configuración de los programas de respaldo, el cifrado en reposo para los conjuntos de respaldo y políticas de retención claras que eviten la alteración no autorizada o la eliminación prematura de datos críticos de los clientes.",
+  "template": "Realizamos respaldos automatizados de los datos de los clientes en un intervalo de [frequency]. Todos los respaldos están cifrados utilizando [encryption standard] y almacenados en [storage location] para garantizar la resiliencia. Nuestra política de retención mantiene estos respaldos durante [retention period] para respaldar los requisitos de recuperación. Realizamos pruebas de restauración periódicas para verificar la integridad y disponibilidad de nuestros conjuntos de respaldo. El acceso a la infraestructura de respaldo está restringido al personal autorizado siguiendo el principio de menor privilegio, y todas las actividades de respaldo se supervisan para detectar éxitos o fallas.",
+  "evidence": [
+   "Documentación de configuración de respaldo",
+   "Registros de trabajos de respaldo automatizados",
+   "Política de gestión de claves de cifrado",
+   "Informe de pruebas de restauración",
+   "Política de retención de datos"
+  ],
+  "mistakes": [
+   "No proporcionar pruebas de pruebas de restauración exitosas",
+   "Registro inconsistente del estado de los trabajos de respaldo",
+   "Falta de documentación sobre los estándares de cifrado de respaldo"
+  ],
+  "faq": [
+   {
+    "q": "¿Realizan respaldos completos o incrementales?",
+    "a": "Realizamos respaldos [full/incremental] basados en nuestra arquitectura técnica definida para garantizar que cumplimos con nuestros objetivos de tiempo de recuperación. Estos procesos están automatizados y supervisados para garantizar la disponibilidad de los datos."
+   },
+   {
+    "q": "¿Cómo verifican que los respaldos no estén corruptos?",
+    "a": "Verificamos la integridad de nuestros respaldos mediante la validación de suma de comprobación automatizada durante el proceso de transferencia y mediante la realización de pruebas de restauración periódicas para garantizar que los datos sigan siendo utilizables."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Bajo ISO/IEC 27001:2022, el enfoque con respecto a los respaldos de datos se encuentra principalmente en el Anexo A.8.13. Este control requiere que se proporcionen y prueben instalaciones de respaldo de información para garantizar que la información y el software puedan recuperarse tras una falla o pérdida. Los auditores evalúan si ha identificado qué necesita ser respaldado, con qué frecuencia y cómo garantiza la seguridad de esos respaldos. Este es un componente fundamental de su ISMS, asegurando que su empresa mantenga la continuidad del negocio y pueda restaurar las operaciones a un estado conocido y correcto después de un incidente de seguridad o una interrupción del sistema.",
+  "requirement": "El cumplimiento de ISO/IEC 27001:2022 A.8.13 requiere que implemente una política formal de respaldo que identifique el alcance de los datos que requieren protección. Debe demostrar que su estrategia de respaldo es proporcional a la criticidad de la información y a los requisitos comerciales de recuperación. Esto incluye seleccionar los medios adecuados, garantizar que los respaldos estén cifrados para evitar el acceso no autorizado y mantenerlos en una ubicación segura, externa o geográficamente separada para mitigar el riesgo de daño físico. Se le requiere mantener evidencia de pruebas regulares para confirmar que el proceso de restauración es efectivo y que los medios de respaldo siguen siendo legibles y confiables a lo largo del tiempo.",
+  "template": "De acuerdo con nuestro ISMS, mantenemos una estrategia de respaldo integral para todos los datos de los clientes. Los respaldos se realizan [frequency] y se almacenan en [location] con cifrado [encryption method]. Nuestra política de retención garantiza que los respaldos se conserven durante [retention period] para cumplir con nuestros objetivos de resiliencia operativa. Auditamos regularmente nuestros registros de respaldo y realizamos simulacros de restauración programados para garantizar que nuestras capacidades de recuperación sigan siendo efectivas. Todas las actividades de respaldo se rigen por nuestra política interna de respaldo, que se revisa anualmente para garantizar la alineación con nuestros riesgos operativos actuales.",
+  "evidence": [
+   "Política de respaldo documentada",
+   "Programa de respaldo y lista de alcance",
+   "Configuración de ajustes de cifrado",
+   "Registros de pruebas de restauración",
+   "Alertas de supervisión de respaldo"
+  ],
+  "mistakes": [
+   "Falta de una política formal que defina el alcance del respaldo",
+   "No documentar los resultados de las pruebas de restauración",
+   "Almacenar respaldos en el mismo entorno que los datos de producción"
+  ],
+  "faq": [
+   {
+    "q": "¿Su proceso de respaldo es parte de su ISMS?",
+    "a": "Sí, nuestros procesos de respaldo están documentados y gestionados dentro de nuestro ISMS, asegurando que estén sujetos a auditorías internas regulares y revisiones de la dirección para mantener el cumplimiento con ISO 27001."
+   },
+   {
+    "q": "¿Los respaldos se mantienen en una ubicación geográfica separada?",
+    "a": "Sí, nuestra arquitectura de respaldo utiliza almacenamiento geográficamente redundante para proteger contra fallas específicas del sitio, asegurando que podamos recuperar los servicios incluso en caso de una interrupción regional."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Las DPDP Rules, 2025, específicamente Rule 6, exigen que las organizaciones implementen salvaguardas de seguridad razonables para proteger los datos personales. Esto incluye una expectativa clara de mantener respaldos y garantizar la continuidad del negocio. A medida que la India avanza hacia la implementación completa de estas reglas, los clientes preguntan cada vez más cómo los proveedores garantizan la disponibilidad e integridad de los datos personales. El enfoque consiste en demostrar que ha implementado medidas técnicas para evitar la pérdida de datos y que puede restaurar el acceso a los datos personales de manera oportuna, lo cual es crítico para proteger los derechos de los titulares de los datos.",
+  "requirement": "Para alinearse con los requisitos de las DPDP Rules, 2025, Rule 6, su empresa debe adoptar un enfoque de seguridad basado en el riesgo que incluya una planificación sólida de respaldo y continuidad. Se espera que implemente salvaguardas técnicas como cifrado y controles de acceso para proteger los conjuntos de respaldo contra el acceso o procesamiento no autorizado. Debe asegurarse de que sus prácticas de respaldo estén documentadas y que respalden su obligación más amplia de mantener la integridad y disponibilidad de los datos personales. Si bien las implementaciones técnicas específicas pueden variar, debe estar preparado para demostrar que estas salvaguardas son razonables y mitigan efectivamente los riesgos de pérdida de datos o divulgación no autorizada.",
+  "template": "Implementamos salvaguardas de seguridad razonables, incluidos respaldos regulares, para garantizar la disponibilidad de los datos personales de acuerdo con las DPDP Rules, 2025. Nuestros respaldos están cifrados en reposo utilizando [encryption standard] y protegidos por estrictos controles de acceso. Mantenemos estos respaldos durante [retention period] para garantizar que podamos restaurar los datos según sea necesario. Nuestras políticas internas aseguran que los datos de respaldo se manejen con el mismo nivel de cuidado que los datos de producción, y supervisamos continuamente nuestros sistemas para mantener la integridad y seguridad de toda la información personal que procesamos.",
+  "evidence": [
+   "Política de salvaguardas de seguridad",
+   "Documentación de cifrado y control de acceso",
+   "Registros de retención y eliminación de datos",
+   "Plan de continuidad del negocio",
+   "Informe de auditoría interna sobre seguridad de datos"
+  ],
+  "mistakes": [
+   "Afirmar el cumplimiento total de todas las disposiciones de la DPDP antes de la fecha de entrada en vigor",
+   "No aplicar cifrado al almacenamiento de respaldo",
+   "Falta de documentación sobre la retención de respaldos"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo protege su proceso de respaldo los datos personales?",
+    "a": "Aplicamos cifrado y controles de acceso sólidos a nuestros entornos de respaldo, asegurando que los datos personales estén protegidos contra el acceso no autorizado y la pérdida accidental, de acuerdo con nuestras obligaciones de seguridad."
+   },
+   {
+    "q": "¿Sus respaldos se conservan durante al menos un año?",
+    "a": "Conservamos los datos de acuerdo con nuestra política de retención y los requisitos legales, asegurando que mantenemos los respaldos necesarios para respaldar la disponibilidad de los datos mientras nos adherimos a los principios de minimización de datos."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Bajo GDPR Article 32, el requisito es implementar medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye la capacidad de restaurar la disponibilidad y el acceso a los datos personales de manera oportuna en caso de un incidente físico o técnico. Los clientes que actúan como controladores necesitan la seguridad de que usted, como procesador, tiene la resiliencia para gestionar los incidentes de manera efectiva. Buscarán evidencia de que su estrategia de respaldo no es solo una casilla de verificación, sino una capacidad funcional que garantiza la disponibilidad e integridad de los datos.",
+  "requirement": "GDPR Article 32 requiere que evalúe los riesgos para los derechos y libertades de las personas e implemente medidas para mitigar esos riesgos. Su estrategia de respaldo debe estar vinculada explícitamente a estos objetivos de resiliencia. Debe demostrar que tiene la capacidad de restaurar la disponibilidad de los datos personales después de un incidente. Esto requiere procesos documentados, pruebas regulares de las capacidades de restauración y garantizar que los respaldos estén protegidos con medidas de seguridad adecuadas como el cifrado. Debe poder probar que sus medidas técnicas son efectivas y que prueba, evalúa y valora regularmente la efectividad de estas medidas para garantizar la seguridad continua del procesamiento.",
+  "template": "Mantenemos medidas técnicas y organizativas apropiadas para garantizar la disponibilidad y resiliencia continuas de nuestros sistemas de procesamiento. Realizamos respaldos regulares de datos personales, los cuales están cifrados utilizando [encryption standard] y almacenados en [location]. Nuestra estrategia de respaldo se prueba [frequency] para garantizar que podamos restaurar el acceso a los datos de manera oportuna después de un incidente. Estas medidas son parte de nuestro marco de seguridad más amplio, diseñado para proteger la integridad y confidencialidad de los datos personales a lo largo de su ciclo de vida.",
+  "evidence": [
+   "Documentación de medidas técnicas y organizativas",
+   "Programa de pruebas de restauración",
+   "Detalles de implementación de cifrado",
+   "Plan de respuesta a incidentes",
+   "Registros de revisión de medidas de seguridad"
+  ],
+  "mistakes": [
+   "Ignorar el requisito de probar regularmente la efectividad de las medidas",
+   "No vincular las prácticas de respaldo a la evaluación de riesgos",
+   "Proporcionar declaraciones genéricas sin evidencia de pruebas"
+  ],
+  "faq": [
+   {
+    "q": "¿Qué tan rápido pueden restaurar los datos después de una brecha?",
+    "a": "Nuestras capacidades de restauración están definidas por nuestros objetivos de tiempo de recuperación, los cuales se validan mediante pruebas regulares para garantizar que podamos restaurar la disponibilidad de manera oportuna según lo requerido por GDPR."
+   },
+   {
+    "q": "¿Sus respaldos están protegidos contra el acceso no autorizado?",
+    "a": "Sí, nuestros respaldos están cifrados y sujetos a las mismas políticas estrictas de control de acceso que nuestro entorno de producción, asegurando que los datos personales permanezcan seguros en todo momento."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA requiere que los asociados comerciales protejan la seguridad e integridad de la información de salud protegida (PHI). Específicamente, 45 CFR 164.308(a)(7)(ii)(A) exige un plan de respaldo de datos como una especificación de implementación requerida. Los clientes en el sector de la salud necesitan saber que usted tiene un proceso formal y documentado para crear y mantener copias exactas recuperables de PHI. Este es un requisito no negociable para las entidades que manejan PHI, y los revisores esperarán ver pruebas de que su plan de respaldo no solo está implementado, sino que se mantiene activamente y es capaz de restaurar los datos cuando sea necesario para apoyar la atención al paciente y el cumplimiento.",
+  "requirement": "Para cumplir con el requisito de HIPAA para un plan de respaldo de datos, debe establecer e implementar procedimientos para crear y mantener copias exactas recuperables de PHI. Esta es una especificación 'requerida', lo que significa que debe implementarse. Debe documentar la frecuencia y el alcance de estos respaldos, los métodos utilizados para garantizar la integridad de los datos durante el almacenamiento y los procedimientos para verificar que los respaldos puedan restaurarse con éxito. Debido a que esto es parte de la Security Rule, su plan de respaldo debe integrarse con sus planes de recuperación ante desastres y operación en modo de emergencia para garantizar que la PHI permanezca disponible incluso durante una falla importante del sistema o un incidente de seguridad.",
+  "template": "Mantenemos un plan formal de respaldo de datos en cumplimiento con los requisitos de HIPAA. Realizamos respaldos de copia exacta de toda la PHI en un intervalo de [frequency]. Todos los medios de respaldo están cifrados utilizando [encryption standard] y almacenados en [location] para evitar el acceso no autorizado. Verificamos la recuperabilidad de estas copias mediante [testing method] realizado de forma [frequency]. Nuestro plan de respaldo está integrado con nuestros procedimientos de operaciones de emergencia para garantizar que la PHI permanezca disponible y segura, respaldando nuestro compromiso de proteger los datos de los pacientes y mantener la continuidad operativa.",
+  "evidence": [
+   "Plan de respaldo de datos documentado",
+   "Registros de restauración de respaldo",
+   "Registros de verificación de cifrado",
+   "Plan de recuperación ante desastres y modo de emergencia",
+   "Evaluación de cumplimiento de la Security Rule"
+  ],
+  "mistakes": [
+   "No tratar el plan de respaldo como una especificación requerida",
+   "Descuidar la documentación del proceso de prueba de restauración",
+   "Cifrado inadecuado de los respaldos de PHI"
+  ],
+  "faq": [
+   {
+    "q": "¿Su plan de respaldo está documentado según lo requerido por HIPAA?",
+    "a": "Sí, mantenemos un plan de respaldo de datos formal y por escrito que se revisa anualmente y se actualiza según sea necesario para garantizar el cumplimiento de los requisitos de la HIPAA Security Rule para la protección de PHI."
+   },
+   {
+    "q": "¿Cómo garantizan que los respaldos sean 'copias exactas'?",
+    "a": "Utilizamos software de respaldo verificado que realiza comprobaciones de integridad durante la creación de los conjuntos de respaldo, asegurando que los datos almacenados sean una copia exacta y recuperable de la PHI original."
+   }
+  ]
+ }
+}

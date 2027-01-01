@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo garantiza su empresa que las vulnerabilidades en sus sistemas se identifiquen y que los parches se apliquen de acuerdo con los procesos autorizados de gestión de cambios? Los auditores desean comprender el ciclo de vida de un parche, desde el momento en que se detecta una vulnerabilidad hasta la verificación final de que el cambio fue autorizado e implementado con éxito. Esto confirma que la organización mantiene una configuración segura y minimiza el riesgo para la disponibilidad e integridad del sistema. Debe demostrar que los parches no se aplican de forma aleatoria, sino que forman parte de un proceso controlado y documentado que se alinea con los criterios de SOC 2 para la gestión de la configuración y la autorización de cambios.",
+  "requirement": "Bajo los criterios de SOC 2, las organizaciones deben cumplir con CC7.1 respecto a la configuración y detección de vulnerabilidades, y con CC8.1 respecto a los cambios autorizados. CC7.1 requiere que la organización supervise nuevas vulnerabilidades y mantenga una configuración segura, asegurando que el sistema no esté expuesto a amenazas conocidas. CC8.1 exige que todos los cambios, incluidos los parches de seguridad, sean autorizados, probados y documentados antes de su implementación. Esto garantiza que los parches no afecten negativamente la estabilidad operativa del sistema. El requisito no es utilizar una herramienta específica, sino proporcionar evidencia de que existe un proceso consistente y repetible para identificar vulnerabilidades, evaluar su riesgo, obtener la aprobación para los cambios necesarios y verificar que los parches se aplicaron correctamente sin introducir modificaciones no autorizadas en el sistema.",
+  "template": "Gestionamos los parches de seguridad a través de un proceso formal de gestión de cambios. Tras la identificación de una vulnerabilidad mediante [vulnerability scanner], evaluamos el riesgo y determinamos el parche adecuado. Todos los cambios se documentan en [ticketing system]. Antes de la implementación en producción, los parches se prueban en un [staging environment]. Una vez validados, los cambios son aprobados por [role] e implementados utilizando [deployment tool]. Mantenemos registros de todos los cambios para garantizar el cumplimiento de nuestras políticas internas de gestión de configuración y proporcionar una pista de auditoría para todas las modificaciones del sistema.",
+  "evidence": [
+   "Política documentada de gestión de parches",
+   "Informes de escaneo de vulnerabilidades",
+   "Tickets de gestión de cambios con marcas de tiempo de aprobación",
+   "Documentación de la línea base de configuración del sistema",
+   "Registros de implementación de parches"
+  ],
+  "mistakes": [
+   "No documentar la aprobación de un parche",
+   "Realizar parches sin pruebas previas",
+   "Incapacidad para proporcionar un registro histórico de los parches aplicados"
+  ],
+  "faq": [
+   {
+    "q": "¿Tiene un cronograma específico para la aplicación de parches?",
+    "a": "Nuestra política dicta que evaluamos todas las vulnerabilidades tras su descubrimiento. Priorizamos los parches según la gravedad de la vulnerabilidad y el riesgo para nuestros sistemas, asegurando que las vulnerabilidades críticas se aborden con prontitud dentro de nuestro marco establecido de gestión de cambios."
+   },
+   {
+    "q": "¿Cómo demuestra que un parche fue autorizado?",
+    "a": "Cada implementación de parche está vinculada a un ticket en nuestro sistema de gestión de cambios. Este ticket contiene la descripción del cambio, los resultados de las pruebas y la aprobación formal del personal autorizado antes del despliegue en producción."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo gestiona su organización las vulnerabilidades técnicas y la instalación de software en los sistemas operativos? Los auditores de ISO 27001 buscan un enfoque sistemático para identificar, evaluar y mitigar vulnerabilidades. Esto incluye garantizar que las actualizaciones de software se gestionen de manera que se mantenga la seguridad del entorno operativo. Debe demostrar que tiene un proceso definido para manejar las vulnerabilidades técnicas, incluida la aplicación oportuna de parches de seguridad, y que la instalación de software está controlada para evitar la introducción de código malicioso o no aprobado en su infraestructura de producción.",
+  "requirement": "ISO/IEC 27001:2022 A.8.8 requiere la gestión de vulnerabilidades técnicas, lo que implica identificar vulnerabilidades en los activos y tomar las medidas adecuadas para abordarlas. Esto está estrechamente relacionado con A.8.19, que regula la instalación de software en sistemas operativos. Se requiere que la organización defina las reglas para la instalación de software y asegure que solo se implemente software autorizado, probado y aprobado. Estos controles no se tratan solo del acto técnico de aplicar parches, sino de contar con un marco de gobernanza que asegure que las vulnerabilidades sean rastreadas, los riesgos analizados y los cambios gestionados para mantener la seguridad e integridad de los sistemas de información según lo definido en la Declaración de Aplicabilidad.",
+  "template": "Gestionamos las vulnerabilidades técnicas mediante la supervisión de [source of vulnerability alerts] y la realización de escaneos regulares. Las vulnerabilidades identificadas se evalúan por su impacto en nuestra [infrastructure type]. Seguimos un proceso estructurado para la instalación de software, asegurando que todos los parches sean verificados en nuestro [testing environment]. Una vez probados, los parches se implementan en los sistemas de producción de acuerdo con nuestros procedimientos de gestión de cambios. Mantenemos un inventario de software y aseguramos que solo se apliquen actualizaciones autorizadas a nuestros sistemas operativos, minimizando el riesgo de explotación.",
+  "evidence": [
+   "Procedimiento de gestión de vulnerabilidades",
+   "Lista de vulnerabilidades identificadas y estado de remediación",
+   "Evidencia de aprobación de instalación de software",
+   "Base de datos de gestión de configuración",
+   "Cronograma de implementación de parches"
+  ],
+  "mistakes": [
+   "Falta de un registro formal de vulnerabilidades",
+   "Aplicar parches sin pruebas en un entorno que no sea de producción",
+   "No actualizar el inventario de software después de aplicar parches"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo garantiza que los parches sean seguros?",
+    "a": "Todos los parches se prueban en un entorno no operativo que refleja nuestra configuración de producción. Esto nos permite verificar que el parche no afecte negativamente la funcionalidad o la seguridad del sistema antes de que sea aprobado para su implementación en producción."
+   },
+   {
+    "q": "¿Se consideran todas las actualizaciones de software como parches?",
+    "a": "Distinguimos entre parches de seguridad y actualizaciones de funciones. Todas las actualizaciones, independientemente del tipo, están sujetas a nuestros controles de instalación de software para garantizar que nuestros sistemas operativos permanezcan seguros y estables."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Cómo implementa medidas de seguridad razonables para proteger los datos personales, específicamente con respecto al mantenimiento del sistema y la gestión de parches? Bajo el marco de la DPDP, las organizaciones deben demostrar que han implementado medidas de seguridad efectivas para prevenir brechas de datos. Esto incluye garantizar que los sistemas que procesan datos personales se mantengan seguros mediante actualizaciones y parches oportunos. Debe estar preparado para mostrar cómo sus prácticas de mantenimiento técnico contribuyen a la protección general de los datos personales y cómo estas prácticas se integran en su estrategia de seguridad más amplia para cumplir con los requisitos de las DPDP Rules, 2025.",
+  "requirement": "Rule 6 de las DPDP Rules, 2025, exige que las organizaciones implementen medidas de seguridad razonables. Aunque la regla no detalla explícitamente un proceso de 'gestión de parches', requiere la implementación de medidas técnicas para proteger los datos personales, incluido el control de acceso y la supervisión. La aplicación de parches es una parte indirecta pero esencial del mantenimiento de estas salvaguardas. Para estar preparado, debe demostrar que tiene procesos establecidos para supervisar la seguridad de sus sistemas y que toma medidas proactivas para remediar vulnerabilidades que podrían conducir a accesos no autorizados o pérdida de datos. La documentación de estos procesos es fundamental para demostrar el cumplimiento ante la Data Protection Board of India.",
+  "template": "Implementamos medidas de seguridad razonables, incluida la aplicación regular de parches al sistema, para proteger los datos personales. Supervisamos nuestro entorno en busca de vulnerabilidades utilizando [tool] y aplicamos parches para mitigar los riesgos para la integridad y confidencialidad de los datos. Nuestro proceso implica [steps for testing and deployment], asegurando que las actualizaciones de seguridad se apliquen de manera consistente a todos los sistemas que procesan datos personales. Mantenemos registros de estas actividades como parte de nuestro compromiso de mantener un entorno seguro y proteger los datos personales confiados a nosotros por nuestros clientes.",
+  "evidence": [
+   "Política de medidas de seguridad",
+   "Informes de evaluación de vulnerabilidades",
+   "Registros de gestión de parches",
+   "Documentación de control de acceso",
+   "Documentación de actividades de supervisión de seguridad"
+  ],
+  "mistakes": [
+   "Tratar la aplicación de parches como una tarea de TI opcional en lugar de una medida de seguridad",
+   "Falta de documentación para cambios en el sistema relacionados con la seguridad",
+   "Supervisión inadecuada de los sistemas que almacenan datos personales"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo se relaciona la gestión de parches con el cumplimiento de la DPDP?",
+    "a": "La aplicación de parches es un componente fundamental de las medidas de seguridad razonables exigidas por las DPDP Rules. Al mantener nuestros sistemas actualizados, reducimos el riesgo de que se exploten vulnerabilidades para acceder o comprometer datos personales."
+   },
+   {
+    "q": "¿Qué evidencia proporciona para las medidas de seguridad?",
+    "a": "Proporcionamos documentación de nuestras políticas de seguridad, registros de escaneos de vulnerabilidades y registros de parches aplicados a nuestros sistemas para demostrar nuestro compromiso continuo con la protección de los datos personales."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Qué medidas técnicas y organizativas tiene implementadas para garantizar la confidencialidad, integridad y disponibilidad continuas de los sistemas de procesamiento, específicamente con respecto a la gestión de vulnerabilidades de software? GDPR requiere que implemente medidas apropiadas al riesgo para proteger los datos personales. La gestión de parches es una medida técnica clave para garantizar la resiliencia de sus sistemas. Debe explicar cómo su proceso de aplicación de parches le ayuda a mantener un entorno de procesamiento seguro y cómo prueba la efectividad de estas medidas para evitar el acceso no autorizado o la falla del sistema.",
+  "requirement": "GDPR Article 32 requiere que los responsables y encargados del tratamiento implementen medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye explícitamente la capacidad de garantizar la confidencialidad, integridad, disponibilidad y resiliencia continuas de los sistemas y servicios de procesamiento. La gestión de parches es un control primario para mantener esta resiliencia. Debe demostrar que tiene un proceso para identificar vulnerabilidades, evaluar el riesgo que representan para los datos personales y aplicar parches de manera oportuna. La efectividad de estas medidas debe probarse regularmente, lo que significa que su evidencia debe mostrar no solo que aplica parches, sino que verifica el estado de seguridad de sus sistemas mediante pruebas.",
+  "template": "Mantenemos la seguridad y resiliencia de nuestros sistemas de procesamiento adhiriéndonos a una rigurosa política de gestión de parches. Supervisamos las vulnerabilidades de seguridad y realizamos [type of test] regulares para garantizar que nuestros sistemas permanezcan seguros. Los parches se evalúan en función del riesgo que representan para los datos personales que procesamos y se implementan siguiendo [testing protocol]. Este proceso es parte de nuestras medidas técnicas y organizativas más amplias diseñadas para garantizar la disponibilidad e integridad continuas de nuestros servicios, según lo requerido por nuestros compromisos de protección de datos.",
+  "evidence": [
+   "Política de medidas técnicas y organizativas",
+   "Informes de evaluación de vulnerabilidades y pruebas de penetración",
+   "Registros de implementación de parches",
+   "Plan de continuidad del negocio y resiliencia",
+   "Documentación de la frecuencia de las pruebas de seguridad"
+  ],
+  "mistakes": [
+   "No vincular la aplicación de parches con la evaluación de riesgos",
+   "Ausencia de evidencia de pruebas de seguridad regulares",
+   "Aplicación de parches inconsistente en diferentes componentes del sistema"
+  ],
+  "faq": [
+   {
+    "q": "¿Cómo determina si un parche es necesario?",
+    "a": "Evaluamos el riesgo para los datos personales asociado con cada vulnerabilidad. Si una vulnerabilidad pudiera afectar la confidencialidad, integridad o disponibilidad de nuestros sistemas de procesamiento, priorizamos la aplicación del parche correspondiente."
+   },
+   {
+    "q": "¿Cómo se prueba la efectividad de su aplicación de parches?",
+    "a": "Realizamos escaneos de vulnerabilidades regulares y pruebas de penetración periódicas para verificar que nuestros sistemas estén parcheados correctamente y que no queden vulnerabilidades explotables conocidas en nuestro entorno de producción."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Qué procedimientos tiene implementados para proteger, detectar y reportar software malicioso, incluida la gestión de parches de seguridad para sistemas que contienen Información de Salud Protegida (PHI)? HIPAA requiere que las entidades cubiertas y sus asociados comerciales implementen medidas para proteger la integridad de la PHI electrónica. Debe demostrar que tiene una estrategia para gestionar las vulnerabilidades de software y que esta estrategia es efectiva para proteger los sistemas contra amenazas como el malware que podrían conducir a una brecha de PHI.",
+  "requirement": "Bajo 45 CFR 164.308(a)(5)(ii)(B), la HIPAA Security Rule incluye un requisito 'abordable' de implementar procedimientos para proteger, detectar y reportar software malicioso. Aunque esto es abordable, se considera ampliamente una práctica de seguridad estándar. Debe documentar su proceso de toma de decisiones con respecto a este control. Si determina que es razonable y apropiado, debe implementar procedimientos para gestionar las vulnerabilidades mediante parches y otros medios. Su evidencia debe reflejar que ha evaluado el riesgo para la PHI y ha implementado un programa que incluye la supervisión de software malicioso y asegurar que los sistemas se mantengan en un estado seguro y parcheado para evitar su explotación.",
+  "template": "Protegemos la PHI electrónica implementando procedimientos para protegernos contra software malicioso. Nuestro programa de gestión de parches es un componente central de esta estrategia. Supervisamos las vulnerabilidades y aplicamos parches de seguridad a nuestros sistemas siguiendo [testing process]. Hemos documentado nuestro enfoque para gestionar el software malicioso como parte de nuestro programa de cumplimiento de HIPAA. Todos los parches se revisan por su impacto en la seguridad del sistema y se implementan para garantizar que nuestro entorno permanezca protegido contra amenazas conocidas que podrían comprometer la integridad o disponibilidad de la PHI.",
+  "evidence": [
+   "Política de protección contra software malicioso",
+   "Documentación de evaluación de riesgos",
+   "Procedimiento de gestión de parches",
+   "Resultados de escaneos de vulnerabilidades",
+   "Registros de auditoría para actualizaciones del sistema"
+  ],
+  "mistakes": [
+   "No documentar la justificación de la estrategia de parches elegida",
+   "No incluir los sistemas que manejan PHI en el alcance de los parches",
+   "Falta de evidencia con respecto a la detección de software malicioso"
+  ],
+  "faq": [
+   {
+    "q": "¿Es obligatoria la gestión de parches según HIPAA?",
+    "a": "Aunque no se denomina explícitamente 'gestión de parches', el requisito de protegerse contra software malicioso requiere un proceso para identificar y remediar vulnerabilidades, lo cual se logra efectivamente a través de nuestro programa de gestión de parches."
+   },
+   {
+    "q": "¿Cómo documenta sus decisiones sobre la aplicación de parches?",
+    "a": "Mantenemos documentación interna que describe nuestro enfoque de seguridad basado en el riesgo. Esto incluye nuestra decisión de implementar procedimientos específicos de aplicación de parches como una medida razonable y apropiada para proteger la PHI que procesamos."
+   }
+  ]
+ }
+}

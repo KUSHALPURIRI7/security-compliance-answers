@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditores e clientes querem saber como você garante que os dados confidenciais dos clientes não sejam mantidos indefinidamente. Eles procuram evidências de que suas práticas de retenção estão alinhadas com as finalidades comerciais declaradas e com seus compromissos de confidencialidade. Esta pergunta tem como objetivo verificar se você possui políticas definidas, documentadas e aplicadas que regem o ciclo de vida dos dados, garantindo que eles sejam destruídos quando não forem mais necessários para requisitos operacionais ou legais.",
+  "requirement": "De acordo com os SOC 2 Trust Services Criteria, especificamente C1.1, as organizações devem identificar e manter informações confidenciais para cumprir os compromissos de confidencialidade. Embora o SOC 2 não determine períodos de retenção específicos, ele exige que seus controles de retenção sejam adequadamente projetados e operem de forma eficaz para cumprir os compromissos assumidos com os clientes em seus contratos de serviço. Você deve demonstrar que possui uma política de retenção definida, que essa política é comunicada aos funcionários pertinentes e que existem controles técnicos, como scripts de exclusão automatizada ou configurações de banco de dados, para garantir que os dados sejam eliminados de acordo com esses prazos definidos.",
+  "template": "De acordo com nossa Política de Retenção e Descarte de Dados, [Company Name] retém os dados dos clientes apenas pelo tempo necessário para prestar os serviços definidos em nossos contratos com clientes. Após o encerramento do contrato ou uma solicitação formal de exclusão, iniciamos os processos de remoção de dados em até [number] dias. Utilizamos [tool] para automatizar a eliminação de dados de nossos bancos de dados de produção e backups. Os períodos de retenção são revisados [frequency] para garantir o alinhamento com nossos compromissos de confidencialidade e necessidades operacionais.",
+  "evidence": [
+   "Política de Retenção e Descarte de Dados",
+   "Configuração de scripts de exclusão automatizada",
+   "Cláusula do Acordo de Nível de Serviço (SLA)",
+   "Logs de destruição de dados",
+   "Registros de treinamento de funcionários sobre tratamento de dados"
+  ],
+  "mistakes": [
+   "Declarar retenção indefinida sem justificativa comercial.",
+   "Deixar de alinhar a política de retenção com a implementação técnica real.",
+   "Omitir o processo de tratamento dos dados após o encerramento do contrato."
+  ],
+  "faq": [
+   {
+    "q": "O SOC 2 exige prazos de retenção específicos?",
+    "a": "Não. O SOC 2 se concentra em verificar se seus controles foram projetados para cumprir os compromissos declarados. Você deve definir seus próprios períodos de retenção com base nas necessidades do negócio e nas obrigações legais e, em seguida, demonstrar que os cumpre de forma consistente."
+   },
+   {
+    "q": "Como posso provar que meus controles de retenção funcionam?",
+    "a": "Forneça a documentação da sua política juntamente com evidências técnicas, como logs de tarefas de exclusão automatizada ou configurações de banco de dados que aplicam a retenção, mostrando ao auditor que os dados são removidos conforme programado."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Os avaliadores estão verificando sua conformidade com o sistema de gestão de segurança da informação (ISMS) em relação ao ciclo de vida dos registros. Eles querem confirmar que você estabeleceu processos para a proteção e a exclusão oportuna de informações. Esta é uma verificação padrão para garantir que você não esteja acumulando dados desnecessários, o que aumenta seu perfil de risco de segurança e o impacto potencial em caso de violação.",
+  "requirement": "A ISO/IEC 27001:2022 exige que você gerencie o ciclo de vida das informações com base em sua classificação e em seu valor para o negócio. A.5.33 (Proteção de registros) exige que os registros sejam protegidos contra perda, destruição e acesso não autorizado, enquanto A.8.10 (Exclusão de informações) determina que as informações sejam excluídas quando não forem mais necessárias. Você deve definir formalmente esses requisitos na documentação do seu ISMS e na Declaração de Aplicabilidade. O objetivo é garantir que os dados sejam mantidos apenas pelo tempo necessário para fins comerciais e conformidade legal, com procedimentos claros para a destruição segura dos ativos digitais ao final desse ciclo de vida.",
+  "template": "De acordo com nosso ISMS, [Company Name] mantém uma tabela formal de retenção de dados alinhada à ISO/IEC 27001:2022 A.8.10. Os dados dos clientes são retidos durante a vigência da assinatura ativa e por mais [number] dias para fins de recuperação. Aplicamos [method] para garantir a exclusão segura dos dados quando o período de retenção expira. Nossas configurações de retenção são gerenciadas por meio de [system/tool] e auditadas [frequency] para garantir a conformidade contínua com nossas políticas internas de segurança da informação.",
+  "evidence": [
+   "Política de Classificação e Retenção de Informações",
+   "Declaração de Aplicabilidade (SoA)",
+   "Documento do procedimento de descarte seguro",
+   "Relatório de auditoria interna sobre exclusão de dados",
+   "Capturas de tela da configuração do sistema"
+  ],
+  "mistakes": [
+   "Não ter uma tabela de retenção definida no ISMS.",
+   "Aplicação inconsistente das políticas de exclusão entre ambientes.",
+   "Deixar de documentar a justificativa para períodos de retenção específicos."
+  ],
+  "faq": [
+   {
+    "q": "Qual é a relação entre a ISO 27001 e a retenção de dados?",
+    "a": "A ISO 27001 determina que você defina, documente e implemente controles para proteger e excluir registros. Você deve justificar seus períodos de retenção como parte da sua avaliação de riscos e dos processos do seu ISMS."
+   },
+   {
+    "q": "Quais evidências são necessárias para uma auditoria?",
+    "a": "Você precisa da sua política de retenção, de evidências de que a política foi comunicada e de provas técnicas de que seus sistemas estão configurados para excluir dados de acordo com essa política."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Os reguladores indianos e os clientes corporativos estão avaliando sua preparação para o DPDP Act e as DPDP Rules. Eles querem conhecer seu mecanismo para respeitar o 'direito ao esquecimento' e como você gerencia o ciclo de vida dos dados pessoais. Isso é fundamental para garantir que você não armazene dados além do necessário para a finalidade para a qual foram coletados, conforme exige o cenário regulatório em evolução na Índia.",
+  "requirement": "O DPDP Act, 2023, Section 8(7) exige que você elimine os dados pessoais assim que a finalidade do tratamento for atendida ou quando o consentimento for revogado, a menos que a retenção seja exigida por lei. Além disso, as DPDP Rules, 2025, Rule 8 fornecem orientações específicas sobre retenção e eliminação, incluindo requisitos para a manutenção de determinados logs. Como operador de dados, você deve garantir que seus sistemas atendam às solicitações de eliminação do controlador. Você deve estar preparado para demonstrar que sua gestão do ciclo de vida dos dados está pronta para cumprir essas obrigações até o prazo de 13 de maio de 2027, garantindo que os dados de usuários inativos sejam eliminados conforme exigido.",
+  "template": "Enquanto nos preparamos para o DPDP Act, [Company Name] implementou um processo de gestão do ciclo de vida dos dados para garantir a conformidade com a Section 8(7). Retemos os dados pessoais apenas durante a vigência da finalidade do serviço. Após a revogação do consentimento ou o encerramento do contrato, acionamos fluxos de eliminação em até [number] dias. Mantemos logs de auditoria conforme exigido pela Rule 8 das DPDP Rules, 2025. O uso de [tool] garante que os dados pessoais sejam sistematicamente identificados e removidos, impedindo o armazenamento não autorizado de longo prazo de informações dos usuários.",
+  "evidence": [
+   "Modelos de Acordo de Processamento de Dados (DPA)",
+   "Registro de atualizações da Política de Privacidade",
+   "Registro das Atividades de Tratamento (ROPA)",
+   "Projeto do sistema para solicitações de eliminação",
+   "Documentação da política de minimização de dados"
+  ],
+  "mistakes": [
+   "Declarar total conformidade com as regras de 2025 antes que sejam totalmente exigíveis.",
+   "Ignorar a obrigação de informar os suboperadores de que devem eliminar os dados.",
+   "Deixar de manter os logs exigidos para a eliminação de dados."
+  ],
+  "faq": [
+   {
+    "q": "Qual é o principal objetivo das regras de retenção do DPDP?",
+    "a": "O objetivo é garantir que os dados não sejam armazenados indefinidamente. Você deve eliminar os dados pessoais assim que a finalidade original da coleta for cumprida ou o consentimento for revogado."
+   },
+   {
+    "q": "O DPDP exige períodos de retenção específicos?",
+    "a": "Sim, para logs e registros específicos, as DPDP Rules, 2025 determinam períodos mínimos de retenção. Nos demais casos, a retenção deve se limitar à finalidade do tratamento."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Os clientes da UE exigem a garantia de que você adere ao princípio da limitação do armazenamento. Eles precisam saber que você não retém dados pessoais de forma que permita a identificação dos titulares por mais tempo do que o necessário para as finalidades para as quais os dados pessoais são tratados. Este é um requisito fundamental para demonstrar responsabilização e minimização de dados segundo a legislação europeia de privacidade.",
+  "requirement": "De acordo com o GDPR Article 5, você deve aderir ao princípio da limitação do armazenamento, garantindo que os dados sejam mantidos apenas pelo tempo necessário. Além disso, o Article 30 exige que você mantenha registros detalhados das suas atividades de tratamento, que devem incluir os prazos para a eliminação das diferentes categorias de dados. Como operador, você deve ter a capacidade técnica de atender às solicitações de eliminação dos seus controladores. Você deve documentar seus períodos de retenção e demonstrar que esses períodos se justificam pelas finalidades específicas do tratamento, garantindo que os dados sejam eliminados de forma segura e oportuna.",
+  "template": "De acordo com o GDPR Article 5, [Company Name] adere a princípios rigorosos de limitação do armazenamento. Retemos os dados pessoais dos clientes somente durante a vigência do contrato de serviço. Após o término do contrato, concedemos um período de carência de [number] dias antes da exclusão permanente. Mantemos registros das atividades de tratamento conforme o Article 30, documentando nossas tabelas de retenção. O uso de [tool] nos permite automatizar a remoção de dados, garantindo que cumpramos nossas obrigações perante nossos controladores de eliminar ou devolver dados pessoais mediante solicitação.",
+  "evidence": [
+   "Registro das Atividades de Tratamento (ROPA)",
+   "Tabela de Retenção de Dados",
+   "Acordo de Processamento de Dados (DPA)",
+   "Documentação do processo de exclusão automatizada",
+   "Avaliação de impacto à privacidade"
+  ],
+  "mistakes": [
+   "Reter dados indefinidamente 'por precaução'.",
+   "Deixar de fornecer uma tabela de retenção clara aos controladores.",
+   "Não ter um mecanismo para atender às solicitações de exclusão dos titulares dos dados."
+  ],
+  "faq": [
+   {
+    "q": "O que o GDPR diz sobre retenção?",
+    "a": "O GDPR determina a 'limitação do armazenamento', o que significa que você não pode manter dados pessoais por mais tempo do que o necessário para a finalidade para a qual foram coletados."
+   },
+   {
+    "q": "Preciso documentar os períodos de retenção?",
+    "a": "Sim, o Article 30 exige que os operadores mantenham registros das atividades de tratamento, que devem incluir os prazos para a eliminação das diferentes categorias de dados."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Os clientes da área da saúde devem garantir que seus associados comerciais cumpram a Regra de Segurança da HIPAA. Eles estão particularmente interessados em saber como você gerencia a retenção da documentação e das informações de saúde protegidas (PHI) que você processa. Como você é uma extensão do programa de conformidade deles, eles precisam verificar se suas práticas de ciclo de vida dos dados não os expõem a riscos desnecessários nem violam os requisitos regulatórios de manutenção de registros.",
+  "requirement": "De acordo com 45 CFR 164.316(b)(2)(i), você deve reter a documentação das suas políticas e procedimentos de segurança por 6 anos a partir da data de criação ou da data em que estiveram em vigor pela última vez. Embora a HIPAA não estabeleça um período de retenção específico para as próprias PHI, você deve garantir que suas práticas de retenção sejam razoáveis e adequadas como parte do seu processo de gestão de segurança. Você deve documentar suas decisões sobre retenção de dados no seu plano de gestão de riscos e garantir que seus controles técnicos atendam efetivamente a esses requisitos, impedindo o acesso não autorizado ou a perda acidental de PHI.",
+  "template": "Como associado comercial, [Company Name] mantém a documentação das nossas políticas de segurança por 6 anos, em conformidade com 45 CFR 164.316(b)(2)(i). Em relação às PHI dos clientes, retemos os dados pelo período estipulado em nosso Acordo de Associado Comercial (BAA). Utilizamos [tool] para gerenciar o ciclo de vida das PHI, garantindo que os dados sejam protegidos e eliminados com segurança após o encerramento do acordo. Nossas decisões de retenção são documentadas em nosso plano de gestão de segurança, que é revisado [frequency] para garantir que continue razoável e adequado ao nosso ambiente.",
+  "evidence": [
+   "Acordo de Associado Comercial (BAA)",
+   "Documentação da Política de Segurança (retida por 6 anos)",
+   "Plano de Gestão de Riscos",
+   "Política de Descarte de Dados",
+   "Logs de auditoria das atividades de eliminação de dados"
+  ],
+  "mistakes": [
+   "Confundir a regra de retenção de documentação por 6 anos com o período de retenção das PHI.",
+   "Deixar de assinar um BAA que especifique as obrigações de retenção/descarte.",
+   "Negligenciar a documentação dos motivos dos períodos de retenção na avaliação de riscos."
+  ],
+  "faq": [
+   {
+    "q": "A HIPAA exige que eu mantenha as PHI por 6 anos?",
+    "a": "Não. O requisito de 6 anos se aplica à sua documentação de segurança, como políticas e procedimentos. A retenção de PHI deve ser definida pelo seu BAA e pelos requisitos do seu negócio."
+   },
+   {
+    "q": "Qual é a evidência mais importante para a HIPAA?",
+    "a": "A evidência mais importante é o seu Acordo de Associado Comercial assinado, juntamente com as suas políticas de segurança documentadas, que devem ser mantidos por pelo menos 6 anos."
+   }
+  ]
+ }
+}

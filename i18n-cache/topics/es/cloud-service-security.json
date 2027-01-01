@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "¿Cómo asegura su empresa el uso de servicios en la nube? Los auditores y clientes hacen esta pregunta para garantizar que su dependencia de la infraestructura en la nube de terceros no introduzca riesgos no gestionados para la seguridad de sus datos. Quieren ver que su empresa cuenta con un proceso formal para evaluar a los proveedores, valorar su postura de seguridad y mantener configuraciones seguras dentro del modelo de responsabilidad compartida. Esta consulta se relaciona directamente con su compromiso con la arquitectura de seguridad de acceso lógico y la gestión de riesgos de proveedores, asegurando que el entorno en la nube que respalda sus servicios sea tan robusto y esté tan bien monitoreado como sus sistemas internos.",
+  "requirement": "Bajo SOC 2, su empresa debe demostrar que ha implementado controles para abordar CC9.2 (Riesgo de proveedores y socios) y CC6.1 (Arquitectura de seguridad de acceso lógico). Esto requiere documentar cómo evalúa los riesgos asociados con los proveedores de la nube antes de contratarlos y cómo monitorea su cumplimiento continuo. Debe probar que su entorno en la nube está segmentado lógicamente y que el acceso está restringido según el principio de menor privilegio. Los auditores buscan evidencia de que sus procesos de gestión de configuración aseguran que el entorno en la nube esté reforzado, que el acceso esté autenticado y autorizado, y que su empresa tenga una comprensión clara del modelo de responsabilidad compartida para gestionar la seguridad de los servicios que consume.",
+  "template": "Gestionamos los riesgos de los servicios en la nube realizando evaluaciones periódicas de acuerdo con CC9.2. Nuestra infraestructura en la nube está asegurada mediante controles de acceso lógico consistentes con CC6.1, garantizando que solo el personal autorizado acceda a los recursos de [cloud provider]. Mantenemos líneas base de configuración y las revisamos [frequency]. Nuestro equipo asegura que todos los activos basados en la nube estén sujetos a nuestras políticas de seguridad internas, incluyendo cifrado y gestión de identidades. Revisamos nuestro modelo de responsabilidad compartida con [cloud provider] anualmente para asegurar que nuestros controles de seguridad sigan siendo efectivos y estén alineados con los requisitos de nuestra arquitectura interna.",
+  "evidence": [
+   "Documentación de evaluación de riesgos de proveedores",
+   "Estándares de línea base de configuración en la nube",
+   "Políticas de control de acceso lógico",
+   "Evidencia de revisiones periódicas de acceso",
+   "Informes SOC 3 o de cumplimiento del proveedor de la nube"
+  ],
+  "mistakes": [
+   "No documentar el modelo de responsabilidad compartida",
+   "Ignorar las reevaluaciones periódicas de riesgo de proveedores",
+   "Carecer de evidencia de revisiones de acceso lógico"
+  ],
+  "faq": [
+   {
+    "q": "¿SOC 2 requiere herramientas específicas de seguridad en la nube?",
+    "a": "No. Los criterios de SOC 2 son agnósticos a la tecnología. Su empresa debe demostrar que los controles elegidos gestionan eficazmente los riesgos para los activos de información, independientemente de las herramientas o servicios en la nube específicos utilizados."
+   },
+   {
+    "q": "¿Con qué frecuencia debo revisar a mis proveedores de la nube?",
+    "a": "Aunque los criterios no exigen un intervalo específico, su empresa debe definir una frecuencia basada en su proceso de evaluación de riesgos y asegurarse de que esté documentada y se siga de manera consistente."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "¿Cómo asegura su empresa el uso de servicios en la nube? Esta pregunta tiene como objetivo verificar que su empresa ha establecido un enfoque sistemático para gestionar la seguridad de sus operaciones basadas en la nube. Se centra en su capacidad para monitorear los servicios de los proveedores y garantizar que las medidas de seguridad proporcionadas por los proveedores de la nube se alineen con los requisitos de seguridad de la información de su organización. Los auditores quieren confirmar que su empresa ha integrado la seguridad en la nube en su ISMS y que gestiona activamente los riesgos inherentes al uso de infraestructura de terceros para procesar o almacenar información.",
+  "requirement": "Para alinearse con ISO/IEC 27001:2022, su empresa debe abordar A.5.23 (Seguridad de la información para el uso de servicios en la nube) y A.5.22 (Monitoreo, revisión y gestión de cambios de los servicios de proveedores). Esto requiere que defina y acuerde los requisitos de seguridad con sus proveedores de la nube, asegurando que se alineen con su ISMS. Debe implementar procesos para monitorear el desempeño de estos servicios, revisar su postura de seguridad y gestionar los cambios de manera efectiva. Se espera que su empresa demuestre que ha evaluado los riesgos de seguridad del uso de la nube y que sus controles para monitorear y revisar estos servicios son operativos, documentados y aplicados consistentemente en toda su organización.",
+  "template": "Gestionamos nuestro uso de servicios en la nube de acuerdo con A.5.23 definiendo los requisitos de seguridad para nuestro [cloud provider]. Cumplimos con A.5.22 realizando un monitoreo y revisiones regulares de nuestros servicios de proveedores. Nuestro equipo rastrea los cambios en el entorno de [cloud provider] y evalúa su impacto en nuestra postura de seguridad [frequency]. Aseguramos que nuestro uso de la nube siga cumpliendo con nuestras políticas de ISMS, incluyendo el estricto cumplimiento de nuestros estándares de configuración definidos y protocolos de gestión de acceso para todos los entornos alojados en la nube.",
+  "evidence": [
+   "Requisitos de seguridad en la nube documentados",
+   "Registros de revisión de servicios de proveedores",
+   "Registros de gestión de cambios en la nube",
+   "Informe de evaluación de riesgos para servicios en la nube",
+   "Extracto de la Declaración de Aplicabilidad"
+  ],
+  "mistakes": [
+   "Tratar la seguridad en la nube como algo separado del ISMS",
+   "Carecer de evidencia documentada de revisiones de proveedores",
+   "No definir los requisitos de seguridad en la nube"
+  ],
+  "faq": [
+   {
+    "q": "¿Debo auditar a mi proveedor de la nube directamente?",
+    "a": "No necesariamente. Revisar informes de auditoría de terceros o certificaciones de cumplimiento es generalmente suficiente, siempre que documente que estas revisiones cumplen con sus requisitos de seguridad específicos."
+   },
+   {
+    "q": "¿Cómo se relaciona A.5.23 con mi ISMS?",
+    "a": "A.5.23 asegura que los riesgos y las necesidades de seguridad relacionados con los servicios en la nube se integren formalmente en su ISMS, garantizando una gobernanza consistente en toda la infraestructura."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "¿Cómo asegura su empresa el uso de servicios en la nube? Esta pregunta evalúa su preparación para cumplir con las obligaciones bajo la DPDP Act, 2023 de la India. Como Fiduciario de Datos, su empresa es responsable de garantizar que cualquier procesamiento realizado en su nombre por un Procesador de Datos (su proveedor de la nube) se adhiera a estrictos estándares de seguridad. Los revisores buscan evidencia de que su empresa ha implementado salvaguardas de seguridad razonables y que cuenta con los marcos contractuales necesarios para responsabilizar a sus proveedores de la nube por la protección de los datos personales.",
+  "requirement": "Bajo la DPDP Act, 2023, Section 8(1) establece que su empresa sigue siendo responsable del cumplimiento de todo el procesamiento realizado en su nombre. Según las DPDP Rules, 2025, Rule 6, su empresa debe implementar 'salvaguardas de seguridad razonables'. Esto incluye medidas técnicas como cifrado, enmascaramiento y controles de acceso robustos. Se requiere que mantenga registros, monitoree eventos de seguridad y realice revisiones de sus actividades de procesamiento de datos. Debe asegurarse de que los contratos con sus proveedores de la nube describan claramente estas obligaciones de seguridad y que su empresa retenga los datos y registros relevantes durante el período mínimo obligatorio de un año, garantizando la integridad y confidencialidad de los datos personales.",
+  "template": "Aseguramos nuestro uso de servicios en la nube implementando salvaguardas de seguridad razonables según lo requerido por la DPDP Act, 2023. Utilizamos [encryption method] y [access control system] para proteger los datos personales. De acuerdo con Rule 6 de las DPDP Rules, 2025, mantenemos registros de las actividades de procesamiento y monitoreamos nuestro entorno en la nube [frequency]. Hemos establecido disposiciones contractuales con [cloud provider] para asegurar que cumplan con sus obligaciones como Procesador de Datos. Retenemos nuestros registros de seguridad y datos personales durante al menos un año, asegurando que nuestra infraestructura en la nube siga cumpliendo con nuestras responsabilidades de protección de datos.",
+  "evidence": [
+   "Acuerdo de procesamiento de datos con el proveedor de la nube",
+   "Documentación de controles de cifrado y enmascaramiento",
+   "Política de retención de registros de seguridad",
+   "Documentación de la política de control de acceso",
+   "Informes de revisión de seguridad periódicos"
+  ],
+  "mistakes": [
+   "Asumir que el proveedor de la nube es el único responsable de la seguridad",
+   "No retener los registros durante el período obligatorio de un año",
+   "Faltar cláusulas contractuales sobre la protección de datos"
+  ],
+  "faq": [
+   {
+    "q": "¿La DPDP Act requiere proveedores de la nube específicos?",
+    "a": "No. La ley se centra en el resultado de 'salvaguardas de seguridad razonables'. Su empresa puede elegir cualquier proveedor que le permita implementar las medidas técnicas y organizativas necesarias."
+   },
+   {
+    "q": "¿Cuál es la responsabilidad principal de un Fiduciario de Datos?",
+    "a": "El Fiduciario de Datos es responsable de garantizar el cumplimiento de la ley, independientemente de si el procesamiento se realiza internamente o por un proveedor de la nube externo."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "¿Cómo asegura su empresa el uso de servicios en la nube? Los clientes de la UE preguntan esto para confirmar que su empresa, actuando como procesador de datos, cumple con sus obligaciones bajo GDPR. Necesitan la garantía de que su empresa ha seleccionado proveedores de la nube que ofrecen garantías suficientes con respecto a las medidas técnicas y organizativas. Esta consulta trata de verificar que su arquitectura en la nube respalda la confidencialidad, integridad y disponibilidad de los datos personales y que su empresa cuenta con los controles contractuales y operativos necesarios para gestionar los riesgos de manera efectiva al procesar datos en la nube.",
+  "requirement": "Bajo GDPR Article 28, su empresa debe utilizar únicamente procesadores que proporcionen garantías suficientes para implementar medidas técnicas y organizativas apropiadas. Debe tener un acuerdo de procesamiento de datos formal. Article 32 requiere que implemente medidas apropiadas al riesgo, como cifrado y seudonimización, y que asegure la resiliencia continua de sus sistemas. Su empresa debe demostrar que prueba regularmente la efectividad de estas medidas y que tiene controles para restaurar la disponibilidad después de un incidente. Su uso de servicios en la nube debe regirse por estos principios, asegurando que la seguridad no se vea comprometida por la elección de la infraestructura.",
+  "template": "Aseguramos nuestro uso de servicios en la nube seleccionando proveedores que cumplen con nuestros estándares de seguridad bajo GDPR Article 28. Tenemos un acuerdo de procesamiento de datos firmado con [cloud provider] que exige la protección de los datos personales. Para satisfacer Article 32, implementamos [encryption/pseudonymization] y realizamos pruebas [frequency] de nuestras medidas de seguridad. Aseguramos que nuestro entorno en la nube sea resiliente, con copias de seguridad automatizadas y procedimientos de respuesta a incidentes diseñados para restaurar la disponibilidad. Monitoreamos nuestras configuraciones en la nube para asegurar que se alineen con nuestro compromiso de mantener la confidencialidad e integridad de todos los datos personales procesados.",
+  "evidence": [
+   "Acuerdo de Procesamiento de Datos (DPA) firmado",
+   "Documento de medidas técnicas y organizativas (TOMs)",
+   "Resultados de pruebas de respuesta a incidentes y recuperación",
+   "Política de cifrado y seudonimización",
+   "Resumen de certificación de seguridad del proveedor de la nube"
+  ],
+  "mistakes": [
+   "Utilizar proveedores de la nube sin un DPA firmado",
+   "Carecer de evidencia de pruebas de seguridad regulares",
+   "No documentar las medidas organizativas"
+  ],
+  "faq": [
+   {
+    "q": "¿Qué son las 'garantías suficientes' bajo GDPR?",
+    "a": "Son garantías basadas en evidencia de que un procesador tiene las medidas técnicas y organizativas necesarias para cumplir con el GDPR y proteger los derechos de los interesados."
+   },
+   {
+    "q": "¿Debo informar sobre incidentes de seguridad en la nube?",
+    "a": "Sí. Si un incidente afecta datos personales, su empresa debe ser capaz de detectarlo e informarlo de acuerdo con sus obligaciones como procesador y los términos de su DPA."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "¿Cómo asegura su empresa el uso de servicios en la nube? Los clientes del sector salud necesitan saber que su empresa, como socio comercial, ha implementado las salvaguardas necesarias para proteger la Información de Salud Protegida electrónica (ePHI) alojada en la nube. Esta pregunta busca evidencia de que su uso de la nube se rige por un Acuerdo de Socio Comercial (BAA) y que sus controles técnicos y administrativos cumplen con los requisitos de la HIPAA Security Rule. Buscan la garantía de que su empresa ha considerado la naturaleza 'abordable' (addressable) de estos requisitos y ha implementado medidas razonables para asegurar el entorno en la nube donde reside la ePHI.",
+  "requirement": "Bajo 45 CFR 164.308(b), su empresa debe tener un Acuerdo de Socio Comercial por escrito que proporcione garantías satisfactorias de que sus proveedores de servicios en la nube protegerán adecuadamente la ePHI. Debe evaluar las especificaciones de implementación de la HIPAA Security Rule, que a menudo son 'abordables'. Esto significa que debe evaluar si las medidas de seguridad específicas (como cifrado o controles de acceso) son razonables y apropiadas para su entorno. Si lo son, debe implementarlas y documentar su proceso de toma de decisiones. Su empresa es responsable de asegurar que su infraestructura en la nube esté configurada para proteger la confidencialidad, integridad y disponibilidad de la ePHI y que estos controles estén documentados y auditados como parte de su programa de cumplimiento HIPAA.",
+  "template": "Aseguramos nuestro uso de servicios en la nube manteniendo un Acuerdo de Socio Comercial firmado con [cloud provider] para garantizar la protección de la ePHI. Hemos evaluado los requisitos de la HIPAA Security Rule e implementado salvaguardas abordables, incluyendo [encryption type] y estrictos controles de acceso. Nuestra configuración en la nube se revisa [frequency] para asegurar que siga cumpliendo con nuestras políticas internas de HIPAA. Hemos documentado nuestras decisiones de seguridad, confirmando que nuestro entorno en la nube proporciona una protección razonable y apropiada para toda la ePHI, y realizamos auditorías regulares para verificar que estos controles sigan siendo efectivos.",
+  "evidence": [
+   "Acuerdo de Socio Comercial (BAA) firmado",
+   "Evaluación de abordabilidad de la HIPAA Security Rule",
+   "Política de control de acceso a la nube",
+   "Documentación de implementación de cifrado",
+   "Registros de auditoría para el acceso a ePHI en la nube"
+  ],
+  "mistakes": [
+   "No firmar un BAA con el proveedor de la nube",
+   "Tratar los requisitos 'abordables' como opcionales",
+   "Falta de documentación para las decisiones de seguridad"
+  ],
+  "faq": [
+   {
+    "q": "¿Qué significa 'abordable' (addressable) en HIPAA?",
+    "a": "Significa que debe evaluar el riesgo y determinar si el control es razonable. Si lo es, lo implementa; si no, documenta por qué e implementa una medida equivalente."
+   },
+   {
+    "q": "¿Es suficiente un BAA para cumplir con HIPAA?",
+    "a": "No. Un BAA es un requisito legal, pero su empresa también debe implementar las salvaguardas técnicas, físicas y administrativas requeridas por la HIPAA Security Rule."
+   }
+  ]
+ }
+}

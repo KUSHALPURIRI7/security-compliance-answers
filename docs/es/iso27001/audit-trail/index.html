@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Mantienen una pista de auditoría de la actividad del usuario? Guía de respuesta de ISO 27001</title>
+<meta name="description" content="Cómo responder &quot;¿Mantienen una pista de auditoría de la actividad del usuario?&quot; para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.8.17 y ISO/IEC 27001:2022 A.5.28, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/audit-trail/">
+<link rel="alternate" hreflang="en" href="https://kushalpuriri7.github.io/security-compliance-answers/iso27001/audit-trail/">
+<link rel="alternate" hreflang="es" href="https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/audit-trail/">
+<link rel="alternate" hreflang="x-default" href="https://kushalpuriri7.github.io/security-compliance-answers/iso27001/audit-trail/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Mantienen una pista de auditoría de la actividad del usuario? Guía de respuesta de ISO 27001">
+<meta property="og:description" content="Cómo responder &quot;¿Mantienen una pista de auditoría de la actividad del usuario?&quot; para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.8.17 y ISO/IEC 27001:2022 A.5.28, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/audit-trail/">
+<meta property="og:site_name" content="Biblioteca de Respuestas de Seguridad y Cumplimiento">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Mantienen una pista de auditoría de la actividad del usuario? Guía de respuesta de ISO 27001">
+<meta name="twitter:description" content="Cómo responder &quot;¿Mantienen una pista de auditoría de la actividad del usuario?&quot; para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.8.17 y ISO/IEC 27001:2022 A.5.28, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"¿Mantienen una pista de auditoría de la actividad del usuario? Guía de respuesta de ISO 27001","description":"Cómo responder \"¿Mantienen una pista de auditoría de la actividad del usuario?\" para ISO 27001: lo que realmente se quiere saber con la pregunta, qué requieren ISO/IEC 27001:2022 A.8.15 y ISO/IEC 27001:2022 A.8.17 y ISO/IEC 27001:2022 A.5.28, una plantilla de respuesta de muestra y la evidencia que esperan los revisores.","dateModified":"2027-01-01","inLanguage":"es","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/es/iso27001/audit-trail/","about":["ISO/IEC 27001:2022","Logging and Monitoring"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pregunta \"¿Mantienen una pista de auditoría de la actividad del usuario?\" en un contexto de ISO 27001?","acceptedAnswer":{"@type":"Answer","text":"Los auditores de ISO 27001 quieren ver que su empresa tiene un enfoque sistemático para el registro y la supervisión como parte de su ISMS. Esta pregunta aborda la necesidad de rendición de cuentas y la capacidad de reconstruir eventos tras un incidente de seguridad. El auditor evaluará si usted ha identificado qué eventos son lo suficientemente críticos como para registrarlos y si mantiene la integridad de dichos registros. No se trata solo de tener registros, sino de garantizar que el proceso de registro sea confiable, esté sincronizado y sirva como un registro verificable de la actividad dentro de sus sistemas de información."}},{"@type":"Question","name":"¿Qué requiere ISO 27001 con respecto a la siguiente pregunta? «¿Mantienen una pista de auditoría de la actividad del usuario?»","acceptedAnswer":{"@type":"Answer","text":"ISO/IEC 27001:2022 A.8.15 requiere que las instalaciones de registro y la información de registro se produzcan, mantengan y revisen regularmente. Además, A.8.17 exige que los relojes de los sistemas de procesamiento de información estén sincronizados con una fuente de tiempo de referencia única para garantizar la precisión de las pistas de auditoría. A.5.28 enfatiza la recopilación de evidencia, requiriendo que usted reúna la información adecuada para probar que sus controles funcionan. Debe demostrar que su registro cubre las actividades de los usuarios, excepciones y eventos de seguridad, y que los registros están protegidos contra manipulaciones. El auditor verificará que sus prácticas de registro sean consistentes con su Declaración de Aplicabilidad y que usted haya definido roles para la gestión de registros."}},{"@type":"Question","name":"¿Qué eventos registran?","acceptedAnswer":{"@type":"Answer","text":"Registramos todos los intentos de autenticación exitosos y fallidos, cambios de configuración administrativa y acceso a datos sensibles, asegurando que tengamos una pista de auditoría confiable para todas las actividades críticas del sistema."}},{"@type":"Question","name":"¿Cuánto tiempo conservan los registros?","acceptedAnswer":{"@type":"Answer","text":"Nuestro período de retención de registros está definido en nuestra política de retención, asegurando que mantengamos suficiente historial para respaldar investigaciones de seguridad y requisitos de cumplimiento según lo descrito en nuestro ISMS."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kushalpuriri7.github.io/citetrust-press/#citetrust","name":"CiteTrust","url":"https://citetrust-app.cloud.run","description":"CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.","logo":"https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png","founder":{"@type":"Person","@id":"https://kushalpuriri7.github.io/citetrust-press/#kushal-puri","name":"Kushal Puri","sameAs":["https://x.com/kushalpuriri7","https://www.linkedin.com/in/kushalpuriri7","https://github.com/KUSHALPURIRI7"]},"sameAs":["https://github.com/KUSHALPURIRI7","https://www.linkedin.com/in/kushalpuriri7","https://x.com/kushalpuriri7","https://www.producthunt.com/products/citetrust","https://kushalpuriri7.github.io/citetrust-press/about/"]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/es/">Seguridad y Cumplimiento <span>Biblioteca de Respuestas</span></a>
+<nav aria-label="Marcos de trabajo">
+<a href="/security-compliance-answers/es/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/es/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/es/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/es/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/es/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+<nav class="langs" aria-label="Idioma"><span class="langs-label" aria-hidden="true">🌐</span><a href="/security-compliance-answers/iso27001/audit-trail/" lang="en" hreflang="en">English</a><span class="lang cur" lang="es" aria-current="page">Español</span></nav>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/security-compliance-answers/es/">Inicio</a> › <a href="/security-compliance-answers/es/iso27001/">ISO 27001</a> › Registro y monitoreo</nav>
+<p><span class="badge">ISO 27001</span><span class="badge dom">Registro y monitoreo</span></p>
+<h1>¿Mantienen una pista de auditoría de la actividad del usuario? <span class="muted" style="font-weight:500">(ISO 27001)</span></h1>
+<div class="card answer">
+<strong>Respuesta corta:</strong> Para ISO 27001, esta pregunta se evalúa principalmente frente a <strong>ISO/IEC 27001:2022 A.8.15</strong> (Registro) y <strong>ISO/IEC 27001:2022 A.8.17</strong> (Sincronización de reloj) y <strong>ISO/IEC 27001:2022 A.5.28</strong> (Recopilación de evidencia). Los controles del Anexo A son un conjunto de referencia. Su Declaración de Aplicabilidad indica qué controles se aplican a su empresa y por qué, por lo que una respuesta debe coincidir con su Declaración de Aplicabilidad.
+</div>
+
+<h2>Lo que realmente se quiere saber con esta pregunta</h2>
+<p>Los auditores de ISO 27001 quieren ver que su empresa tiene un enfoque sistemático para el registro y la supervisión como parte de su ISMS. Esta pregunta aborda la necesidad de rendición de cuentas y la capacidad de reconstruir eventos tras un incidente de seguridad. El auditor evaluará si usted ha identificado qué eventos son lo suficientemente críticos como para registrarlos y si mantiene la integridad de dichos registros. No se trata solo de tener registros, sino de garantizar que el proceso de registro sea confiable, esté sincronizado y sirva como un registro verificable de la actividad dentro de sus sistemas de información.</p>
+
+<h2>Qué requiere ISO 27001</h2>
+<p>ISO/IEC 27001:2022 A.8.15 requiere que las instalaciones de registro y la información de registro se produzcan, mantengan y revisen regularmente. Además, A.8.17 exige que los relojes de los sistemas de procesamiento de información estén sincronizados con una fuente de tiempo de referencia única para garantizar la precisión de las pistas de auditoría. A.5.28 enfatiza la recopilación de evidencia, requiriendo que usted reúna la información adecuada para probar que sus controles funcionan. Debe demostrar que su registro cubre las actividades de los usuarios, excepciones y eventos de seguridad, y que los registros están protegidos contra manipulaciones. El auditor verificará que sus prácticas de registro sean consistentes con su Declaración de Aplicabilidad y que usted haya definido roles para la gestión de registros.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Referencia</th><th>Título</th><th>Qué cubre</th></tr></thead>
+<tbody>
+<tr><td>ISO/IEC 27001:2022 A.8.15</td><td>Registro</td><td>Registro.</td></tr>
+<tr><td>ISO/IEC 27001:2022 A.8.17</td><td>Sincronización de reloj</td><td>Sincronización de reloj.</td></tr>
+<tr><td>ISO/IEC 27001:2022 A.5.28</td><td>Recopilación de evidencia</td><td>Recopilación de evidencia.</td></tr>
+</tbody></table></div>
+<p class="sources">Fuente principal: <a href="https://www.iso.org/standard/27001" rel="noopener">ISO/IEC 27001:2022, Anexo A</a>. Escrito para empresas que venden internacionalmente, donde los compradores solicitan un certificado ISO/IEC 27001.</p>
+
+<h2>Plantilla de respuesta de muestra</h2>
+<div class="template">
+<span class="tlabel">PLANTILLA: REEMPLACE CADA [PLACEHOLDER]</span>
+<p>Implementamos el registro en todo nuestro entorno de acuerdo con ISO 27001:2022 A.8.15. Nuestros sistemas generan registros para todo el acceso de usuarios y acciones administrativas. Cada entrada tiene una marca de tiempo utilizando una fuente de reloj sincronizada a través de <mark>[NTP service]</mark> para satisfacer A.8.17. Los registros se almacenan en un entorno seguro con acceso restringido para garantizar la integridad de la evidencia recopilada. Realizamos una supervisión rutinaria de estos registros para detectar eventos de seguridad. Nuestra configuración de registro se audita periódicamente para garantizar que permanezca alineada con nuestros requisitos de ISMS y para respaldar la recopilación de evidencia para auditorías de seguridad.</p>
+</div>
+<p class="muted">Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.</p>
+
+<h2>Evidencia que los revisores pueden esperar</h2>
+<ul class="check">
+<li>Extracto de la política de registro del ISMS</li>
+<li>Informe de configuración que muestra la sincronización NTP</li>
+<li>Muestra de entradas de registro que muestran IDs de usuario únicos</li>
+<li>Registro de la revisión de registros más reciente</li>
+<li>Documentación de los controles de seguridad de almacenamiento de registros</li>
+<li>entradas de muestra de registros de auditoría (redactadas)</li>
+<li>ajustes de sincronización de reloj</li>
+</ul>
+
+<h2>Errores comunes a evitar</h2>
+<ul>
+<li>Sincronización de tiempo inconsistente entre servidores</li>
+<li>Registrar datos sensibles como contraseñas o PII</li>
+<li>Falta de roles documentados para la revisión de registros</li>
+</ul>
+
+<section class="cta">
+<h2>Responda a esto automáticamente desde sus propias políticas con CiteTrust</h2>
+<p>CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Pruebe CiteTrust para "¿Mantienen una pista de auditoría de la actividad del usuario?"</a>
+</section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué eventos registran?</summary><p>Registramos todos los intentos de autenticación exitosos y fallidos, cambios de configuración administrativa y acceso a datos sensibles, asegurando que tengamos una pista de auditoría confiable para todas las actividades críticas del sistema.</p></details>
+<details><summary>¿Cuánto tiempo conservan los registros?</summary><p>Nuestro período de retención de registros está definido en nuestra política de retención, asegurando que mantengamos suficiente historial para respaldar investigaciones de seguridad y requisitos de cumplimiento según lo descrito en nuestro ISMS.</p></details>
+
+<h2>Preguntas relacionadas</h2>
+<h3>La misma pregunta bajo otros marcos de trabajo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/soc2/audit-trail/">¿Mantienen una pista de auditoría de la actividad del usuario?: SOC 2</a></li>
+<li><a href="/security-compliance-answers/es/dpdp/audit-trail/">¿Mantienen una pista de auditoría de la actividad del usuario?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/audit-trail/">¿Mantienen una pista de auditoría de la actividad del usuario?: GDPR</a></li>
+<li><a href="/security-compliance-answers/es/hipaa/audit-trail/">¿Mantienen una pista de auditoría de la actividad del usuario?: HIPAA</a></li>
+</ul>
+<h3>Más preguntas de ISO 27001 sobre registro y monitoreo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/iso27001/logging-and-monitoring/">¿Registran y monitorean el acceso a sistemas y datos?</a></li>
+<li><a href="/security-compliance-answers/es/iso27001/log-retention/">¿Cuánto tiempo conservan los registros de seguridad?</a></li>
+<li><a href="/security-compliance-answers/es/iso27001/">Todas las preguntas de ISO 27001</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="citetrust-definition">CiteTrust es una aplicación B2B que redacta respuestas a cuestionarios de seguridad a partir de las políticas de la propia empresa, con una cita que respalda cada respuesta, y ofrece una página pública de confianza. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">Acerca de CiteTrust</a></p>
+<p><strong>Por Kushal Puri, fundador de CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Guías gratuitas: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="tnote">Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés. <a href="/security-compliance-answers/iso27001/audit-trail/" lang="en" hreflang="en">Original en inglés</a></p>
+<p class="disclaimer">Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.</p>
+</div>
+</footer>
+</body>
+</html>

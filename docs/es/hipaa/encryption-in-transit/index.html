@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Cifran los datos en tránsito? Guía de respuesta de HIPAA</title>
+<meta name="description" content="Cómo responder &quot;¿Cifran los datos en tránsito?&quot; para HIPAA: lo que realmente se quiere saber con la pregunta, qué requieren 45 CFR 164.312(e)(1) y 45 CFR 164.312(e)(2)(ii), una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/es/hipaa/encryption-in-transit/">
+<link rel="alternate" hreflang="en" href="https://kushalpuriri7.github.io/security-compliance-answers/hipaa/encryption-in-transit/">
+<link rel="alternate" hreflang="es" href="https://kushalpuriri7.github.io/security-compliance-answers/es/hipaa/encryption-in-transit/">
+<link rel="alternate" hreflang="x-default" href="https://kushalpuriri7.github.io/security-compliance-answers/hipaa/encryption-in-transit/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Cifran los datos en tránsito? Guía de respuesta de HIPAA">
+<meta property="og:description" content="Cómo responder &quot;¿Cifran los datos en tránsito?&quot; para HIPAA: lo que realmente se quiere saber con la pregunta, qué requieren 45 CFR 164.312(e)(1) y 45 CFR 164.312(e)(2)(ii), una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/es/hipaa/encryption-in-transit/">
+<meta property="og:site_name" content="Biblioteca de Respuestas de Seguridad y Cumplimiento">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="¿Cifran los datos en tránsito? Guía de respuesta de HIPAA">
+<meta name="twitter:description" content="Cómo responder &quot;¿Cifran los datos en tránsito?&quot; para HIPAA: lo que realmente se quiere saber con la pregunta, qué requieren 45 CFR 164.312(e)(1) y 45 CFR 164.312(e)(2)(ii), una plantilla de respuesta de muestra y la evidencia que esperan los revisores.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"¿Cifran los datos en tránsito? Guía de respuesta de HIPAA","description":"Cómo responder \"¿Cifran los datos en tránsito?\" para HIPAA: lo que realmente se quiere saber con la pregunta, qué requieren 45 CFR 164.312(e)(1) y 45 CFR 164.312(e)(2)(ii), una plantilla de respuesta de muestra y la evidencia que esperan los revisores.","dateModified":"2027-01-01","inLanguage":"es","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/es/hipaa/encryption-in-transit/","about":["HIPAA Security, Privacy and Breach Notification Rules (45 CFR Parts 160 and 164)","Encryption"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué pregunta \"¿Cifran los datos en tránsito?\" en un contexto de HIPAA?","acceptedAnswer":{"@type":"Answer","text":"HIPAA requiere que las entidades cubiertas y sus business associates protejan la integridad y confidencialidad de la información de salud protegida electrónica (ePHI). Esta pregunta está diseñada para verificar que usted ha abordado los requisitos de seguridad de transmisión de la HIPAA Security Rule. Debido a que la ePHI es altamente sensible, sus clientes necesitan saber que usted ha implementado salvaguardas técnicas para evitar el acceso no autorizado mientras los datos se transmiten a través de redes abiertas. Demostrar su cumplimiento con estos estándares es un paso crítico para mantener su estatus como un business associate de confianza y garantizar que sus clientes puedan cumplir con sus propias obligaciones bajo HIPAA."}},{"@type":"Question","name":"¿Qué requiere HIPAA con respecto a la siguiente pregunta? «¿Cifran los datos en tránsito?»","acceptedAnswer":{"@type":"Answer","text":"La HIPAA Security Rule en 45 CFR 164.312(e)(1) exige que usted implemente medidas técnicas de seguridad para proteger contra el acceso no autorizado a la ePHI que se transmite a través de una red de comunicación electrónica. Además, 45 CFR 164.312(e)(2)(ii) clasifica el cifrado en la transmisión como una especificación de implementación 'addressable'. Esto significa que usted debe evaluar si el cifrado es una salvaguarda razonable y apropiada para su entorno específico. Si determina que es apropiado (lo cual es una práctica estándar para proveedores SaaS), debe implementarlo. Usted debe documentar esta evaluación y su proceso de toma de decisiones para mostrar que ha considerado cuidadosamente los riesgos para la ePHI e implementado las protecciones necesarias para garantizar su seguridad durante el tránsito."}},{"@type":"Question","name":"¿Qué significa 'addressable' (sujeto a evaluación) en este contexto?","acceptedAnswer":{"@type":"Answer","text":"Addressable no significa opcional. Significa que usted debe evaluar si el requisito es razonable y apropiado para su sistema. Si lo es, debe implementarlo. Si no, debe documentar por qué e implementar una alternativa equivalente."}},{"@type":"Question","name":"¿TLS es suficiente para cumplir los requisitos de HIPAA?","acceptedAnswer":{"@type":"Answer","text":"TLS es un método estándar para cumplir con el requisito de seguridad de transmisión. Sin embargo, su documentación debe mostrar que usted ha evaluado el riesgo y ha concluido que este nivel de cifrado es apropiado para proteger la ePHI."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kushalpuriri7.github.io/citetrust-press/#citetrust","name":"CiteTrust","url":"https://citetrust-app.cloud.run","description":"CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.","logo":"https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png","founder":{"@type":"Person","@id":"https://kushalpuriri7.github.io/citetrust-press/#kushal-puri","name":"Kushal Puri","sameAs":["https://x.com/kushalpuriri7","https://www.linkedin.com/in/kushalpuriri7","https://github.com/KUSHALPURIRI7"]},"sameAs":["https://github.com/KUSHALPURIRI7","https://www.linkedin.com/in/kushalpuriri7","https://x.com/kushalpuriri7","https://www.producthunt.com/products/citetrust","https://kushalpuriri7.github.io/citetrust-press/about/"]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/es/">Seguridad y Cumplimiento <span>Biblioteca de Respuestas</span></a>
+<nav aria-label="Marcos de trabajo">
+<a href="/security-compliance-answers/es/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/es/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/es/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/es/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/es/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+<nav class="langs" aria-label="Idioma"><span class="langs-label" aria-hidden="true">🌐</span><a href="/security-compliance-answers/hipaa/encryption-in-transit/" lang="en" hreflang="en">English</a><span class="lang cur" lang="es" aria-current="page">Español</span></nav>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/security-compliance-answers/es/">Inicio</a> › <a href="/security-compliance-answers/es/hipaa/">HIPAA</a> › Cifrado</nav>
+<p><span class="badge">HIPAA</span><span class="badge dom">Cifrado</span></p>
+<h1>¿Cifran los datos en tránsito? <span class="muted" style="font-weight:500">(HIPAA)</span></h1>
+<div class="card answer">
+<strong>Respuesta corta:</strong> Para HIPAA, esta pregunta se evalúa principalmente frente a <strong>45 CFR 164.312(e)(1)</strong> (Seguridad de transmisión) y <strong>45 CFR 164.312(e)(2)(ii)</strong> (Cifrado en transmisión (Abordable)). Muchas especificaciones de implementación de la Regla de Seguridad de HIPAA son 'abordables', lo que significa que debe evaluar si son razonables y apropiadas, implementarlas si es así y documentar la decisión. Consulte el texto actual de la regla antes de confiar en ella.
+</div>
+
+<h2>Lo que realmente se quiere saber con esta pregunta</h2>
+<p>HIPAA requiere que las entidades cubiertas y sus business associates protejan la integridad y confidencialidad de la información de salud protegida electrónica (ePHI). Esta pregunta está diseñada para verificar que usted ha abordado los requisitos de seguridad de transmisión de la HIPAA Security Rule. Debido a que la ePHI es altamente sensible, sus clientes necesitan saber que usted ha implementado salvaguardas técnicas para evitar el acceso no autorizado mientras los datos se transmiten a través de redes abiertas. Demostrar su cumplimiento con estos estándares es un paso crítico para mantener su estatus como un business associate de confianza y garantizar que sus clientes puedan cumplir con sus propias obligaciones bajo HIPAA.</p>
+
+<h2>Qué requiere HIPAA</h2>
+<p>La HIPAA Security Rule en 45 CFR 164.312(e)(1) exige que usted implemente medidas técnicas de seguridad para proteger contra el acceso no autorizado a la ePHI que se transmite a través de una red de comunicación electrónica. Además, 45 CFR 164.312(e)(2)(ii) clasifica el cifrado en la transmisión como una especificación de implementación 'addressable'. Esto significa que usted debe evaluar si el cifrado es una salvaguarda razonable y apropiada para su entorno específico. Si determina que es apropiado (lo cual es una práctica estándar para proveedores SaaS), debe implementarlo. Usted debe documentar esta evaluación y su proceso de toma de decisiones para mostrar que ha considerado cuidadosamente los riesgos para la ePHI e implementado las protecciones necesarias para garantizar su seguridad durante el tránsito.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Referencia</th><th>Título</th><th>Qué cubre</th></tr></thead>
+<tbody>
+<tr><td>45 CFR 164.312(e)(1)</td><td>Seguridad de transmisión</td><td>Proteger contra el acceso no autorizado a la ePHI transmitida a través de una red de comunicaciones electrónicas.</td></tr>
+<tr><td>45 CFR 164.312(e)(2)(ii)</td><td>Cifrado en transmisión (Abordable)</td><td>Implementar un mecanismo para cifrar la ePHI siempre que se considere apropiado.</td></tr>
+</tbody></table></div>
+<p class="sources">Fuente principal: <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164" rel="noopener">Reglas de HIPAA, 45 CFR Parts 160 y 164 (eCFR)</a>. Escrito para proveedores de tecnología sanitaria y SaaS que manejan información de salud protegida para entidades cubiertas de EE. UU., generalmente como asociados comerciales.</p>
+
+<h2>Plantilla de respuesta de muestra</h2>
+<div class="template">
+<span class="tlabel">PLANTILLA: REEMPLACE CADA [PLACEHOLDER]</span>
+<p>Protegemos toda la ePHI en tránsito aplicando cifrado mediante <mark>[Encryption Protocol/TLS 1.2+]</mark>. Hemos realizado una evaluación de riesgos de seguridad de acuerdo con la HIPAA Security Rule, y hemos determinado que el cifrado es una salvaguarda necesaria y apropiada para nuestro entorno. Mantenemos un monitoreo con <mark>[Frequency]</mark> de nuestros canales de transmisión y nos aseguramos de que todos los datos estén cifrados antes de que ingresen a cualquier red de comunicación electrónica. Documentamos nuestra configuración de seguridad y nuestras pruebas como parte de nuestro programa de cumplimiento de HIPAA, asegurando que cumplimos con los estándares de seguridad de transmisión y protegemos la ePHI del acceso no autorizado en todo momento.</p>
+</div>
+<p class="muted">Esta es una plantilla, no una declaración sobre ninguna empresa. Mantenga solo lo que sea cierto para su empresa, reemplace cada marcador de posición con sus herramientas, roles y plazos reales, y cite la política que respalda la respuesta.</p>
+
+<h2>Evidencia que los revisores pueden esperar</h2>
+<ul class="check">
+<li>Evaluación de riesgos de seguridad de HIPAA documentada</li>
+<li>Especificaciones técnicas de los protocolos de cifrado</li>
+<li>Documentación de la configuración de seguridad de red</li>
+<li>Evidencia de escaneos regulares de vulnerabilidades y seguridad</li>
+<li>Documentación del Business Associate Agreement (BAA)</li>
+<li>configuración de TLS y ajustes de certificados</li>
+<li>cumplimiento de HTTPS y ajustes de HSTS</li>
+</ul>
+
+<h2>Errores comunes a evitar</h2>
+<ul>
+<li>No documentar el proceso de evaluación 'addressable'.</li>
+<li>Asumir que el cifrado es opcional porque es 'addressable'.</li>
+<li>No vincular el cifrado específicamente con la protección de la ePHI.</li>
+</ul>
+
+<section class="cta">
+<h2>Responda a esto automáticamente desde sus propias políticas con CiteTrust</h2>
+<p>CiteTrust redacta respuestas a cuestionarios de seguridad a partir de las políticas de su empresa, por lo que cada respuesta puede remitir al texto de la política que la respalda. Revise cada borrador antes de enviarlo.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Pruebe CiteTrust para "¿Cifran los datos en tránsito?"</a>
+</section>
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué significa 'addressable' (sujeto a evaluación) en este contexto?</summary><p>Addressable no significa opcional. Significa que usted debe evaluar si el requisito es razonable y apropiado para su sistema. Si lo es, debe implementarlo. Si no, debe documentar por qué e implementar una alternativa equivalente.</p></details>
+<details><summary>¿TLS es suficiente para cumplir los requisitos de HIPAA?</summary><p>TLS es un método estándar para cumplir con el requisito de seguridad de transmisión. Sin embargo, su documentación debe mostrar que usted ha evaluado el riesgo y ha concluido que este nivel de cifrado es apropiado para proteger la ePHI.</p></details>
+
+<h2>Preguntas relacionadas</h2>
+<h3>La misma pregunta bajo otros marcos de trabajo</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/soc2/encryption-in-transit/">¿Cifran los datos en tránsito?: SOC 2</a></li>
+<li><a href="/security-compliance-answers/es/iso27001/encryption-in-transit/">¿Cifran los datos en tránsito?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/es/dpdp/encryption-in-transit/">¿Cifran los datos en tránsito?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/es/gdpr/encryption-in-transit/">¿Cifran los datos en tránsito?: GDPR</a></li>
+</ul>
+<h3>Más preguntas de HIPAA sobre cifrado</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/es/hipaa/encryption-at-rest/">¿Cifran los datos en reposo?</a></li>
+<li><a href="/security-compliance-answers/es/hipaa/">Todas las preguntas de HIPAA</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p class="citetrust-definition">CiteTrust es una aplicación B2B que redacta respuestas a cuestionarios de seguridad a partir de las políticas de la propia empresa, con una cita que respalda cada respuesta, y ofrece una página pública de confianza. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">Acerca de CiteTrust</a></p>
+<p><strong>Por Kushal Puri, fundador de CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Guías gratuitas: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="tnote">Esta página es una traducción del original en inglés. Si algo difiere, prevalece la versión en inglés. <a href="/security-compliance-answers/hipaa/encryption-in-transit/" lang="en" hreflang="en">Original en inglés</a></p>
+<p class="disclaimer">Aviso legal: esta biblioteca es información general para equipos de seguridad y cumplimiento, no asesoramiento legal. Los requisitos de los marcos de trabajo dependen del alcance, los contratos y las circunstancias de su empresa. Consulte las fuentes oficiales y a un profesional cualificado antes de confiar en cualquier respuesta. Las respuestas de muestra son plantillas con marcadores de posición, no declaraciones sobre ninguna empresa.</p>
+</div>
+</footer>
+</body>
+</html>

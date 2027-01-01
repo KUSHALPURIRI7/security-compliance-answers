@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "En el contexto de una auditoría SOC 2, esta pregunta evalúa la arquitectura de seguridad de acceso lógico de su empresa bajo el criterio CC6.1. Los auditores y revisores evalúan si el diseño de su sistema aplica eficazmente la autenticación centralizada para mitigar los riesgos de acceso no autorizado. Desean verificar que su empresa ha implementado mecanismos robustos para gestionar las identidades de los usuarios de manera consistente en toda su infraestructura. Una respuesta sólida demuestra que sus controles están diseñados adecuadamente para prevenir la proliferación de credenciales y garantizar que los derechos de acceso se revoquen inmediatamente tras la terminación del contrato. Al admitir SSO, su empresa proporciona evidencia de que mantiene un proceso disciplinado y auditable para la gestión del ciclo de vida de la identidad, lo cual es esencial para demostrar la eficacia operativa durante su periodo de informe.",
+  "requirement": "Bajo SOC 2, las organizaciones deben demostrar que la arquitectura de seguridad de acceso lógico (CC6.1) está diseñada para restringir el acceso a sistemas y datos únicamente a usuarios autorizados. Aunque los criterios no exigen tecnologías específicas como SSO, los auditores buscan evidencia de que la implementación de su control de acceso sea coherente con sus objetivos de seguridad declarados. Su empresa debe demostrar que su proceso de gestión de identidades aplica eficazmente el principio de menor privilegio y que los mecanismos de autenticación están configurados para prevenir entradas no autorizadas. Si su empresa utiliza SSO, este sirve como control principal para gestionar la identidad del usuario en todo su entorno. Los auditores revisarán el diseño y la eficacia operativa de estos controles para garantizar que mitiguen el riesgo de acceso no autorizado a su entorno de producción.",
+  "template": "Implementamos controles de gestión de identidad y acceso diseñados para restringir el acceso a activos de información protegidos. Admitimos [SSO Protocol, e.g., SAML 2.0 or OIDC] para la autenticación de clientes, lo que permite a [Company name] integrarse con su proveedor de identidad existente. Esta arquitectura admite la gestión centralizada del ciclo de vida del usuario, permitiendo la aplicación coherente de políticas de acceso. Nuestros procedimientos de control de acceso se revisan [frequency] para garantizar la alineación con los requisitos de nuestra arquitectura de seguridad interna.",
+  "evidence": [
+   "Configuración de SSO",
+   "Política de control de acceso",
+   "Registros de aprovisionamiento/desaprovisionamiento de usuarios",
+   "Documentación del proveedor de identidad",
+   "Diagrama de arquitectura del sistema"
+  ],
+  "mistakes": [
+   "No documentar la justificación de la configuración de SSO elegida.",
+   "Aplicación inconsistente de los controles de acceso en diferentes entornos.",
+   "Falta de evidencia que demuestre la revisión de los derechos de acceso."
+  ],
+  "faq": [
+   {
+    "q": "¿SOC 2 requiere el uso de SSO?",
+    "a": "No, SOC 2 no exige tecnologías específicas. Requiere que su empresa implemente una arquitectura de seguridad de acceso lógico que restrinja eficazmente el acceso. SSO es un método común y recomendado para cumplir estos objetivos al garantizar un control centralizado."
+   },
+   {
+    "q": "¿Qué buscan los auditores con respecto al SSO?",
+    "a": "Los auditores buscan evidencia de que el método de autenticación elegido, como SSO, esté configurado correctamente, se aplique de manera consistente y prevenga eficazmente el acceso no autorizado a los activos de información protegidos, en línea con su arquitectura de seguridad."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Esta pregunta aborda los requisitos para la gestión de identidades y la autenticación segura que se encuentran en los controles A.5.16 y A.8.5 de ISO/IEC 27001:2022. Desde la perspectiva del ISMS, el auditor verifica si su empresa ha establecido un enfoque sistemático para la autenticación de usuarios que se alinee con el apetito de riesgo de su organización. Buscan confirmar que su empresa ha minimizado la dependencia de credenciales locales fragmentadas e inseguras. Una respuesta positiva demuestra que su sistema de gestión de seguridad de la información integra la verificación de identidad centralizada, aplicando así políticas de contraseñas y autenticación de múltiples factores de manera uniforme. Esto demuestra un compromiso maduro con las medidas de seguridad técnica que protegen la confidencialidad y la integridad de los activos de información mediante procedimientos de control de acceso estandarizados y verificados.",
+  "requirement": "ISO/IEC 27001:2022 requiere un enfoque estructurado para la gestión de identidades (A.5.16) y la autenticación segura (A.8.5). Su empresa debe definir cómo se crean, mantienen y revocan las identidades. Admitir SSO es una implementación práctica de autenticación segura, ya que reduce la superficie de ataque al centralizar la gestión de credenciales. Su Declaración de Aplicabilidad debe reflejar que estos controles están implementados para abordar los riesgos asociados con el acceso no autorizado. Al proporcionar SSO, su empresa se alinea con el requisito de implementar mecanismos de autenticación apropiados para la sensibilidad de la información procesada. Los auditores verificarán que sus procesos de gestión de identidades estén documentados, se ejecuten de manera consistente y respalden los objetivos de seguridad generales de su sistema de gestión de seguridad de la información.",
+  "template": "De acuerdo con nuestras políticas de gestión de identidades, proporcionamos soporte para [SSO Protocol] para facilitar la autenticación segura. Esto permite a nuestros clientes autenticarse a través de su propio proveedor de identidad, asegurando que el acceso a los servicios de [Company name] se gestione mediante credenciales centralizadas. Mantenemos procedimientos documentados para la gestión del ciclo de vida de la identidad, incluyendo el aprovisionamiento y la revocación de acceso, según lo requerido por nuestros estándares de seguridad internos y los compromisos del marco ISO/IEC 27001:2022.",
+  "evidence": [
+   "Política de gestión de identidades",
+   "Guía de integración de SSO",
+   "Configuración de autenticación",
+   "Registros de revisión de acceso de usuarios",
+   "Declaración de Aplicabilidad"
+  ],
+  "mistakes": [
+   "Reclamar cumplimiento de ISO sin una Declaración de Aplicabilidad válida.",
+   "Ignorar el requisito de documentar los procedimientos de revocación.",
+   "No alinear la configuración de SSO con la política de autenticación segura."
+  ],
+  "faq": [
+   {
+    "q": "¿Es SSO obligatorio para ISO 27001?",
+    "a": "No, pero es un control altamente eficaz para cumplir con A.5.16 y A.8.5. Proporciona un mecanismo robusto para gestionar las identidades de los usuarios y aplicar la autenticación segura en sus sistemas de información."
+   },
+   {
+    "q": "¿Cómo debo documentar SSO para mi auditoría?",
+    "a": "Documente SSO como un control técnico dentro de su proceso de gestión de identidades. Asegúrese de que sus políticas internas describan cómo está configurado SSO y cómo respalda sus requisitos más amplios de autenticación segura."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Bajo el DPDP Act y las DPDP Rules de 2025, esta consulta se centra en su obligación de implementar salvaguardas de seguridad razonables para prevenir brechas de datos personales. Los revisores de privacidad evalúan si sus prácticas de gestión de identidades son suficientes para proteger los datos personales digitales de los titulares de datos en la India. Al preguntar sobre SSO, determinan si su empresa utiliza autenticación estándar de la industria para garantizar que solo el personal autorizado maneje información sensible. Una respuesta sólida demuestra que su organización prioriza la seguridad de los datos al minimizar el riesgo de ataques basados en credenciales, lo cual es crítico para cumplir con su deber legal de proteger los datos personales y mantener el cumplimiento de las expectativas regulatorias establecidas para los fiduciarios y procesadores de datos.",
+  "requirement": "Bajo las DPDP Rules, 2025, Rule 6, las organizaciones están obligadas a implementar salvaguardas de seguridad razonables para proteger los datos personales. Esto incluye mecanismos robustos de control de acceso. Aunque las reglas no exigen explícitamente SSO, implementar una autenticación centralizada y fuerte es un método principal para cumplir con el requisito de prevenir el acceso no autorizado. Su empresa debe asegurarse de que sus sistemas de control de acceso estén diseñados para proteger la integridad y confidencialidad de los datos personales. A medida que estas obligaciones se vuelven exigibles, su empresa debe estar preparada para demostrar que sus protocolos de autenticación, como SSO, forman parte de su estrategia de seguridad general para proteger los datos contra el procesamiento o la divulgación no autorizados.",
+  "template": "Empleamos salvaguardas de seguridad razonables para proteger los datos personales que procesamos. Admitimos [SSO Protocol] para garantizar un acceso seguro y autorizado a nuestra plataforma. Esta integración permite a nuestros clientes aplicar sus políticas internas de gestión de identidades, lo cual sirve como componente clave de nuestro marco de control de acceso. Estas medidas están diseñadas para alinearse con los requisitos de seguridad descritos en las DPDP Rules, 2025, asegurando que el acceso a los datos personales esté restringido únicamente a personas autorizadas.",
+  "evidence": [
+   "Política de control de acceso",
+   "Documentación técnica de la implementación de SSO",
+   "Evaluación de salvaguardas de seguridad",
+   "Registros de evaluación de impacto de protección de datos",
+   "Registros de auditoría interna"
+  ],
+  "mistakes": [
+   "Reclamar cumplimiento total con DPDP antes de que sea plenamente exigible.",
+   "Pasar por alto la necesidad de registro y monitoreo del acceso.",
+   "No documentar cómo SSO respalda la protección de datos."
+  ],
+  "faq": [
+   {
+    "q": "¿El DPDP Act requiere SSO?",
+    "a": "Las DPDP Rules, 2025, enfatizan las salvaguardas de seguridad razonables, incluyendo el control de acceso. Aunque SSO no se menciona explícitamente, es una medida técnica recomendada para cumplir con el estándar de seguridad razonable para proteger los datos personales."
+   },
+   {
+    "q": "¿Cómo ayuda SSO con la preparación para DPDP?",
+    "a": "SSO ayuda al centralizar la gestión de identidades, lo que contribuye a restringir el acceso no autorizado a los datos personales, un objetivo central del requisito de salvaguardas de seguridad razonables bajo las DPDP Rules."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Al evaluar su rol como procesador de datos bajo GDPR Article 32, los revisores buscan medidas técnicas que garanticen la confidencialidad y seguridad continuas del procesamiento. Esta pregunta evalúa su capacidad para implementar controles de acceso de vanguardia que protejan la información personal de los interesados contra la divulgación no autorizada. SSO se considera un control vital para garantizar que el acceso a los sistemas que contienen datos personales esté estrictamente autenticado y sea fácil de gestionar. Una buena respuesta demuestra que su organización ha implementado salvaguardas técnicas apropiadas para mantener altos niveles de seguridad, ayudando así a sus clientes controladores a cumplir con sus obligaciones de responsabilidad y reduciendo el riesgo de acceso no autorizado a los datos personales.",
+  "requirement": "GDPR Article 32 requiere que los procesadores implementen medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo. Esto incluye garantizar la confidencialidad e integridad continuas de los sistemas de procesamiento. SSO es una medida técnica ampliamente reconocida que respalda estos objetivos al centralizar la autenticación y reducir el riesgo de credenciales comprometidas. Al responder, enfatice que su soporte para SSO es parte de su estrategia más amplia para garantizar que solo los usuarios autorizados accedan a los datos personales. Su empresa debe ser capaz de demostrar que estas medidas son eficaces y se prueban regularmente, como parte de su compromiso de mantener la seguridad de los datos personales que procesa en nombre de sus clientes.",
+  "template": "En cumplimiento con GDPR Article 32, implementamos medidas técnicas y organizativas para garantizar la seguridad del procesamiento. Admitimos [SSO Protocol] como un mecanismo de autenticación clave, permitiendo un acceso seguro y centralizado a nuestros servicios. Esta medida ayuda a garantizar la confidencialidad e integridad de los datos personales que procesamos al permitir que nuestros clientes gestionen el acceso a través de su propia infraestructura de identidad. Nuestras medidas de seguridad están sujetas a revisiones internas periódicas para garantizar su eficacia continua en la mitigación de riesgos para los interesados.",
+  "evidence": [
+   "Acuerdo de Procesamiento de Datos (DPA)",
+   "Libro blanco de seguridad técnica",
+   "Documentación de configuración de SSO",
+   "Política de control de acceso",
+   "Informes de pruebas de seguridad"
+  ],
+  "mistakes": [
+   "No vincular SSO con el enfoque basado en riesgos de Article 32.",
+   "Tratar a SSO como una solución de seguridad completa en lugar de un componente.",
+   "Falta de documentación sobre la eficacia de los controles de autenticación."
+  ],
+  "faq": [
+   {
+    "q": "¿Se considera SSO una 'medida apropiada' bajo GDPR?",
+    "a": "Sí, SSO es ampliamente considerado una medida técnica estándar de la industria que ayuda a mantener la confidencialidad e integridad del procesamiento, que son requisitos centrales bajo Article 32."
+   },
+   {
+    "q": "¿Necesito incluir SSO en mi Acuerdo de Procesamiento de Datos?",
+    "a": "Aunque no necesariamente necesita nombrar protocolos específicos en el DPA, sus medidas de seguridad deben describirse con precisión. SSO es una medida técnica estándar que respalda sus compromisos con la seguridad de los datos."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Para un asociado de negocios bajo HIPAA, esta pregunta se relaciona directamente con la salvaguarda técnica de autenticación de persona o entidad requerida por 45 CFR 164.312(d). El oficial de cumplimiento de una entidad cubierta necesita asegurarse de que su empresa pueda verificar la identidad de cualquier persona que busque acceso a información de salud protegida (PHI). Al admitir SSO, su empresa demuestra que cuenta con la infraestructura necesaria para aplicar procedimientos de inicio de sesión seguros y centralizados que impidan que personas no autorizadas vean datos de salud sensibles. Una respuesta integral confirma que sus protocolos de autenticación están diseñados para proteger la integridad de la PHI, asegurando que sus controles de acceso satisfagan los estrictos estándares de seguridad requeridos para el manejo de información de salud protegida electrónica.",
+  "requirement": "La HIPAA Security Rule, específicamente 45 CFR 164.312(d), requiere que las entidades cubiertas y los asociados de negocios implementen procedimientos para verificar que la persona o entidad que busca acceso a ePHI sea quien dice ser. SSO es una forma altamente eficaz de cumplir con este requisito 'abordable' (addressable). Al integrarse con el proveedor de identidad de un cliente, su empresa asegura que la autenticación se maneje de manera segura y consistente. Su empresa debe documentar su decisión de utilizar SSO como el mecanismo para la autenticación de persona o entidad. Esto demuestra que ha evaluado los riesgos y ha implementado una medida razonable y apropiada para garantizar que solo las personas autorizadas puedan acceder a información de salud sensible dentro de su entorno.",
+  "template": "Implementamos procedimientos de autenticación para verificar la identidad de los usuarios que acceden a ePHI, de acuerdo con 45 CFR 164.312(d). Admitimos [SSO Protocol], lo que permite a nuestros clientes autenticar a los usuarios a través de su propio proveedor de identidad. Esto asegura que el acceso a [Company name] esté restringido a personas verificadas. Hemos documentado este enfoque como parte de nuestro programa de cumplimiento de HIPAA, determinando que es una medida razonable y apropiada para asegurar la ePHI dentro de nuestro sistema.",
+  "evidence": [
+   "Documentación de evaluación de riesgos de HIPAA",
+   "Guía de integración y configuración de SSO",
+   "Política de control de acceso",
+   "Registros de auditoría de acceso de usuarios",
+   "Acuerdo de Asociado de Negocios (BAA)"
+  ],
+  "mistakes": [
+   "No documentar la decisión de implementación 'abordable'.",
+   "Asumir que SSO satisface todos los requisitos de seguridad de HIPAA.",
+   "No asegurar que los registros de SSO se mantengan para fines de auditoría."
+  ],
+  "faq": [
+   {
+    "q": "¿HIPAA requiere SSO para la autenticación?",
+    "a": "La HIPAA Security Rule requiere autenticación de persona o entidad (164.312(d)). SSO es una forma recomendada y eficaz de cumplir con este requisito al garantizar que los usuarios sean verificados antes de acceder a ePHI."
+   },
+   {
+    "q": "¿Qué es un requisito 'abordable'?",
+    "a": "Un requisito abordable significa que debe evaluar si el control es razonable y apropiado para su entorno. Si lo es, debe implementarlo y documentar su proceso de toma de decisiones."
+   }
+  ]
+ }
+}

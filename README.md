@@ -8,6 +8,26 @@ Live site: https://kushalpuriri7.github.io/security-compliance-answers/
 
 CiteTrust drafts security-questionnaire answers from a company's own policies: https://citetrust-app.cloud.run
 
+## Usage
+
+1. Open the [live library](https://kushalpuriri7.github.io/security-compliance-answers/).
+2. Choose a language: English, [Spanish](https://kushalpuriri7.github.io/security-compliance-answers/es/), [German](https://kushalpuriri7.github.io/security-compliance-answers/de/), [French](https://kushalpuriri7.github.io/security-compliance-answers/fr/), [Portuguese](https://kushalpuriri7.github.io/security-compliance-answers/pt/) or [Japanese](https://kushalpuriri7.github.io/security-compliance-answers/ja/).
+3. Choose a framework or search for your question, then open the guide.
+4. Adapt the sample answer template to what your organisation actually does, and gather the evidence listed in the guide.
+
+To run the library locally, clone this repository and build it:
+
+```sh
+git clone https://github.com/KUSHALPURIRI7/security-compliance-answers.git
+cd security-compliance-answers
+node build.mjs
+mkdir -p /tmp/answer-library-preview
+ln -sfn "$PWD/docs" /tmp/answer-library-preview/security-compliance-answers
+python3 -m http.server 8000 --directory /tmp/answer-library-preview
+```
+
+Then open http://localhost:8000/security-compliance-answers/.
+
 ## Build
 
 Node.js 20 or later, no dependencies. Run:
@@ -42,3 +62,7 @@ Submitting a sitemap does not guarantee indexing or rankings.
 By Kushal Puri, founder of CiteTrust.
 
 This library is general information, not legal advice.
+
+## License
+
+The library content and its translations are licensed under [Creative Commons Attribution 4.0 International](LICENSE). The build code is licensed under the [MIT License](LICENSE-MIT).

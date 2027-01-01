@@ -131,7 +131,7 @@ try{
  const original=execFileSync("git",["ls-files","docs"],{encoding:"utf8"}).trim().split("\n")
    .filter(f=>f.endsWith(".html")&&!/^docs\/(es|de|fr|pt|ja)\//.test(f));
  for(const f of original){
-   const before=execFileSync("git",["show","HEAD:"+f],{encoding:"utf8",maxBuffer:10*1024*1024});
+   const before=execFileSync("git",["show",(process.env.CHECK_BASE || "HEAD")+":"+f],{encoding:"utf8",maxBuffer:10*1024*1024});
    const now=fs.readFileSync(f,"utf8");
    const stripped=now.replace(/\n<link rel="alternate" hreflang="[^"]+" href="[^"]+">/g,"")
      .replace(/<nav class="langs"[^>]*>.*?<\/nav>\n/g,"");

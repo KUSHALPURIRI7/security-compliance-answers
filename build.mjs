@@ -357,3 +357,6 @@ ${x.d.faq.map(f => `Q: ${f.q}\nA: ${f.a}`).join("\n\n")}
 fs.writeFileSync(OUT + "/llms-full.txt", full);
 
 console.log("built pages:", pages.length, "answer pages:", plainTexts.length);
+
+// Regenerate translations, language links and sitemaps from the local translation cache.
+await import("./build-i18n.mjs");

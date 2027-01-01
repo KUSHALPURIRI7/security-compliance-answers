@@ -247,8 +247,8 @@ ${cta("", "security questionnaire")}
     q=q.trim().toLowerCase();
     if(!q){ box.innerHTML=''; return; }
     load().then(function(list){
-      var terms=q.split(/\s+/);
-      var hits=list.filter(function(x){ var s=(x.q+' '+x.f+' '+x.d).toLowerCase(); return terms.every(function(t){return s.indexOf(t)>-1}); }).slice(0,30);
+      var terms=q.split(' ').filter(Boolean);
+      var hits=list.filter(function(x){ var s=(x.q+' '+x.slug+' '+x.f+' '+x.d).toLowerCase(); return terms.every(function(t){return s.indexOf(t)>-1}); }).slice(0,30);
       box.innerHTML = hits.length ? hits.map(function(x){ return '<a class="tile" href="'+x.u+'"><strong>'+x.q.replace(/</g,'&lt;')+'</strong><small>'+x.f+' · '+x.d+'</small></a>'; }).join('') : '<p>No matches. Try a shorter word, such as "encrypt" or "backup".</p>';
     });
   }
@@ -263,7 +263,7 @@ ${cta("", "security questionnaire")}
 
 // Search index
 const index = [];
-for (const t of TOPICS) for (const fw of FWS) index.push({ q: t.q, f: FRAMEWORKS[fw].name, d: t.domain, u: url(`/${fw}/${t.slug}/`) });
+for (const t of TOPICS) for (const fw of FWS) index.push({ slug: t.slug.split('-').join(' '), q: t.q, f: FRAMEWORKS[fw].name, d: t.domain, u: url(`/${fw}/${t.slug}/`) });
 fs.writeFileSync(OUT + "/search-index.json", JSON.stringify(index));
 
 // 404

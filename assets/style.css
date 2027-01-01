@@ -68,3 +68,5 @@ footer.site a{color:#fcd34d}
 .citations td{border:0;padding:3px 0;font-size:1rem;overflow-wrap:anywhere}
 .citations td:first-child{font-weight:700;color:var(--brand)}
 }
+
+table th:nth-child(n+2), table td:nth-child(n+2) > a { white-space: nowrap; }

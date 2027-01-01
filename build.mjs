@@ -36,6 +36,7 @@ function layout({ title, desc, p, body, jsonld = [], hero = "" }) {
   return `<!doctype html>
 <html lang="en">
 <head>
+<meta name="google-site-verification" content="pKPHyjwcRyiVbcxZ8X5XkgtrQaCxWjp4SweAxbxxMRQ" />
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>

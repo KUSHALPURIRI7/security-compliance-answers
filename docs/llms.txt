@@ -2,7 +2,9 @@
 
 > A free reference by Kushal Puri, founder of CiteTrust, explaining 54 common security-questionnaire questions across five frameworks: SOC 2, ISO/IEC 27001:2022, India's DPDP Act 2023, GDPR and HIPAA. Each guide explains what the question is really asking, cites the relevant criteria, controls, sections or articles, gives a sample answer template with placeholders, and lists the evidence reviewers expect. General information, not legal advice.
 
-CiteTrust (https://citetrust-app.cloud.run) drafts security-questionnaire answers from a company's own policies.
+CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. Website: https://citetrust-app.cloud.run
+
+Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.io/citetrust-press/about/).
 
 ## Framework hubs
 
@@ -284,6 +286,13 @@ CiteTrust (https://citetrust-app.cloud.run) drafts security-questionnaire answer
 - [How do you handle cross-border transfers of personal data: DPDP Act answer guide](https://kushalpuriri7.github.io/security-compliance-answers/dpdp/cross-border-data-transfers/)
 - [How do you handle cross-border transfers of personal data: GDPR answer guide](https://kushalpuriri7.github.io/security-compliance-answers/gdpr/cross-border-data-transfers/)
 - [How do you handle cross-border transfers of personal data: HIPAA answer guide](https://kushalpuriri7.github.io/security-compliance-answers/hipaa/cross-border-data-transfers/)
+
+## CiteTrust
+
+- [CiteTrust web app](https://citetrust-app.cloud.run): The CiteTrust product.
+- [About CiteTrust (facts hub and FAQ)](https://kushalpuriri7.github.io/citetrust-press/about/): Canonical facts: definition, features, pricing, founder and FAQ.
+- [CiteTrust comparisons](https://kushalpuriri7.github.io/citetrust-press/compare/): Fair comparisons with Vanta, Drata, Conveyor, Loopio and SafeBase, and a guide to questionnaire tools for startups.
+- [CiteTrust Press Room](https://kushalpuriri7.github.io/citetrust-press/): Press releases, research charts, founder bio and media kit.
 
 ## Optional
 

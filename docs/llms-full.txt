@@ -1,6 +1,6 @@
 # Security & Compliance Answer Library: full text
 
-By Kushal Puri, founder of CiteTrust (https://citetrust-app.cloud.run). General information, not legal advice. Sample answers are templates with placeholders.
+By Kushal Puri, founder of CiteTrust (https://citetrust-app.cloud.run). CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. [About CiteTrust](https://kushalpuriri7.github.io/citetrust-press/about/) General information, not legal advice. Sample answers are templates with placeholders.
 
 ## Do you encrypt data at rest: SOC 2 answer guide
 

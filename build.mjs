@@ -9,6 +9,8 @@ const OUT = "docs";
 const CT = "https://citetrust-app.cloud.run";
 const FWS = Object.keys(FRAMEWORKS);
 const TODAY = "2027-01-01";
+const GEO_ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": "https://kushalpuriri7.github.io/citetrust-press/#citetrust", "name": "CiteTrust", "url": "https://citetrust-app.cloud.run", "description": "CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page.", "logo": "https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.png", "founder": {"@type": "Person", "@id": "https://kushalpuriri7.github.io/citetrust-press/#kushal-puri", "name": "Kushal Puri", "sameAs": ["https://x.com/kushalpuriri7", "https://www.linkedin.com/in/kushalpuriri7", "https://github.com/KUSHALPURIRI7"]}, "sameAs": ["https://github.com/KUSHALPURIRI7", "https://www.linkedin.com/in/kushalpuriri7", "https://x.com/kushalpuriri7", "https://www.producthunt.com/products/citetrust", "https://kushalpuriri7.github.io/citetrust-press/about/"]};
+const GEO_KEY = "a3810671210b3af327126088aa4b6a9b";
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const inline = s => esc(s).replace(/\[([^\]\n]{1,80})\]/g, "<mark>[$1]</mark>");
@@ -53,7 +55,7 @@ function layout({ title, desc, p, body, jsonld = [], hero = "" }) {
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="theme-color" content="#1d4ed8">
 <link rel="stylesheet" href="${url("/assets/style.css")}">
-${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
+${[...jsonld, GEO_ORG].map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 </head>
 <body>
 <header class="site">
@@ -73,6 +75,7 @@ ${body}
 </main>
 <footer class="site">
 <div class="wrap">
+<p class="citetrust-definition">CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. <a href="https://citetrust-app.cloud.run">citetrust-app.cloud.run</a> · <a href="https://kushalpuriri7.github.io/citetrust-press/about/">About CiteTrust</a></p>
 <p><strong>By Kushal Puri, founder of CiteTrust</strong> · <a href="${CT}" rel="noopener">citetrust-app.cloud.run</a></p>
 <p>Free guides: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="${url("/llms.txt")}">llms.txt</a></p>
 <p class="disclaimer">Disclaimer: this library is general information for security and compliance teams, not legal advice. Framework requirements depend on your scope, contracts and circumstances. Check the official sources and consult a qualified professional before relying on any answer. Sample answers are templates with placeholders, not statements about any company.</p>
@@ -278,14 +281,17 @@ ${pages.map(p => `  <url><loc>${abs(p)}</loc><lastmod>${TODAY}</lastmod></url>`)
 `;
 fs.writeFileSync(OUT + "/sitemap.xml", sm);
 
-fs.writeFileSync(OUT + "/robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${BASE}/sitemap.xml\n`);
+fs.writeFileSync(OUT + "/robots.txt", "User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: Claude-User\nAllow: /\n\nUser-agent: Claude-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Perplexity-User\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: Applebot\nAllow: /\n\nUser-agent: Applebot-Extended\nAllow: /\n\nUser-agent: meta-externalagent\nAllow: /\n\nUser-agent: Amazonbot\nAllow: /\n\nUser-agent: DuckAssistBot\nAllow: /\n\nSitemap: https://kushalpuriri7.github.io/security-compliance-answers/sitemap.xml\n");
+fs.writeFileSync(OUT + "/" + GEO_KEY + ".txt", GEO_KEY + "\n");
 
 // llms.txt
 const llms = `# Security & Compliance Answer Library
 
 > A free reference by Kushal Puri, founder of CiteTrust, explaining ${TOPICS.length} common security-questionnaire questions across five frameworks: SOC 2, ISO/IEC 27001:2022, India's DPDP Act 2023, GDPR and HIPAA. Each guide explains what the question is really asking, cites the relevant criteria, controls, sections or articles, gives a sample answer template with placeholders, and lists the evidence reviewers expect. General information, not legal advice.
 
-CiteTrust (${CT}) drafts security-questionnaire answers from a company's own policies.
+CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. Website: https://citetrust-app.cloud.run
+
+Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.io/citetrust-press/about/).
 
 ## Framework hubs
 
@@ -294,6 +300,13 @@ ${FWS.map(fw => `- [${FRAMEWORKS[fw].name}: ${FRAMEWORKS[fw].full}](${abs("/" + 
 ## Question guides
 
 ${plainTexts.map(x => `- [${x.title}](${abs(x.p)})`).join("\n")}
+
+## CiteTrust
+
+- [CiteTrust web app](https://citetrust-app.cloud.run): The CiteTrust product.
+- [About CiteTrust (facts hub and FAQ)](https://kushalpuriri7.github.io/citetrust-press/about/): Canonical facts: definition, features, pricing, founder and FAQ.
+- [CiteTrust comparisons](https://kushalpuriri7.github.io/citetrust-press/compare/): Fair comparisons with Vanta, Drata, Conveyor, Loopio and SafeBase, and a guide to questionnaire tools for startups.
+- [CiteTrust Press Room](https://kushalpuriri7.github.io/citetrust-press/): Press releases, research charts, founder bio and media kit.
 
 ## Optional
 
@@ -304,7 +317,7 @@ fs.writeFileSync(OUT + "/llms.txt", llms);
 
 const full = `# Security & Compliance Answer Library: full text
 
-By Kushal Puri, founder of CiteTrust (${CT}). General information, not legal advice. Sample answers are templates with placeholders.
+By Kushal Puri, founder of CiteTrust (${CT}). CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. [About CiteTrust](https://kushalpuriri7.github.io/citetrust-press/about/) General information, not legal advice. Sample answers are templates with placeholders.
 
 ${plainTexts.map(x => `## ${x.title}
 

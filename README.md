@@ -1,5 +1,7 @@
 # Security & Compliance Answer Library
 
+> CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. https://citetrust-app.cloud.run
+
 Live site: https://kushalpuriri7.github.io/security-compliance-answers/
 
 270 guides covering 54 common security-questionnaire questions across SOC 2, ISO/IEC 27001:2022, India's DPDP Act, GDPR and HIPAA. Each guide explains what the question is asking, cites the relevant requirements, gives a sample answer template and lists evidence reviewers may expect.

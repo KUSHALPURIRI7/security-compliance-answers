@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditors and risk reviewers ask this to verify that accountability for privacy is clearly defined within your organization. They are looking for evidence that you have established a governance structure to monitor compliance with privacy commitments and that you have a formal process for handling inquiries or complaints from data subjects. This question helps the reviewer determine if you have designated a specific individual or team to oversee the privacy program, ensuring that privacy-related risks are identified, managed, and addressed in accordance with the SOC 2 Privacy criteria for monitoring and enforcement.",
+  "requirement": "Under the SOC 2 Privacy criteria, organizations must demonstrate that they monitor their privacy compliance and have established processes to resolve privacy-related complaints. While the criteria do not mandate a specific job title like 'Data Protection Officer,' they require that roles and responsibilities related to privacy are clearly assigned. You must be able to prove that someone is responsible for the ongoing monitoring of privacy controls and the enforcement of privacy policies. This involves demonstrating that your internal governance framework includes a documented process for receiving, investigating, and responding to data subject inquiries, ensuring that privacy commitments are met consistently throughout the system's operational lifecycle.",
+  "template": "Privacy oversight is managed by our [Department/Role], who serves as our primary point of contact for privacy matters. We maintain a defined process for handling data subject requests and privacy inquiries, which is reviewed [Frequency]. Our privacy program is governed by internal policies that outline the responsibilities of the [Role] regarding compliance monitoring and grievance redressal. You may contact our privacy team directly at [Email address] for any inquiries. We document all privacy-related complaints and track them through to resolution as part of our commitment to the SOC 2 Privacy criteria.",
+  "evidence": [
+   "Privacy policy document",
+   "Internal roles and responsibilities matrix",
+   "Privacy inquiry handling process documentation",
+   "Records of privacy training for staff",
+   "Documented grievance redressal log"
+  ],
+  "mistakes": [
+   "Claiming a DPO exists when the role is not formally appointed.",
+   "Failing to provide a specific contact method for privacy inquiries.",
+   "Neglecting to document the resolution process for privacy complaints."
+  ],
+  "faq": [
+   {
+    "q": "Do you have a dedicated DPO?",
+    "a": "We have appointed a privacy lead responsible for overseeing our privacy program and addressing data subject inquiries. While we do not use the specific title of DPO, this individual holds the authority and responsibility for ensuring our privacy commitments are upheld."
+   },
+   {
+    "q": "How do you handle privacy complaints?",
+    "a": "We utilize a formal grievance redressal process. All privacy-related inquiries are logged, investigated by our privacy lead, and responded to within our defined service level agreements to ensure timely and documented resolution."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Reviewers ask this to ensure your ISMS provides adequate governance for privacy and PII protection. ISO 27001:2022 emphasizes that information security roles and responsibilities must be clearly defined and that specific controls are in place to protect PII. By asking about a DPO or privacy lead, the reviewer is checking if you have formalized the oversight of PII processing activities as part of your broader security management system. This ensures that privacy is not treated as an afterthought but is integrated into your operational security structure as mandated by your Statement of Applicability.",
+  "requirement": "ISO/IEC 27001:2022 A.5.2 requires that information security roles and responsibilities are defined and allocated. Furthermore, A.5.34 specifically addresses the protection of PII, requiring that your organization identifies and manages privacy risks. While the standard does not explicitly demand a 'Data Protection Officer' by name, it requires that you assign responsibility for the protection of PII and the management of privacy-related security requirements. You must demonstrate that your leadership has designated a person or team to oversee these functions, ensuring that privacy policies are implemented, monitored, and maintained in alignment with your ISMS scope and risk assessment.",
+  "template": "We have assigned responsibility for privacy and PII protection to our [Role/Team]. This role is defined within our information security management system under [Document Name]. In accordance with our commitment to ISO/IEC 27001:2022 A.5.34, our privacy lead oversees the implementation of controls for PII and serves as the point of contact for privacy-related inquiries. We review these roles and responsibilities [Frequency] to ensure they remain effective. You can direct privacy questions to [Email address].",
+  "evidence": [
+   "ISMS roles and responsibilities charter",
+   "Statement of Applicability (SoA)",
+   "Privacy policy documentation",
+   "Job description for the privacy lead",
+   "Management review meeting minutes"
+  ],
+  "mistakes": [
+   "Failing to map privacy roles to the ISMS framework.",
+   "Not including privacy responsibilities in the Statement of Applicability.",
+   "Stating that privacy is 'everyone's job' without identifying a specific lead."
+  ],
+  "faq": [
+   {
+    "q": "Who is responsible for PII protection?",
+    "a": "The [Role] is specifically tasked with the protection of PII and oversight of privacy controls. This responsibility is formally documented in our ISMS, ensuring clear accountability for all privacy-related security measures."
+   },
+   {
+    "q": "Is your privacy lead independent?",
+    "a": "Our privacy lead operates with the necessary authority to manage privacy risks within our ISMS. Their role is integrated into our management structure to ensure that privacy requirements are effectively communicated and enforced across the organization."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Reviewers ask this to assess your readiness for the DPDP Act, 2023, and DPDP Rules, 2025. Given that major obligations apply from 13 May 2027, they are looking for transparency regarding your governance structure. They want to know if you have identified a point of contact for data principals and if you have evaluated whether you meet the criteria for a 'Significant Data Fiduciary,' which would trigger more stringent requirements for appointing a DPO based in India and conducting independent audits.",
+  "requirement": "Under the DPDP Act, 2023, Section 8(9) and DPDP Rules, 2025, Rule 9, you are required to publish the contact information of a person capable of answering questions about data processing. If you are classified as a 'Significant Data Fiduciary' under Section 10, you are mandated to appoint a Data Protection Officer based in India, an independent data auditor, and perform periodic DPIAs. Even if not a Significant Data Fiduciary, you must establish a mechanism to address data principal grievances. You must be prepared to demonstrate that you have assessed your status under the Act and established the necessary contact channels.",
+  "template": "We are currently preparing for the full implementation of the DPDP Act, 2023, and DPDP Rules, 2025. We have designated a [Role/Person] as the primary contact for inquiries regarding our data processing activities. Their contact information is published at [URL/Location]. We are actively assessing our status as a Significant Data Fiduciary and have established an internal grievance redressal mechanism to handle data principal requests. We remain committed to meeting our obligations by the effective date of 13 May 2027.",
+  "evidence": [
+   "Published privacy contact information",
+   "Internal DPDP readiness assessment report",
+   "Grievance redressal policy",
+   "Documentation of privacy roles and responsibilities",
+   "Data processing activity inventory"
+  ],
+  "mistakes": [
+   "Claiming full compliance with the DPDP Act before 13 May 2027.",
+   "Failing to disclose the identity or contact details of the privacy lead.",
+   "Ignoring the specific requirements for Significant Data Fiduciaries."
+  ],
+  "faq": [
+   {
+    "q": "Do you have a DPO based in India?",
+    "a": "We are currently evaluating our requirements under the DPDP Act. We have appointed a privacy lead to handle inquiries and are prepared to appoint a DPO based in India if our processing activities meet the threshold for a Significant Data Fiduciary."
+   },
+   {
+    "q": "How can data principals contact you?",
+    "a": "Data principals can contact our designated privacy lead by emailing [Email address]. This contact information is publicly available and monitored to ensure timely responses to all privacy-related queries."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "EU customers ask this to ensure you have the necessary governance to support their own GDPR compliance. As a processor, you must be able to demonstrate that you have assigned responsibility for privacy to facilitate the controller-processor relationship. The reviewer is specifically checking if you have appointed a DPO where required by GDPR Art. 37, or if you have designated another individual to manage privacy matters, which is essential for handling data subject rights requests and ensuring compliance with the processing instructions provided by the controller.",
+  "requirement": "GDPR Art. 37 mandates the designation of a DPO in specific scenarios, such as when your core activities involve regular and systematic monitoring of data subjects on a large scale. Even when a DPO is not strictly required, you must demonstrate accountability by assigning clear responsibility for privacy compliance. You are expected to provide the contact details of the person responsible for privacy to your customers so they can fulfill their obligations regarding data subject rights and breach notifications. Your internal structure must support the effective management of these responsibilities as part of your contractual obligations under the data processing agreement.",
+  "template": "We have designated a [Role] to oversee our privacy compliance and act as the primary point of contact for our customers. While we have assessed our requirement for a DPO under GDPR Art. 37 and [confirmed/not confirmed] that an appointment is mandatory, we maintain a dedicated privacy team to manage data subject requests and our obligations as a processor. You may reach our privacy team at [Email address]. We ensure that our privacy lead is involved in all matters relating to the protection of personal data.",
+  "evidence": [
+   "Privacy team contact details",
+   "Internal privacy policy and charter",
+   "Data processing agreement template",
+   "Records of data subject request handling",
+   "Documented privacy compliance framework"
+  ],
+  "mistakes": [
+   "Claiming a DPO is not required without having performed an assessment.",
+   "Providing a generic support email instead of a specific privacy contact.",
+   "Failing to define privacy responsibilities in the Data Processing Agreement."
+  ],
+  "faq": [
+   {
+    "q": "Are you required to have a DPO?",
+    "a": "We have performed an assessment under GDPR Art. 37. Based on our current processing activities, [we have/have not] appointed a DPO. Regardless of this requirement, we have a dedicated privacy lead responsible for our GDPR compliance."
+   },
+   {
+    "q": "Who do we contact for privacy issues?",
+    "a": "Please direct all privacy-related inquiries and data subject requests to our privacy team at [Email address]. This team is specifically tasked with addressing customer concerns and ensuring our compliance with GDPR processing requirements."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Healthcare customers ask this because the HIPAA Security Rule requires the formal designation of a security official. They need to know who is responsible for the development and implementation of the policies and procedures required by the rule. This is a critical component of your role as a business associate. The reviewer is verifying that you have a named individual or team accountable for protecting protected health information (PHI) and managing the security of your systems to prevent unauthorized access or disclosure.",
+  "requirement": "Under 45 CFR 164.308(a)(2), you must identify the security official who is responsible for the development and implementation of the policies and procedures required by the HIPAA Security Rule. This is an addressable implementation specification, meaning you must document your decision-making process regarding this appointment. You must demonstrate that this individual has the authority to enforce security policies across your organization. This role is essential for maintaining the integrity, confidentiality, and availability of PHI, and for coordinating with your customers during security assessments or in the event of a potential breach.",
+  "template": "We have designated our [Role/Title] as the security official responsible for the development and implementation of our HIPAA-compliant policies and procedures, as required by 45 CFR 164.308(a)(2). This individual oversees our security program and serves as the primary point of contact for all HIPAA-related matters, including security inquiries and incident response coordination. You may contact our security official at [Email address]. We review our security policies and the responsibilities of this role [Frequency] to ensure they remain appropriate for the protection of PHI.",
+  "evidence": [
+   "Designation of Security Official document",
+   "HIPAA Security Rule policy manual",
+   "Job description for the security official",
+   "Documented security risk assessment",
+   "Evidence of security official's authority"
+  ],
+  "mistakes": [
+   "Failing to formally document the appointment of a security official.",
+   "Assigning the role to someone without the authority to enforce policies.",
+   "Not linking the role to the requirements of the HIPAA Security Rule."
+  ],
+  "faq": [
+   {
+    "q": "Who is your HIPAA security official?",
+    "a": "Our [Role] is the designated security official responsible for our HIPAA compliance program. They are tasked with the development, implementation, and enforcement of all security policies and procedures regarding the protection of PHI."
+   },
+   {
+    "q": "How do you ensure HIPAA accountability?",
+    "a": "We maintain formal documentation of our security official's responsibilities and authority. This ensures that privacy and security oversight is integrated into our operations, allowing us to effectively manage PHI and meet our business associate obligations."
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How do you ensure service availability and recover from major disruptions? Auditors want to understand the design and operating effectiveness of your controls regarding system resilience. They are specifically looking for evidence that you have defined backup and recovery processes, established recovery targets, and validated these through periodic testing. This demonstrates that your business continuity and disaster recovery strategy is not just a document, but an active, tested process that mitigates the risk of downtime for customers.",
+  "requirement": "To satisfy SOC 2, you must demonstrate that your organization maintains controls for A1.2 (Backup and recovery) and A1.3 (Recovery testing). This requires documented evidence that data backups are performed and verified, and that recovery infrastructure is maintained. Furthermore, you must provide proof of periodic testing of recovery procedures. Under CC9.1 (Risk mitigation activities), you must show that you have identified risks to business continuity and implemented mitigation strategies. Auditors will evaluate whether these controls are suitably designed and operate consistently over the audit period, ensuring that your organization can maintain service availability and recover data within defined timeframes in the event of a significant business disruption.",
+  "template": "We maintain a comprehensive Business Continuity and Disaster Recovery plan. Our approach includes [frequency] backups of critical data and [frequency] testing of our recovery procedures. We have established recovery time objectives (RTO) and recovery point objectives (RPO) which are reviewed [frequency] by [department]. Our disaster recovery infrastructure is located in [location] to ensure geographical redundancy. All recovery tests are documented in [system], and outcomes are reviewed by [role] to ensure continuous improvement of our resilience strategy.",
+  "evidence": [
+   "Documented BCP and DR policy",
+   "Records of recent disaster recovery simulation tests",
+   "Backup verification logs",
+   "RTO and RPO target documentation",
+   "Management review meeting minutes"
+  ],
+  "mistakes": [
+   "Providing outdated or unsigned plans",
+   "Failing to document test results",
+   "Confusing backup frequency with recovery capability"
+  ],
+  "faq": [
+   {
+    "q": "How often do you test your recovery plans?",
+    "a": "We conduct formal disaster recovery simulations [frequency] to validate our recovery time and point objectives. These tests ensure our team can restore critical services effectively in the event of a disruption."
+   },
+   {
+    "q": "Is your disaster recovery plan audited?",
+    "a": "Yes, our recovery controls are evaluated as part of our annual SOC 2 examination, where independent auditors test the design and operating effectiveness of our backup and restoration procedures."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How does your organization maintain information security during and after disruptive events? This inquiry focuses on your ability to ensure that information security remains effective when your business operations are interrupted. Auditors seek to confirm that you have integrated business continuity into your information security management system (ISMS) and that your ICT infrastructure is prepared to support these requirements, ensuring that security controls do not fail when they are needed most during a crisis.",
+  "requirement": "ISO/IEC 27001:2022 requires that you address information security during disruption (A.5.29) and ensure ICT readiness for business continuity (A.5.30). You must demonstrate that your ISMS includes policies and procedures to maintain information security objectives during adverse events. This involves assessing the impact of disruptions on security controls and ensuring that ICT systems are resilient and capable of recovery. You must document these requirements within your Statement of Applicability and provide evidence that your organization has planned for, tested, and maintained the necessary ICT capabilities to support business continuity while upholding security requirements.",
+  "template": "Our organization manages information security during disruptions in accordance with our ISMS. We have implemented controls for ICT readiness for business continuity, ensuring our systems remain secure and available during incidents. Our strategy includes [redundancy measure] and [failover procedure]. We conduct [type] assessments and [frequency] exercises to ensure our ICT infrastructure meets our continuity requirements. All plans are reviewed [frequency] by [committee] to ensure alignment with our current risk appetite and operational environment.",
+  "evidence": [
+   "ISMS business continuity policy",
+   "ICT disaster recovery plan",
+   "Records of business continuity exercises",
+   "Risk assessment report regarding disruptions",
+   "Statement of Applicability"
+  ],
+  "mistakes": [
+   "Neglecting security controls during recovery",
+   "Lack of alignment with the ISMS",
+   "Incomplete documentation of ICT readiness"
+  ],
+  "faq": [
+   {
+    "q": "How does your BCP support information security?",
+    "a": "Our BCP is integrated into our ISMS, ensuring that security controls such as access management and encryption remain active and effective even when our systems are operating in recovery mode."
+   },
+   {
+    "q": "Do you test your ICT readiness?",
+    "a": "Yes, we perform regular exercises to verify that our ICT infrastructure can sustain operations and maintain security requirements during a simulated business continuity event."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "What measures do you have in place to ensure the continuity of personal data protection? Under the upcoming regulatory landscape, you are expected to demonstrate that you have implemented reasonable security safeguards to protect personal data during operational disruptions. This includes maintaining backups, ensuring continuity of service, and managing data logs effectively. The focus is on your organizational preparedness to prevent unauthorized access or loss of personal data during emergency scenarios.",
+  "requirement": "Under the DPDP Rules, 2025, Rule 6, you are required to implement reasonable security safeguards. While specific continuity requirements are part of this broader obligation, you must ensure that your data processing systems remain secure during disruptions. This includes maintaining backups, ensuring continuity of operations, and establishing procedures for logging and monitoring. You must be prepared to demonstrate that these safeguards, including technical measures like encryption and access control, remain effective during recovery. You should have documented policies that cover the retention of logs and personal data for at least one year as required by the rules.",
+  "template": "We implement reasonable security safeguards to protect personal data, including during business disruptions. Our approach includes [backup strategy] and [monitoring tool] to ensure data integrity and availability. We maintain logs of access and processing activities for at least one year. In the event of a disruption, our continuity procedures ensure that personal data remains protected through [security measure]. We review our safeguards [frequency] to ensure they meet the requirements for reasonable security as defined by the DPDP Rules.",
+  "evidence": [
+   "Data protection policy",
+   "Log retention policy",
+   "Backup and recovery documentation",
+   "Security safeguard assessment report",
+   "Data processing agreement templates"
+  ],
+  "mistakes": [
+   "Failing to retain logs for the required year",
+   "Ignoring data protection during recovery",
+   "Lack of documented security safeguards"
+  ],
+  "faq": [
+   {
+    "q": "How do you protect data during a system outage?",
+    "a": "We utilize robust backup and recovery processes alongside continuous monitoring to ensure that personal data remains secure and accessible only to authorized personnel during and after any disruption."
+   },
+   {
+    "q": "Do you maintain logs of data activity?",
+    "a": "Yes, we maintain comprehensive logs of personal data processing activities, which are retained for at least one year to ensure accountability and facilitate incident response if needed."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "How do you ensure the ongoing resilience and availability of your processing systems? GDPR requires that you implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This includes the ability to restore the availability and access to personal data in a timely manner in the event of a physical or technical incident. You must demonstrate that you have tested and evaluated the effectiveness of these measures regularly.",
+  "requirement": "GDPR Article 32 requires that you implement appropriate measures to ensure the ongoing confidentiality, integrity, availability, and resilience of processing systems. You must have the ability to restore the availability and access to personal data in a timely manner. This necessitates a documented strategy for disaster recovery and business continuity. You are also required to implement a process for regularly testing, assessing, and evaluating the effectiveness of these technical and organizational measures. Your approach must be risk-based, accounting for the state of the art, costs, and the nature, scope, and context of the processing.",
+  "template": "We have implemented technical and organizational measures to ensure the resilience of our processing systems. Our BCP/DR plan is designed to restore access to personal data in a timely manner following an incident. We perform [frequency] testing of our recovery procedures to evaluate their effectiveness. Our measures include [encryption method] and [redundancy strategy] to maintain data availability. We review our security measures [frequency] to ensure they remain appropriate to the risks associated with our processing activities.",
+  "evidence": [
+   "Technical and organizational measures document",
+   "Disaster recovery test reports",
+   "Risk assessment documentation",
+   "Data processing agreement",
+   "Business continuity policy"
+  ],
+  "mistakes": [
+   "Inability to demonstrate timely restoration",
+   "Treating security as a one-time setup",
+   "Lack of evidence for regular testing"
+  ],
+  "faq": [
+   {
+    "q": "How do you ensure data availability under GDPR?",
+    "a": "We maintain redundant systems and regular backup cycles, and we conduct periodic recovery testing to ensure we can restore personal data availability promptly if a technical incident occurs."
+   },
+   {
+    "q": "Do you test your security measures regularly?",
+    "a": "Yes, we conduct regular assessments and tests of our technical and organizational measures to ensure they remain effective at protecting the availability and resilience of personal data."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Do you have a contingency plan to protect electronic protected health information (ePHI) during emergencies? HIPAA requires that you establish policies and procedures for responding to emergencies or other occurrences that damage systems containing ePHI. This includes an emergency mode operation plan to ensure critical processes continue during an emergency, as well as data backup and disaster recovery procedures to ensure the integrity and availability of ePHI.",
+  "requirement": "Under 45 CFR 164.308(a)(7), you must implement a contingency plan for responding to emergencies that damage systems containing ePHI. This includes a required emergency mode operation plan (164.308(a)(7)(ii)(C)) to continue critical business processes. Other addressable components include data backup plans, disaster recovery plans, and testing and revision procedures. You must assess whether these are reasonable and appropriate for your organization and document your decisions accordingly. You must ensure that ePHI remains protected during any emergency recovery operations, maintaining the confidentiality and integrity of the data throughout the process.",
+  "template": "We maintain a contingency plan as required by HIPAA, including procedures for responding to emergencies that affect ePHI. Our emergency mode operation plan ensures that critical processes continue during system outages. We perform [frequency] backups of ePHI and maintain a disaster recovery plan to ensure data integrity. We test our recovery procedures [frequency] and document the results. Our contingency policies are reviewed [frequency] by [role] to ensure they remain appropriate and effective for our operations.",
+  "evidence": [
+   "Contingency plan documentation",
+   "Emergency mode operation plan",
+   "Backup and disaster recovery test logs",
+   "Risk analysis report",
+   "HIPAA compliance policy manual"
+  ],
+  "mistakes": [
+   "Missing an emergency mode operation plan",
+   "Failing to document contingency decisions",
+   "Neglecting to test recovery procedures"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle ePHI during an emergency?",
+    "a": "We operate under a documented emergency mode operation plan that ensures critical services and ePHI access remain available while we address the underlying emergency or system damage."
+   },
+   {
+    "q": "Is your contingency plan compliant with HIPAA?",
+    "a": "Yes, our contingency plan includes the required emergency mode operations and addressable components like disaster recovery and backup procedures, all of which are assessed for our specific operational context."
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are development, test and production environments separated: GDPR answer guide</title>
+<meta name="description" content="How to answer &quot;Are development, test and production environments separated?&quot; for GDPR: what the question is really asking, what GDPR Art. 32 require, a sample answer template and the evidence reviewers expect.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/gdpr/separation-of-environments/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Are development, test and production environments separated: GDPR answer guide">
+<meta property="og:description" content="How to answer &quot;Are development, test and production environments separated?&quot; for GDPR: what the question is really asking, what GDPR Art. 32 require, a sample answer template and the evidence reviewers expect.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/gdpr/separation-of-environments/">
+<meta property="og:site_name" content="Security &amp; Compliance Answer Library">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Are development, test and production environments separated: GDPR answer guide">
+<meta name="twitter:description" content="How to answer &quot;Are development, test and production environments separated?&quot; for GDPR: what the question is really asking, what GDPR Art. 32 require, a sample answer template and the evidence reviewers expect.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Are development, test and production environments separated: GDPR answer guide","description":"How to answer \"Are development, test and production environments separated?\" for GDPR: what the question is really asking, what GDPR Art. 32 require, a sample answer template and the evidence reviewers expect.","dateModified":"2027-01-01","inLanguage":"en","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/gdpr/separation-of-environments/","about":["EU General Data Protection Regulation (Regulation (EU) 2016/679)","Secure Development"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is \"Are development, test and production environments separated?\" asking in a GDPR context?","acceptedAnswer":{"@type":"Answer","text":"How do you ensure that development and testing environments do not compromise the security of personal data? GDPR Article 32 requires controllers and processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This question seeks to verify that you have implemented measures like pseudonymization or encryption to protect personal data during the development and testing phases, thereby ensuring the ongoing confidentiality and integrity of the data processed in your environment."}},{"@type":"Question","name":"What does GDPR require regarding: Are development, test and production environments separated?","acceptedAnswer":{"@type":"Answer","text":"Under GDPR Article 32, the organization must implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk, including pseudonymization and encryption of personal data. Separation of development, test, and production environments is a critical organizational measure to protect data integrity and confidentiality. By ensuring that production data is not accessible within development or test environments, or by ensuring such data is appropriately pseudonymized or encrypted, the organization mitigates the risk of unauthorized processing. The organization must be able to demonstrate that these environments are logically separated, access is restricted based on the principle of least privilege, and that the effectiveness of these security measures is regularly tested."}},{"@type":"Question","name":"How do you evaluate the risks of your environment setup?","acceptedAnswer":{"@type":"Answer","text":"We perform regular risk assessments that consider the nature, scope, and context of our processing. This allows us to implement appropriate technical measures, such as environment isolation and data encryption, to address identified risks."}},{"@type":"Question","name":"Is your environment separation audit-ready?","acceptedAnswer":{"@type":"Answer","text":"Yes, we maintain documentation of our security architecture and access controls, which are reviewed during our periodic internal audits to ensure compliance with GDPR security requirements."}}]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/">Security &amp; Compliance <span>Answer Library</span></a>
+<nav aria-label="Frameworks">
+<a href="/security-compliance-answers/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/security-compliance-answers/">Home</a> › <a href="/security-compliance-answers/gdpr/">GDPR</a> › Secure Development</nav>
+<p><span class="badge">GDPR</span><span class="badge dom">Secure Development</span></p>
+<h1>Are development, test and production environments separated? <span class="muted" style="font-weight:500">(GDPR)</span></h1>
+<div class="card answer">
+<strong>Short answer:</strong> For GDPR, this question is assessed mainly against <strong>GDPR Art. 32</strong> (Security of processing). The GDPR is risk-based: Article 32 asks for measures appropriate to the risk. UK GDPR is similar but separate, and national laws add detail.
+</div>
+
+<h2>What this question is really asking</h2>
+<p>How do you ensure that development and testing environments do not compromise the security of personal data? GDPR Article 32 requires controllers and processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This question seeks to verify that you have implemented measures like pseudonymization or encryption to protect personal data during the development and testing phases, thereby ensuring the ongoing confidentiality and integrity of the data processed in your environment.</p>
+
+<h2>What GDPR requires</h2>
+<p>Under GDPR Article 32, the organization must implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk, including pseudonymization and encryption of personal data. Separation of development, test, and production environments is a critical organizational measure to protect data integrity and confidentiality. By ensuring that production data is not accessible within development or test environments, or by ensuring such data is appropriately pseudonymized or encrypted, the organization mitigates the risk of unauthorized processing. The organization must be able to demonstrate that these environments are logically separated, access is restricted based on the principle of least privilege, and that the effectiveness of these security measures is regularly tested.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Reference</th><th>Title</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td>GDPR Art. 32</td><td>Security of processing</td><td>Appropriate technical and organisational measures, including as appropriate pseudonymisation and encryption, ongoing confidentiality, integrity, availability and resilience, restoring availability after an incident, and regularly testing effectiveness.</td></tr>
+</tbody></table></div>
+<p class="sources">Primary source: <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">Regulation (EU) 2016/679 (GDPR), EUR-Lex</a>. Written for companies that process personal data of people in the EU, often as a processor for EU customers.</p>
+
+<h2>Sample answer template</h2>
+<div class="template">
+<span class="tlabel">TEMPLATE: REPLACE EVERY [PLACEHOLDER]</span>
+<p>We adhere to GDPR Article 32 by implementing appropriate technical and organizational measures to secure data. Our environments are separated to ensure that personal data is protected from unauthorized access during development and testing. We utilize <mark>[pseudonymization/encryption]</mark> techniques for any data used in non-production environments to ensure the confidentiality and integrity of personal data. Access to production environments is strictly limited to authorized personnel and is subject to <mark>[MFA/logging]</mark>. We conduct <mark>[frequency]</mark> testing of our security measures to ensure they remain effective against evolving risks and to maintain the resilience of our processing systems.</p>
+</div>
+<p class="muted">This is a template, not a statement about any company. Keep only what is true for you, replace every placeholder with your real tools, roles and timeframes, and cite the policy that supports the answer.</p>
+
+<h2>Evidence reviewers may expect</h2>
+<ul class="check">
+<li>Data protection impact assessment (DPIA)</li>
+<li>Technical specifications for data pseudonymization</li>
+<li>Access control policy</li>
+<li>Security testing and audit reports</li>
+<li>Data processing agreement (DPA) templates</li>
+<li>architecture diagram of environments</li>
+<li>access lists per environment</li>
+</ul>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Absence of pseudonymization for test data</li>
+<li>Lack of risk assessment for environment access</li>
+<li>Inadequate logging of production access</li>
+</ul>
+
+<section class="cta">
+<h2>Answer this automatically from your own policies with CiteTrust</h2>
+<p>CiteTrust drafts security-questionnaire answers from your company's own policies, so each reply can point back to the policy text that supports it. Review every draft before you send it.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Try CiteTrust for "Are development, test and production environments separated"</a>
+</section>
+
+<h2>Frequently asked questions</h2>
+<details><summary>How do you evaluate the risks of your environment setup?</summary><p>We perform regular risk assessments that consider the nature, scope, and context of our processing. This allows us to implement appropriate technical measures, such as environment isolation and data encryption, to address identified risks.</p></details>
+<details><summary>Is your environment separation audit-ready?</summary><p>Yes, we maintain documentation of our security architecture and access controls, which are reviewed during our periodic internal audits to ensure compliance with GDPR security requirements.</p></details>
+
+<h2>Related questions</h2>
+<h3>Same question under other frameworks</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/soc2/separation-of-environments/">Are development, test and production environments separated?: SOC 2</a></li>
+<li><a href="/security-compliance-answers/iso27001/separation-of-environments/">Are development, test and production environments separated?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/dpdp/separation-of-environments/">Are development, test and production environments separated?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/hipaa/separation-of-environments/">Are development, test and production environments separated?: HIPAA</a></li>
+</ul>
+<h3>More GDPR questions about secure development</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/gdpr/change-management/">How do you control changes to production systems?</a></li>
+<li><a href="/security-compliance-answers/gdpr/secure-software-development/">Do you follow a secure software development lifecycle (SDLC)?</a></li>
+<li><a href="/security-compliance-answers/gdpr/">All GDPR questions</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p><strong>By Kushal Puri, founder of CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Free guides: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="disclaimer">Disclaimer: this library is general information for security and compliance teams, not legal advice. Framework requirements depend on your scope, contracts and circumstances. Check the official sources and consult a qualified professional before relying on any answer. Sample answers are templates with placeholders, not statements about any company.</p>
+</div>
+</footer>
+</body>
+</html>

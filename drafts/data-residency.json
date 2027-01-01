@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "The reviewer is assessing whether your organization maintains defined boundaries for data residency and processing to ensure the confidentiality and integrity of information assets. They need to confirm that your logical access security architecture and data handling practices are consistent with your stated commitments. This inquiry helps the auditor verify that your internal controls over the location of data are not only designed appropriately but are also operating effectively to prevent unauthorized access or processing in prohibited jurisdictions, thereby supporting the overall security posture and the commitments made to your customers regarding where their sensitive data resides.",
+  "requirement": "Under SOC 2, there is no single criterion that explicitly mandates specific geographic data residency. However, this is addressed through CC6.1, which requires the organization to maintain a logical access security architecture. You must demonstrate that your infrastructure is configured to restrict data to authorized regions and that these configurations are monitored. Additionally, C1.1 requires the identification and retention of confidential information. You must maintain an accurate inventory of where customer data is processed and stored to meet your confidentiality commitments. Auditors look for evidence that your data handling practices align with your documented policies, ensuring that any geographic movement of data is intentional, authorized, and consistent with the security commitments provided to the service organization's customers.",
+  "template": "Customer data is stored within [Cloud Provider] regions located in [Region Name]. Processing occurs exclusively within these regions by [Company name] infrastructure and authorized personnel. Subprocessors listed in our [Document Name] may access data only from locations specified therein. We maintain logical access controls to ensure data remains within these designated boundaries. Any changes to our processing geography are subject to our [Change Management Policy] and are reviewed for compliance with our confidentiality commitments. Detailed architecture diagrams and regional configuration settings are available upon request.",
+  "evidence": [
+   "Cloud service provider regional configuration dashboard",
+   "Network architecture diagrams showing data flow",
+   "List of authorized subprocessor locations",
+   "Internal policy on data residency commitments",
+   "Logical access control documentation"
+  ],
+  "mistakes": [
+   "Providing vague answers that do not specify the cloud region",
+   "Omitting the locations of remote support teams",
+   "Failing to link data location to your privacy policy"
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require data to be stored in a specific country?",
+    "a": "No. SOC 2 is not prescriptive regarding geography. It requires you to define your commitments regarding data location and then demonstrate through controls—such as logical access architecture—that you are meeting those specific internal and contractual commitments."
+   },
+   {
+    "q": "How do I prove my data location controls work?",
+    "a": "You provide evidence that your cloud environment is locked to specific regions and that your access management processes restrict data movement to those regions only, demonstrating adherence to your documented security architecture."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "The reviewer is inquiring about your data residency to ensure that your information security management system (ISMS) accounts for the risks associated with cloud service providers and cross-border processing. By asking this, they are verifying that you have identified the legal and contractual obligations related to where data is hosted. This is critical for ensuring that your infrastructure setup aligns with your organization's risk appetite and the specific regulatory requirements you have identified in your Statement of Applicability, ensuring that cloud-based data processing remains within controlled and secure parameters.",
+  "requirement": "ISO/IEC 27001:2022 requires an organization to manage the risks associated with cloud services. Under A.5.23, you must define the information security requirements for the use of cloud services, which includes establishing clear boundaries for data storage and processing. Furthermore, A.5.31 requires you to identify, document, and keep up to date all applicable legal, statutory, regulatory, and contractual requirements. If your contracts specify data residency, this becomes a mandatory part of your ISMS. You must demonstrate that your cloud configuration, subprocessor agreements, and operational procedures are aligned with these legal and contractual obligations, ensuring that data is only processed in locations where you can maintain the required level of security and compliance.",
+  "template": "We utilize [Cloud Provider] for data storage and processing, restricted to the [Region Name] region. Our use of cloud services is governed by our [Policy Name], which aligns with A.5.23. We maintain a register of all legal and contractual requirements per A.5.31, ensuring that our processing locations strictly adhere to these obligations. All subprocessors are vetted to ensure their processing locations meet our security standards. We continuously monitor our infrastructure to ensure that data remains within the defined geographic scope as stated in our service agreements.",
+  "evidence": [
+   "Statement of Applicability (SoA) extract",
+   "Cloud provider regional deployment logs",
+   "Register of legal and contractual requirements",
+   "Subprocessor list with geographic data",
+   "Cloud service security policy"
+  ],
+  "mistakes": [
+   "Not referencing the Statement of Applicability",
+   "Confusing cloud availability zones with sovereign regions",
+   "Failing to document subprocessor locations in the ISMS"
+  ],
+  "faq": [
+   {
+    "q": "Does ISO 27001 mandate specific data storage locations?",
+    "a": "No, it does not mandate specific countries. However, it requires you to identify and comply with your own contractual and legal obligations regarding data location as part of your ISMS."
+   },
+   {
+    "q": "How does A.5.23 apply to this question?",
+    "a": "A.5.23 requires you to define and document the security requirements for using cloud services, which includes establishing and enforcing the geographic limitations for where your data is stored and processed."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "The reviewer is inquiring about data location to assess your preparedness for the DPDP Act, 2023, and the associated 2025 Rules. They want to confirm that you have identified where personal data is processed, as this directly informs your compliance obligations regarding cross-border transfers. This is a crucial step in ensuring that your organization is ready to handle personal data in accordance with the Central Government's forthcoming notifications on restricted territories and to ensure that you are prepared to meet the duties of data fiduciaries or significant data fiduciaries regarding data localization and transfer protocols.",
+  "requirement": "The DPDP Act, 2023, Section 16, empowers the Central Government to restrict the transfer of personal data to specific countries or territories. While the full scope of these restrictions is pending, you are required to be transparent about your data processing locations. Furthermore, the DPDP Rules, 2025, Rule 15, outlines the requirements for transfers outside India, which may be subject to future government notifications. If your organization is classified as a Significant Data Fiduciary, Rule 13 mandates additional duties, potentially including data localization for specific categories of data. You must be able to account for the exact location of all personal data to ensure that any future transfers comply with these evolving legal requirements.",
+  "template": "Personal data is stored and processed in [Country Name]. We are monitoring the implementation of the DPDP Act, 2023, and the DPDP Rules, 2025, to ensure our infrastructure remains aligned with Section 16 and Rule 15. We maintain a record of processing activities to ensure transparency. Should the Central Government notify specific restrictions on data transfers, we are prepared to adjust our processing locations accordingly. Our data handling practices are designed to support the eventual compliance requirements for data fiduciaries as defined under the Act.",
+  "evidence": [
+   "Data processing inventory",
+   "Internal DPDP readiness assessment",
+   "Data transfer impact analysis",
+   "List of processing locations",
+   "Policy on cross-border data flows"
+  ],
+  "mistakes": [
+   "Claiming full compliance with rules not yet in effect",
+   "Failing to mention the role of the Central Government",
+   "Ignoring the distinction between data fiduciaries and processors"
+  ],
+  "faq": [
+   {
+    "q": "Are we currently required to localize all data in India?",
+    "a": "The DPDP Act allows the Central Government to restrict transfers to certain territories. We are tracking these notifications to ensure our processing locations remain compliant with all current and future government directives."
+   },
+   {
+    "q": "How do we prepare for the DPDP Rules, 2025?",
+    "a": "We maintain a comprehensive inventory of our data processing activities and stay informed on the specific requirements for data fiduciaries, ensuring we can adapt our infrastructure to meet localization or transfer standards once fully effective."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "The reviewer is checking your compliance with GDPR Chapter V, which governs the transfer of personal data to third countries. By asking where data is stored and processed, they are verifying that you have a legal mechanism in place to protect the data when it leaves the EEA or is accessed from outside the EEA. This helps the customer, as the data controller, fulfill their own accountability obligations to ensure that their processors are only handling personal data in locations that provide an adequate level of protection or are covered by appropriate safeguards.",
+  "requirement": "Under GDPR Article 44, any transfer of personal data to a third country must comply with the conditions set forth in Chapter V. You must be able to identify exactly where data is stored and processed to determine if a transfer is occurring. Furthermore, Article 30 requires both controllers and processors to maintain detailed records of processing activities, which must include the locations of processing. If your processing involves cross-border transfers, you must be able to demonstrate that these transfers are supported by appropriate safeguards, such as standard contractual clauses, and that you have documented these activities as part of your mandatory record-keeping obligations to ensure transparency and accountability.",
+  "template": "Customer data is stored and processed in [Region Name]. We maintain a record of processing activities as required by GDPR Article 30. All transfers to third countries are conducted in accordance with GDPR Article 44, utilizing [e.g., Standard Contractual Clauses] where applicable to ensure an adequate level of protection. We do not process data in locations outside of our defined infrastructure without prior assessment. Our subprocessor agreements include the necessary data protection clauses to ensure that all processing locations meet the standards required by the regulation.",
+  "evidence": [
+   "Article 30 Record of Processing Activities",
+   "Data Transfer Impact Assessment (DTIA)",
+   "Executed Standard Contractual Clauses",
+   "Subprocessor list with processing locations",
+   "Data processing agreement (DPA)"
+  ],
+  "mistakes": [
+   "Failing to mention the legal basis for international transfers",
+   "Omitting support teams located in third countries",
+   "Providing a list of servers that does not match the DPA"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle data transfers to non-EU countries?",
+    "a": "We ensure that any transfer of personal data to a third country complies with GDPR Chapter V, relying on appropriate safeguards like Standard Contractual Clauses to maintain the required level of data protection."
+   },
+   {
+    "q": "Are your processing locations documented in your records?",
+    "a": "Yes, we maintain a comprehensive record of processing activities as required by Article 30, which explicitly details the geographic locations where personal data is stored and processed by our systems and support teams."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "The reviewer is performing due diligence to ensure that your handling of protected health information (PHI) meets the standards of the HIPAA Security Rule. They need to know where the data is stored and processed to verify that you have implemented the necessary administrative, physical, and technical safeguards. This is essential for the covered entity to ensure that their business associate agreements are effective and that they have satisfactory assurances that you are protecting the PHI in accordance with their own risk management program and legal obligations under the HIPAA rules.",
+  "requirement": "Under 45 CFR 164.308(b), you are required to provide satisfactory assurances that you will appropriately safeguard the ePHI you receive, maintain, or transmit on behalf of a covered entity. This is typically achieved through a business associate contract. While HIPAA does not explicitly mandate specific geographic storage locations, you must ensure that the location of storage and processing is consistent with the security measures you have implemented to protect the confidentiality, integrity, and availability of ePHI. You must document your decision-making process regarding these locations as part of your security management process, ensuring that your choice of infrastructure provides a reasonable and appropriate level of protection for the PHI entrusted to your care.",
+  "template": "All ePHI is stored and processed within [Cloud Provider] infrastructure located in [Region Name]. We maintain a Business Associate Agreement (BAA) with our customers, providing the required assurances under 45 CFR 164.308(b). Our infrastructure is configured to ensure that ePHI remains within these secure, compliant regions. We perform regular risk assessments to ensure that our storage and processing locations continue to provide the necessary safeguards for ePHI. Any access to ePHI by our support personnel is restricted and logged, ensuring that all processing activities remain within our documented secure environment.",
+  "evidence": [
+   "Signed Business Associate Agreement (BAA)",
+   "HIPAA security risk assessment report",
+   "Cloud provider HIPAA compliance documentation",
+   "Internal access logs for ePHI",
+   "Data storage policy"
+  ],
+  "mistakes": [
+   "Not mentioning the Business Associate Agreement",
+   "Failing to address remote access to ePHI by support staff",
+   "Assuming the cloud provider's compliance covers your own responsibilities"
+  ],
+  "faq": [
+   {
+    "q": "Does HIPAA require data to be stored in the United States?",
+    "a": "HIPAA does not explicitly require data residency in the U.S. However, you must ensure that wherever data is stored, you have implemented the required technical and administrative safeguards to protect the ePHI."
+   },
+   {
+    "q": "How do you provide assurance for ePHI security?",
+    "a": "We provide assurance through our Business Associate Agreement, which outlines our commitment to safeguard ePHI, and by maintaining robust security controls across all our processing locations as required by the HIPAA Security Rule."
+   }
+  ]
+ }
+}

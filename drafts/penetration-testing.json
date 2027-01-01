@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditors and reviewers ask this to determine if you have implemented proactive measures to identify security flaws before they can be exploited. In a SOC 2 context, this is not just about the act of testing, but about demonstrating a consistent, repeatable process for vulnerability management. Reviewers look for evidence that independent experts verify your security posture, and that your team maintains a formal lifecycle for tracking and remediating the findings identified during these engagements. This provides assurance that your internal controls are not only designed correctly but are also effective at mitigating risks to the systems that process customer data.",
+  "requirement": "Under SOC 2, penetration testing is a primary method to satisfy CC7.1, which focuses on configuration and vulnerability detection. While the criteria do not mandate a specific testing frequency, they require that you have a formal process to detect new vulnerabilities. Furthermore, CC4.1 requires ongoing and separate evaluations to ensure your security controls remain effective. A penetration test serves as a critical 'separate evaluation.' You must demonstrate that you assess your environment for vulnerabilities, track the remediation of identified issues through to completion, and ensure that the scope of these tests covers the relevant systems, networks, and applications that support the services provided to customers.",
+  "template": "[Company Name] conducts independent penetration testing on a [frequency] basis. These tests are performed by [third-party firm name], ensuring tester independence from our internal development and operations teams. The scope of each engagement includes our [production environment/application], focusing on identifying vulnerabilities in accordance with industry standards. All findings are documented in a formal report, prioritized by risk, and tracked within our [issue tracking system] until remediation is verified. We provide a summary of the most recent penetration test report, including the scope and a letter of attestation, upon request under a signed non-disclosure agreement.",
+  "evidence": [
+   "Summary of most recent penetration test report",
+   "Letter of attestation from the independent testing firm",
+   "Remediation tracking logs for identified findings",
+   "Scope documentation for the penetration test",
+   "Evidence of management review of test results"
+  ],
+  "mistakes": [
+   "Providing raw, unredacted findings containing sensitive data",
+   "Failing to show remediation status for high-risk items",
+   "Using an internal team instead of an independent third party"
+  ],
+  "faq": [
+   {
+    "q": "Do you perform penetration tests annually?",
+    "a": "Yes, we conduct comprehensive penetration tests on an annual basis to satisfy our commitment to ongoing security evaluations. We also trigger ad-hoc testing following major architectural changes to our production environment to ensure that new configurations do not introduce security regressions."
+   },
+   {
+    "q": "Can I see the full vulnerability report?",
+    "a": "We typically share an executive summary and a letter of attestation. The full report contains sensitive technical details about our infrastructure that could pose a security risk if disclosed. We are happy to review specific findings with you during a security call."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Security reviewers ask this to verify that you have a structured approach to identifying and managing technical vulnerabilities. Within ISO 27001, this inquiry is aimed at confirming that you have moved beyond ad-hoc security checks to a systematic process. Reviewers are looking for evidence that you proactively test your development and production environments, and that these tests are integrated into your broader Information Security Management System (ISMS). Demonstrating this ensures that vulnerabilities are not only identified but are managed according to the risk-based approach required by the standard.",
+  "requirement": "ISO 27001:2022 explicitly addresses this through two key controls. A.8.8 (Management of technical vulnerabilities) requires that information about technical vulnerabilities of information systems being used is obtained, your exposure to such vulnerabilities is evaluated, and appropriate measures are taken. A.8.29 (Security testing in development and acceptance) requires that security testing is defined and implemented within your development lifecycle. To meet these requirements, you must show that testing occurs, that the results are evaluated against your risk appetite, and that you have a defined process to remediate vulnerabilities discovered during the testing of software and infrastructure.",
+  "template": "As part of our commitment to the ISO 27001 framework, [Company Name] performs regular security testing as defined in our Statement of Applicability. We conduct independent penetration testing [frequency] to address A.8.8 and A.8.29. These tests are conducted by [third-party firm name], covering our [scope, e.g., web application and cloud infrastructure]. Results are evaluated by our security team, and identified vulnerabilities are recorded in our risk register. We prioritize remediation based on the severity of the findings and ensure that all identified technical vulnerabilities are addressed according to our internal security policies and defined timelines.",
+  "evidence": [
+   "Penetration testing policy and procedure document",
+   "Executive summary of the latest penetration test",
+   "Evidence of tester independence",
+   "Risk assessment records showing vulnerability evaluation",
+   "Remediation plan and tracking records"
+  ],
+  "mistakes": [
+   "Lacking a formal policy that governs the testing process",
+   "Failing to link testing results to the risk management process",
+   "Providing outdated reports that do not reflect current architecture"
+  ],
+  "faq": [
+   {
+    "q": "How do you select your penetration testing provider?",
+    "a": "We vet our testing providers based on their technical expertise, industry reputation, and ability to provide independent, evidence-based assessments. We ensure they have no conflict of interest with our development team to maintain the objectivity of the testing process."
+   },
+   {
+    "q": "Are your penetration tests part of your ISO 27001 certification?",
+    "a": "Yes, our penetration testing program is a core component of our ISMS. It supports our compliance with Annex A controls regarding technical vulnerability management and security testing, which are audited during our annual certification process."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act, 2023, customers are looking for evidence that you treat data security as a foundational requirement. As this law emphasizes the protection of personal data, reviewers want to know that you have implemented robust technical measures to prevent unauthorized access or breaches. While the Act does not explicitly mandate 'penetration testing' by name, it requires Data Fiduciaries and their processors to implement reasonable security safeguards. Reviewers use this question to gauge if you take a proactive, professional approach to identifying weaknesses that could lead to the compromise of personal data.",
+  "requirement": "The DPDP Act, 2023, Section 8(4) requires that you implement appropriate technical and organisational measures to observe the Act. Furthermore, Rule 6 of the DPDP Rules, 2025, mandates 'reasonable security safeguards,' which includes logging, monitoring, and regular review. Penetration testing is a highly effective way to demonstrate that you are proactively reviewing your environment to ensure your security safeguards remain reasonable and effective. By conducting these tests, you fulfill the spirit of the requirement to maintain ongoing monitoring and review of your systems, ensuring that personal data remains protected against evolving threats as required by the upcoming regulatory obligations.",
+  "template": "To ensure we maintain reasonable security safeguards as required by the DPDP Act, 2023, [Company Name] conducts regular penetration testing. We engage [third-party firm name] to assess our security posture [frequency]. This testing is a key component of our technical and organisational measures to protect personal data. We monitor our systems for vulnerabilities and maintain logs of these reviews. Any findings identified during testing are documented and remediated in accordance with our internal data security policies. We are committed to maintaining these standards as we prepare for the full implementation of the DPDP framework.",
+  "evidence": [
+   "Summary of penetration test methodology",
+   "Most recent penetration test executive summary",
+   "Records of security review and monitoring activities",
+   "Internal policy regarding data protection safeguards",
+   "Evidence of remediation of security findings"
+  ],
+  "mistakes": [
+   "Claiming full compliance with rules not yet in force",
+   "Failing to document how testing protects personal data",
+   "Not having a clear process for monitoring and logging"
+  ],
+  "faq": [
+   {
+    "q": "How does penetration testing relate to DPDP requirements?",
+    "a": "Penetration testing serves as a proactive measure to validate our 'reasonable security safeguards.' By identifying and fixing vulnerabilities, we ensure our technical controls remain effective at protecting personal data, which is a core expectation under the DPDP Act."
+   },
+   {
+    "q": "Are you prepared for the DPDP Rules?",
+    "a": "We are actively aligning our security practices with the requirements set out in the DPDP Act and Rules. Our current testing program is designed to support the ongoing monitoring and review obligations mandated for the protection of personal data."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "GDPR reviewers ask this to verify that you are fulfilling the 'security of processing' requirements. Because GDPR is risk-based, they want to see that you do not just 'set and forget' your security controls. They are looking for evidence that you periodically test the effectiveness of your technical and organisational measures to ensure they remain appropriate to the risk. A penetration test is a standard industry practice that provides this evidence, showing that you are actively monitoring the resilience of your systems and the integrity of the data you process as a data processor.",
+  "requirement": "GDPR Article 32 requires that you implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk. This includes a process for regularly testing, assessing, and evaluating the effectiveness of these measures. Penetration testing is the primary way to satisfy this requirement for 'regularly testing' the effectiveness of your security. You must be able to demonstrate that you have tested your systems, evaluated the results, and taken action to remediate any weaknesses that could compromise the confidentiality, integrity, or availability of the personal data you process on behalf of your customers.",
+  "template": "In compliance with our obligations under GDPR Article 32, [Company Name] performs regular security testing to ensure the effectiveness of our technical and organisational measures. We conduct independent penetration tests [frequency] through [third-party firm name]. These tests are designed to assess the resilience of our systems and the security of the personal data we process. All findings are categorized by risk level, and we maintain a formal remediation process to address identified vulnerabilities. We provide a summary of these assessments to our customers to demonstrate our ongoing commitment to the security of processing.",
+  "evidence": [
+   "Penetration test summary report",
+   "Documentation of testing frequency and scope",
+   "Evidence of independent third-party assessment",
+   "Remediation tracking log for identified vulnerabilities",
+   "Security policy referencing regular effectiveness testing"
+  ],
+  "mistakes": [
+   "Failing to document the link between testing and risk",
+   "Treating testing as a one-time event rather than an ongoing process",
+   "Inability to demonstrate remediation of identified risks"
+  ],
+  "faq": [
+   {
+    "q": "How often do you test your security measures?",
+    "a": "We perform penetration tests on a [frequency] basis. This frequency is determined by our internal risk assessment process, ensuring that our security measures remain effective and appropriate to the risks associated with the personal data we process."
+   },
+   {
+    "q": "Does this satisfy the GDPR requirement for testing?",
+    "a": "Yes, our penetration testing program is designed to fulfill the Article 32 requirement for regularly testing, assessing, and evaluating the effectiveness of technical and organisational measures to ensure the security of processing."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA reviewers ask this to ensure you are meeting your obligations to protect electronic Protected Health Information (ePHI). Since you act as a business associate, your customer needs to know that you are not a weak link in their security chain. They are looking for evidence that you periodically evaluate your security policies and procedures. Penetration testing is a highly effective way to fulfill these evaluation requirements, providing the necessary assurance that your technical controls are functioning as intended and that you are identifying potential risks to the confidentiality and integrity of the ePHI you handle.",
+  "requirement": "HIPAA 45 CFR 164.308(a)(8) requires that you perform periodic technical and nontechnical evaluations of your security policies and procedures. Additionally, 45 CFR 164.308(a)(1)(ii)(A) requires an accurate and thorough risk analysis of vulnerabilities to ePHI. Penetration testing is a critical tool for both. It provides the technical evaluation of your systems and feeds directly into your risk analysis process. By conducting these tests, you are demonstrating that you are actively identifying risks to ePHI and fulfilling your requirement to evaluate the effectiveness of your security measures, which is essential for maintaining compliance as a business associate.",
+  "template": "To meet our HIPAA obligations, [Company Name] conducts periodic technical evaluations of our systems, including [frequency] penetration testing performed by [third-party firm name]. This testing is a core component of our risk analysis process, as required by 45 CFR 164.308(a)(1)(ii)(A). We evaluate the results of these tests to identify potential vulnerabilities to ePHI and track the remediation of any findings in our [system name]. These evaluations allow us to maintain the security and integrity of our systems, ensuring we continue to meet our responsibilities as a business associate for our healthcare customers.",
+  "evidence": [
+   "Summary of penetration test results",
+   "Documentation of periodic security evaluations",
+   "Risk analysis report incorporating test findings",
+   "Evidence of independent testing",
+   "Remediation logs for identified vulnerabilities"
+  ],
+  "mistakes": [
+   "Not linking penetration test results to the risk analysis",
+   "Failing to conduct testing on a periodic basis",
+   "Neglecting to document the decision-making process for remediation"
+  ],
+  "faq": [
+   {
+    "q": "How does this testing support your HIPAA compliance?",
+    "a": "Our penetration testing program fulfills the requirement for periodic technical evaluations of our security procedures. The findings are integrated into our formal risk analysis, allowing us to proactively mitigate risks to the ePHI we handle."
+   },
+   {
+    "q": "Are these tests required by HIPAA?",
+    "a": "HIPAA requires periodic evaluations and risk analyses. We use penetration testing as our primary method to satisfy these requirements, ensuring that our technical security measures are effective and that we remain aware of any vulnerabilities to ePHI."
+   }
+  ]
+ }
+}

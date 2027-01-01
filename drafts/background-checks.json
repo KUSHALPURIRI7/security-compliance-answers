@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "Auditors and customers ask this to verify that your organization has established a 'Commitment to competence' as defined in CC1.4. They want to ensure you have a repeatable process for vetting individuals before granting them access to systems, data, or physical facilities. This control is fundamental to maintaining the integrity of your internal control environment. By performing background checks, you demonstrate that you have evaluated the risks associated with personnel and have taken proactive steps to mitigate the risk of unauthorized access, fraud, or internal threats, thereby supporting the overall security posture of your SaaS platform.",
+  "requirement": "Under the SOC 2 framework, specifically CC1.4, management must demonstrate a commitment to attract, develop, and retain competent individuals. While the criteria do not explicitly mandate a specific type of background check, auditors expect to see that your hiring practices are consistent with your risk assessment. You must show that you have a documented process for screening candidates that is applied consistently across roles with access to sensitive information. Evidence should include your background check policy, proof that screening is performed prior to the start of employment or contract engagement, and documentation showing that background checks are reviewed and approved by authorized personnel. The goal is to provide reasonable assurance that individuals are trustworthy and qualified for their assigned responsibilities.",
+  "template": "We maintain a background check policy as part of our commitment to competence. For all new hires and contractors, [Company name] conducts pre-employment screening through [Third-party provider]. This process typically includes [types of checks, e.g., criminal history, identity verification, and employment history]. These checks are completed prior to the individual gaining access to [Company name] production systems or customer data. We document the completion of these screenings within our [HR system name]. All background checks are handled in accordance with local labor laws and our internal privacy policies.",
+  "evidence": [
+   "Background check policy document",
+   "Redacted screening completion reports",
+   "Signed offer letter with background check contingency",
+   "Contractor onboarding checklist"
+  ],
+  "mistakes": [
+   "Failing to document the screening process",
+   "Performing checks after access has been granted",
+   "Inconsistent application of screening across roles"
+  ],
+  "faq": [
+   {
+    "q": "Do you perform background checks on all employees?",
+    "a": "Yes, we perform background checks on all employees and contractors as part of our standard onboarding process, ensuring that all personnel meet our internal security standards before accessing sensitive customer data."
+   },
+   {
+    "q": "How do you handle background check results?",
+    "a": "Results are reviewed by the People Operations team. If a check reveals information that poses a risk to the company or our customers, we evaluate the findings against our security policy to determine eligibility for the role."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "This question addresses the 'Screening' and 'Terms and conditions of employment' controls found in ISO/IEC 27001:2022 Annex A.6.1 and A.6.2. Auditors want to verify that you have identified the security requirements for your workforce and that those requirements are enforced before granting system access. It is about ensuring that personnel are vetted to a level appropriate to the business requirements, the classification of the information to be accessed, and the perceived risks. This is a critical component of your ISMS, demonstrating that you manage human-related security risks systematically.",
+  "requirement": "To align with ISO/IEC 27001:2022 A.6.1 and A.6.2, your organization must define and implement screening procedures that are proportional to the business requirements and the sensitivity of the information accessed. You should document your screening policy, which must be clearly communicated to employees and contractors. The process must be verified before the individual begins their duties. Evidence for an auditor includes the policy itself, records of completed screenings, and evidence that employment contracts include confidentiality and security obligations. You must ensure that your screening process is not just a one-time event but a consistent business practice that is regularly reviewed as part of your ISMS maintenance and internal audit cycles.",
+  "template": "In accordance with our ISMS, [Company name] performs background screening for all employees and contractors as required by ISO/IEC 27001:2022 A.6.1. Our screening process is tailored to the role's level of access and is completed prior to the commencement of work. All personnel are required to sign an agreement covering [confidentiality/security/data protection] as per A.6.2. We utilize [Third-party provider] to conduct these checks. Records of these screenings are maintained in our secure [HR system] and are subject to periodic internal review to ensure compliance with our established security procedures.",
+  "evidence": [
+   "Screening policy and procedure document",
+   "Template employment agreement with security clauses",
+   "Sample of redacted background check records",
+   "Documentation of screening criteria by role"
+  ],
+  "mistakes": [
+   "Having a policy but no records of enforcement",
+   "Neglecting to include contractors in the screening process",
+   "Failing to link screening intensity to role risk"
+  ],
+  "faq": [
+   {
+    "q": "Are your screening processes audited?",
+    "a": "Yes, our screening processes are reviewed during our annual ISO 27001 internal and external audits to ensure they remain effective and aligned with our security policy."
+   },
+   {
+    "q": "Do you update screening requirements?",
+    "a": "We review our screening requirements annually or when there are significant changes to our risk environment to ensure our controls remain appropriate for the information we handle."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act, 2023, organizations must demonstrate accountability for the data they process. While the Act does not explicitly mandate background checks, it emphasizes the importance of 'legitimate uses' and the protection of personal data. Customers ask this to ensure that your employees, who have access to personal data, have been vetted. This helps establish that you are taking appropriate organizational measures to prevent unauthorized disclosure or misuse of data, as envisioned by the broader principles of the Act regarding the protection of personal data and the obligations of data fiduciaries.",
+  "requirement": "The DPDP Act, 2023, Section 7, outlines certain legitimate uses for processing personal data, including purposes related to employment. To remain compliant, your organization should ensure that any background screening is conducted with transparency and necessity. You must document the purpose for which you collect and process personal data during the screening process. Although specific background check mandates are not explicitly detailed in the Act, your organization is expected to implement robust security measures to protect the personal data of your employees and the data they handle. Ensure that your screening practices are documented, that you have a clear legal basis for the processing involved, and that you maintain records of your compliance efforts.",
+  "template": "As a data fiduciary, [Company name] maintains high standards for personnel security. We perform background checks on employees and contractors to ensure the integrity of our workforce. These checks are conducted in alignment with the DPDP Act, 2023, Section 7, for legitimate employment purposes. We ensure that all personal data collected during the screening process is handled with appropriate security measures and is limited to what is necessary for the assessment. All personnel are bound by [confidentiality agreements] to protect the privacy of the data they encounter. We maintain these records in [system name] and conduct periodic reviews of our data processing activities.",
+  "evidence": [
+   "Privacy notice for employees",
+   "Internal data protection policy",
+   "Record of processing activities (ROPA)",
+   "Signed confidentiality agreements"
+  ],
+  "mistakes": [
+   "Collecting excessive data during the background check",
+   "Failing to inform employees about the processing of their data",
+   "Lacking a clear legal basis for the screening activities"
+  ],
+  "faq": [
+   {
+    "q": "How does the DPDP Act affect your background checks?",
+    "a": "We ensure that our screening process complies with the principles of the DPDP Act by limiting data collection to what is necessary and ensuring that the processing is for legitimate employment purposes."
+   },
+   {
+    "q": "Are your employees trained on data protection?",
+    "a": "Yes, all employees undergo regular data protection training to ensure they understand their obligations regarding the handling of personal data under the DPDP Act."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under GDPR Article 32, you are required to implement 'appropriate technical and organisational measures' to ensure a level of security appropriate to the risk. Customers ask about background checks to verify that you have implemented organizational measures to mitigate the risk of insider threats. By vetting personnel, you demonstrate that you have taken steps to ensure the ongoing confidentiality and integrity of the data you process on behalf of your customers, which is a key requirement for any data processor operating within the EU or handling the data of EU citizens.",
+  "requirement": "GDPR Article 32 requires processors to implement measures to ensure the security of processing. Background checks are considered an organizational measure to reduce the risk of human-related security incidents. You must document your decision to perform these checks as part of your risk assessment process. While the GDPR does not explicitly list 'background checks' as a mandatory control, it expects you to demonstrate how you manage risks to the confidentiality and integrity of personal data. You should maintain documentation that shows your policy, the scope of your screening, and that you have assessed the impact of these measures on the rights and freedoms of your employees.",
+  "template": "To meet our obligations under GDPR Article 32, [Company name] implements organizational measures to secure our processing environment, including the performance of background checks on all personnel with access to customer data. We perform these checks via [Third-party provider] before granting access. We limit the information collected to what is strictly necessary for the purpose of the security assessment. All employees are also required to sign a [confidentiality agreement]. These measures are reviewed [frequency] as part of our ongoing commitment to maintaining the integrity and confidentiality of the personal data we process.",
+  "evidence": [
+   "Security risk assessment documentation",
+   "Background check policy",
+   "Employee confidentiality agreements",
+   "Data protection impact assessment (DPIA)"
+  ],
+  "mistakes": [
+   "Performing background checks without a clear security justification",
+   "Ignoring the privacy rights of the employees being checked",
+   "Failing to document the organizational measure in the security policy"
+  ],
+  "faq": [
+   {
+    "q": "Are your background checks GDPR compliant?",
+    "a": "Yes, our background checks are designed to be proportional and necessary, ensuring we meet our security obligations while respecting the privacy rights of our employees."
+   },
+   {
+    "q": "Do you perform background checks on all staff?",
+    "a": "We perform background checks on all staff who have access to customer data to ensure that our organizational measures for security remain effective and consistent."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Under the HIPAA Security Rule, specifically 45 CFR 164.308(a)(3), you are required to implement 'Workforce security' measures. Customers ask this to verify that you have processes in place to ensure that only authorized and trustworthy personnel have access to Protected Health Information (PHI). This is a critical safeguard to prevent unauthorized access or disclosure. By performing background checks, you demonstrate that you have evaluated the risks to ePHI and implemented appropriate administrative safeguards to ensure that your workforce members are suitable for their roles.",
+  "requirement": "The HIPAA Security Rule, 45 CFR 164.308(a)(3), requires covered entities and business associates to implement policies and procedures to ensure that only authorized persons have access to ePHI. While the rule does not explicitly mandate a 'background check' as a specific technical control, it is an 'addressable' implementation specification. You must assess whether performing background checks is a reasonable and appropriate measure for your organization to protect ePHI. If you determine it is appropriate, you must implement it and document your decision. Your documentation should clearly link these screenings to your broader workforce security management and access control policies.",
+  "template": "As part of our commitment to the HIPAA Security Rule, [Company name] implements workforce security measures including background checks for all personnel who may have access to ePHI. We have determined this to be a necessary administrative safeguard under 45 CFR 164.308(a)(3). These checks are conducted prior to granting system access. All personnel are also trained on HIPAA requirements and sign a [confidentiality agreement] upon hire. We maintain documentation of our workforce security policies and review these practices [frequency] to ensure they remain effective at protecting the integrity and confidentiality of ePHI.",
+  "evidence": [
+   "Workforce security policy",
+   "Documentation of HIPAA addressable implementation decisions",
+   "Employee training records",
+   "Signed confidentiality and non-disclosure agreements"
+  ],
+  "mistakes": [
+   "Failing to document the decision to implement background checks",
+   "Treating background checks as a substitute for access controls",
+   "Not including HIPAA-specific training in the onboarding process"
+  ],
+  "faq": [
+   {
+    "q": "Are your background checks required by HIPAA?",
+    "a": "Background checks are an 'addressable' implementation specification under the HIPAA Security Rule. We have implemented them as part of our administrative safeguards to ensure the security of ePHI."
+   },
+   {
+    "q": "Do you screen contractors?",
+    "a": "Yes, we apply the same workforce security standards to all contractors who may have access to ePHI, ensuring they are vetted before they are granted access to our systems."
+   }
+  ]
+ }
+}

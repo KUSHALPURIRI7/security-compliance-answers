@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In the context of a SOC 2 examination, this question evaluates your logical access security architecture under CC6.1. Auditors and reviewers are assessing whether your system design effectively enforces centralized authentication to mitigate the risks of unauthorized access. They want to verify that you have implemented robust mechanisms to manage user identities consistently across your infrastructure. A strong answer demonstrates that your controls are suitably designed to prevent credential sprawl and ensure that access rights are revoked immediately upon termination. By supporting SSO, you provide evidence that you maintain a disciplined, auditable process for identity lifecycle management, which is essential for demonstrating operational effectiveness during your reporting period.",
+  "requirement": "Under SOC 2, organizations must demonstrate that logical access security architecture (CC6.1) is designed to restrict access to systems and data to authorized users only. While the criteria do not mandate specific technologies like SSO, auditors look for evidence that your access control implementation is consistent with your stated security objectives. You must show that your identity management process effectively enforces the principle of least privilege and that authentication mechanisms are configured to prevent unauthorized entry. If you utilize SSO, it serves as a primary control for managing user identity across your environment. Auditors will review the design and operating effectiveness of these controls to ensure they mitigate the risk of unauthorized access to your production environment.",
+  "template": "We implement identity and access management controls designed to restrict access to protected information assets. We support [SSO Protocol, e.g., SAML 2.0 or OIDC] for customer authentication, allowing [Company name] to integrate with your existing identity provider. This architecture supports centralized user lifecycle management, enabling consistent enforcement of access policies. Our access control procedures are reviewed [frequency] to ensure alignment with our internal security architecture requirements.",
+  "evidence": [
+   "SSO configuration settings",
+   "Access control policy",
+   "User provisioning/deprovisioning logs",
+   "Identity provider documentation",
+   "System architecture diagram"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for the chosen SSO configuration.",
+   "Inconsistent application of access controls across different environments.",
+   "Lack of evidence showing review of access rights."
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require the use of SSO?",
+    "a": "No, SOC 2 does not mandate specific technologies. It requires that you implement logical access security architecture that effectively restricts access. SSO is a common and recommended method to meet these objectives by ensuring centralized control."
+   },
+   {
+    "q": "What do auditors look for regarding SSO?",
+    "a": "Auditors look for evidence that your chosen authentication method, such as SSO, is correctly configured, consistently applied, and effectively prevents unauthorized access to protected information assets in line with your security architecture."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "This question addresses the requirements for identity management and secure authentication found in ISO/IEC 27001:2022 controls A.5.16 and A.8.5. From an ISMS perspective, the auditor is checking if you have established a systematic approach to user authentication that aligns with your organization’s risk appetite. They are looking to confirm that you have minimized the reliance on fragmented, insecure local credentials. A positive response shows that your information security management system integrates centralized identity verification, thereby enforcing password policies and multi-factor authentication uniformly. This demonstrates a mature commitment to technical security measures that protect the confidentiality and integrity of information assets through standardized, verified access control procedures.",
+  "requirement": "ISO/IEC 27001:2022 requires a structured approach to identity management (A.5.16) and secure authentication (A.8.5). You must define how identities are created, maintained, and revoked. Supporting SSO is a practical implementation of secure authentication, as it reduces the attack surface by centralizing credential management. Your Statement of Applicability should reflect that these controls are in place to address risks associated with unauthorized access. By providing SSO, you align with the requirement to implement authentication mechanisms that are appropriate for the sensitivity of the information processed. Auditors will verify that your identity management processes are documented, consistently executed, and support the overall security objectives of your information security management system.",
+  "template": "In accordance with our identity management policies, we provide support for [SSO Protocol] to facilitate secure authentication. This allows our customers to authenticate via their own identity provider, ensuring that access to [Company name] services is managed through centralized credentials. We maintain documented procedures for identity lifecycle management, including the provisioning and revocation of access, as required by our internal security standards and ISO/IEC 27001:2022 framework commitments.",
+  "evidence": [
+   "Identity management policy",
+   "SSO integration guide",
+   "Authentication configuration settings",
+   "User access review records",
+   "Statement of Applicability"
+  ],
+  "mistakes": [
+   "Claiming ISO compliance without a valid Statement of Applicability.",
+   "Ignoring the requirement to document revocation procedures.",
+   "Failing to align SSO settings with the secure authentication policy."
+  ],
+  "faq": [
+   {
+    "q": "Is SSO mandatory for ISO 27001?",
+    "a": "No, but it is a highly effective control for satisfying A.5.16 and A.8.5. It provides a robust mechanism for managing user identities and enforcing secure authentication across your information systems."
+   },
+   {
+    "q": "How should I document SSO for my audit?",
+    "a": "Document SSO as a technical control within your identity management process. Ensure your internal policies describe how SSO is configured and how it supports your broader secure authentication requirements."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act and the 2025 Rules, this inquiry focuses on your obligation to implement reasonable security safeguards to prevent personal data breaches. Privacy reviewers are assessing whether your identity management practices are sufficient to protect the digital personal data of Indian data principals. By asking about SSO, they are determining if you utilize industry-standard authentication to ensure only authorized personnel handle sensitive information. A robust answer demonstrates that your organization prioritizes data security by minimizing the risk of credential-based attacks, which is critical for fulfilling your statutory duty to protect personal data and maintaining compliance with the regulatory expectations set for data fiduciaries and processors.",
+  "requirement": "Under the DPDP Rules, 2025, Rule 6, organizations are obligated to implement reasonable security safeguards to protect personal data. This includes robust access control mechanisms. While the rules do not explicitly mandate SSO, implementing strong, centralized authentication is a primary method for fulfilling the requirement to prevent unauthorized access. You must ensure that your access control systems are designed to protect the integrity and confidentiality of personal data. As these obligations become enforceable, you should be prepared to demonstrate that your authentication protocols, such as SSO, form part of your overall security strategy to protect data against unauthorized processing or disclosure.",
+  "template": "We employ reasonable security safeguards to protect the personal data we process. We support [SSO Protocol] to ensure secure and authorized access to our platform. This integration enables our customers to enforce their internal identity management policies, which serves as a key component of our access control framework. These measures are designed to align with the security requirements outlined in the DPDP Rules, 2025, ensuring that access to personal data is restricted to authorized individuals only.",
+  "evidence": [
+   "Access control policy",
+   "Technical documentation of SSO implementation",
+   "Security safeguard assessment",
+   "Data protection impact assessment records",
+   "Internal audit logs"
+  ],
+  "mistakes": [
+   "Claiming full compliance with DPDP before it is fully enforceable.",
+   "Overlooking the need for logging and monitoring of access.",
+   "Failing to document how SSO supports data protection."
+  ],
+  "faq": [
+   {
+    "q": "Does the DPDP Act require SSO?",
+    "a": "The DPDP Rules, 2025, emphasize reasonable security safeguards, including access control. While SSO is not explicitly named, it is a recommended technical measure to meet the standard of reasonable security for protecting personal data."
+   },
+   {
+    "q": "How does SSO help with DPDP readiness?",
+    "a": "SSO assists by centralizing identity management, which helps in restricting unauthorized access to personal data, a core objective of the reasonable security safeguards requirement under the DPDP Rules."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "When evaluating your role as a data processor under GDPR Article 32, reviewers look for technical measures that ensure the ongoing confidentiality and security of processing. This question tests your ability to implement state-of-the-art access controls that protect data subjects' personal information from unauthorized disclosure. SSO is viewed as a vital control to ensure that access to systems containing personal data is strictly authenticated and easily managed. A good response demonstrates that your organization has implemented appropriate technical safeguards to maintain high levels of security, thereby assisting your controller clients in meeting their accountability obligations and reducing the risk of unauthorized access to personal data.",
+  "requirement": "GDPR Article 32 requires processors to implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk. This includes ensuring the ongoing confidentiality and integrity of processing systems. SSO is a widely recognized technical measure that supports these objectives by centralizing authentication and reducing the risk of compromised credentials. When answering, emphasize that your support for SSO is part of your broader strategy to ensure only authorized users access personal data. You must be able to demonstrate that these measures are effective and regularly tested, as part of your commitment to maintaining the security of the personal data you process on behalf of your customers.",
+  "template": "In compliance with GDPR Article 32, we implement technical and organisational measures to ensure the security of processing. We support [SSO Protocol] as a key authentication mechanism, allowing for secure and centralized access to our services. This measure helps ensure the confidentiality and integrity of the personal data we process by enabling our customers to manage access through their own identity infrastructure. Our security measures are subject to regular internal reviews to ensure their continued effectiveness in mitigating risks to data subjects.",
+  "evidence": [
+   "Data Processing Agreement (DPA)",
+   "Technical security whitepaper",
+   "SSO configuration documentation",
+   "Access control policy",
+   "Security testing reports"
+  ],
+  "mistakes": [
+   "Failing to link SSO to the risk-based approach of Article 32.",
+   "Treating SSO as a complete security solution rather than a component.",
+   "Lack of documentation regarding the effectiveness of authentication controls."
+  ],
+  "faq": [
+   {
+    "q": "Is SSO considered an 'appropriate measure' under GDPR?",
+    "a": "Yes, SSO is widely considered an industry-standard technical measure that helps maintain the confidentiality and integrity of processing, which are core requirements under Article 32."
+   },
+   {
+    "q": "Do I need to list SSO in my Data Processing Agreement?",
+    "a": "While you don't necessarily need to name specific protocols in the DPA, your security measures should be described accurately. SSO is a standard technical measure that supports your commitments to data security."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "For a business associate under HIPAA, this question relates directly to the technical safeguard of person or entity authentication required by 45 CFR 164.312(d). A covered entity’s compliance officer needs to ensure that you can verify the identity of any person seeking access to protected health information (PHI). By supporting SSO, you demonstrate that you have the necessary infrastructure to enforce secure, centralized login procedures that prevent unauthorized individuals from viewing sensitive health data. A comprehensive answer confirms that your authentication protocols are designed to protect the integrity of PHI, ensuring that your access controls satisfy the stringent security standards required for handling electronic protected health information.",
+  "requirement": "The HIPAA Security Rule, specifically 45 CFR 164.312(d), requires covered entities and business associates to implement procedures to verify that a person or entity seeking access to ePHI is the one claimed. SSO is a highly effective way to meet this 'addressable' requirement. By integrating with a customer's identity provider, you ensure that authentication is handled securely and consistently. You must document your decision to use SSO as the mechanism for person or entity authentication. This demonstrates that you have assessed the risks and implemented a reasonable and appropriate measure to ensure that only authorized individuals can access sensitive health information within your environment.",
+  "template": "We implement authentication procedures to verify the identity of users accessing ePHI, in accordance with 45 CFR 164.312(d). We support [SSO Protocol], which allows our customers to authenticate users through their own identity provider. This ensures that access to [Company name] is restricted to verified individuals. We have documented this approach as part of our HIPAA compliance program, determining that it is a reasonable and appropriate measure for securing ePHI within our system.",
+  "evidence": [
+   "HIPAA risk assessment documentation",
+   "SSO integration and configuration guide",
+   "Access control policy",
+   "Audit logs of user access",
+   "Business Associate Agreement (BAA)"
+  ],
+  "mistakes": [
+   "Failing to document the 'addressable' implementation decision.",
+   "Assuming SSO satisfies all HIPAA security requirements.",
+   "Not ensuring that SSO logs are maintained for audit purposes."
+  ],
+  "faq": [
+   {
+    "q": "Does HIPAA require SSO for authentication?",
+    "a": "The HIPAA Security Rule requires person or entity authentication (164.312(d)). SSO is a recommended and effective way to fulfill this requirement by ensuring that users are verified before accessing ePHI."
+   },
+   {
+    "q": "What is an 'addressable' requirement?",
+    "a": "An addressable requirement means you must assess if the control is reasonable and appropriate for your environment. If it is, you must implement it and document your decision-making process."
+   }
+  ]
+ }
+}

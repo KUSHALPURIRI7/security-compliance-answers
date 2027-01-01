@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do you encrypt data at rest: SOC 2 answer guide</title>
+<meta name="description" content="How to answer &quot;Do you encrypt data at rest?&quot; for SOC 2: what the question is really asking, what CC6.1 and CC6.7 require, a sample answer template and the evidence reviewers expect.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/soc2/encryption-at-rest/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Do you encrypt data at rest: SOC 2 answer guide">
+<meta property="og:description" content="How to answer &quot;Do you encrypt data at rest?&quot; for SOC 2: what the question is really asking, what CC6.1 and CC6.7 require, a sample answer template and the evidence reviewers expect.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/soc2/encryption-at-rest/">
+<meta property="og:site_name" content="Security &amp; Compliance Answer Library">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Do you encrypt data at rest: SOC 2 answer guide">
+<meta name="twitter:description" content="How to answer &quot;Do you encrypt data at rest?&quot; for SOC 2: what the question is really asking, what CC6.1 and CC6.7 require, a sample answer template and the evidence reviewers expect.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Do you encrypt data at rest: SOC 2 answer guide","description":"How to answer \"Do you encrypt data at rest?\" for SOC 2: what the question is really asking, what CC6.1 and CC6.7 require, a sample answer template and the evidence reviewers expect.","dateModified":"2027-01-01","inLanguage":"en","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/soc2/encryption-at-rest/","about":["SOC 2 (AICPA Trust Services Criteria)","Encryption"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is \"Do you encrypt data at rest?\" asking in a SOC 2 context?","acceptedAnswer":{"@type":"Answer","text":"Auditors and customer reviewers ask this to determine if the organization has implemented logical access controls to protect information assets from unauthorized disclosure. In a SOC 2 context, the focus is on whether the control environment is designed to prevent unauthorized access to data stored in production environments. Reviewers want to see that encryption is not just a checkbox, but an integrated part of the data lifecycle, ensuring that if physical media or storage volumes are compromised, the data remains unreadable without the proper decryption keys, thereby supporting the overall security posture and integrity of the system."}},{"@type":"Question","name":"What does SOC 2 require regarding: Do you encrypt data at rest?","acceptedAnswer":{"@type":"Answer","text":"Under the AICPA Trust Services Criteria, specifically CC6.1 and CC6.7, entities must demonstrate logical security architecture and protection of data. While SOC 2 does not mandate specific encryption algorithms, it requires that the organization identifies risks to data and implements controls to mitigate those risks. For data at rest, this means implementing technical controls that restrict access to data to authorized users and processes. The auditor evaluates whether the organization's encryption strategy is consistently applied across databases, backups, and object storage. The design must ensure that encryption keys are managed securely and that the architecture prevents unauthorized access, aligning with the broader objective of protecting information assets throughout their lifecycle."}},{"@type":"Question","name":"Is encryption at rest a mandatory control for SOC 2?","acceptedAnswer":{"@type":"Answer","text":"SOC 2 does not mandate specific technologies, but encryption is widely considered a standard control for meeting CC6.1 and CC6.7. If you do not use encryption, you must provide a strong alternative compensatory control to protect data against unauthorized access."}},{"@type":"Question","name":"How do you handle key rotation?","acceptedAnswer":{"@type":"Answer","text":"We utilize our cloud provider's managed key service, which performs automated key rotation on a [frequency] basis. This ensures that our encryption keys are refreshed regularly without manual intervention, maintaining the security of our stored data."}}]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/">Security &amp; Compliance <span>Answer Library</span></a>
+<nav aria-label="Frameworks">
+<a href="/security-compliance-answers/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/security-compliance-answers/">Home</a> › <a href="/security-compliance-answers/soc2/">SOC 2</a> › Encryption</nav>
+<p><span class="badge">SOC 2</span><span class="badge dom">Encryption</span></p>
+<h1>Do you encrypt data at rest? <span class="muted" style="font-weight:500">(SOC 2)</span></h1>
+<div class="card answer">
+<strong>Short answer:</strong> For SOC 2, this question is assessed mainly against <strong>CC6.1</strong> (Logical access security architecture) and <strong>CC6.7</strong> (Protection of data in transmission, movement, and removal). SOC 2 criteria describe outcomes, not specific technologies. A criterion can be met in different ways, and the auditor judges whether your controls meet it.
+</div>
+
+<h2>What this question is really asking</h2>
+<p>Auditors and customer reviewers ask this to determine if the organization has implemented logical access controls to protect information assets from unauthorized disclosure. In a SOC 2 context, the focus is on whether the control environment is designed to prevent unauthorized access to data stored in production environments. Reviewers want to see that encryption is not just a checkbox, but an integrated part of the data lifecycle, ensuring that if physical media or storage volumes are compromised, the data remains unreadable without the proper decryption keys, thereby supporting the overall security posture and integrity of the system.</p>
+
+<h2>What SOC 2 requires</h2>
+<p>Under the AICPA Trust Services Criteria, specifically CC6.1 and CC6.7, entities must demonstrate logical security architecture and protection of data. While SOC 2 does not mandate specific encryption algorithms, it requires that the organization identifies risks to data and implements controls to mitigate those risks. For data at rest, this means implementing technical controls that restrict access to data to authorized users and processes. The auditor evaluates whether the organization's encryption strategy is consistently applied across databases, backups, and object storage. The design must ensure that encryption keys are managed securely and that the architecture prevents unauthorized access, aligning with the broader objective of protecting information assets throughout their lifecycle.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Reference</th><th>Title</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td>CC6.1</td><td>Logical access security architecture</td><td>Logical access security software, infrastructure and architectures over protected information assets.</td></tr>
+<tr><td>CC6.7</td><td>Protection of data in transmission, movement, and removal</td><td>Restricting transmission, movement and removal of information to authorized users and processes, and protecting it during transmission.</td></tr>
+</tbody></table></div>
+<p class="sources">Primary source: <a href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" rel="noopener">AICPA Trust Services Criteria (2017, with revised points of focus 2022)</a>. Written for SaaS companies whose business customers ask for a SOC 2 report before signing.</p>
+
+<h2>Sample answer template</h2>
+<div class="template">
+<span class="tlabel">TEMPLATE: REPLACE EVERY [PLACEHOLDER]</span>
+<p>We protect data at rest using industry-standard encryption protocols. All <mark>[storage type]</mark> volumes and <mark>[database type]</mark> instances are encrypted using <mark>[encryption standard, e.g., AES-256]</mark>. We utilize <mark>[Key Management Service]</mark> to manage our encryption keys, ensuring strict separation of duties. Access to these keys is restricted to authorized personnel and automated service identities. We conduct periodic reviews of our encryption configuration to ensure all new data assets are automatically encrypted upon creation. Our internal policies mandate that all persistent storage media are encrypted by default, and we maintain audit logs for all key management operations.</p>
+</div>
+<p class="muted">This is a template, not a statement about any company. Keep only what is true for you, replace every placeholder with your real tools, roles and timeframes, and cite the policy that supports the answer.</p>
+
+<h2>Evidence reviewers may expect</h2>
+<ul class="check">
+<li>Encryption configuration screenshots for cloud storage</li>
+<li>Key management policy document</li>
+<li>System architecture diagram showing encryption at rest</li>
+<li>Configuration management audit logs</li>
+<li>Third-party cloud provider compliance documentation</li>
+<li>encryption configuration for databases, object storage, disks and backups</li>
+<li>key management settings (provider-managed or customer-managed keys)</li>
+</ul>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Claiming compliance with specific encryption standards that are not actually configured</li>
+<li>Failing to mention that encryption keys are managed via a centralized service</li>
+<li>Providing outdated documentation that does not reflect current architecture</li>
+</ul>
+
+<section class="cta">
+<h2>Answer this automatically from your own policies with CiteTrust</h2>
+<p>CiteTrust drafts security-questionnaire answers from your company's own policies, so each reply can point back to the policy text that supports it. Review every draft before you send it.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Try CiteTrust for "Do you encrypt data at rest"</a>
+</section>
+
+<h2>Frequently asked questions</h2>
+<details><summary>Is encryption at rest a mandatory control for SOC 2?</summary><p>SOC 2 does not mandate specific technologies, but encryption is widely considered a standard control for meeting CC6.1 and CC6.7. If you do not use encryption, you must provide a strong alternative compensatory control to protect data against unauthorized access.</p></details>
+<details><summary>How do you handle key rotation?</summary><p>We utilize our cloud provider's managed key service, which performs automated key rotation on a <mark>[frequency]</mark> basis. This ensures that our encryption keys are refreshed regularly without manual intervention, maintaining the security of our stored data.</p></details>
+
+<h2>Related questions</h2>
+<h3>Same question under other frameworks</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/iso27001/encryption-at-rest/">Do you encrypt data at rest?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/dpdp/encryption-at-rest/">Do you encrypt data at rest?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/gdpr/encryption-at-rest/">Do you encrypt data at rest?: GDPR</a></li>
+<li><a href="/security-compliance-answers/hipaa/encryption-at-rest/">Do you encrypt data at rest?: HIPAA</a></li>
+</ul>
+<h3>More SOC 2 questions about encryption</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/soc2/encryption-in-transit/">Do you encrypt data in transit?</a></li>
+<li><a href="/security-compliance-answers/soc2/">All SOC 2 questions</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p><strong>By Kushal Puri, founder of CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Free guides: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="disclaimer">Disclaimer: this library is general information for security and compliance teams, not legal advice. Framework requirements depend on your scope, contracts and circumstances. Check the official sources and consult a qualified professional before relying on any answer. Sample answers are templates with placeholders, not statements about any company.</p>
+</div>
+</footer>
+</body>
+</html>

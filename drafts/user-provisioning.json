@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "In a SOC 2 examination, the auditor evaluates whether your organization maintains effective controls to restrict system access to authorized users. This question probes your adherence to the Common Criteria, specifically CC6.2, which requires that user registration processes are documented, approved, and logically enforced. The auditor is looking for evidence that access is granted based on the principle of least privilege and that each account is tied to a unique identifier. A strong response demonstrates that you have a repeatable, formal process for onboarding, ensuring that access rights are verified by management before activation, thereby maintaining the integrity and availability of the system throughout the audit period.",
+  "requirement": "Under SOC 2, specifically CC6.2, the organization must demonstrate that user registration and authorization processes are clearly defined. The requirement focuses on ensuring that access is granted only after proper authorization and that the process is consistently applied to all new users. Auditors look for evidence that proves the identity of the user was verified and that the access granted aligns with the user's job function. This control ensures that the organization maintains oversight of its user base, preventing unauthorized access and ensuring that system credentials are only issued to individuals who have been formally vetted and approved by management.",
+  "template": "At [Company Name], new user provisioning follows our documented access control procedure. Access requests are initiated via [Ticketing System] and require approval from the user's manager. Once approved, the IT team provisions accounts through our [Identity Provider], assigning users to roles based on the principle of least privilege. We use standard role templates to ensure consistent access levels for new joiners. All provisioning actions are logged within the [Identity Provider] audit trail for periodic review.",
+  "evidence": [
+   "Signed onboarding access request tickets",
+   "Identity provider provisioning logs",
+   "Standard role-based access templates",
+   "Documented access control policy"
+  ],
+  "mistakes": [
+   "Failing to document manager approval",
+   "Granting access before formal onboarding",
+   "Using shared accounts for new users"
+  ],
+  "faq": [
+   {
+    "q": "Is manager approval required for every account?",
+    "a": "Yes, all access requests must be formally approved by the user's direct manager or the system owner to ensure authorization is documented in accordance with CC6.2."
+   },
+   {
+    "q": "How do you ensure access is appropriate?",
+    "a": "We utilize pre-defined role templates that map specific access rights to job functions, ensuring that users receive only the access necessary for their role."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "For an ISO/IEC 27001:2022 certification, the auditor seeks to verify that your Information Security Management System (ISMS) includes a rigorous identity management lifecycle. Under controls A.5.16 and A.5.18, the organization must demonstrate that access rights are provisioned systematically to prevent unauthorized exposure of information assets. The reviewer is assessing whether you have defined roles, responsibilities, and formal authorization workflows that prevent unauthorized or excessive access. A successful answer proves that your provisioning process is not merely ad-hoc but is integrated into your broader risk management framework, ensuring that only vetted personnel receive access commensurate with their job requirements and organizational security policies.",
+  "requirement": "ISO/IEC 27001:2022 requires a structured approach to identity management (A.5.16) and access rights (A.5.18). The organization must implement a formal process for granting and revoking access to information and information processing facilities. This requires that access rights are assigned based on the business requirements and the principle of least privilege. The process must ensure that identities are uniquely identified and that access is strictly controlled from the point of registration. By maintaining these controls, the organization ensures that access rights are managed throughout the user lifecycle, mitigating the risk of unauthorized or excessive access to sensitive information assets.",
+  "template": "We manage user provisioning through a formal identity management process aligned with our ISMS. Upon hiring, [Department] submits an access request via [System]. Following approval, administrators provision accounts using our [Identity Provider] according to defined role-based access templates. Per our access rights policy, we ensure each user is uniquely identified and granted access only to the systems required for their specific job function. All provisioning activities are recorded in our audit logs for management review.",
+  "evidence": [
+   "Identity management policy",
+   "Access rights assignment records",
+   "Provisioning workflow documentation",
+   "User access logs"
+  ],
+  "mistakes": [
+   "Granting blanket access to new users",
+   "Lack of documented access rights policy",
+   "Inconsistent provisioning across departments"
+  ],
+  "faq": [
+   {
+    "q": "How is the principle of least privilege enforced?",
+    "a": "We enforce this by utilizing role-based access templates that restrict a user's permissions to the minimum necessary for their documented job duties."
+   },
+   {
+    "q": "Are all provisioning actions tracked?",
+    "a": "Yes, all account creation and permission assignment actions are captured in our centralized identity provider logs to ensure full accountability."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act and the 2025 Rules, the focus shifts toward the 'reasonable security safeguards' required to protect personal data from unauthorized access. A privacy reviewer asks this to determine if your provisioning process acts as a gatekeeper for data integrity and confidentiality. They need to confirm that you have implemented technical and organizational measures to ensure that only authorized personnel can process personal data, thereby preventing leaks or misuse. A robust answer demonstrates that your provisioning workflow includes privacy-by-design principles, ensuring that access is strictly limited, audited, and aligned with the data fiduciary's obligations to protect the digital personal data of data principals.",
+  "requirement": "In preparation for the DPDP Rules, 2025, Rule 6, organizations must implement reasonable security safeguards regarding access control. This involves ensuring that only authorized personnel have access to systems containing personal data. While the rules emphasize technical and organizational measures, provisioning must include strict access controls to prevent unauthorized access to data. This includes logging, monitoring, and regular review of access rights. By establishing a robust provisioning process, the organization ensures that access to personal data is restricted to necessary personnel, thereby maintaining the integrity and confidentiality of personal data as required by the upcoming regulatory framework.",
+  "template": "Our user provisioning process is designed to support the security requirements of the DPDP Rules, 2025. We implement access control by requiring formal authorization for all new accounts. Access is granted through our [Identity Provider] using role-based templates. We maintain logs of all provisioning events to monitor access to systems. As part of our commitment to reasonable security safeguards, we perform regular reviews of user access to ensure that permissions remain appropriate for the user's current responsibilities and to protect the personal data we process.",
+  "evidence": [
+   "Access control procedure document",
+   "Account provisioning logs",
+   "User access review records",
+   "Role-based access configuration"
+  ],
+  "mistakes": [
+   "Lack of access logging",
+   "Granting permanent administrative access",
+   "Failure to review access permissions regularly"
+  ],
+  "faq": [
+   {
+    "q": "Does your provisioning process protect personal data?",
+    "a": "Yes, we implement strict access controls and monitor provisioning logs to ensure that only authorized users can access systems containing personal data."
+   },
+   {
+    "q": "How do you handle access reviews?",
+    "a": "We conduct periodic reviews of all user access rights to ensure that permissions remain aligned with current business needs and security requirements."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, customers acting as data controllers must ensure their processors maintain adequate security of processing as required by Article 32. This question is designed to confirm that you have implemented appropriate technical and organizational measures to prevent unauthorized access to personal data. The reviewer is looking for assurance that your user provisioning process is secure, auditable, and restricts access to data only to those employees who strictly require it to perform their duties. A good response demonstrates that you treat access control as a foundational element of data protection, ensuring that you can account for every individual with access to personal data at all times.",
+  "requirement": "Under GDPR Article 32, organizations must implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk of processing. Provisioning new user accounts is a critical organizational measure to ensure ongoing confidentiality and integrity of systems. The process must ensure that access is strictly controlled, documented, and aligned with the user's role to minimize the risk of unauthorized processing. By implementing structured provisioning, the organization demonstrates that it has taken proactive steps to secure the processing environment, ensuring that only authorized individuals can access personal data and that access is revoked when no longer required.",
+  "template": "We manage user provisioning to uphold the security of processing required by GDPR Article 32. New account creation follows a documented process requiring manager approval and alignment with the principle of least privilege. We use [Identity Provider] to manage access, assigning roles based on specific job requirements. All provisioning actions are logged, and we perform periodic reviews to ensure access remains appropriate. These measures help ensure the ongoing confidentiality and integrity of our systems and the personal data we process on behalf of our customers.",
+  "evidence": [
+   "Access security policy",
+   "Provisioning approval records",
+   "Access review logs",
+   "Role-based access matrix"
+  ],
+  "mistakes": [
+   "Granting excessive permissions",
+   "Missing approval audit trails",
+   "Lack of periodic access reviews"
+  ],
+  "faq": [
+   {
+    "q": "How does provisioning support GDPR compliance?",
+    "a": "It ensures that access to personal data is restricted to authorized personnel, supporting our obligation to maintain the confidentiality and integrity of processed data."
+   },
+   {
+    "q": "Are access rights audited?",
+    "a": "Yes, we conduct regular access reviews to verify that user permissions remain necessary and appropriate for their current role."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Within the context of HIPAA, this question addresses the workforce security and information access management requirements mandated by 45 CFR 164.308. A healthcare customer needs to ensure that you, as a business associate, have strict controls over who can access Protected Health Information (PHI). The compliance officer is evaluating your ability to prevent unauthorized individuals from viewing or modifying sensitive medical data. A strong answer demonstrates that your provisioning process includes formal authorization, identity verification, and the assignment of access levels based on specific, documented job functions, ensuring that you meet the technical safeguards necessary to protect the confidentiality and integrity of electronic PHI.",
+  "requirement": "Under the HIPAA Security Rule, specifically 45 CFR 164.308(a)(3) and 164.308(a)(4), covered entities and business associates must implement workforce security and information access management. This requires clear procedures for authorizing access to electronic protected health information (ePHI). The organization must ensure that only authorized workforce members have access to ePHI and that this access is based on the user's role and need to know. Provisioning processes must be documented and consistently applied, ensuring that access rights are granted, modified, and tracked. This ensures that the organization maintains the security and integrity of ePHI throughout the user lifecycle.",
+  "template": "Our provisioning process adheres to HIPAA Security Rule requirements for information access management. We maintain a formal process where access to systems containing ePHI is granted only after verification of the user's role and business need. We utilize [Identity Provider] to assign access based on standardized role templates. All provisioning activities are documented and logged. We perform regular reviews to ensure access rights remain consistent with the user's responsibilities, ensuring that only authorized workforce members access ePHI in accordance with our security policies.",
+  "evidence": [
+   "Workforce security policy",
+   "Access authorization records",
+   "Provisioning audit logs",
+   "Role-based access control documentation"
+  ],
+  "mistakes": [
+   "Granting access without verifying need",
+   "Failure to document authorization",
+   "Inconsistent access revocation"
+  ],
+  "faq": [
+   {
+    "q": "How is access to ePHI restricted?",
+    "a": "We restrict access to ePHI by assigning permissions based on specific job functions, ensuring that users only access the data necessary for their role."
+   },
+   {
+    "q": "How do you ensure HIPAA compliance in provisioning?",
+    "a": "We follow documented procedures for authorizing and tracking all account access, ensuring that every user is properly vetted and permissions are regularly reviewed."
+   }
+  ]
+ }
+}

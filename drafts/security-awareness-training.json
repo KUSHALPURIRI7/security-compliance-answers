@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In a SOC 2 examination, the auditor evaluates whether your organization maintains a commitment to competence by ensuring personnel possess the necessary knowledge to fulfill their responsibilities. This question assesses your internal controls regarding the Common Criteria, specifically whether you have established a consistent process to communicate security expectations to employees. A strong response demonstrates that security awareness is not merely an ad-hoc activity but a formal, documented control that is consistently executed. By validating that your team understands their security roles, you provide the auditor with evidence that your organization effectively mitigates human-centric risks, which is essential for achieving a clean SOC 2 report.",
+  "requirement": "Under the SOC 2 framework, specifically criteria CC1.4 (Commitment to competence) and CC2.2 (Internal communication), an organization must demonstrate that it identifies the skills required for personnel to perform their roles securely and provides the necessary training to maintain those skills. Furthermore, the organization must communicate its security objectives and individual responsibilities to all employees. Auditors look for evidence that training is not a one-time event but an ongoing process integrated into the employment lifecycle. This includes onboarding processes that set clear expectations and recurring training that keeps staff informed of evolving threats, ensuring that the control environment remains effective and that personnel are held accountable for their security-related responsibilities.",
+  "template": "[Company Name] mandates security awareness training for all employees upon onboarding and on a [frequency] basis thereafter. Our program, managed via [Tool Name], covers [list of topics]. We communicate security objectives through our internal [Policy Name] and regular [Communication Channel] updates. Completion is tracked and reviewed by management to ensure compliance with our commitment to competence and internal communication standards.",
+  "evidence": [
+   "New hire onboarding checklist",
+   "Training completion logs",
+   "Security policy acknowledgement records",
+   "Training material curriculum outline",
+   "Performance evaluation documentation"
+  ],
+  "mistakes": [
+   "Failing to document training for contractors",
+   "Missing completion records for specific roles",
+   "Lacking evidence of management oversight"
+  ],
+  "faq": [
+   {
+    "q": "How often is training conducted?",
+    "a": "We conduct comprehensive security awareness training during the onboarding process for all new hires. Additionally, all employees are required to complete refresher training on a [frequency] basis to ensure they remain current on security expectations and emerging threats."
+   },
+   {
+    "q": "How do you track training completion?",
+    "a": "We utilize [Tool Name] to assign, track, and report on training completion. This system provides automated notifications to employees and generates audit-ready reports that we review to ensure 100% compliance across the organization."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Under ISO/IEC 27001, this question probes the effectiveness of your Information Security Management System (ISMS) regarding the competence of your workforce. The auditor is looking for evidence that you have implemented structured awareness, education, and training programs to ensure all personnel are cognizant of the organization's information security policies and their specific duties. A successful answer demonstrates that training is a recurring, measurable process tailored to the threat landscape. By showing that security awareness is embedded into your operational culture, you prove that your organization is proactively managing the human element of security in alignment with international standards.",
+  "requirement": "ISO/IEC 27001:2022, specifically Annex A control 6.3, requires that information security awareness, education, and training be made available to all personnel. The organization must ensure that staff are aware of their information security responsibilities and the importance of their contribution to the effectiveness of the information security management system (ISMS). This control is intended to reduce the risk of human error and insider threats. The organization should establish a process to identify training needs, deliver content appropriate to the personnel's role, and maintain records of participation. This is a foundational control for maintaining a strong security culture and ensuring that security policies are understood and implemented by all members of the workforce.",
+  "template": "In accordance with our ISMS, [Company Name] provides information security awareness training to all personnel. Training is provided at onboarding and [frequency]. Content includes [Topics] and is designed to satisfy ISO/IEC 27001:2022 A.6.3 requirements. We maintain records of training completion for all staff, including contractors, and evaluate the effectiveness of our training program through [Method, e.g., phishing simulations or knowledge assessments].",
+  "evidence": [
+   "Security training policy document",
+   "Training curriculum and presentation slides",
+   "Signed training attendance logs",
+   "Results of security knowledge assessments",
+   "Records of phishing simulation campaigns"
+  ],
+  "mistakes": [
+   "Not including contractors in the training scope",
+   "Lacking evidence of training content updates",
+   "Failing to link training to the ISMS"
+  ],
+  "faq": [
+   {
+    "q": "Is training mandatory for all staff?",
+    "a": "Yes, security awareness training is a mandatory requirement for all employees and contractors at [Company Name]. Participation is tracked, and failure to complete training within the designated timeframe is escalated to management."
+   },
+   {
+    "q": "How is the training content kept relevant?",
+    "a": "We review our training materials [frequency] to incorporate updates based on our internal risk assessment, changes to the threat landscape, and lessons learned from internal audits or security incidents."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "This inquiry evaluates your compliance with the technical and organizational measures required by the DPDP Act, 2023. As a data fiduciary or processor, you are obligated to ensure that individuals handling personal data are well-versed in their legal responsibilities and the protection of data subjects. A robust answer demonstrates that your training program specifically covers the legal mandates of the Act, including individual rights and incident reporting obligations. Reviewers are looking to confirm that your organization has fostered a culture of data stewardship, which is critical for minimizing the risk of data breaches and ensuring accountability under the upcoming regulatory framework.",
+  "requirement": "Under the DPDP Act, 2023, Section 8(4), a Data Fiduciary is required to implement appropriate technical and organisational measures to ensure observance of the Act. While the Act does not explicitly mandate a specific 'training' curriculum, the requirement to implement organizational measures necessitates that employees handling personal data are adequately trained to understand their responsibilities under the law. As the DPDP Rules 2025 come into force, organizations must demonstrate that they have taken steps to prevent data breaches through informed and capable personnel. This involves establishing internal governance, training programs that address privacy principles, and ensuring that staff are equipped to handle data in compliance with the Act's requirements.",
+  "template": "[Company Name] implements organizational measures to protect personal data as required by the DPDP Act, 2023. We provide training to all employees on data protection principles, privacy obligations, and incident response procedures. This training is conducted [frequency] to ensure our staff maintains awareness of their duties as data handlers. We maintain documentation of these training initiatives as part of our broader technical and organizational compliance framework.",
+  "evidence": [
+   "Privacy training module syllabus",
+   "Employee privacy policy acknowledgement",
+   "Data protection training completion reports",
+   "Internal data handling guidelines",
+   "Records of privacy-focused workshops"
+  ],
+  "mistakes": [
+   "Treating privacy training as optional",
+   "Failing to include specific DPDP obligations",
+   "Lacking documentation of training efficacy"
+  ],
+  "faq": [
+   {
+    "q": "How do you prepare for DPDP compliance?",
+    "a": "We have established a privacy governance framework that includes regular training for all employees on the requirements of the DPDP Act, ensuring that data protection is embedded into our operational processes."
+   },
+   {
+    "q": "Does training cover data breach reporting?",
+    "a": "Yes, our training program includes specific modules on identifying and reporting potential data breaches to ensure we can fulfill our obligations under the DPDP Act and associated rules."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "When a customer asks this under GDPR, they are evaluating your role as a data processor and your ability to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. The reviewer wants to confirm that your staff is adequately trained to handle personal data securely, thereby protecting the rights and freedoms of data subjects. A strong response confirms that awareness training is a continuous process that addresses data protection principles, confidentiality, and breach response. This demonstrates to the controller that you are actively managing the human risk factor, which is vital for fulfilling your contractual data processing obligations.",
+  "requirement": "Under GDPR Article 32, controllers and processors must implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk. Training is a critical organizational measure to ensure that processing of personal data is secure and that staff understand their obligations regarding confidentiality, integrity, and availability. While the GDPR does not dictate a specific training frequency, it requires that the effectiveness of these measures be tested and monitored. Organizations must demonstrate that they have taken active steps to educate their workforce to prevent unauthorized access or accidental loss, thereby fulfilling their duty to maintain the security of processing activities as part of their compliance posture.",
+  "template": "To meet our security obligations under GDPR Article 32, [Company Name] conducts mandatory security and data protection training for all personnel. Our program covers [Topics] and is completed by employees at onboarding and [frequency]. We monitor the effectiveness of these measures through [Method] and maintain records of training completion to demonstrate our commitment to secure processing practices.",
+  "evidence": [
+   "Data protection training curriculum",
+   "Training attendance and completion records",
+   "Internal security and privacy policy documentation",
+   "Records of training effectiveness assessments",
+   "Incident response training materials"
+  ],
+  "mistakes": [
+   "Assuming technical controls replace training",
+   "Failing to update training after breaches",
+   "Inconsistent training for remote workers"
+  ],
+  "faq": [
+   {
+    "q": "How does training support GDPR compliance?",
+    "a": "Training is a core component of our organizational measures under GDPR Article 32. It ensures that our personnel are aware of the risks involved in data processing and follow established protocols to maintain data confidentiality."
+   },
+   {
+    "q": "Do you provide training on data subjects' rights?",
+    "a": "Yes, our privacy training includes specific guidance on recognizing and handling data subject requests to ensure we can respond promptly and accurately in accordance with GDPR requirements."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "For HIPAA compliance, this question addresses the mandatory administrative safeguard for security awareness and training. As a business associate, you must demonstrate that you have implemented a program to provide periodic security reminders, protection from malicious software, and log-in monitoring to all personnel who handle protected health information. The reviewer is verifying that your organization actively trains employees on the specific privacy and security policies required to protect sensitive health data. A comprehensive answer shows that you maintain documented evidence of training, proving that your staff understands the critical importance of safeguarding patient information against unauthorized access or disclosure.",
+  "requirement": "The HIPAA Security Rule, specifically 45 CFR 164.308(a)(5), mandates that a covered entity or business associate must implement a security awareness and training program for all workforce members. This includes periodic security updates, procedures for guarding against, detecting, and reporting malicious software, log-in monitoring, and password management. This is a required implementation specification. Organizations must document the training provided to ensure they can prove compliance during an audit. The program should be tailored to the specific roles of the workforce members and updated regularly to address new threats or changes in internal security policies, ensuring the continued protection of protected health information (PHI).",
+  "template": "[Company Name] maintains a formal security awareness and training program for all workforce members in compliance with 45 CFR 164.308(a)(5). We conduct training upon hire and provide updates [frequency]. Our curriculum includes training on [Topics, e.g., PHI handling, malicious software, and incident reporting]. We track completion for all employees and contractors to ensure full adherence to our HIPAA-aligned security policies.",
+  "evidence": [
+   "Security awareness training curriculum",
+   "Training completion logs for all staff",
+   "Documentation of security reminders",
+   "Malicious software awareness materials",
+   "Password management policy documentation"
+  ],
+  "mistakes": [
+   "Failing to include periodic security updates",
+   "Lacking documentation of training completion",
+   "Not tailoring training to PHI handling"
+  ],
+  "faq": [
+   {
+    "q": "Does your training cover PHI protection?",
+    "a": "Yes, our training program is specifically designed to address the requirements of the HIPAA Security Rule, including the secure handling, storage, and transmission of protected health information (PHI)."
+   },
+   {
+    "q": "How do you handle malicious software training?",
+    "a": "Our training includes specific procedures for employees to guard against, detect, and report malicious software, ensuring that our workforce is prepared to prevent and respond to threats that could compromise PHI."
+   }
+  ]
+ }
+}

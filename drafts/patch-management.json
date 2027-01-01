@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How do you ensure that vulnerabilities in your systems are identified and that patches are applied in accordance with authorized change management processes? Auditors want to understand the lifecycle of a patch, from the moment a vulnerability is detected to the final verification that the change was authorized and successfully implemented. This confirms that the organization maintains a secure configuration and minimizes risk to the system's availability and integrity. You must demonstrate that patches are not applied haphazardly but are part of a controlled, documented process that aligns with SOC 2 criteria for configuration management and change authorization.",
+  "requirement": "Under SOC 2 criteria, organizations must satisfy CC7.1 regarding configuration and vulnerability detection, and CC8.1 regarding authorized changes. CC7.1 requires the organization to monitor for new vulnerabilities and maintain a secure configuration, ensuring that the system is not exposed to known threats. CC8.1 mandates that all changes, including security patches, must be authorized, tested, and documented before deployment. This ensures that patches do not adversely impact the system's operational stability. The requirement is not to use a specific tool, but to provide evidence that a consistent, repeatable process exists for identifying vulnerabilities, assessing their risk, obtaining approval for the necessary changes, and verifying that the patches were applied correctly without introducing unauthorized system modifications.",
+  "template": "We manage security patches through a formal change management process. Upon identification of a vulnerability via [vulnerability scanner], we assess the risk and determine the appropriate patch. All changes are documented in [ticketing system]. Before production deployment, patches are tested in a [staging environment]. Once validated, changes are approved by [role] and deployed using [deployment tool]. We maintain logs of all changes to ensure compliance with our internal configuration management policies and to provide an audit trail for all system modifications.",
+  "evidence": [
+   "Documented patch management policy",
+   "Vulnerability scan reports",
+   "Change management tickets with approval timestamps",
+   "System configuration baseline documentation",
+   "Patch deployment logs"
+  ],
+  "mistakes": [
+   "Failing to document the approval of a patch",
+   "Performing patches without prior testing",
+   "Inability to provide a historical log of applied patches"
+  ],
+  "faq": [
+   {
+    "q": "Do you have a specific timeline for patching?",
+    "a": "Our policy dictates that we assess all vulnerabilities upon discovery. We prioritize patches based on the severity of the vulnerability and the risk to our systems, ensuring that critical vulnerabilities are addressed promptly within our established change management framework."
+   },
+   {
+    "q": "How do you prove a patch was authorized?",
+    "a": "Every patch deployment is linked to a ticket in our change management system. This ticket contains the description of the change, the results of the testing, and the formal approval from authorized personnel prior to the production rollout."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How does your organization manage technical vulnerabilities and the installation of software on operational systems? ISO 27001 auditors look for a systematic approach to identifying, evaluating, and mitigating vulnerabilities. This includes ensuring that software updates are managed in a way that maintains the security of the operational environment. You need to show that you have a defined process for handling technical vulnerabilities, including the timely application of security patches, and that software installation is controlled to prevent the introduction of malicious or unapproved code into your production infrastructure.",
+  "requirement": "ISO/IEC 27001:2022 A.8.8 requires the management of technical vulnerabilities, which involves identifying vulnerabilities in assets and taking appropriate measures to address them. This is closely linked to A.8.19, which governs the installation of software on operational systems. The organization is required to define the rules for software installation and ensure that only authorized, tested, and approved software is deployed. These controls are not just about the technical act of patching, but about having a governance framework that ensures vulnerabilities are tracked, risks are analyzed, and changes are managed to maintain the security and integrity of the information systems as defined in the Statement of Applicability.",
+  "template": "We manage technical vulnerabilities by monitoring [source of vulnerability alerts] and conducting regular scans. Identified vulnerabilities are evaluated for impact on our [infrastructure type]. We follow a structured process for software installation, ensuring that all patches are verified in our [testing environment]. Once tested, patches are deployed to production systems according to our change management procedures. We maintain an inventory of software and ensure that only authorized updates are applied to our operational systems, minimizing the risk of exploitation.",
+  "evidence": [
+   "Vulnerability management procedure",
+   "List of identified vulnerabilities and remediation status",
+   "Evidence of software installation approval",
+   "Configuration management database",
+   "Patch deployment schedule"
+  ],
+  "mistakes": [
+   "Lack of a formal vulnerability register",
+   "Applying patches without testing in a non-production environment",
+   "Failing to update the software inventory after patching"
+  ],
+  "faq": [
+   {
+    "q": "How do you ensure patches are safe?",
+    "a": "All patches are tested in a non-operational environment that mirrors our production setup. This allows us to verify that the patch does not negatively impact system functionality or security before it is approved for production deployment."
+   },
+   {
+    "q": "Are all software updates considered patches?",
+    "a": "We distinguish between security patches and feature updates. All updates, regardless of type, are subject to our software installation controls to ensure that our operational systems remain secure and stable."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "How do you implement reasonable security safeguards to protect personal data, specifically regarding system maintenance and patch management? Under the DPDP framework, organizations must demonstrate that they have implemented effective security measures to prevent data breaches. This includes ensuring that systems processing personal data are kept secure through timely updates and patches. You must be prepared to show how your technical maintenance practices contribute to the overall protection of personal data and how these practices are integrated into your broader security strategy to meet the requirements of the DPDP Rules, 2025.",
+  "requirement": "Rule 6 of the DPDP Rules, 2025, mandates that organizations implement reasonable security safeguards. While the rule does not explicitly detail a 'patch management' process, it requires the implementation of technical measures to protect personal data, including access control and monitoring. Patching is an indirect but essential part of maintaining these safeguards. To be ready, you must demonstrate that you have processes in place to monitor the security of your systems and that you take proactive steps to remediate vulnerabilities that could lead to unauthorized access or data loss. Documentation of these processes is critical for demonstrating compliance to the Data Protection Board of India.",
+  "template": "We implement reasonable security safeguards, including regular system patching, to protect personal data. We monitor our environment for vulnerabilities using [tool] and apply patches to mitigate risks to data integrity and confidentiality. Our process involves [steps for testing and deployment], ensuring that security updates are applied consistently to all systems processing personal data. We maintain logs of these activities as part of our commitment to maintaining a secure environment and protecting the personal data entrusted to us by our customers.",
+  "evidence": [
+   "Security safeguard policy",
+   "Vulnerability assessment reports",
+   "Patch management logs",
+   "Access control documentation",
+   "Documentation of security monitoring activities"
+  ],
+  "mistakes": [
+   "Treating patching as an optional IT task rather than a security safeguard",
+   "Lack of documentation for security-related system changes",
+   "Inadequate monitoring of systems that store personal data"
+  ],
+  "faq": [
+   {
+    "q": "How does patching relate to DPDP compliance?",
+    "a": "Patching is a fundamental component of the reasonable security safeguards required by the DPDP Rules. By keeping our systems updated, we reduce the risk of vulnerabilities being exploited to access or compromise personal data."
+   },
+   {
+    "q": "What evidence do you provide for security safeguards?",
+    "a": "We provide documentation of our security policies, logs of vulnerability scans, and records of patches applied to our systems to demonstrate our ongoing commitment to protecting personal data."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "What technical and organisational measures do you have in place to ensure the ongoing confidentiality, integrity, and availability of processing systems, specifically regarding the management of software vulnerabilities? GDPR requires that you implement measures appropriate to the risk to protect personal data. Patch management is a key technical measure to ensure the resilience of your systems. You must explain how your patching process helps you maintain a secure processing environment and how you test the effectiveness of these measures to prevent unauthorized access or system failure.",
+  "requirement": "GDPR Article 32 requires controllers and processors to implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk. This explicitly includes the ability to ensure the ongoing confidentiality, integrity, availability, and resilience of processing systems and services. Patch management is a primary control for maintaining this resilience. You must demonstrate that you have a process to identify vulnerabilities, assess the risk they pose to personal data, and apply patches in a timely manner. The effectiveness of these measures must be regularly tested, meaning your evidence should show not just that you patch, but that you verify the security state of your systems through testing.",
+  "template": "We maintain the security and resilience of our processing systems by adhering to a rigorous patch management policy. We monitor for security vulnerabilities and conduct regular [type of test] to ensure our systems remain secure. Patches are evaluated based on the risk they pose to the personal data we process and are deployed following [testing protocol]. This process is part of our broader technical and organisational measures designed to ensure the ongoing availability and integrity of our services, as required by our data protection commitments.",
+  "evidence": [
+   "Technical and organisational measures policy",
+   "Vulnerability assessment and penetration test reports",
+   "Patch deployment records",
+   "Business continuity and resilience plan",
+   "Documentation of security testing frequency"
+  ],
+  "mistakes": [
+   "Failing to link patching to risk assessment",
+   "No evidence of regular security testing",
+   "Inconsistent patching across different system components"
+  ],
+  "faq": [
+   {
+    "q": "How do you determine if a patch is necessary?",
+    "a": "We assess the risk to personal data associated with each vulnerability. If a vulnerability could impact the confidentiality, integrity, or availability of our processing systems, we prioritize the application of the relevant patch."
+   },
+   {
+    "q": "How is the effectiveness of your patching tested?",
+    "a": "We perform regular vulnerability scanning and periodic penetration testing to verify that our systems are patched correctly and that no known exploitable vulnerabilities remain in our production environment."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "What procedures do you have in place to guard against, detect, and report malicious software, including the management of security patches for systems containing Protected Health Information (PHI)? HIPAA requires covered entities and their business associates to implement measures to protect the integrity of electronic PHI. You must demonstrate that you have a strategy for managing software vulnerabilities and that this strategy is effective at protecting systems from threats like malware that could lead to a breach of PHI.",
+  "requirement": "Under 45 CFR 164.308(a)(5)(ii)(B), the HIPAA Security Rule includes an 'addressable' requirement to implement procedures for guarding against, detecting, and reporting malicious software. While this is addressable, it is widely considered a standard security practice. You must document your decision-making process regarding this control. If you determine it is reasonable and appropriate, you must implement procedures to manage vulnerabilities through patching and other means. Your evidence should reflect that you have assessed the risk to PHI and implemented a program that includes monitoring for malicious software and ensuring that systems are kept in a secure, patched state to prevent exploitation.",
+  "template": "We protect electronic PHI by implementing procedures to guard against malicious software. Our patch management program is a core component of this strategy. We monitor for vulnerabilities and apply security patches to our systems following [testing process]. We have documented our approach to managing malicious software as part of our HIPAA compliance program. All patches are reviewed for their impact on system security and are deployed to ensure our environment remains protected against known threats that could compromise the integrity or availability of PHI.",
+  "evidence": [
+   "Malicious software protection policy",
+   "Risk assessment documentation",
+   "Patch management procedure",
+   "Vulnerability scan results",
+   "Audit logs for system updates"
+  ],
+  "mistakes": [
+   "Not documenting the rationale for the chosen patching strategy",
+   "Failing to include PHI-handling systems in the patch scope",
+   "Lack of evidence regarding the detection of malicious software"
+  ],
+  "faq": [
+   {
+    "q": "Is patch management required by HIPAA?",
+    "a": "While not explicitly named 'patch management', the requirement to guard against malicious software necessitates a process for identifying and remediating vulnerabilities, which is effectively achieved through our patch management program."
+   },
+   {
+    "q": "How do you document your patching decisions?",
+    "a": "We maintain internal documentation that outlines our risk-based approach to security. This includes our decision to implement specific patching procedures as a reasonable and appropriate measure to protect the PHI we process."
+   }
+  ]
+ }
+}

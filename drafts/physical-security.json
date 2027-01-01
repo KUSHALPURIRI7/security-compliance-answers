@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "In a SOC 2 examination, the auditor evaluates whether your organization has established and maintained physical access controls to satisfy the Trust Services Criteria, specifically CC6.4. The reviewer is looking for evidence that you have implemented, documented, and consistently operated safeguards that restrict access to facilities housing sensitive data or systems. By asking this, they want to confirm that only authorized personnel can enter these areas, preventing unauthorized physical tampering or data theft. A strong answer demonstrates that your physical security controls are not just theoretical policies, but are actively monitored, tested, and effective in protecting the integrity and availability of the systems within the scope of the engagement.",
+  "requirement": "Under the SOC 2 framework, specifically CC6.4, the organization must implement physical access restrictions to prevent unauthorized access to facilities and protected information assets. This requirement is outcome-based, meaning the organization must demonstrate that it has designed and implemented controls that restrict entry to authorized personnel only. Auditors look for evidence that these controls are operating effectively over a defined period. This involves maintaining a perimeter, managing visitor access, and securing areas where sensitive systems reside. The goal is to ensure that only individuals with a legitimate business need can physically access the hardware and infrastructure that support the services provided to customers, thereby maintaining the confidentiality and integrity of information assets.",
+  "template": "We implement physical access controls in accordance with our internal security policies to meet CC6.4. Our office utilizes [access control method, e.g., key cards] to restrict entry to authorized employees only. Visitors are required to [visitor procedure, e.g., sign in at reception] and must be escorted by [employee role] at all times. All cloud infrastructure is hosted in data centers that provide SOC 2 Type 2 reports confirming their physical security posture. We conduct [frequency] reviews of access logs to ensure that permissions remain appropriate and that all physical access points are secured against unauthorized entry.",
+  "evidence": [
+   "Physical security policy",
+   "Visitor access logs",
+   "Access badge audit reports",
+   "Data center SOC 2 reports"
+  ],
+  "mistakes": [
+   "Failing to log visitors",
+   "Keeping doors propped open",
+   "Granting permanent access to contractors"
+  ],
+  "faq": [
+   {
+    "q": "How do you verify physical access for remote employees?",
+    "a": "Physical access controls apply to our office locations and data centers. Remote employees do not have physical access to our production server environments, as these are managed by third-party cloud providers with restricted physical entry."
+   },
+   {
+    "q": "Are physical security controls tested?",
+    "a": "Yes, we perform internal assessments to ensure our access control systems are functioning correctly and that our visitor management procedures are followed consistently by all staff members."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Under ISO/IEC 27001:2022, this question addresses the fundamental requirement to establish physical security perimeters and manage entry points as part of your Information Security Management System. An auditor wants to verify that you have identified critical areas and applied appropriate physical barriers and monitoring protocols to mitigate risks of unauthorized access or environmental threats. The goal is to ensure that your physical security measures are proportionate to the risks identified in your risk assessment. A comprehensive response shows that you have integrated physical security into your broader management system, ensuring that entry, exit, and activity within sensitive zones are strictly controlled, monitored, and regularly reviewed for continuous improvement.",
+  "requirement": "ISO/IEC 27001:2022 requires a structured approach to physical security through Annex A controls. Specifically, A.7.1 necessitates the establishment of physical security perimeters to prevent unauthorized access. A.7.2 mandates controls for physical entry, ensuring that only authorized personnel can enter designated areas. Finally, A.7.4 requires physical security monitoring, which involves the ongoing observation of physical areas to detect and respond to security incidents. These controls must be documented in the Statement of Applicability and implemented as part of the Information Security Management System. The framework emphasizes a risk-based approach, requiring that the strength of physical protections is commensurate with the value of the assets being protected within the perimeter.",
+  "template": "We protect our facilities in alignment with ISO/IEC 27001:2022 controls A.7.1, A.7.2, and A.7.4. Our office is secured by [perimeter control, e.g., electronic locks], and all entry points are monitored via [monitoring tool, e.g., CCTV]. We maintain a physical security perimeter that separates public and restricted zones. Access is granted based on the principle of least privilege. All production data is hosted in Tier-3+ data centers that provide independent validation of their physical security perimeter and monitoring capabilities. We perform [frequency] internal audits to confirm that our physical security controls remain effective and conform to our ISMS requirements.",
+  "evidence": [
+   "Physical security perimeter diagram",
+   "Access control system logs",
+   "CCTV maintenance records",
+   "Data center physical security certification"
+  ],
+  "mistakes": [
+   "Lack of documented perimeter",
+   "Unmonitored entry points",
+   "Outdated visitor access records"
+  ],
+  "faq": [
+   {
+    "q": "Does ISO 27001 require biometric entry?",
+    "a": "No, the standard does not mandate specific technology. It requires that physical entry controls are effective based on your risk assessment. We utilize [chosen method] to meet this requirement."
+   },
+   {
+    "q": "How is physical security monitoring handled?",
+    "a": "We monitor entry points through a combination of physical surveillance and digital access logs, which are reviewed periodically to ensure adherence to our security policies."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "The DPDP Act, 2023, mandates that data fiduciaries and processors implement reasonable security safeguards to protect personal data from unauthorized access or processing. When a customer asks about physical security, they are assessing your compliance with Section 8(5) to ensure that your physical infrastructure does not become a point of failure for data protection. They want to verify that you have implemented adequate physical barriers, visitor management, and surveillance to prevent unauthorized physical interaction with personal data storage. A robust answer demonstrates that your physical security strategy is a core component of your overarching data protection obligations, ensuring that sensitive information remains secure throughout its lifecycle.",
+  "requirement": "Under Section 8(5) of the DPDP Act, 2023, a Data Fiduciary is obligated to implement reasonable security safeguards to prevent personal data breaches. While the Act does not prescribe specific physical security technologies, it requires that the organization takes measures to protect personal data in its possession or control. This includes securing the physical environment where data is processed. As the Act and its associated Rules come into effect, organizations must demonstrate that their physical access controls are reasonable and effective in mitigating risks to personal data integrity and confidentiality. This involves managing who can physically interact with systems that store or process personal data.",
+  "template": "To ensure reasonable security safeguards as required by Section 8(5) of the DPDP Act, 2023, we maintain strict physical access controls. Our office space is protected by [access control method], ensuring that only authorized personnel can access areas where systems processing personal data are located. We maintain [visitor logs] and restrict physical entry to sensitive zones. For data stored in cloud environments, we rely on the physical security safeguards provided by our cloud service providers, which are verified through their compliance reports. We are committed to maintaining these safeguards to prevent unauthorized access or disclosure of personal data.",
+  "evidence": [
+   "Physical security policy document",
+   "Visitor register",
+   "Data center compliance documentation",
+   "Internal security training records"
+  ],
+  "mistakes": [
+   "Ignoring physical security in risk assessments",
+   "Lack of access logs",
+   "Allowing unauthorized office entry"
+  ],
+  "faq": [
+   {
+    "q": "How does DPDP affect physical security?",
+    "a": "The DPDP Act requires reasonable security safeguards to prevent data breaches. Physical access control is a foundational component of these safeguards, ensuring that only authorized staff handle systems containing personal data."
+   },
+   {
+    "q": "Are you fully compliant with the DPDP Act?",
+    "a": "We have implemented security safeguards in preparation for the Act's requirements and continue to monitor the evolving regulatory landscape to ensure our physical and digital security measures remain aligned."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, specifically Article 32, you are required to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk of processing personal data. A customer acting as a controller must ensure their processors maintain physical security to prevent unauthorized access to data centers or office spaces where personal data is handled. The reviewer is looking for assurance that you have mitigated physical risks that could lead to accidental or unlawful destruction, loss, or unauthorized disclosure. A high-quality response demonstrates that you treat physical security as a critical layer of your data protection strategy, directly supporting your compliance with the regulation.",
+  "requirement": "Article 32 of the GDPR requires data processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This includes protecting the physical environment where personal data is processed. Organizations must demonstrate that they have evaluated the risks to data and established physical safeguards to prevent unauthorized access, loss, or destruction. These measures must be regularly tested for effectiveness. The requirement is flexible and risk-based, meaning the physical security controls should be proportionate to the sensitivity of the data and the potential impact of a physical security breach on the rights and freedoms of data subjects.",
+  "template": "In accordance with GDPR Article 32, we implement appropriate technical and organizational measures to protect personal data. Physical access to our office is restricted via [access control method] to ensure that only authorized personnel have access to systems processing personal data. We maintain [visitor management process] to monitor and control physical entry. Our cloud-hosted data is protected by providers who maintain rigorous physical security standards. We regularly review and test the effectiveness of our physical security measures to ensure they remain appropriate to the identified risks to personal data confidentiality and integrity.",
+  "evidence": [
+   "Physical security policy",
+   "Risk assessment report",
+   "Visitor access log",
+   "Data center physical security attestation"
+  ],
+  "mistakes": [
+   "Inadequate risk assessment",
+   "Lack of testing for controls",
+   "Failure to restrict server room access"
+  ],
+  "faq": [
+   {
+    "q": "What constitutes 'appropriate' physical security?",
+    "a": "Under GDPR, security is risk-based. We assess the sensitivity of the data we process and implement physical controls, such as access badges and monitoring, that are proportionate to those risks."
+   },
+   {
+    "q": "Do you need to document physical security?",
+    "a": "Yes, documenting our technical and organizational measures is essential to demonstrate accountability and compliance with the requirements of Article 32 during audits or data protection impact assessments."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "For HIPAA compliance, this question focuses on the physical safeguards mandated by 45 CFR 164.310, which requires covered entities and business associates to limit physical access to electronic information systems. A healthcare customer needs to know that you have implemented facility access controls and workstation security to protect Protected Health Information (PHI) from unauthorized viewing or physical theft. They are checking for mechanisms like badge access, visitor logs, and secure workstation configurations that prevent unauthorized individuals from accessing sensitive patient records. A strong answer proves that you have documented procedures to restrict physical access, thereby maintaining the confidentiality and integrity of PHI as required by federal law.",
+  "requirement": "To comply with the HIPAA Security Rule, you must implement facility access controls and workstation security as outlined in 45 CFR 164.310(a)(1) and 45 CFR 164.310(c). Facility access controls require you to establish procedures that limit physical access to electronic information systems and the facilities housing them. Workstation security requires you to apply physical safeguards that restrict workstation access to authorized users only. Note that many HIPAA Security Rule implementation specifications are classified as 'addressable.' This means you are required to assess whether these measures are reasonable and appropriate for your specific environment, implement them if they are, and maintain documentation of your decisions. You should verify the current text of the rule to ensure your physical security controls remain compliant with all regulatory requirements.",
+  "template": "We implement facility access controls and workstation security as required by 45 CFR 164.310(a)(1) and 164.310(c). We use [access control method] to limit physical entry to facilities housing ePHI. Workstations are secured with [workstation security measure, e.g., privacy screens, auto-lock policies] to prevent unauthorized access. All cloud-based ePHI is managed by providers who maintain strict physical security standards, which we review periodically. We have documented these measures to ensure they are reasonable and appropriate for our business associate activities, and we perform [frequency] reviews to confirm that these safeguards remain effective in protecting ePHI.",
+  "evidence": [
+   "Physical security policy",
+   "Workstation security procedure",
+   "Visitor log",
+   "Data center physical security report"
+  ],
+  "mistakes": [
+   "Leaving workstations unattended",
+   "Missing documentation for addressable controls",
+   "Inadequate visitor management"
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean for physical security?",
+    "a": "It means we must evaluate if the HIPAA physical security standards are reasonable for our environment. If we determine they are, we implement them; if not, we document why and implement an alternative."
+   },
+   {
+    "q": "How do you secure workstations?",
+    "a": "We secure workstations through physical placement in restricted areas, the use of privacy filters, and mandatory screen-lock policies that activate after inactivity to prevent unauthorized access to ePHI."
+   }
+  ]
+ }
+}

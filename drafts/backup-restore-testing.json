@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "Auditors and customers ask this to verify that the organization can reliably restore data and system functionality in the event of a failure or security incident. This question assesses whether the backup process is not just a passive storage mechanism but an active, proven recovery capability. By requiring proof of testing, reviewers seek assurance that recovery procedures are documented, understood by staff, and technically functional. This confirms that the organization meets the Availability criteria by demonstrating that it can reconstruct data and resume operations within defined timeframes, thereby minimizing the impact of potential data loss or service outages on the customer’s business operations.",
+  "requirement": "Under the SOC 2 Trust Services Criteria, this control aligns with A1.2 (Backup and recovery) and A1.3 (Recovery testing). While SOC 2 does not mandate a specific frequency for testing, auditors expect the organization to define and follow a formal policy for backup and recovery. The organization must demonstrate that recovery procedures are tested periodically to ensure they remain current and effective. This involves documenting the results of these tests, identifying any technical or procedural gaps, and implementing corrective actions to address identified deficiencies. The objective is to provide reasonable assurance that the organization can maintain the availability of services and data as committed in its service level agreements throughout the examination period.",
+  "template": "We perform regular restoration tests to ensure the integrity and availability of our data. Our [Frequency] testing schedule involves restoring data from [Backup Type] to a [Staging/Isolated Environment]. These procedures are documented in our [Policy Name], which is reviewed [Frequency] by [Role]. Results of these tests are documented in our [Evidence Repository], and any discrepancies are addressed through our formal [Incident/Change Management] process. We maintain detailed logs of restore timestamps, success status, and verification steps performed by our [Engineering/Operations] team.",
+  "evidence": [
+   "Last three backup restoration test reports",
+   "Documented backup and recovery policy",
+   "Evidence of corrective actions for past test failures",
+   "Scheduled calendar entries for upcoming tests"
+  ],
+  "mistakes": [
+   "Providing logs showing only that backups completed, not that they were restored.",
+   "Failing to document the results or remediation steps of failed tests.",
+   "Lack of alignment between the documented recovery procedure and the actual technical steps taken."
+  ],
+  "faq": [
+   {
+    "q": "How often do you test your backups?",
+    "a": "We conduct restoration tests on a [Frequency] basis. This frequency is determined by our internal risk assessment to ensure that our recovery capabilities remain aligned with our service availability commitments and data retention policies."
+   },
+   {
+    "q": "What happens if a restoration test fails?",
+    "a": "If a test fails, it is logged as a remediation item. Our engineering team investigates the root cause, updates the recovery procedure or infrastructure as necessary, and performs a re-test to verify the fix."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "This question addresses the organization's ability to maintain business continuity and ensure information availability. It serves as a validation that the organization has operationalized its backup strategy as required by its Statement of Applicability. Reviewers ask this to confirm that the organization does not rely solely on automated backup scripts but actively verifies that the data is usable. By testing restoration, the organization proves it can meet the recovery time and point objectives necessary to support the broader ISMS, ensuring that information assets remain protected against loss, corruption, or unavailability during unforeseen technical disruptions.",
+  "requirement": "In the context of ISO/IEC 27001:2022, this control is governed by A.8.13 (Information backup) and A.5.30 (ICT readiness for business continuity). Annex A.8.13 requires that backup information is tested regularly to ensure it meets the organization's requirements for availability and integrity. Annex A.5.30 emphasizes that information and communication technology should be ready to support business continuity, which includes the capability to restore systems. The organization must ensure that its recovery procedures are integrated into its business continuity management. Auditors will look for evidence that these tests are performed according to a defined schedule and that the organization maintains records of the outcomes to demonstrate ongoing compliance with the ISMS.",
+  "template": "Our backup restoration strategy is defined in our [Policy Name] and aligns with our business continuity requirements. We conduct restoration testing on a [Frequency] basis to verify that data remains restorable and accurate. These tests are performed by [Team Name] using [Tool/Procedure]. We document all test results, including [Metrics/Success Criteria], in our [System Name]. Any issues encountered during these tests are tracked and resolved in accordance with our [Non-conformity/Corrective Action] procedure to ensure continuous improvement of our recovery processes.",
+  "evidence": [
+   "Records of restoration tests including dates",
+   "Business continuity and backup policy documents",
+   "Evidence of management review of test results",
+   "Corrective action logs for identified restoration issues"
+  ],
+  "mistakes": [
+   "Confusing backup completion status with successful restoration of data.",
+   "Lacking a defined policy that mandates restoration testing.",
+   "Failing to link restoration tests to broader business continuity objectives."
+  ],
+  "faq": [
+   {
+    "q": "Does your restoration testing cover all production data?",
+    "a": "Yes, our testing methodology includes a representative sample of production data to ensure that our recovery procedures are effective across all critical data stores and storage tiers."
+   },
+   {
+    "q": "Are test results reviewed by management?",
+    "a": "Yes, the results of restoration tests are included in our periodic management review meetings, ensuring that leadership is aware of our recovery readiness and any necessary resource allocations."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP framework, this question relates to the obligation to implement reasonable security safeguards to protect personal data. Reviewers ask this to ensure that in the event of a technical failure or cyberattack, the organization can recover the personal data it processes on behalf of others. This is critical for maintaining the availability of personal data and preventing unauthorized loss. By testing restoration, the organization demonstrates that it has the technical capacity to maintain data integrity and availability, which is a fundamental component of the 'reasonable security safeguards' required to protect the rights of data principals.",
+  "requirement": "The DPDP Rules, 2025, specifically Rule 6 (Reasonable security safeguards), mandates that organizations implement appropriate measures, including backups and continuity, to protect personal data. While the rules do not explicitly detail the frequency or method of restoration testing, it is an expected component of maintaining 'reasonable security safeguards'. Organizations must ensure that their backup systems are robust and that they can verify the integrity of the data through restoration. As this framework focuses on the protection of personal data, the organization must be able to prove that its recovery processes do not compromise data privacy and that they are ready to meet the requirements by the 2027 enforcement date.",
+  "template": "In accordance with our commitment to data security and privacy, we maintain robust backup and recovery procedures. We perform [Frequency] restoration tests to verify the availability and integrity of personal data within our systems. These tests are conducted following our [Internal Procedure], which ensures that backup integrity is maintained without exposing personal data. We document the results of these tests and maintain records of [Verification Steps]. Any issues discovered during testing are remediated through our [Issue Management Process] to ensure we continue to meet our obligations for protecting personal data and maintaining service continuity.",
+  "evidence": [
+   "Documented backup and restoration procedures",
+   "Logs of recent restoration test activities",
+   "Internal audit report confirming backup integrity",
+   "Records of remedial actions taken post-test"
+  ],
+  "mistakes": [
+   "Assuming that automated backup alerts are sufficient evidence of restoration capability.",
+   "Failing to document the specific procedures used to protect privacy during a restore test.",
+   "Not having a clear schedule for testing restoration as part of security safeguards."
+  ],
+  "faq": [
+   {
+    "q": "How does your restoration process protect personal data?",
+    "a": "Our restoration tests are conducted in secure, isolated environments. We ensure that access to the restored data is strictly limited to authorized personnel and that all data remains encrypted as per our security standards."
+   },
+   {
+    "q": "Is your backup strategy compliant with the DPDP Act?",
+    "a": "We are actively aligning our security safeguards, including our backup and recovery processes, with the requirements of the DPDP Rules, 2025, to ensure full readiness by the statutory enforcement date."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, this question is centered on the requirement to ensure the ongoing availability and resilience of processing systems. Customers, acting as controllers, need to verify that their processors have the technical capability to restore access to personal data in a timely manner following a physical or technical incident. Testing restoration is the primary method for demonstrating that the organization's 'appropriate technical and organisational measures' are actually effective. If a processor cannot prove they can restore data, they are failing to mitigate the risk of permanent data loss, which is a significant concern for any organization subject to GDPR compliance.",
+  "requirement": "GDPR Article 32 explicitly requires the ability to restore the availability and access to personal data in a timely manner in the event of a physical or technical incident. Furthermore, it mandates 'regularly testing, assessing and evaluating the effectiveness' of these measures. Therefore, restoration testing is not optional; it is a direct requirement to validate the effectiveness of the organization's resilience strategy. The organization must maintain documentation showing that these tests occur and that the results confirm the ability to recover data. This documentation is essential during audits or when responding to inquiries from data controllers regarding the processor's ability to maintain data availability.",
+  "template": "We implement measures to ensure the ongoing availability and resilience of our processing systems as required by Article 32. Our [Frequency] restoration tests are designed to validate our ability to recover personal data promptly. These tests are conducted using [Methodology] and are recorded in our [Internal Documentation]. We assess the effectiveness of these measures by measuring [Recovery Time/Success Rate]. Results are reviewed by our [Security/Compliance Team] to identify and address any gaps. We are prepared to provide evidence of these testing activities to our customers to demonstrate our commitment to data availability and security.",
+  "evidence": [
+   "Test reports demonstrating recovery of personal data",
+   "Policy detailing the frequency of effectiveness testing",
+   "Records of adjustments made based on test results",
+   "Documentation of recovery time objectives"
+  ],
+  "mistakes": [
+   "Defining restoration tests too infrequently to be considered 'regular'.",
+   "Failing to link restoration testing to the specific risk of data unavailability.",
+   "Not having a formal process to evaluate the effectiveness of the restoration."
+  ],
+  "faq": [
+   {
+    "q": "How do you define 'timely' restoration?",
+    "a": "We define 'timely' based on our Recovery Time Objectives (RTO), which are established for each critical system. Our restoration tests are used to verify that we can meet these objectives consistently."
+   },
+   {
+    "q": "Are your restoration tests mandatory under our DPA?",
+    "a": "Yes, our Data Processing Agreement requires us to maintain appropriate technical measures, which includes the regular testing of our ability to restore data as mandated by GDPR Article 32."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "For HIPAA-regulated entities, this question pertains to the contingency planning requirements of the Security Rule. Business associates must ensure that they can protect electronic protected health information (ePHI) even when systems fail. Reviewers ask this to confirm that the organization has a reliable mechanism to restore ePHI, which is essential for patient care and regulatory compliance. If a business associate cannot restore data, they jeopardize the covered entity's ability to provide services. Testing restoration provides the necessary assurance that the organization's contingency plan is not just a document, but a functional, validated process that protects the availability of ePHI.",
+  "requirement": "Under 45 CFR 164.308(a)(7)(ii)(D), the HIPAA Security Rule includes an addressable implementation specification for 'Testing and revision procedures'. This requires periodic testing and revision of contingency plans, which includes the backup and restoration of ePHI. Because this is an 'addressable' requirement, the organization must assess whether it is reasonable and appropriate to implement. Given the criticality of ePHI, it is standard industry practice to implement this. The organization must document its decision to test and maintain the resulting test records to show that the contingency plan is effective and that the organization is prepared for potential system failures.",
+  "template": "We maintain a contingency plan that includes [Frequency] testing of our data restoration procedures to ensure the availability of ePHI. These tests are conducted in accordance with our [Contingency Plan Document]. We verify that our backups are complete and that data can be restored to a functional state within our [Recovery Objectives]. All test results, including the date of the test and the outcome, are documented in our [Compliance Log]. If a test identifies any issues, we revise our procedures as necessary and perform a follow-up test to ensure the effectiveness of our recovery capabilities.",
+  "evidence": [
+   "Documented contingency plan and testing schedule",
+   "Records of periodic restoration tests",
+   "Documentation of revisions made to recovery procedures",
+   "Signed assessment of the addressability of this control"
+  ],
+  "mistakes": [
+   "Treating the contingency plan as a static document that is never tested.",
+   "Failing to document the decision-making process for addressing this requirement.",
+   "Neglecting to update the contingency plan after a failed or suboptimal restoration test."
+  ],
+  "faq": [
+   {
+    "q": "Is restoration testing required by HIPAA?",
+    "a": "HIPAA requires periodic testing of contingency plans as an addressable specification. We have determined that this is a critical component of our security program and have implemented regular testing to comply."
+   },
+   {
+    "q": "What happens if a restoration test shows we cannot meet our RTO?",
+    "a": "If a test shows we cannot meet our recovery objectives, we formally document the gap, update our contingency plan, and implement technical or procedural changes to improve our recovery performance."
+   }
+  ]
+ }
+}

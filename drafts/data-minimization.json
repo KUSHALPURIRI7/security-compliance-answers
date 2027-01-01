@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How does your organization ensure that the collection of personal data is limited to what is necessary for business operations? Auditors look for evidence that your system configurations and data handling practices align with your stated privacy commitments. This inquiry is essential for demonstrating that you have identified confidential information and restricted its processing to meet your service commitments and system requirements, as outlined in the AICPA Trust Services Criteria. Specifically, demonstrate how you identify and maintain confidential information to uphold your confidentiality commitments, ensuring that only data required for service delivery is collected and retained within your production environment.",
+  "requirement": "Under the SOC 2 framework, specifically C1.1: Identification and retention of confidential information, organizations must demonstrate that they have identified the information they are obligated to protect and have established controls to ensure that collection is limited to those specific purposes. While SOC 2 does not mandate specific technical tools, it requires a formal process for defining what data is necessary for the service and ensuring that systems are configured to support these boundaries. Auditors expect to see documentation of your data classification policies, evidence of periodic reviews of data schemas, and proof that access controls are aligned with the principle of least privilege, ensuring that data collection does not exceed the scope of the agreed-upon service commitments.",
+  "template": "[Company Name] maintains a data inventory that maps all collected data fields to a specific business purpose defined in our service agreements. We conduct [frequency] product design reviews to ensure that any new feature implementation does not collect personal data beyond what is strictly necessary. Our database schemas are reviewed by the engineering team to prevent the collection of extraneous fields. We utilize [tool] to monitor and prune unnecessary data attributes from our production environment. Our internal policy strictly prohibits the collection of data not explicitly required for the provision of our services to our customers.",
+  "evidence": [
+   "Data classification policy",
+   "Data inventory map",
+   "Product design review meeting minutes",
+   "Database schema documentation",
+   "Access control logs"
+  ],
+  "mistakes": [
+   "Failing to document the business purpose for each collected field.",
+   "Over-relying on automated tools without manual oversight.",
+   "Collecting data 'just in case' for future features."
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require a specific data retention policy?",
+    "a": "SOC 2 requires that you identify and maintain confidential information to meet your commitments. While a formal retention policy is not explicitly named as a single control, it is a critical component of demonstrating that you manage data according to your stated privacy and confidentiality objectives."
+   },
+   {
+    "q": "How often should we review our data collection practices?",
+    "a": "The frequency depends on your risk assessment and the rate of change in your product. Typically, reviews should occur during the design phase of any new feature or system change to ensure that data collection remains aligned with your service commitments."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How do you manage the lifecycle of personal data to ensure that collection is limited to the minimum necessary for your defined processing activities? ISO 27001 auditors assess your ability to protect personally identifiable information (PII) and ensure that data handling practices are consistent with your Statement of Applicability. This involves demonstrating that you have implemented controls to limit data collection, protect PII during processing, and apply technical safeguards like data masking in non-production environments to reduce the risk of unauthorized exposure or excessive data accumulation throughout your information security management system.",
+  "requirement": "ISO/IEC 27001:2022 requires an organization to address privacy and protection of PII through controls such as A.5.34: Privacy and protection of PII and A.8.11: Data masking. These controls mandate that you identify the PII you process and implement measures to ensure that data collection is limited to what is necessary for the stated purpose. The framework requires that you treat privacy as an integral part of your ISMS, ensuring that technical controls like masking or pseudonymization are applied where appropriate to minimize the impact of data exposure. You must demonstrate that your data collection practices are documented, reviewed, and aligned with your organizational security policies.",
+  "template": "We adhere to ISO/IEC 27001:2022 standards by maintaining a comprehensive data inventory that identifies all PII collected. In accordance with our security policy, we perform [frequency] reviews to ensure data fields remain necessary for current processing. We implement A.8.11 by applying data masking techniques in our [environment type] systems to ensure that PII is not exposed unnecessarily. Our development lifecycle includes a privacy impact assessment for all new features to ensure compliance with A.5.34. Any data found to be non-essential is purged from our systems according to our established data retention and disposal procedures.",
+  "evidence": [
+   "Statement of Applicability document",
+   "PII data inventory",
+   "Data masking configuration logs",
+   "Privacy impact assessment reports",
+   "Data disposal logs"
+  ],
+  "mistakes": [
+   "Applying data masking only to production rather than non-production.",
+   "Lacking a clear link between the data inventory and security controls.",
+   "Neglecting to update the inventory when product features change."
+  ],
+  "faq": [
+   {
+    "q": "Is data masking mandatory under ISO 27001?",
+    "a": "Data masking is listed as an Annex A control (A.8.11). While not mandatory for every organization, you must assess its applicability based on your risk profile. If you process PII, it is highly expected that you implement such controls to protect data."
+   },
+   {
+    "q": "How does A.5.34 relate to data minimization?",
+    "a": "A.5.34 focuses on the privacy and protection of PII. It implicitly requires that you handle PII in a way that respects privacy principles, which includes collecting only what is necessary to fulfill your processing obligations."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "How does your organization ensure compliance with the requirements for consent and lawful processing regarding the collection of personal data? Under the DPDP Act, 2023, data fiduciaries must ensure that personal data is collected only for a lawful purpose and that consent is specific, informed, and limited to the data necessary for that purpose. You must be able to demonstrate that your data collection practices are transparent and that users can easily withdraw consent. This involves maintaining clear records of the purposes for which data is collected and ensuring that no extraneous data is processed beyond what is required for the specified service.",
+  "requirement": "The DPDP Act, 2023, specifically Section 4 and Section 6, establishes that personal data may only be processed for a lawful purpose and that consent must be free, specific, informed, unconditional, and unambiguous. This mandates that organizations limit their data collection to only what is necessary for the specified purpose. You must implement mechanisms to ensure that the data collected matches the notice provided to the data principal. The act emphasizes that consent is the primary basis for processing and that the data fiduciary is accountable for ensuring that the collection remains strictly within the bounds of the purpose for which the user provided their consent.",
+  "template": "At [Company Name], we ensure that all personal data collection is restricted to the minimum necessary for our specified services, as required by the DPDP Act, 2023. We provide clear notices to data principals detailing the purpose of collection, ensuring consent is specific and informed. Our systems are designed to collect only the fields essential for service delivery. We maintain a log of consent obtained for each processing activity. Users may withdraw their consent at any time via [mechanism], and we ensure that processing ceases for that purpose upon withdrawal. We conduct [frequency] audits to confirm our data collection aligns with our stated purposes.",
+  "evidence": [
+   "Consent management platform records",
+   "Privacy notice templates",
+   "Data purpose mapping document",
+   "Withdrawal of consent workflow",
+   "Internal compliance audit reports"
+  ],
+  "mistakes": [
+   "Bundling consent for multiple purposes into a single checkbox.",
+   "Collecting 'optional' data without a clear, stated purpose.",
+   "Failing to provide an easy method for consent withdrawal."
+  ],
+  "faq": [
+   {
+    "q": "What constitutes a 'lawful purpose' under the DPDP Act?",
+    "a": "A lawful purpose is one that is clearly defined, transparent, and aligned with the services for which the data principal has provided consent. It excludes the collection of data for unspecified or secondary purposes without additional consent."
+   },
+   {
+    "q": "Is data minimization explicitly required by the DPDP Act?",
+    "a": "Yes, Section 6 explicitly requires that consent must be limited to the data necessary for the specified purpose, which effectively mandates a data minimization approach to ensure that processing does not exceed the scope of the consent given."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "How do you apply the principles of data minimization and privacy by design to ensure that personal data collection is limited to what is necessary? Under the GDPR, you are expected to demonstrate that you process only the data required for specific, explicit, and legitimate purposes. This inquiry seeks to verify that you have implemented technical and organizational measures to prevent the collection of excessive data and that your product development lifecycle inherently respects these privacy principles. You must be able to account for every data field collected and justify its necessity in relation to the services provided to the data controller.",
+  "requirement": "GDPR Article 5 requires that personal data be adequate, relevant, and limited to what is necessary in relation to the purposes for which they are processed. Article 25 further mandates data protection by design and by default, requiring that you implement appropriate technical and organizational measures to ensure that, by default, only personal data which are necessary for each specific purpose of the processing are processed. This requires a proactive approach where privacy is considered at the inception of any new feature. You must maintain documentation of your processing activities and be prepared to demonstrate that your data collection practices are strictly aligned with your documented purposes.",
+  "template": "We adhere to the GDPR principles of data minimization and privacy by design. [Company Name] maintains a comprehensive record of processing activities that justifies the necessity of each data field collected. During our [frequency] product design reviews, we evaluate whether new features require additional data and ensure that any collection is limited to the minimum necessary for the service. We have configured our systems to collect only essential fields by default. We conduct regular privacy impact assessments to identify and mitigate risks related to data processing. Our data processing agreements with customers clearly define the scope and purpose of our data collection activities.",
+  "evidence": [
+   "Record of Processing Activities (ROPA)",
+   "Privacy by design policy",
+   "Data protection impact assessment (DPIA) reports",
+   "Data field necessity justification document",
+   "Customer data processing agreement"
+  ],
+  "mistakes": [
+   "Collecting data for 'future use' without a current defined purpose.",
+   "Lacking a clear link between data fields and the ROPA.",
+   "Failing to document the outcome of privacy by design reviews."
+  ],
+  "faq": [
+   {
+    "q": "What does 'by default' mean under Article 25?",
+    "a": "It means that your systems must be configured so that the user does not have to take any action to protect their privacy. The settings should be set to the most restrictive level, collecting only the data strictly necessary for the service."
+   },
+   {
+    "q": "How do we justify the necessity of data fields to an auditor?",
+    "a": "You should maintain a data inventory that maps every field to a specific business function or service requirement. If a field cannot be linked to a necessary function, it should be removed to satisfy the principle of data minimization."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "How do you ensure that the collection and handling of protected health information (PHI) are limited to what is necessary for your role as a business associate? Under HIPAA, you must ensure that you only access, use, or disclose PHI as permitted by your business associate agreement with the covered entity. This involves implementing appropriate safeguards to ensure that your systems are configured to limit PHI access to the minimum necessary to perform your functions. You must demonstrate that you have assessed your data handling practices and implemented reasonable measures to prevent the unauthorized or excessive collection of PHI during the course of providing your services.",
+  "requirement": "Under 45 CFR 164.502(e), a business associate must provide satisfactory assurances that it will appropriately safeguard the PHI it receives. While the HIPAA Security Rule includes addressable implementation specifications, you must assess whether limiting data collection is reasonable and appropriate for your operations. You are required to implement technical and organizational controls to ensure that PHI is handled according to the minimum necessary standard. This includes evaluating your data storage, transmission, and processing workflows to ensure that only the PHI essential for the business associate services is collected and that access is restricted based on the principle of least privilege, as documented in your security risk analysis.",
+  "template": "As a business associate, [Company Name] restricts the collection and processing of PHI to the minimum necessary to fulfill our obligations under our business associate agreements. We perform [frequency] reviews of our data intake processes to ensure that no extraneous PHI is collected. Our security risk analysis documents the technical safeguards we have implemented to protect PHI, including encryption and access controls. We ensure that our staff only accesses PHI required for their specific job functions. Any PHI received from a covered entity is processed strictly within the parameters defined in our contract, and we do not use PHI for any unauthorized purposes.",
+  "evidence": [
+   "Business Associate Agreement (BAA)",
+   "Security risk analysis report",
+   "Access control policies for PHI",
+   "Employee privacy training logs",
+   "Data intake workflow documentation"
+  ],
+  "mistakes": [
+   "Accessing PHI for debugging or support without a clear necessity.",
+   "Failing to conduct a formal risk analysis of data collection points.",
+   "Storing PHI in unencrypted or non-secure temporary buffers."
+  ],
+  "faq": [
+   {
+    "q": "What is the 'minimum necessary' standard for business associates?",
+    "a": "The standard requires that you make reasonable efforts to limit the use or disclosure of PHI to the minimum necessary to accomplish the intended purpose of the service provided to the covered entity."
+   },
+   {
+    "q": "Are we required to document our data minimization decisions?",
+    "a": "Yes, under the HIPAA Security Rule, you must document your assessment of addressable implementation specifications. If you determine that a specific control is reasonable and appropriate, documenting it is essential for demonstrating compliance during an audit."
+   }
+  ]
+ }
+}

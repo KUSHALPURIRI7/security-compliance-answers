@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How do you secure your use of cloud services? Auditors and customers ask this to ensure that your reliance on third-party cloud infrastructure does not introduce unmanaged risks to the security of their data. They want to see that you have a formal process for vetting providers, evaluating their security posture, and maintaining secure configurations within the shared responsibility model. This inquiry directly relates to your commitment to logical access security architecture and vendor risk management, ensuring that the cloud environment supporting your services is as robust and well-monitored as your internal systems.",
+  "requirement": "Under SOC 2, you must demonstrate that you have implemented controls to address CC9.2 (Vendor and partner risk) and CC6.1 (Logical access security architecture). This requires documenting how you assess the risks associated with cloud providers before engagement and how you monitor their ongoing compliance. You must prove that your cloud environment is logically segmented and access is restricted based on the principle of least privilege. Auditors look for evidence that your configuration management processes ensure the cloud environment is hardened, that access is authenticated and authorized, and that you have a clear understanding of the shared responsibility model to manage the security of the services you consume.",
+  "template": "We manage cloud service risks by performing periodic assessments in line with CC9.2. Our cloud infrastructure is secured through logical access controls consistent with CC6.1, ensuring only authorized personnel access [cloud provider] resources. We maintain configuration baselines and review them [frequency]. Our team ensures that all cloud-based assets are subject to our internal security policies, including encryption and identity management. We review our shared responsibility model with [cloud provider] annually to ensure our security controls remain effective and aligned with our internal architecture requirements.",
+  "evidence": [
+   "Vendor risk assessment documentation",
+   "Cloud configuration baseline standards",
+   "Logical access control policies",
+   "Evidence of periodic access reviews",
+   "Cloud provider SOC 3 or compliance reports"
+  ],
+  "mistakes": [
+   "Failing to document the shared responsibility model",
+   "Ignoring periodic vendor risk reassessments",
+   "Lacking evidence of logical access reviews"
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require specific cloud security tools?",
+    "a": "No. SOC 2 criteria are technology-agnostic. You must demonstrate that your chosen controls effectively manage risks to information assets, regardless of the specific tools or cloud services used."
+   },
+   {
+    "q": "How often should I review my cloud vendors?",
+    "a": "While the criteria do not mandate a specific interval, you should define a frequency based on your risk assessment process and ensure it is documented and consistently followed."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How do you secure your use of cloud services? This question aims to verify that you have established a systematic approach to managing the security of your cloud-based operations. It focuses on your ability to monitor supplier services and ensure that the security measures provided by cloud vendors align with your organization’s information security requirements. Auditors want to confirm that you have integrated cloud security into your ISMS and that you actively manage the risks inherent in using third-party infrastructure to process or store information.",
+  "requirement": "To align with ISO/IEC 27001:2022, you must address A.5.23 (Information security for use of cloud services) and A.5.22 (Monitoring, review and change management of supplier services). This requires you to define and agree upon security requirements with your cloud providers, ensuring these align with your ISMS. You must implement processes to monitor the performance of these services, review their security posture, and manage changes effectively. You are expected to demonstrate that you have evaluated the security risks of cloud usage and that your controls for monitoring and reviewing these services are operational, documented, and consistently applied across your organization.",
+  "template": "We manage our use of cloud services in accordance with A.5.23 by defining security requirements for our [cloud provider]. We fulfill A.5.22 by conducting regular monitoring and reviews of our supplier services. Our team tracks changes to the [cloud provider] environment and assesses their impact on our security posture [frequency]. We ensure that our cloud usage remains compliant with our ISMS policies, including strict adherence to our defined configuration standards and access management protocols for all cloud-hosted environments.",
+  "evidence": [
+   "Documented cloud security requirements",
+   "Supplier service review logs",
+   "Cloud change management records",
+   "Risk assessment report for cloud services",
+   "Statement of Applicability extract"
+  ],
+  "mistakes": [
+   "Treating cloud security as separate from the ISMS",
+   "Lacking documented evidence of supplier reviews",
+   "Failing to define cloud security requirements"
+  ],
+  "faq": [
+   {
+    "q": "Must I audit my cloud provider directly?",
+    "a": "Not necessarily. Reviewing third-party audit reports or compliance certifications is generally sufficient, provided you document that these reviews meet your specific security requirements."
+   },
+   {
+    "q": "How does A.5.23 relate to my ISMS?",
+    "a": "A.5.23 ensures that the risks and security needs related to cloud services are formally integrated into your ISMS, ensuring consistent governance across all infrastructure."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "How do you secure your use of cloud services? This question evaluates your readiness to meet the obligations under India’s DPDP Act, 2023. As a Data Fiduciary, you are responsible for ensuring that any processing performed on your behalf by a Data Processor (your cloud provider) adheres to strict security standards. Reviewers are looking for evidence that you have implemented reasonable security safeguards and that you have the necessary contractual frameworks in place to hold your cloud providers accountable for protecting personal data.",
+  "requirement": "Under the DPDP Act, 2023, Section 8(1) mandates that you remain responsible for compliance for all processing done on your behalf. Per the DPDP Rules, 2025, Rule 6, you must implement 'reasonable security safeguards.' This includes technical measures like encryption, masking, and robust access controls. You are required to maintain logs, monitor security events, and conduct reviews of your data processing activities. You must ensure that contracts with your cloud providers clearly outline these security obligations and that you retain relevant data and logs for the mandated minimum period of one year, ensuring the integrity and confidentiality of personal data.",
+  "template": "We secure our use of cloud services by implementing reasonable security safeguards as required by the DPDP Act, 2023. We utilize [encryption method] and [access control system] to protect personal data. In accordance with Rule 6 of the DPDP Rules, 2025, we maintain logs of processing activities and monitor our cloud environment [frequency]. We have established contractual provisions with [cloud provider] to ensure they uphold their obligations as a Data Processor. We retain our security logs and personal data for at least one year, ensuring our cloud infrastructure remains compliant with our data protection responsibilities.",
+  "evidence": [
+   "Data processing agreement with cloud provider",
+   "Documentation of encryption and masking controls",
+   "Security log retention policy",
+   "Access control policy documentation",
+   "Periodic security review reports"
+  ],
+  "mistakes": [
+   "Assuming the cloud provider is solely responsible for security",
+   "Failing to retain logs for the required one-year period",
+   "Missing contractual clauses regarding data protection"
+  ],
+  "faq": [
+   {
+    "q": "Does the DPDP Act require specific cloud providers?",
+    "a": "No. The Act focuses on the outcome of 'reasonable security safeguards.' You may choose any provider that allows you to implement the necessary technical and organizational measures."
+   },
+   {
+    "q": "What is the primary responsibility of a Data Fiduciary?",
+    "a": "The Data Fiduciary is responsible for ensuring compliance with the Act, regardless of whether the processing is performed internally or by a third-party cloud provider."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "How do you secure your use of cloud services? EU customers ask this to confirm that you, acting as a data processor, are meeting your obligations under GDPR. They need assurance that you have selected cloud providers that offer sufficient guarantees regarding technical and organizational measures. This inquiry is about verifying that your cloud architecture supports the confidentiality, integrity, and availability of personal data and that you have the necessary contractual and operational controls to manage risks effectively when processing data in the cloud.",
+  "requirement": "Under GDPR Article 28, you must use only processors that provide sufficient guarantees to implement appropriate technical and organizational measures. You must have a formal data processing agreement in place. Article 32 requires you to implement measures appropriate to the risk, such as encryption and pseudonymization, and to ensure the ongoing resilience of your systems. You must demonstrate that you regularly test the effectiveness of these measures and that you have controls to restore availability after an incident. Your use of cloud services must be governed by these principles, ensuring that security is not compromised by the choice of infrastructure.",
+  "template": "We secure our use of cloud services by selecting providers that meet our security standards under GDPR Article 28. We have a signed data processing agreement with [cloud provider] that mandates the protection of personal data. To satisfy Article 32, we implement [encryption/pseudonymization] and perform [frequency] testing of our security measures. We ensure our cloud environment is resilient, with automated backups and incident response procedures designed to restore availability. We monitor our cloud configurations to ensure they align with our commitment to maintaining the confidentiality and integrity of all processed personal data.",
+  "evidence": [
+   "Signed Data Processing Agreement (DPA)",
+   "Technical and organizational measures (TOMs) document",
+   "Incident response and recovery test results",
+   "Encryption and pseudonymization policy",
+   "Cloud provider security certification summary"
+  ],
+  "mistakes": [
+   "Using cloud providers without a signed DPA",
+   "Lacking evidence of regular security testing",
+   "Failing to document organizational measures"
+  ],
+  "faq": [
+   {
+    "q": "What are 'sufficient guarantees' under GDPR?",
+    "a": "These are evidence-based assurances that a processor has the technical and organizational measures in place to comply with the GDPR and protect data subjects' rights."
+   },
+   {
+    "q": "Do I need to report cloud security incidents?",
+    "a": "Yes. If an incident affects personal data, you must be able to detect and report it according to your obligations as a processor and the terms of your DPA."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "How do you secure your use of cloud services? Healthcare customers need to know that you, as a business associate, have implemented the necessary safeguards to protect electronic Protected Health Information (ePHI) hosted in the cloud. This question seeks evidence that your cloud usage is governed by a Business Associate Agreement (BAA) and that your technical and administrative controls meet the HIPAA Security Rule requirements. They are looking for assurance that you have considered the 'addressable' nature of these requirements and implemented reasonable measures to secure the cloud environment where ePHI resides.",
+  "requirement": "Under 45 CFR 164.308(b), you must have a written Business Associate Agreement that provides satisfactory assurances that your cloud service providers will appropriately safeguard ePHI. You must assess the HIPAA Security Rule implementation specifications, which are often 'addressable.' This means you must evaluate whether specific security measures (like encryption or access controls) are reasonable and appropriate for your environment. If they are, you must implement them and document your decision-making process. You are responsible for ensuring that your cloud infrastructure is configured to protect the confidentiality, integrity, and availability of ePHI and that these controls are documented and audited as part of your HIPAA compliance program.",
+  "template": "We secure our use of cloud services by maintaining a signed Business Associate Agreement with [cloud provider] to ensure the protection of ePHI. We have assessed the HIPAA Security Rule requirements and implemented addressable safeguards, including [encryption type] and strict access controls. Our cloud configuration is reviewed [frequency] to ensure it remains compliant with our internal HIPAA policies. We have documented our security decisions, confirming that our cloud environment provides reasonable and appropriate protection for all ePHI, and we conduct regular audits to verify that these controls remain effective.",
+  "evidence": [
+   "Signed Business Associate Agreement (BAA)",
+   "HIPAA Security Rule addressability assessment",
+   "Cloud access control policy",
+   "Encryption implementation documentation",
+   "Audit logs for cloud ePHI access"
+  ],
+  "mistakes": [
+   "Failing to sign a BAA with the cloud provider",
+   "Treating 'addressable' requirements as optional",
+   "Lack of documentation for security decisions"
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean in HIPAA?",
+    "a": "It means you must assess the risk and determine if the control is reasonable. If it is, you implement it; if not, you document why and implement an equivalent measure."
+   },
+   {
+    "q": "Is a BAA enough to be HIPAA compliant?",
+    "a": "No. A BAA is a legal requirement, but you must also implement the technical, physical, and administrative safeguards required by the HIPAA Security Rule."
+   }
+  ]
+ }
+}

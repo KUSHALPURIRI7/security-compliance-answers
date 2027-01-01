@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where is customer data stored and processed: SOC 2 answer guide</title>
+<meta name="description" content="How to answer &quot;Where is customer data stored and processed?&quot; for SOC 2: what the question is really asking, what C1.1 and CC6.1 require, a sample answer template and the evidence reviewers expect.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/soc2/data-residency/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Where is customer data stored and processed: SOC 2 answer guide">
+<meta property="og:description" content="How to answer &quot;Where is customer data stored and processed?&quot; for SOC 2: what the question is really asking, what C1.1 and CC6.1 require, a sample answer template and the evidence reviewers expect.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/soc2/data-residency/">
+<meta property="og:site_name" content="Security &amp; Compliance Answer Library">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Where is customer data stored and processed: SOC 2 answer guide">
+<meta name="twitter:description" content="How to answer &quot;Where is customer data stored and processed?&quot; for SOC 2: what the question is really asking, what C1.1 and CC6.1 require, a sample answer template and the evidence reviewers expect.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Where is customer data stored and processed: SOC 2 answer guide","description":"How to answer \"Where is customer data stored and processed?\" for SOC 2: what the question is really asking, what C1.1 and CC6.1 require, a sample answer template and the evidence reviewers expect.","dateModified":"2027-01-01","inLanguage":"en","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/soc2/data-residency/","about":["SOC 2 (AICPA Trust Services Criteria)","Data Location"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is \"Where is customer data stored and processed?\" asking in a SOC 2 context?","acceptedAnswer":{"@type":"Answer","text":"The reviewer is assessing whether your organization maintains defined boundaries for data residency and processing to ensure the confidentiality and integrity of information assets. They need to confirm that your logical access security architecture and data handling practices are consistent with your stated commitments. This inquiry helps the auditor verify that your internal controls over the location of data are not only designed appropriately but are also operating effectively to prevent unauthorized access or processing in prohibited jurisdictions, thereby supporting the overall security posture and the commitments made to your customers regarding where their sensitive data resides."}},{"@type":"Question","name":"What does SOC 2 require regarding: Where is customer data stored and processed?","acceptedAnswer":{"@type":"Answer","text":"Under SOC 2, there is no single criterion that explicitly mandates specific geographic data residency. However, this is addressed through CC6.1, which requires the organization to maintain a logical access security architecture. You must demonstrate that your infrastructure is configured to restrict data to authorized regions and that these configurations are monitored. Additionally, C1.1 requires the identification and retention of confidential information. You must maintain an accurate inventory of where customer data is processed and stored to meet your confidentiality commitments. Auditors look for evidence that your data handling practices align with your documented policies, ensuring that any geographic movement of data is intentional, authorized, and consistent with the security commitments provided to the service organization's customers."}},{"@type":"Question","name":"Does SOC 2 require data to be stored in a specific country?","acceptedAnswer":{"@type":"Answer","text":"No. SOC 2 is not prescriptive regarding geography. It requires you to define your commitments regarding data location and then demonstrate through controls—such as logical access architecture—that you are meeting those specific internal and contractual commitments."}},{"@type":"Question","name":"How do I prove my data location controls work?","acceptedAnswer":{"@type":"Answer","text":"You provide evidence that your cloud environment is locked to specific regions and that your access management processes restrict data movement to those regions only, demonstrating adherence to your documented security architecture."}}]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/">Security &amp; Compliance <span>Answer Library</span></a>
+<nav aria-label="Frameworks">
+<a href="/security-compliance-answers/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/security-compliance-answers/">Home</a> › <a href="/security-compliance-answers/soc2/">SOC 2</a> › Data Location</nav>
+<p><span class="badge">SOC 2</span><span class="badge dom">Data Location</span></p>
+<h1>Where is customer data stored and processed? <span class="muted" style="font-weight:500">(SOC 2)</span></h1>
+<div class="card answer">
+<strong>Short answer:</strong> For SOC 2, this question is assessed mainly against <strong>C1.1</strong> (Identification and retention of confidential information) and <strong>CC6.1</strong> (Logical access security architecture). SOC 2 criteria describe outcomes, not specific technologies. A criterion can be met in different ways, and the auditor judges whether your controls meet it.
+</div>
+
+<h2>What this question is really asking</h2>
+<p>The reviewer is assessing whether your organization maintains defined boundaries for data residency and processing to ensure the confidentiality and integrity of information assets. They need to confirm that your logical access security architecture and data handling practices are consistent with your stated commitments. This inquiry helps the auditor verify that your internal controls over the location of data are not only designed appropriately but are also operating effectively to prevent unauthorized access or processing in prohibited jurisdictions, thereby supporting the overall security posture and the commitments made to your customers regarding where their sensitive data resides.</p>
+
+<h2>What SOC 2 requires</h2>
+<p>Under SOC 2, there is no single criterion that explicitly mandates specific geographic data residency. However, this is addressed through CC6.1, which requires the organization to maintain a logical access security architecture. You must demonstrate that your infrastructure is configured to restrict data to authorized regions and that these configurations are monitored. Additionally, C1.1 requires the identification and retention of confidential information. You must maintain an accurate inventory of where customer data is processed and stored to meet your confidentiality commitments. Auditors look for evidence that your data handling practices align with your documented policies, ensuring that any geographic movement of data is intentional, authorized, and consistent with the security commitments provided to the service organization's customers.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Reference</th><th>Title</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td>C1.1</td><td>Identification and retention of confidential information</td><td>Identifying and maintaining confidential information to meet confidentiality commitments.</td></tr>
+<tr><td>CC6.1</td><td>Logical access security architecture</td><td>Logical access security software, infrastructure and architectures over protected information assets.</td></tr>
+</tbody></table></div>
+<p class="sources">Primary source: <a href="https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022" rel="noopener">AICPA Trust Services Criteria (2017, with revised points of focus 2022)</a>. Written for SaaS companies whose business customers ask for a SOC 2 report before signing.</p>
+
+<h2>Sample answer template</h2>
+<div class="template">
+<span class="tlabel">TEMPLATE: REPLACE EVERY [PLACEHOLDER]</span>
+<p>Customer data is stored within <mark>[Cloud Provider]</mark> regions located in <mark>[Region Name]</mark>. Processing occurs exclusively within these regions by <mark>[Company name]</mark> infrastructure and authorized personnel. Subprocessors listed in our <mark>[Document Name]</mark> may access data only from locations specified therein. We maintain logical access controls to ensure data remains within these designated boundaries. Any changes to our processing geography are subject to our <mark>[Change Management Policy]</mark> and are reviewed for compliance with our confidentiality commitments. Detailed architecture diagrams and regional configuration settings are available upon request.</p>
+</div>
+<p class="muted">This is a template, not a statement about any company. Keep only what is true for you, replace every placeholder with your real tools, roles and timeframes, and cite the policy that supports the answer.</p>
+
+<h2>Evidence reviewers may expect</h2>
+<ul class="check">
+<li>Cloud service provider regional configuration dashboard</li>
+<li>Network architecture diagrams showing data flow</li>
+<li>List of authorized subprocessor locations</li>
+<li>Internal policy on data residency commitments</li>
+<li>Logical access control documentation</li>
+<li>cloud region configuration</li>
+<li>list of processing locations including support teams</li>
+</ul>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Providing vague answers that do not specify the cloud region</li>
+<li>Omitting the locations of remote support teams</li>
+<li>Failing to link data location to your privacy policy</li>
+</ul>
+
+<section class="cta">
+<h2>Answer this automatically from your own policies with CiteTrust</h2>
+<p>CiteTrust drafts security-questionnaire answers from your company's own policies, so each reply can point back to the policy text that supports it. Review every draft before you send it.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Try CiteTrust for "Where is customer data stored and processed"</a>
+</section>
+
+<h2>Frequently asked questions</h2>
+<details><summary>Does SOC 2 require data to be stored in a specific country?</summary><p>No. SOC 2 is not prescriptive regarding geography. It requires you to define your commitments regarding data location and then demonstrate through controls—such as logical access architecture—that you are meeting those specific internal and contractual commitments.</p></details>
+<details><summary>How do I prove my data location controls work?</summary><p>You provide evidence that your cloud environment is locked to specific regions and that your access management processes restrict data movement to those regions only, demonstrating adherence to your documented security architecture.</p></details>
+
+<h2>Related questions</h2>
+<h3>Same question under other frameworks</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/iso27001/data-residency/">Where is customer data stored and processed?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/dpdp/data-residency/">Where is customer data stored and processed?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/gdpr/data-residency/">Where is customer data stored and processed?: GDPR</a></li>
+<li><a href="/security-compliance-answers/hipaa/data-residency/">Where is customer data stored and processed?: HIPAA</a></li>
+</ul>
+<h3>More SOC 2 questions about data location</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/soc2/cross-border-data-transfers/">How do you handle cross-border transfers of personal data?</a></li>
+<li><a href="/security-compliance-answers/soc2/">All SOC 2 questions</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p><strong>By Kushal Puri, founder of CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Free guides: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="disclaimer">Disclaimer: this library is general information for security and compliance teams, not legal advice. Framework requirements depend on your scope, contracts and circumstances. Check the official sources and consult a qualified professional before relying on any answer. Sample answers are templates with placeholders, not statements about any company.</p>
+</div>
+</footer>
+</body>
+</html>

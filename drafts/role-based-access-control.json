@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "SOC 2 auditors and customer risk reviewers inquire about RBAC to determine if your organization maintains effective logical access controls. They want to verify that access to systems and data is restricted based on job function, ensuring that individuals only possess the permissions necessary to perform their specific duties. This inquiry is focused on the 'Common Criteria' (CC) related to logical access. By asking this, stakeholders are looking for evidence that you have a formal process to grant, modify, and revoke access, thereby mitigating the risk of unauthorized activity, internal data breaches, or accidental system changes caused by excessive user privileges.",
+  "requirement": "Under the SOC 2 framework, specifically CC6.3, the organization must implement logical access security measures that align with the principle of least privilege. This requirement mandates that access to information and systems is authorized, modified, or removed based on specific roles. The framework emphasizes the need for segregation of duties to ensure that no single individual has excessive control over sensitive processes. While the criteria do not prescribe a specific technology, they require the organization to demonstrate that role definitions are documented, access is granted according to these roles, and that these controls are monitored and periodically reviewed to ensure they remain appropriate throughout the audit period.",
+  "template": "We utilize role-based access control (RBAC) to manage permissions within [Application Name]. Access is provisioned based on defined job functions, ensuring that [Company Name] employees only have access to the resources required for their role. Our access control policy requires [Frequency] reviews of user access rights. We maintain a role catalogue that maps specific permissions to job roles. Access requests are managed through [Tool Name], and changes are documented in our [System/Ticketing System]. Access is immediately revoked upon [Termination/Change] of employment.",
+  "evidence": [
+   "Documented role catalogue with permission mappings",
+   "Screenshots of RBAC configuration in the identity provider",
+   "Access control policy document",
+   "Sample of joiner-mover-leaver access request tickets",
+   "Evidence of quarterly access review logs"
+  ],
+  "mistakes": [
+   "Providing a list of users instead of a role catalogue",
+   "Failing to document the periodic review process",
+   "Granting administrative access by default to all employees"
+  ],
+  "faq": [
+   {
+    "q": "Do you perform segregation of duties?",
+    "a": "Yes, our RBAC model enforces segregation of duties by ensuring that roles with conflicting permissions are not assigned to the same user, preventing unauthorized activities and ensuring accountability."
+   },
+   {
+    "q": "How often are roles reviewed?",
+    "a": "We conduct formal access reviews on a [Frequency] basis to ensure that assigned roles remain appropriate and that access is removed if a user's job function changes."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "ISO 27001 auditors and security reviewers ask about RBAC to evaluate your compliance with information security management standards. They are assessing whether you have implemented systematic controls to manage access rights effectively. This inquiry serves to verify that you have identified all information assets and applied appropriate access restrictions to protect their confidentiality, integrity, and availability. By confirming the use of RBAC, you demonstrate that your organization has established a disciplined approach to managing user identity and authorization, which is a fundamental component of maintaining a robust and certifiable Information Security Management System (ISMS).",
+  "requirement": "ISO/IEC 27001:2022 requires organizations to manage access rights through defined controls. Specifically, A.5.15 (Access control) and A.5.18 (Access rights) mandate that access to information and other associated assets is restricted and based on business and security requirements. The framework expects a formal process for the allocation and management of access rights, ensuring that roles are clearly defined and that only authorized users can access specific systems or data. Organizations must demonstrate that they have a policy for access control, that access rights are reviewed at regular intervals, and that the provisioning process is consistent with the organization’s established security risk assessment.",
+  "template": "In accordance with our ISMS, [Company Name] implements role-based access control (RBAC) to manage access to information assets. We define access rights based on job requirements as outlined in our access control policy. Our identity management system, [Tool Name], enforces these roles. We maintain an inventory of roles and associated permissions, which are reviewed [Frequency] to ensure compliance with our security standards. Access rights are granted, modified, or revoked based on verified business needs, and we maintain audit logs for all access-related changes to our production environment.",
+  "evidence": [
+   "Access control policy and procedures",
+   "Role-to-permission mapping documentation",
+   "Screenshots of identity provider role assignments",
+   "Records of periodic access rights reviews",
+   "Formal joiner-mover-leaver process documentation"
+  ],
+  "mistakes": [
+   "Lacking a formal process for periodic access reviews",
+   "Inconsistency between the access policy and actual system configuration",
+   "Failing to document the rationale for specific role permissions"
+  ],
+  "faq": [
+   {
+    "q": "How does RBAC support your ISMS?",
+    "a": "RBAC serves as a core technical control within our ISMS to ensure that access to information assets is strictly controlled, thereby maintaining the confidentiality and integrity of our systems."
+   },
+   {
+    "q": "What happens when an employee changes roles?",
+    "a": "Our mover process requires that access rights are re-evaluated and adjusted to match the new role, ensuring that legacy permissions are removed promptly."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act and Rules, regulators and enterprise customers ask about RBAC to determine if you have implemented 'reasonable security safeguards' to protect personal data. The focus is on preventing unauthorized access, disclosure, or misuse of personal information. By inquiring about RBAC, they are verifying that you have established a framework to restrict data access to only those individuals who require it to perform their functions. This is a critical component of your accountability as a data processor, ensuring that you have the necessary controls in place to protect the personal data entrusted to you by your clients.",
+  "requirement": "The DPDP Rules, 2025, specifically Rule 6, emphasize the implementation of reasonable security safeguards to protect personal data. Access control is explicitly identified as a required security measure. Organizations are expected to implement technical and organizational controls to manage who can access personal data. While the rules do not mandate a specific software architecture, they require that access is strictly controlled, monitored, and reviewed. Organizations must demonstrate that they have adopted appropriate measures, such as RBAC, to ensure that only authorized personnel have access to personal data, thereby minimizing the risk of unauthorized processing or data breaches in accordance with the broader requirements of the DPDP Act.",
+  "template": "To ensure reasonable security safeguards for personal data, [Company Name] utilizes role-based access control (RBAC). We restrict access to personal data based on the principle of least privilege, ensuring that only authorized personnel can access or process data as required for their assigned tasks. Our access control policy is documented and enforced via [Tool Name]. We conduct [Frequency] reviews of user permissions to ensure they remain current. We maintain comprehensive logs of all access to personal data and conduct regular monitoring to detect any potential unauthorized access or anomalies in accordance with our security obligations.",
+  "evidence": [
+   "Access control policy for personal data",
+   "Documentation of role-based permission levels",
+   "Access log samples demonstrating restricted access",
+   "Evidence of periodic access control audits",
+   "Internal training records on data privacy and access"
+  ],
+  "mistakes": [
+   "Failing to log access to systems containing personal data",
+   "Allowing generic accounts for accessing personal data",
+   "Lack of evidence showing regular monitoring of access logs"
+  ],
+  "faq": [
+   {
+    "q": "How does your RBAC meet DPDP requirements?",
+    "a": "RBAC serves as a key technical safeguard, ensuring that access to personal data is restricted to authorized users only, which directly supports our compliance with the reasonable security requirements."
+   },
+   {
+    "q": "Do you monitor access to personal data?",
+    "a": "Yes, we maintain logs of all access events and perform regular monitoring to identify and address any unauthorized or suspicious access attempts."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "GDPR compliance reviewers and Data Protection Officers ask about RBAC to evaluate your 'data protection by design and by default' posture. They want to confirm that you have implemented technical measures to limit data exposure to the minimum necessary for your service delivery. This inquiry is essential for demonstrating that you have considered risks to the rights and freedoms of data subjects. By verifying your use of RBAC, customers can be assured that you are actively managing access to personal data and reducing the likelihood of accidental or unlawful processing, which is a key requirement for data processors under the regulation.",
+  "requirement": "GDPR Article 25, 'Data protection by design and by default,' requires that you implement appropriate technical and organizational measures to ensure that, by default, only personal data which are necessary for each specific purpose of the processing are processed. RBAC is a fundamental mechanism for achieving this. You must demonstrate that you have established procedures to grant access based on job roles, ensuring that users have access only to the data they need. While the GDPR does not explicitly name RBAC, it requires that you implement safeguards appropriate to the risk, making role-based restrictions a standard expectation for any SaaS provider processing personal data in the EU.",
+  "template": "In line with the principle of data protection by design, [Company Name] employs role-based access control (RBAC) to ensure that access to personal data is limited to what is strictly necessary. Our internal policies define roles with specific permissions, which are enforced through [Tool Name]. We ensure that access rights are reviewed [Frequency] to maintain the principle of least privilege. We maintain technical controls to prevent unauthorized access and provide regular training to staff regarding their responsibilities. All access to personal data is logged, and these logs are subject to [Frequency] review to ensure continued data security.",
+  "evidence": [
+   "Access control policy and role definitions",
+   "Documentation of data protection by design measures",
+   "Screenshots of identity management system settings",
+   "Evidence of staff training on access security",
+   "Log review reports for access to personal data"
+  ],
+  "mistakes": [
+   "Applying broad permissions rather than granular roles",
+   "Failing to document the link between roles and data access",
+   "Lack of evidence for regular access reviews"
+  ],
+  "faq": [
+   {
+    "q": "How does RBAC support 'data protection by default'?",
+    "a": "By assigning permissions based on specific roles, we ensure that users are restricted to the minimum data and functionality required, which is a core component of our data protection by default strategy."
+   },
+   {
+    "q": "Are access logs maintained for GDPR compliance?",
+    "a": "Yes, we maintain detailed logs of access to systems containing personal data, which are reviewed periodically to ensure compliance and detect any unauthorized activity."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA compliance officers and healthcare security reviewers ask about RBAC to determine how you manage access to electronic Protected Health Information (ePHI). They are verifying your compliance with the Security Rule's requirements for information access management and access control. Because you are a business associate, your customer needs to ensure that you have implemented reasonable and appropriate safeguards to prevent unauthorized individuals from viewing or modifying sensitive health data. This inquiry helps them assess the risk associated with your service and confirms that you have a formal process to authorize and control access to their patient data.",
+  "requirement": "The HIPAA Security Rule, specifically 45 CFR 164.308(a)(4) and 164.312(a)(1), requires that you implement policies and procedures for authorizing access to ePHI and that you allow access only to persons or programs that have been granted access rights. RBAC is considered an industry-standard method for meeting these requirements. You must document your access control policies, ensure that access is assigned based on job function, and implement technical procedures to restrict access to ePHI. As these specifications are 'addressable,' you must assess their appropriateness for your environment and document your implementation decisions to demonstrate compliance during a HIPAA audit or vendor assessment.",
+  "template": "To protect ePHI, [Company Name] implements role-based access control (RBAC) in accordance with our HIPAA security policies. We assign access rights based on the specific job functions of our personnel, ensuring that access to ePHI is limited to the minimum necessary. Our access management is enforced through [Tool Name]. We conduct [Frequency] reviews of all user access to ensure that permissions remain appropriate. We maintain documentation of our access control policies and procedures, and we perform regular audits of our systems to ensure that access to ePHI is restricted to authorized users only.",
+  "evidence": [
+   "HIPAA-compliant access control policy",
+   "Documentation of role-based access definitions",
+   "Records of periodic access rights reviews",
+   "System configuration screenshots showing restricted ePHI access",
+   "Documentation of the 'addressable' implementation decision"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for access control decisions",
+   "Sharing accounts among staff members",
+   "Lacking evidence of periodic access reviews for ePHI"
+  ],
+  "faq": [
+   {
+    "q": "How do you ensure only authorized staff access ePHI?",
+    "a": "We use RBAC to strictly define which roles have access to ePHI. Access is granted only upon verified request and is reviewed periodically to ensure it remains necessary for the user's role."
+   },
+   {
+    "q": "Is your RBAC approach documented for HIPAA?",
+    "a": "Yes, we maintain formal policies and procedures that document our access control framework, including our implementation of RBAC to satisfy HIPAA Security Rule requirements."
+   }
+  ]
+ }
+}

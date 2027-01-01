@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In a SOC 2 examination, the auditor evaluates whether your organization maintains effective controls over the privacy of personal information, specifically focusing on the Privacy criteria regarding choice and consent. This question assesses whether you have established formal procedures to ensure that individuals are provided with clear options and that their affirmative consent is captured and maintained as a reliable record. The auditor seeks evidence that these controls are not just designed to meet criteria but are consistently operated to prevent unauthorized processing. A strong answer demonstrates that your system architecture includes verifiable audit trails for consent, proving that you respect user choices throughout the data lifecycle.",
+  "requirement": "Under the SOC 2 Privacy criteria, the organization must demonstrate that it provides notice and obtains consent for the collection, use, and disclosure of personal information. The requirement focuses on the effectiveness of controls designed to ensure that individuals are informed of their choices and that their preferences are recorded accurately. The organization must implement systems that link consent capture to the specific purpose of processing. Auditors look for evidence that these controls operate consistently over the audit period, ensuring that consent records are immutable, timestamped, and readily available for retrieval to substantiate the organization's privacy commitments and system descriptions provided to customers.",
+  "template": "We capture user consent via [consent mechanism] integrated into our [application/website] workflow. Upon interaction, users are presented with a link to our privacy notice. We record the user identifier, timestamp, version of the privacy notice, and the specific consent action in our [database/log system]. Users may withdraw consent at any time through [withdrawal mechanism]. These records are retained in accordance with our [retention policy] and are accessible for audit review upon request.",
+  "evidence": [
+   "Screenshots of consent capture UI",
+   "Database schema for consent logs",
+   "Sample of timestamped consent records",
+   "Privacy notice version history",
+   "Documentation of withdrawal workflow"
+  ],
+  "mistakes": [
+   "Failing to link consent to a specific privacy notice version",
+   "Lack of evidence showing the withdrawal mechanism was tested",
+   "Inconsistent logging of consent timestamps"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle consent updates?",
+    "a": "When our privacy notice undergoes material changes, we prompt users to review and re-consent via our application interface. This action is logged with a new timestamp and version reference."
+   },
+   {
+    "q": "Are consent records encrypted?",
+    "a": "Yes, our consent records are stored in a secured database with encryption at rest and in transit, ensuring the integrity and confidentiality of user preference data."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Within the context of ISO/IEC 27001:2022, this question addresses the requirement to manage privacy and the protection of personally identifiable information (PII) as part of your broader Information Security Management System (ISMS). An auditor is looking for documentation that your organization has integrated privacy considerations into its risk management framework. They want to verify that you have defined processes for obtaining consent that align with your stated information security policies. A robust response demonstrates that you treat consent management as a core operational process, ensuring that PII is only processed when authorized, thereby supporting the confidentiality and integrity objectives central to your ISO certification.",
+  "requirement": "ISO/IEC 27001:2022 A.5.34 (Privacy and protection of PII) requires that the organization identifies and implements controls to protect personal information. While the standard does not mandate specific consent technologies, it requires that privacy risks are managed through documented policies and procedures. The organization must ensure that PII processing is lawful, transparent, and aligned with the requirements of the jurisdiction. This involves establishing clear workflows for obtaining consent, maintaining an audit trail of such consent, and ensuring that the lifecycle of personal data, including the withdrawal of consent, is managed within the Information Security Management System (ISMS) framework.",
+  "template": "In alignment with our ISMS, we manage PII through [governance process]. We obtain consent through [interface] which provides clear information regarding data usage. Consent is recorded as a [data object] containing the timestamp and scope of authorization. We maintain a register of consent and provide a [withdrawal portal] for data subjects. Our [internal audit] process periodically reviews these logs to ensure our processing activities remain consistent with the scope defined in our Statement of Applicability.",
+  "evidence": [
+   "PII protection policy document",
+   "Consent management procedure",
+   "Logs of consent and withdrawal events",
+   "Privacy impact assessment records",
+   "Internal audit report on A.5.34"
+  ],
+  "mistakes": [
+   "Treating consent as a purely technical task without policy alignment",
+   "Missing the link between data classification and consent",
+   "Inadequate documentation of withdrawal procedures"
+  ],
+  "faq": [
+   {
+    "q": "How does this fit into the ISMS?",
+    "a": "Consent management is treated as a security control under our PII protection policy. It is subject to our regular risk assessment and internal audit cycles."
+   },
+   {
+    "q": "What happens if consent is withdrawn?",
+    "a": "Upon withdrawal, our system flags the record to cease processing and triggers a data deletion or anonymization workflow as defined in our retention policy."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act, 2023, this inquiry is critical for verifying your compliance with the strict legal requirements for obtaining free, specific, informed, unconditional, and unambiguous consent. An enterprise customer or the Data Protection Board needs to know that your mechanisms for capturing consent—or your integration with authorized Consent Managers—are legally defensible. They are evaluating your readiness for the 2027 enforcement deadline. A high-quality answer explains how your platform provides clear, accessible notices and maintains granular records of consent that can be withdrawn as easily as they were given, ensuring full alignment with the statutory obligations for data fiduciaries.",
+  "requirement": "The DPDP Act, 2023, Section 6 requires that consent be free, specific, informed, unconditional, and unambiguous. The organization must ensure that the request for consent is accompanied by a notice and that the data principal can withdraw consent as easily as it was given. Section 6(9) and Rule 4 of the DPDP Rules, 2025, introduce the role of Consent Managers. The organization must be prepared to interface with these entities if designated by the data principal. Documentation must clearly show that consent is limited to data necessary for the specified purpose and that the process allows for easy management or withdrawal of consent.",
+  "template": "We implement consent workflows that clearly state the purpose of data collection, adhering to the requirements of the DPDP Act, 2023. Users provide consent via [UI element], which is recorded with a unique identifier and timestamp. We provide a [dashboard/link] for users to manage or withdraw their consent, ensuring this process is as simple as the initial grant. We are prepared to facilitate requests through designated Consent Managers as defined under the DPDP Rules, 2025, ensuring all processing remains within the scope of the original purpose.",
+  "evidence": [
+   "Notice and consent capture UI flows",
+   "Consent log database schema",
+   "Withdrawal process documentation",
+   "Consent manager integration plan",
+   "Data processing purpose limitation policy"
+  ],
+  "mistakes": [
+   "Bundling consent with service terms",
+   "Making withdrawal more complex than the sign-up process",
+   "Lacking clear purpose specification"
+  ],
+  "faq": [
+   {
+    "q": "Do you support Consent Managers?",
+    "a": "Yes, we are developing our systems to recognize and interact with registered Consent Managers to allow data principals to manage their consent preferences effectively."
+   },
+   {
+    "q": "How do you ensure consent is unconditional?",
+    "a": "Our consent mechanism is decoupled from the core service agreement, ensuring that consent is not a condition for services unless strictly necessary for the specified purpose."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "For GDPR compliance, the customer acting as a data controller must ensure that their processor maintains the lawfulness of processing as required by Articles 6 and 7. This question probes your technical and organizational measures to ensure that consent is validly obtained and recorded, which is essential for auditability. The reviewer is assessing whether your platform supports the controller’s ability to demonstrate compliance if challenged. A successful response details how your system captures time-stamped, verifiable consent and provides a clear mechanism for users to withdraw their agreement, proving that you enable the controller to meet their stringent accountability obligations under the regulation.",
+  "requirement": "Under GDPR Article 7, the controller must be able to demonstrate that the data subject has consented to the processing of their personal data. The organization must ensure that consent is freely given, specific, informed, and unambiguous. Furthermore, the data subject has the right to withdraw consent at any time, and the process for withdrawal must be as easy as the process for giving consent. Article 6 requires that processing is supported by a lawful basis. The organization must maintain robust records of consent to prove compliance during inspections or audits, ensuring that all data processing activities are transparent and limited to the defined purposes.",
+  "template": "We ensure lawful processing under GDPR Article 6 by obtaining explicit consent where required. Our consent capture process, located at [location], includes a clear explanation of the processing purpose and a link to our privacy notice. We store these records in [system] with timestamps and user identifiers. In accordance with GDPR Article 7, we provide a [mechanism] that allows users to withdraw their consent at any time with the same ease as the initial opt-in. All consent records are maintained to demonstrate our compliance to authorized parties.",
+  "evidence": [
+   "Consent capture screen examples",
+   "Data processing agreement templates",
+   "Consent log demonstrating granular opt-ins",
+   "Withdrawal workflow walkthrough",
+   "Privacy notice documentation"
+  ],
+  "mistakes": [
+   "Using pre-ticked boxes for consent",
+   "Failing to separate consent for different processing activities",
+   "Lacking a clear audit trail of consent withdrawal"
+  ],
+  "faq": [
+   {
+    "q": "How do you demonstrate consent to auditors?",
+    "a": "We maintain a secure, immutable log of consent events that includes the timestamp, the specific consent version, and the user's explicit action."
+   },
+   {
+    "q": "Is consent the only basis you use?",
+    "a": "No, we rely on various lawful bases under GDPR Article 6, such as contract performance or legitimate interests, depending on the specific processing activity."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "In the HIPAA context, this question focuses on how you manage the privacy of protected health information (PHI) within your role as a business associate. While HIPAA often relies on authorizations rather than general consent, the reviewer is assessing your administrative safeguards and commitment to the Privacy Rule. They want to ensure that if your service involves direct interaction with patients, you have clear, compliant protocols for obtaining and documenting the necessary permissions before processing PHI. A strong answer demonstrates that your internal policies are strictly aligned with HIPAA’s requirements, ensuring that all data handling is authorized and documented to prevent unauthorized disclosures.",
+  "requirement": "Under 45 CFR 164.530(c), covered entities and business associates must implement appropriate administrative, technical, and physical safeguards to protect the privacy of protected health information (PHI). While HIPAA focuses on authorization for the use and disclosure of PHI, the organization must ensure that any consent or authorization process is documented and managed securely. These safeguards are addressable, meaning the organization must evaluate the reasonableness of its consent management systems based on its role as a business associate. The organization must ensure that its procedures for handling PHI are consistent with the privacy rule and that all access is strictly controlled and monitored.",
+  "template": "As a business associate, we manage PHI in accordance with our administrative safeguards under 45 CFR 164.530(c). We ensure that any required authorizations are captured through [secure process] and stored in our [encrypted database]. Access to these records is restricted based on the principle of least privilege. We provide [mechanism] for users to manage their preferences regarding their health information. Our internal policies ensure that all handling of PHI remains compliant with our business associate agreement and the requirements of the HIPAA privacy rule.",
+  "evidence": [
+   "Business Associate Agreement (BAA) template",
+   "Access control policy for PHI",
+   "Authorization capture workflow",
+   "PHI security training records",
+   "Audit logs for PHI access"
+  ],
+  "mistakes": [
+   "Confusing general consent with HIPAA-specific authorization",
+   "Storing PHI authorization logs without adequate access controls",
+   "Failing to review addressable safeguards as required"
+  ],
+  "faq": [
+   {
+    "q": "Are your consent records considered PHI?",
+    "a": "Yes, if the consent record contains identifiable health information, it is treated as PHI and protected according to our HIPAA security policies."
+   },
+   {
+    "q": "How do you handle authorization withdrawal?",
+    "a": "We follow the specific instructions provided in the customer's BAA and our internal privacy procedures to process and acknowledge the withdrawal of any health information authorization."
+   }
+  ]
+ }
+}

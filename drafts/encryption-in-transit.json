@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditors and risk reviewers ask this to verify that your organization has implemented controls to protect the confidentiality and integrity of data as it moves between systems. They are looking for evidence that you have mitigated risks associated with interception, tampering, or unauthorized access during data transit. Providing a clear description of your TLS implementation, HTTPS enforcement, and internal communication protocols demonstrates that you have established consistent, repeatable processes. This assurance is fundamental to meeting the Trust Services Criteria for security and confidentiality, ensuring that data is protected from external threats and unauthorized interception throughout its lifecycle.",
+  "requirement": "Under the SOC 2 framework, specifically CC6.7 regarding the protection of data in transmission and CC6.6 regarding protection against external access threats, organizations must demonstrate that they have implemented controls to secure data as it moves. While SOC 2 does not mandate specific encryption algorithms, it requires that you identify the risks to data in transit and implement controls that are suitably designed to address those risks. Auditors will verify that your configuration, such as the use of TLS for all public-facing services and internal microservices, is consistently applied. You must be able to demonstrate that these controls are not just designed but are actively operating effectively throughout the audit period to prevent unauthorized access or modification.",
+  "template": "We protect all data in transit by enforcing HTTPS using TLS 1.2 or higher for all external traffic. We utilize [Certificate Authority Name] for our SSL/TLS certificates and enforce HSTS to ensure browsers only connect via secure channels. Internal service-to-service communication is encrypted using [Internal Encryption Method/mTLS]. We perform [Frequency] reviews of our cryptographic configurations to ensure adherence to our internal security policy. All traffic is monitored for unauthorized access attempts, and we maintain documentation of our network encryption standards as part of our commitment to the SOC 2 security and confidentiality criteria.",
+  "evidence": [
+   "Current TLS certificate configuration report",
+   "HSTS configuration settings",
+   "Internal network security policy",
+   "Example of automated scan results for TLS versions",
+   "Documentation of encryption standards for internal services"
+  ],
+  "mistakes": [
+   "Claiming compliance with specific standards that haven't been audited.",
+   "Failing to mention internal service-to-service encryption.",
+   "Overlooking the need for regular configuration reviews."
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require a specific encryption algorithm?",
+    "a": "No, SOC 2 does not mandate specific algorithms. It requires that your chosen encryption controls are appropriate for the risks identified in your environment. You must document why your chosen configuration is sufficient to protect data in transmission."
+   },
+   {
+    "q": "How do I prove my controls are working?",
+    "a": "Provide evidence of consistent configuration, such as automated scan reports showing TLS 1.2+ is enforced across all endpoints, and demonstrate that your change management process ensures these settings remain in place over the audit period."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "ISO 27001 auditors require evidence that your organization manages the risks associated with information transfer and network services. This question confirms that you have defined and implemented cryptographic controls to maintain the confidentiality and integrity of information as it traverses networks. By demonstrating that you have formal policies governing the use of cryptography and the secure transfer of information, you align with the ISMS requirements to protect data from unauthorized disclosure or modification. This is a critical component of your overall risk treatment plan and demonstrates a mature approach to information security management.",
+  "requirement": "ISO/IEC 27001:2022 includes several controls that necessitate the use of encryption for data in transit. A.8.24 (Use of cryptography) requires that you establish and implement rules for the effective use of cryptography. A.5.14 (Information transfer) requires that you have policies and procedures in place to protect information during transfer, while A.8.21 (Security of network services) dictates that the security mechanisms of network services must be identified and included in your service agreements. You must demonstrate that your cryptographic measures are proportionate to the identified risks and that these controls are consistently applied across your infrastructure to ensure the security of your network services and data flows.",
+  "template": "Our ISMS mandates the use of cryptography for all information in transit to ensure confidentiality and integrity, per our policy [Policy Name]. We utilize TLS 1.2+ for all public-facing interfaces and [Encryption Protocol] for all internal data transfers. We manage our cryptographic keys and certificates through [Key Management System]. In accordance with our Statement of Applicability, we apply controls A.5.14, A.8.21, and A.8.24 to all network traffic. We conduct [Frequency] audits of our network services to verify that encryption remains active and that our cryptographic standards are aligned with current industry best practices.",
+  "evidence": [
+   "Information Security Policy document",
+   "Statement of Applicability (SoA) extract",
+   "Network architecture diagram showing encryption points",
+   "Cryptographic key management procedures",
+   "Results of recent internal audit on network security"
+  ],
+  "mistakes": [
+   "Providing an answer that contradicts the Statement of Applicability.",
+   "Lacking a formal policy for the use of cryptography.",
+   "Failing to link encryption controls to the broader ISMS."
+  ],
+  "faq": [
+   {
+    "q": "Do I need to list every encryption algorithm used?",
+    "a": "You should maintain a register of cryptographic assets and standards as part of your ISMS. While you do not need to list every single algorithm in a questionnaire, you must have this documented internally for the auditor."
+   },
+   {
+    "q": "How does this relate to A.8.21?",
+    "a": "A.8.21 focuses on the security of network services. By encrypting data in transit, you are applying a security mechanism to those services, thereby fulfilling the requirement to identify and protect the security of your network infrastructure."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act and Rules, organizations are required to implement reasonable security safeguards to protect personal data. This question seeks to confirm that your organization understands its responsibility to prevent personal data breaches during transmission. As a Data Fiduciary or Data Processor, you are expected to employ technical measures like encryption to ensure that personal data remains secure while moving across networks. Demonstrating these practices is essential for showing that you are prepared to meet the regulatory expectations for protecting personal data in your possession or control, minimizing the risk of unauthorized access.",
+  "requirement": "The DPDP Act, 2023, Section 8(5) mandates that Data Fiduciaries must implement reasonable security safeguards to prevent personal data breaches. The DPDP Rules, 2025, Rule 6 further clarifies that these safeguards include, but are not limited to, encryption, obfuscation, and masking. You must ensure that your data processing activities—whether performed by you or a third-party processor—include these protections for data in transit. You are expected to document your technical security measures and show that they are appropriate for the volume and sensitivity of the personal data processed. Failure to implement these safeguards could be viewed as a failure to meet the statutory obligations for data protection.",
+  "template": "We implement reasonable security safeguards to protect personal data in transit, as required by the DPDP Act, 2023. All personal data is encrypted using [Encryption Algorithm] during transit across public and private networks. We apply [Additional Safeguards like masking/obfuscation] where appropriate to minimize data exposure. We maintain [Frequency] logs and monitoring of our data transmission channels to detect and prevent potential breaches. We ensure that our data processing agreements require our sub-processors to maintain equivalent security standards, ensuring that personal data remains protected throughout its lifecycle in accordance with our internal data protection policy and the DPDP Rules, 2025.",
+  "evidence": [
+   "Data protection policy documentation",
+   "Technical specifications for data encryption",
+   "List of sub-processors and their security commitments",
+   "Security incident monitoring and logging reports",
+   "Data Protection Impact Assessment (DPIA) summary"
+  ],
+  "mistakes": [
+   "Claiming compliance before the DPDP Act rules are fully in force.",
+   "Ignoring the requirement to secure data processed by sub-processors.",
+   "Failing to document the rationale for chosen security safeguards."
+  ],
+  "faq": [
+   {
+    "q": "What constitutes 'reasonable security safeguards'?",
+    "a": "The DPDP Rules, 2025, define this as a combination of technical and organizational measures, specifically mentioning encryption, obfuscation, and masking. The reasonableness is determined by the nature of the data and the scale of your processing activities."
+   },
+   {
+    "q": "Are sub-processors included in this requirement?",
+    "a": "Yes, Section 8(5) explicitly states that the Data Fiduciary must protect personal data, including processing by a Data Processor. You must ensure your contracts reflect these security obligations."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "GDPR Article 32 requires that you implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. When customers ask about encryption in transit, they are assessing whether you have taken the necessary steps to protect their personal data from interception. This is a core part of your accountability as a data processor. Providing a clear and honest answer about your encryption standards helps your customers fulfill their own Article 32 obligations by providing them with the necessary information to assess the security of the processing you perform on their behalf.",
+  "requirement": "Under GDPR Article 32, you must implement measures to protect personal data, explicitly mentioning encryption and pseudonymisation where appropriate. The requirement is risk-based, meaning you must assess the probability and severity of risks to the rights and freedoms of data subjects. Encryption in transit is widely considered a baseline measure for protecting data against unauthorized access. You must not only implement these measures but also have processes in place to regularly test, assess, and evaluate the effectiveness of these technical measures. You must be able to demonstrate that your encryption standards are kept up to date and are effective in mitigating the risks associated with the specific data processing activities you undertake.",
+  "template": "We protect all personal data in transit using industry-standard encryption, specifically [Protocol/Algorithm], to ensure confidentiality and integrity. We assess the risks associated with our processing activities and apply security measures consistent with GDPR Article 32. We perform [Frequency] testing and evaluation of our encryption effectiveness. All data transmission channels are secured via [Security Mechanism], and we maintain documentation of our security measures to support our customers' compliance efforts. We do not store or transmit personal data in plaintext and ensure that all data flows are protected against unauthorized access as part of our ongoing commitment to data security.",
+  "evidence": [
+   "Data protection impact assessment (DPIA) documents",
+   "Technical architecture documentation",
+   "Records of processing activities (ROPA)",
+   "Periodic security testing and audit reports",
+   "Signed Data Processing Agreement (DPA)"
+  ],
+  "mistakes": [
+   "Providing vague answers without mentioning risk assessment.",
+   "Failing to mention the regular testing of security measures.",
+   "Ignoring the need to support customers' own compliance requirements."
+  ],
+  "faq": [
+   {
+    "q": "Does GDPR mandate a specific encryption strength?",
+    "a": "No, it requires measures 'appropriate to the risk.' You must document your risk assessment to justify why your chosen encryption level is sufficient to protect the personal data you process."
+   },
+   {
+    "q": "How do I demonstrate 'ongoing' security?",
+    "a": "Maintain records of your regular testing and evaluations. This could include penetration test reports, vulnerability scan results, or internal audits that verify your encryption remains active and effective."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA requires covered entities and their business associates to protect the integrity and confidentiality of electronic protected health information (ePHI). This question is designed to verify that you have addressed the transmission security requirements of the HIPAA Security Rule. Because ePHI is highly sensitive, your customers need to know that you have implemented technical safeguards to prevent unauthorized access while data is being transmitted over open networks. Demonstrating your compliance with these standards is a critical step in maintaining your status as a trusted business associate and ensuring your customers can meet their own HIPAA obligations.",
+  "requirement": "The HIPAA Security Rule at 45 CFR 164.312(e)(1) mandates that you implement technical security measures to guard against unauthorized access to ePHI that is being transmitted over an electronic communications network. Furthermore, 45 CFR 164.312(e)(2)(ii) classifies encryption in transmission as an 'addressable' implementation specification. This means you must assess whether encryption is a reasonable and appropriate safeguard for your specific environment. If you determine it is appropriate—which is standard practice for SaaS providers—you must implement it. You must document this assessment and your decision-making process to show that you have carefully considered the risks to ePHI and implemented necessary protections to ensure its security during transit.",
+  "template": "We protect all ePHI in transit by enforcing encryption using [Encryption Protocol/TLS 1.2+]. We have performed a security risk assessment in accordance with the HIPAA Security Rule, and we have determined that encryption is a necessary and appropriate safeguard for our environment. We maintain [Frequency] monitoring of our transmission channels and ensure that all data is encrypted before it enters any electronic communications network. We document our security configuration and testing as part of our HIPAA compliance program, ensuring that we meet the standards for transmission security and protect ePHI from unauthorized access at all times.",
+  "evidence": [
+   "Documented HIPAA security risk assessment",
+   "Technical specifications of encryption protocols",
+   "Network security configuration documentation",
+   "Evidence of regular vulnerability and security scans",
+   "Business Associate Agreement (BAA) documentation"
+  ],
+  "mistakes": [
+   "Failing to document the 'addressable' assessment process.",
+   "Assuming encryption is optional because it is 'addressable'.",
+   "Not linking encryption to the protection of ePHI specifically."
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean in this context?",
+    "a": "Addressable does not mean optional. It means you must evaluate whether the requirement is reasonable and appropriate for your system. If it is, you must implement it. If not, you must document why and implement an equivalent alternative."
+   },
+   {
+    "q": "Is TLS enough to meet HIPAA requirements?",
+    "a": "TLS is a standard method for meeting the transmission security requirement. However, your documentation should show that you have evaluated the risk and concluded that this level of encryption is appropriate for protecting ePHI."
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How does your organization ensure that development and testing activities do not compromise the security or integrity of the production environment? Auditors seek to understand the logical and physical boundaries between these environments to ensure that changes are authorized and that production data remains protected from unauthorized access or accidental modification. This inquiry focuses on whether your infrastructure architecture and access control policies effectively prevent unauthorized cross-environment interaction, thereby supporting the overall integrity of the system and the security of customer information as required by the Trust Services Criteria.",
+  "requirement": "Under SOC 2, organizations must implement logical access security architecture as defined in CC6.1 and maintain rigorous change management processes per CC8.1. While SOC 2 does not mandate specific technical configurations for environment separation, it requires that the organization designs and operates controls to prevent unauthorized access to sensitive production information. This necessitates clear logical separation between development, test, and production environments. Controls must ensure that only authorized personnel have access to production, and that changes move through a defined development and testing lifecycle before deployment. The auditor evaluates whether the architecture effectively restricts access to production assets and whether the change management process prevents unvetted code or configuration changes from impacting the production environment, ensuring the availability and confidentiality of the system.",
+  "template": "Our infrastructure utilizes distinct logical environments for development, testing, and production. Access to the production environment is restricted to authorized personnel via [authentication method], while development and test environments are isolated using [network/logical separation method]. We enforce strict separation of duties; developers do not have direct access to production systems. All code changes follow a documented lifecycle, requiring [approval process] before deployment. We do not use live customer production data in non-production environments; instead, we utilize [data masking/synthetic data] to ensure data privacy. Our environment architecture is reviewed [frequency] to ensure continued compliance with our internal security policies.",
+  "evidence": [
+   "Logical network diagrams showing environment segmentation",
+   "Access control matrix for each environment",
+   "Documented change management policy",
+   "Evidence of code deployment logs",
+   "Data masking/anonymization procedure documentation"
+  ],
+  "mistakes": [
+   "Granting developers production access",
+   "Using real customer data for testing",
+   "Lacking logs for cross-environment access"
+  ],
+  "faq": [
+   {
+    "q": "Do you require physical separation of servers?",
+    "a": "No. We utilize logical separation within our cloud infrastructure to isolate environments, which is common practice for SaaS providers and satisfies our internal control requirements for logical access security."
+   },
+   {
+    "q": "How is production access audited?",
+    "a": "All access to production environments is logged centrally. These logs are reviewed periodically to ensure that only authorized personnel are performing approved actions in accordance with our change management policy."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How do you maintain the separation of development, test, and production environments to protect your information assets? This question addresses the risk of unauthorized changes or data leakage resulting from insufficient isolation. Auditors look for evidence that development and testing activities are conducted in environments that are logically or physically distinct from production, ensuring that test information is handled securely and that production systems remain stable and protected from unauthorized interference or accidental corruption during the development lifecycle.",
+  "requirement": "ISO/IEC 27001:2022 requires organizations to manage the risks associated with environment interactions. Specifically, Annex A.8.31 mandates the separation of development, test, and production environments to prevent unauthorized access or changes to production systems. Furthermore, Annex A.8.33 requires that test information—particularly data that may contain sensitive information—is protected and managed appropriately. The organization must define and implement controls that ensure development and testing do not impact the integrity of production services. This involves strict access control, secure configuration management, and the use of sanitized or synthetic data in non-production environments. The objective is to ensure that production environments remain isolated, stable, and secure throughout the software development lifecycle.",
+  "template": "We maintain strict separation between development, test, and production environments to mitigate security risks. Our environment management follows ISO/IEC 27001:2022 A.8.31, utilizing [network/cloud isolation technology] to ensure no direct connectivity exists between development and production. Per A.8.33, we ensure that test data is [sanitized/synthetic] and never includes actual customer production data. Access to production is strictly limited to [authorized roles] using [MFA/privileged access management]. Deployment pipelines are automated and require [approval steps] to prevent unauthorized code from reaching production. We conduct [frequency] reviews of our environment configuration to ensure adherence to our ISMS policies.",
+  "evidence": [
+   "Environment isolation architecture document",
+   "Test data management policy",
+   "List of authorized personnel per environment",
+   "Network configuration settings",
+   "Change control records"
+  ],
+  "mistakes": [
+   "Sharing credentials across environments",
+   "Using production databases for testing",
+   "Lack of documented isolation procedures"
+  ],
+  "faq": [
+   {
+    "q": "Is your environment separation automated?",
+    "a": "Yes, our environment provisioning is handled through infrastructure-as-code, which ensures that environment boundaries are consistently applied and maintained according to our security standards."
+   },
+   {
+    "q": "How do you handle test data?",
+    "a": "We strictly prohibit the use of production customer data in test environments. We use automated tools to generate synthetic data that mimics production schemas without containing any real personal information."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "What measures have you implemented to ensure that personal data processed in development or testing environments is protected against unauthorized access and potential breaches? With the DPDP Rules, 2025 emphasizing reasonable security safeguards, organizations must demonstrate that they have implemented robust technical measures to prevent the misuse or exposure of personal data during non-production activities. This inquiry assesses whether your environment management practices align with the requirement to implement safeguards such as encryption, masking, or tokenization to protect personal data throughout the development lifecycle.",
+  "requirement": "The DPDP Rules, 2025, Rule 6, mandates that data fiduciaries implement reasonable security safeguards to protect personal data. While the rules do not explicitly detail the architecture of development and production environments, they require technical measures such as encryption, obfuscation, masking, or virtual tokens to ensure data security. Consequently, separating environments is an essential strategy to minimize the risk of exposing personal data. If personal data is utilized for testing, it must be protected through stringent access controls and data-minimization techniques. Organizations must ensure that their security architecture prevents unauthorized access to personal data, maintains the confidentiality of data processed in non-production environments, and includes comprehensive logging and monitoring to detect and respond to potential security incidents.",
+  "template": "We implement reasonable security safeguards in accordance with the DPDP Rules, 2025. Our development, test, and production environments are isolated to ensure the security of personal data. We utilize [encryption/masking/tokenization] techniques to ensure that no live personal data is exposed in non-production environments. Access to environments containing personal data is strictly controlled and monitored, with logs retained for [duration] as required. Our security architecture is designed to prevent unauthorized access and ensure that all processing activities remain within protected boundaries. We perform [frequency] internal assessments to verify that our security safeguards remain effective and aligned with regulatory expectations.",
+  "evidence": [
+   "Data protection and privacy policy",
+   "Evidence of data masking implementation",
+   "Access control logs",
+   "Internal security assessment report",
+   "Data retention policy documentation"
+  ],
+  "mistakes": [
+   "Storing cleartext data in test environments",
+   "Failing to log access to test data",
+   "Allowing broad developer access to production"
+  ],
+  "faq": [
+   {
+    "q": "How does your environment strategy support DPDP compliance?",
+    "a": "By strictly isolating environments and applying data masking to any data used for testing, we ensure that personal data is never exposed in non-production systems, thus fulfilling our obligation to implement reasonable security safeguards."
+   },
+   {
+    "q": "Do you retain logs of data access?",
+    "a": "Yes, we maintain detailed logs of access to systems containing personal data. These logs are reviewed periodically and retained for at least one year to ensure accountability and facilitate incident response."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "How do you ensure that development and testing environments do not compromise the security of personal data? GDPR Article 32 requires controllers and processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This question seeks to verify that you have implemented measures like pseudonymization or encryption to protect personal data during the development and testing phases, thereby ensuring the ongoing confidentiality and integrity of the data processed in your environment.",
+  "requirement": "Under GDPR Article 32, the organization must implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk, including pseudonymization and encryption of personal data. Separation of development, test, and production environments is a critical organizational measure to protect data integrity and confidentiality. By ensuring that production data is not accessible within development or test environments, or by ensuring such data is appropriately pseudonymized or encrypted, the organization mitigates the risk of unauthorized processing. The organization must be able to demonstrate that these environments are logically separated, access is restricted based on the principle of least privilege, and that the effectiveness of these security measures is regularly tested.",
+  "template": "We adhere to GDPR Article 32 by implementing appropriate technical and organizational measures to secure data. Our environments are separated to ensure that personal data is protected from unauthorized access during development and testing. We utilize [pseudonymization/encryption] techniques for any data used in non-production environments to ensure the confidentiality and integrity of personal data. Access to production environments is strictly limited to authorized personnel and is subject to [MFA/logging]. We conduct [frequency] testing of our security measures to ensure they remain effective against evolving risks and to maintain the resilience of our processing systems.",
+  "evidence": [
+   "Data protection impact assessment (DPIA)",
+   "Technical specifications for data pseudonymization",
+   "Access control policy",
+   "Security testing and audit reports",
+   "Data processing agreement (DPA) templates"
+  ],
+  "mistakes": [
+   "Absence of pseudonymization for test data",
+   "Lack of risk assessment for environment access",
+   "Inadequate logging of production access"
+  ],
+  "faq": [
+   {
+    "q": "How do you evaluate the risks of your environment setup?",
+    "a": "We perform regular risk assessments that consider the nature, scope, and context of our processing. This allows us to implement appropriate technical measures, such as environment isolation and data encryption, to address identified risks."
+   },
+   {
+    "q": "Is your environment separation audit-ready?",
+    "a": "Yes, we maintain documentation of our security architecture and access controls, which are reviewed during our periodic internal audits to ensure compliance with GDPR security requirements."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "How do you ensure that ePHI is protected when development and testing activities occur? HIPAA 45 CFR 164.312(a)(1) requires that you implement policies and procedures that allow access only to those persons or software programs that have been granted access rights. This question assesses whether your environment separation strategy prevents unauthorized access to electronic protected health information (ePHI) by ensuring that developers or testing tools do not have access to production databases containing sensitive patient information.",
+  "requirement": "Under the HIPAA Security Rule 45 CFR 164.312(a)(1), the organization must implement access controls to ensure that only authorized persons or programs have access to ePHI. While the rule does not explicitly mandate separate environments, the requirement to control access makes environment separation a standard and necessary practice for HIPAA compliance. The organization must ensure that ePHI is not accessible in development or test environments unless necessary, and even then, only with appropriate authorization. If ePHI is used, it must be protected by the same security standards as production data. The organization must document its decisions regarding these controls, ensuring that access to ePHI is restricted, monitored, and audited to prevent unauthorized disclosure or modification.",
+  "template": "We comply with HIPAA 45 CFR 164.312(a)(1) by implementing strict access controls across all environments. Development and test environments are logically separated from production to prevent unauthorized access to ePHI. We do not use live ePHI in non-production environments; instead, we utilize [de-identification/masking] protocols. Access to production systems containing ePHI is restricted to authorized personnel who have undergone [training/clearance]. All access to ePHI is logged and monitored for unauthorized activity. We document our access control decisions and review them [frequency] to ensure they remain appropriate and effective for protecting patient information within our systems.",
+  "evidence": [
+   "Access control policy for ePHI",
+   "De-identification/masking procedure document",
+   "Access logs for production systems",
+   "Documented risk analysis",
+   "Training records for authorized personnel"
+  ],
+  "mistakes": [
+   "Storing ePHI in unencrypted test databases",
+   "Sharing production keys with developers",
+   "Failing to document access control decisions"
+  ],
+  "faq": [
+   {
+    "q": "How do you prevent developers from accessing patient data?",
+    "a": "We enforce strict logical separation and access controls. Developers have no access to production databases containing ePHI, and we use only de-identified or synthetic data in our development and testing environments."
+   },
+   {
+    "q": "Are your access control decisions documented?",
+    "a": "Yes, as required by HIPAA, we maintain documentation of our access control policies and the rationale behind our security configurations, which are reviewed periodically to ensure ongoing compliance."
+   }
+  ]
+ }
+}

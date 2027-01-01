@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How do you ensure that your risk management process aligns with the SOC 2 Trust Services Criteria? Specifically, how does your organization identify, analyze, and respond to risks related to security, availability, and confidentiality objectives? Auditors seek to understand how you maintain a disciplined approach to risk, particularly when your business environment or technology stack undergoes significant changes. They need to see that risk management is not a static exercise but an integrated part of your governance structure, ensuring that internal controls remain effective over time and that you possess a formal mechanism to address vulnerabilities before they impact the security of customer data.",
+  "requirement": "Under SOC 2, organizations must demonstrate that they have established clear objectives to identify risks as per CC3.1. This requires a structured methodology to analyze risks based on likelihood and impact, providing a documented basis for the selected risk response strategies outlined in CC3.2. Furthermore, the organization must maintain a process to identify risks arising from significant changes in the business or technical environment, as required by CC3.4. These elements collectively ensure that the control environment is designed to mitigate identified threats effectively. Auditors test these procedures to verify that management is actively overseeing the risk landscape and that identified risks are mapped to specific, implemented controls that support the overall security commitments.",
+  "template": "We perform periodic risk assessments to identify threats to our security objectives. Our process, aligned with CC3.1, CC3.2, and CC3.4, involves [Department] identifying risks, analyzing them for impact and likelihood, and documenting treatments in our [Risk Register]. We conduct these assessments [Frequency] and whenever we implement significant changes to our infrastructure. The [Executive Team] reviews these assessments to ensure our control environment remains effective. All identified risks are assigned an owner and tracked to resolution or formal acceptance.",
+  "evidence": [
+   "Risk assessment methodology document",
+   "Risk register with likelihood and impact scores",
+   "Evidence of management review of risk assessments",
+   "Change management logs showing risk identification for significant changes",
+   "Risk treatment plans"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for risk acceptance",
+   "Only performing assessments annually without considering significant changes",
+   "Lacking evidence of management oversight"
+  ],
+  "faq": [
+   {
+    "q": "How often do you update your risk register?",
+    "a": "We update our risk register at least [Frequency] and on an ad-hoc basis following significant changes to our environment, as required by our internal governance policies and SOC 2 criteria."
+   },
+   {
+    "q": "Is your risk assessment process tested by auditors?",
+    "a": "Yes, our risk assessment procedures and their outcomes are reviewed during our annual SOC 2 examination to verify that our controls are suitably designed and operating as intended."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How does your organization fulfill the requirements for information security risk assessment and treatment within your Information Security Management System (ISMS)? ISO 27001 requires a systematic approach to identifying, analyzing, and evaluating risks to information security. Customers and auditors expect to see a repeatable process that links identified risks to the controls selected in your Statement of Applicability. They are looking for evidence that the risk assessment is not merely a documentation exercise but a core management activity that informs the selection and implementation of security controls to protect the confidentiality, integrity, and availability of information assets.",
+  "requirement": "ISO/IEC 27001:2022 Clause 6.1.2 requires the establishment and maintenance of an information security risk assessment process that identifies risks associated with the loss of confidentiality, integrity, and availability of information. This process must define criteria for performing assessments and identify risk owners. Following assessment, Clause 6.1.3 mandates an information security risk treatment process to select appropriate controls, compare them against the reference set in Annex A, and produce a Statement of Applicability. The organization must ensure that these risks are treated to an acceptable level and that the entire process is documented and approved by management to maintain the integrity of the ISMS.",
+  "template": "We maintain an ISMS that incorporates a formal risk assessment process as defined in ISO/IEC 27001:2022 Clause 6.1.2. We identify information security risks, evaluate them against our risk appetite, and document our findings in our [Risk Register]. Based on these assessments, we apply risk treatment measures per Clause 6.1.3. Our [Security Committee] reviews the results annually or upon significant organizational changes. We use these assessments to inform our Statement of Applicability and ensure that our implemented controls effectively mitigate identified threats to our information assets.",
+  "evidence": [
+   "Information security risk assessment methodology",
+   "Documented risk assessment report",
+   "Statement of Applicability",
+   "Risk treatment plan",
+   "Minutes of management review meetings"
+  ],
+  "mistakes": [
+   "Risk assessment criteria not clearly defined",
+   "Missing link between risk treatment and the Statement of Applicability",
+   "Lack of assigned risk owners"
+  ],
+  "faq": [
+   {
+    "q": "How does your risk assessment relate to the Statement of Applicability?",
+    "a": "Our risk assessment process identifies the threats that inform our control selection. The Statement of Applicability documents the controls we have chosen to treat these risks based on our assessment."
+   },
+   {
+    "q": "Do you involve management in the risk process?",
+    "a": "Yes, management reviews and approves the results of our risk assessments and the resulting risk treatment plans to ensure alignment with organizational goals and security requirements."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "How is your organization preparing to meet the risk-related obligations under India's Digital Personal Data Protection Act, 2023, and the upcoming DPDP Rules, 2025? As a data processor, your customers require assurance that you are establishing the technical and organizational measures necessary to protect personal data. They are particularly interested in how you identify risks to data security and whether you are structured to handle the heightened requirements if you are classified as a Significant Data Fiduciary. You must demonstrate how your current risk management practices align with the requirement to implement robust security measures to prevent data breaches.",
+  "requirement": "The DPDP Act, 2023, Section 8(4) mandates that Data Fiduciaries implement reasonable technical and organizational measures to ensure compliance with the Act. This necessitates an ongoing assessment of risks to personal data. If designated as a Significant Data Fiduciary under Section 10, the organization must go further by conducting periodic Data Protection Impact Assessments (DPIAs) and independent audits. These requirements are designed to ensure that data protection is proactive rather than reactive. Organizations should demonstrate a systematic approach to identifying vulnerabilities and implementing controls to mitigate the risk of unauthorized processing or data breaches, ensuring readiness for the full enforcement of these provisions.",
+  "template": "We are committed to the principles of the DPDP Act, 2023. We maintain technical and organizational measures as required by Section 8(4) to secure personal data. Our internal [Risk Assessment Framework] identifies potential risks to data privacy, and we implement controls to mitigate these risks. We are currently evaluating our status regarding the obligations for Significant Data Fiduciaries under Section 10, including the requirement for periodic DPIAs and independent audits. We document our security measures in our [Internal Privacy Policy] and ensure that our processing activities are aligned with the requirements of the Act and its associated rules.",
+  "evidence": [
+   "Privacy risk assessment framework",
+   "Documentation of technical and organizational security measures",
+   "Data protection policy",
+   "Internal audit report regarding data handling",
+   "Records of processing activities"
+  ],
+  "mistakes": [
+   "Claiming full compliance with rules not yet in force",
+   "Failing to document organizational measures for data security",
+   "Confusing the role of Data Fiduciary with Data Processor"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle privacy risks?",
+    "a": "We assess privacy risks through our internal framework, ensuring that we implement appropriate technical and organizational measures to protect personal data in accordance with Section 8(4) of the DPDP Act."
+   },
+   {
+    "q": "Are you conducting DPIAs?",
+    "a": "We perform impact assessments for high-risk processing activities and are preparing our processes to meet the periodic DPIA requirements for Significant Data Fiduciaries as specified in Section 10."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "How does your organization fulfill the GDPR requirement to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk? Customers, acting as data controllers, need to understand your methodology for assessing risks to the rights and freedoms of data subjects. They are looking for evidence that you perform risk assessments regularly and that you have a formal process for conducting Data Protection Impact Assessments (DPIAs) when processing is likely to result in a high risk to individuals. You must demonstrate that your security measures are based on these risk assessments.",
+  "requirement": "GDPR Article 32 mandates that processors implement appropriate technical and organizational measures to ensure security, including pseudonymization, encryption, and the ability to ensure the ongoing confidentiality, integrity, and resilience of processing systems. These measures must be based on a thorough risk assessment. Furthermore, Article 35 requires a Data Protection Impact Assessment (DPIA) when processing is likely to result in a high risk to the rights and freedoms of natural persons. Organizations must maintain evidence of these assessments to demonstrate accountability. This process ensures that security is not a one-time setup but a continuous effort to adapt to evolving threats and maintain the protection of personal data.",
+  "template": "We perform regular risk assessments to identify threats to data security, as required by GDPR Article 32. Our process involves evaluating the impact and likelihood of risks to ensure we implement appropriate technical and organizational measures, such as [Encryption/Pseudonymization]. When we identify processing activities likely to result in a high risk, we conduct a Data Protection Impact Assessment (DPIA) in accordance with Article 35. Our [Compliance Team] reviews these assessments [Frequency] to ensure our security measures remain effective and proportionate to the risks identified. We maintain documentation of these assessments to support our customers' compliance efforts.",
+  "evidence": [
+   "Risk assessment methodology",
+   "Completed DPIA reports for high-risk processing",
+   "Documentation of technical security controls",
+   "Incident response and resilience testing reports",
+   "Data processing agreement"
+  ],
+  "mistakes": [
+   "Not linking security measures to identified risks",
+   "Failing to conduct DPIAs for high-risk processing activities",
+   "Lacking evidence of ongoing effectiveness testing"
+  ],
+  "faq": [
+   {
+    "q": "How do you determine if a DPIA is required?",
+    "a": "We use a screening process based on the nature, scope, and context of the processing. If the activity is likely to result in a high risk, we conduct a DPIA per Article 35."
+   },
+   {
+    "q": "How do you ensure your security measures are appropriate?",
+    "a": "We align our technical and organizational measures with the risks identified in our assessments, ensuring they support the confidentiality and resilience of our systems as required by Article 32."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "How does your organization fulfill the HIPAA Security Rule requirements for risk analysis and risk management? As a business associate, you are required to assess vulnerabilities to electronic Protected Health Information (ePHI) and implement security measures to reduce those risks to a reasonable and appropriate level. Healthcare customers need to see that you have a formal, documented process for identifying risks and that your security measures are not just implemented, but are actively managed and reviewed. You must demonstrate that you have considered the 'addressable' nature of certain HIPAA requirements and have documented your decisions accordingly.",
+  "requirement": "The HIPAA Security Rule, under 45 CFR 164.308(a)(1)(ii)(A), requires a thorough and accurate risk analysis of potential risks and vulnerabilities to the confidentiality, integrity, and availability of ePHI. This is a mandatory requirement. Following the analysis, 45 CFR 164.308(a)(1)(ii)(B) requires the implementation of security measures sufficient to reduce these risks to a reasonable and appropriate level. Organizations must document all risk management decisions. Because many implementation specifications are addressable, you must demonstrate a reasoned approach to determining which controls are appropriate for your specific environment and how you have mitigated the identified risks to protect patient data effectively.",
+  "template": "We conduct a comprehensive risk analysis to identify vulnerabilities to ePHI, fulfilling the requirements of 45 CFR 164.308(a)(1)(ii)(A). Our [Security Team] assesses these risks [Frequency] and documents them in our [Risk Register]. Based on our analysis, we implement security measures to reduce risks to a reasonable and appropriate level as per 45 CFR 164.308(a)(1)(ii)(B). For any addressable implementation specifications, we have documented our assessment of whether the measure is reasonable and appropriate for our environment. Our management reviews these findings and the resulting risk management plans to ensure ongoing protection of all ePHI handled by our systems.",
+  "evidence": [
+   "Documented risk analysis report",
+   "Risk management plan",
+   "Documentation of addressable implementation decisions",
+   "Evidence of management review of risk assessments",
+   "Security control implementation documentation"
+  ],
+  "mistakes": [
+   "Failing to document the analysis for addressable specifications",
+   "Conducting risk analysis only once without periodic reviews",
+   "Not linking risk management plans to the risk analysis results"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle addressable HIPAA requirements?",
+    "a": "We assess each addressable specification to determine if it is reasonable and appropriate for our environment. We document our decision-making process and implement the measure if it is necessary."
+   },
+   {
+    "q": "Is your risk analysis updated regularly?",
+    "a": "Yes, we update our risk analysis [Frequency] and whenever there are significant changes to our systems or operations that could impact the security of ePHI."
+   }
+  ]
+ }
+}

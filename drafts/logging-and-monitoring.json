@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "The reviewer is inquiring about your ability to detect and respond to unauthorized access or system irregularities. This question is central to the Common Criteria, specifically focusing on how you maintain visibility into your production environment. They want to verify that you have implemented technical controls to log system activity and processes to review those logs for anomalies. This ensures that if a security event occurs, you have the necessary trail to identify the scope and impact, demonstrating that your internal controls are suitably designed and effectively operating over the period of the examination.",
+  "requirement": "Under SOC 2, this control directly maps to CC7.2, which requires that the entity monitors system components for anomalies to identify potential security incidents. Furthermore, CC4.1 mandates ongoing and separate evaluations to ensure that these monitoring controls are functioning as intended. While SOC 2 does not mandate specific logging software, it requires that the logs captured are sufficient to detect unauthorized access or system failures. Auditors will look for evidence that your logging configuration is comprehensive across production infrastructure and that you perform periodic reviews or utilize automated alerting to identify anomalous behavior. The objective is to provide reasonable assurance that your monitoring processes are active, monitored, and capable of supporting your incident response activities throughout the reporting period.",
+  "template": "We maintain comprehensive logging across our production environments to detect unauthorized access and system anomalies. System activity is captured by [Logging Solution] and ingested into our [SIEM/Monitoring Tool] for real-time analysis. We have configured alerts for [specific security events, e.g., unauthorized login attempts or privilege escalation]. Our security team reviews system activity reports on a [frequency, e.g., weekly] basis to ensure operational integrity. All logs are retained for [retention period] to support auditability. Access to these logs is restricted to authorized personnel, and any identified anomalies are escalated through our formal incident management process.",
+  "evidence": [
+   "System logging configuration documentation",
+   "SIEM or monitoring dashboard screenshots",
+   "Sample of periodic log review records",
+   "Incident response policy",
+   "Access control list for logging systems"
+  ],
+  "mistakes": [
+   "Providing logs that lack sufficient detail for audit trails",
+   "Failing to document the review process for identified anomalies",
+   "Neglecting to restrict access to the logs themselves"
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require specific logging tools?",
+    "a": "No, SOC 2 is technology-neutral. It focuses on the outcome of monitoring for anomalies. You can use any combination of native cloud logs, third-party SIEMs, or custom scripts, provided you can demonstrate that they are configured to detect anomalies and are reviewed regularly."
+   },
+   {
+    "q": "What constitutes an anomaly in this context?",
+    "a": "Anomalies include unexpected system behavior, unauthorized configuration changes, repeated failed authentication attempts, or access from unusual geographic locations. Your monitoring should be tuned to surface these events for investigation."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "This question seeks confirmation that you have established systematic processes for logging events and monitoring security activities. ISO 27001 places a heavy emphasis on the operational lifecycle of security controls. The reviewer wants to confirm that you have not only turned on logging but that you have defined responsibilities for monitoring these logs to detect security breaches. This demonstrates a proactive approach to maintaining the confidentiality, integrity, and availability of information, which is the core objective of your Information Security Management System (ISMS).",
+  "requirement": "In the context of ISO 27001:2022, this is addressed by A.8.15 (Logging) and A.8.16 (Monitoring activities). A.8.15 requires that logs be produced, kept, and regularly reviewed to record user activities, exceptions, and security events. A.8.16 extends this by requiring that you monitor your systems for deviations from the established security baseline. Compliance is verified through your Statement of Applicability, which should define the scope of your monitoring. You must show that your logging covers critical system components and that your monitoring activities are integrated into your operational procedures. Evidence should demonstrate that logs are protected from tampering and that monitoring results trigger appropriate actions.",
+  "template": "In accordance with our ISMS, we implement logging and monitoring to maintain oversight of our information systems. We log [types of events, e.g., authentication, administrative actions] across our infrastructure. These logs are stored in [storage location] and are protected against unauthorized modification. We utilize [monitoring tool] to perform ongoing monitoring of security activities. Our team reviews these logs [frequency] to identify suspicious patterns or operational issues. Any detected security events are managed in line with our documented incident response procedures. We ensure that our logging and monitoring configurations are updated whenever changes are made to our production environment.",
+  "evidence": [
+   "Statement of Applicability (SoA) excerpt",
+   "Logging and monitoring policy document",
+   "Configuration standards for system logs",
+   "Evidence of regular log review meetings",
+   "Automated alerting configuration"
+  ],
+  "mistakes": [
+   "Logging events without a defined process for review",
+   "Leaving logs unprotected from administrative tampering",
+   "Focusing only on security logs while ignoring system availability logs"
+  ],
+  "faq": [
+   {
+    "q": "Do I need to log every single system event?",
+    "a": "ISO 27001 requires logging of events that are relevant to security, such as user logins, privilege changes, and system errors. You should define what constitutes a 'security event' in your policy based on your risk assessment."
+   },
+   {
+    "q": "How does this relate to the Statement of Applicability?",
+    "a": "Your SoA confirms which Annex A controls are active. If you claim A.8.15 and A.8.16, you must demonstrate the implementation of these controls as described in your internal policies and operational procedures."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "The reviewer is assessing your preparedness for the DPDP Act, 2023, specifically focusing on your role as a Data Fiduciary or Processor. Under the upcoming DPDP Rules, 2025, there is a specific mandate for maintaining security safeguards, which includes logging and monitoring. The reviewer wants to ensure that you are building the necessary technical infrastructure to protect personal data and that you have a plan to meet the retention and review requirements defined in the rules before they become fully enforceable.",
+  "requirement": "Rule 6 of the DPDP Rules, 2025, explicitly mandates reasonable security safeguards, including access control, logging, monitoring, and review. Furthermore, it requires that logs and personal data be retained for at least one year. While the primary obligations take effect in 2027, the reviewer is looking for evidence that you are designing your systems with these requirements in mind. You must demonstrate that your logging infrastructure tracks access to personal data and that you have established processes to review these logs regularly. Your documentation should reflect a commitment to these safeguards as part of your broader strategy for protecting personal data in compliance with the Act.",
+  "template": "We are currently aligning our security architecture with the requirements of the DPDP Act, 2023. We maintain logs of access to systems containing personal data, which are captured via [system]. Our monitoring strategy includes [monitoring approach] to detect unauthorized access or anomalies. We have established a retention policy to ensure that these logs are preserved for at least one year as required. Our security team performs [frequency] reviews of these logs to ensure the ongoing security of personal data. We are committed to implementing these safeguards and ensuring our processes are fully compliant with the DPDP Rules by the effective date.",
+  "evidence": [
+   "Data protection policy document",
+   "Evidence of log retention configuration (1 year)",
+   "Access control documentation for personal data",
+   "Internal audit roadmap for DPDP readiness",
+   "Security safeguard design documentation"
+  ],
+  "mistakes": [
+   "Claiming full compliance before the effective date",
+   "Failing to address the one-year log retention requirement",
+   "Lacking specific logging for access to personal data"
+  ],
+  "faq": [
+   {
+    "q": "What is the significance of the one-year retention requirement?",
+    "a": "Rule 6 of the DPDP Rules, 2025, specifically mandates that logs and personal data must be retained for at least one year. This is a specific compliance threshold you must plan for in your infrastructure."
+   },
+   {
+    "q": "Are these requirements currently mandatory?",
+    "a": "The DPDP Act and Rules have specific timelines for enforcement. While you should be preparing now, ensure your documentation clearly distinguishes between current operational capabilities and your roadmap for full compliance by the relevant dates."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "The reviewer is assessing whether you, as a data processor, have implemented sufficient technical and organizational measures to protect personal data as required by Article 32 of the GDPR. They need to confirm that you can detect and respond to security incidents, ensuring the ongoing confidentiality, integrity, and availability of the data they entrust to you. This is a standard part of vendor due diligence to ensure you are capable of mitigating risks to the data subjects' rights and freedoms through proactive monitoring.",
+  "requirement": "GDPR Article 32 mandates that processors implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This explicitly includes the ability to ensure ongoing confidentiality, integrity, availability, and resilience of processing systems, and the ability to restore availability and access to personal data in a timely manner. Logging and monitoring are essential components of this requirement, as they allow you to detect incidents and test the effectiveness of your security measures. You must be able to demonstrate that your monitoring is proportionate to the risks identified in your data protection impact assessments and that these measures are regularly tested.",
+  "template": "To ensure the security of processing as required by GDPR Article 32, we have implemented a robust logging and monitoring program. Our systems log [types of events] to detect unauthorized access and maintain system resilience. We utilize [monitoring tool] to monitor these logs in real-time for any anomalies that could impact the confidentiality or integrity of personal data. We conduct [frequency] reviews of our logs and perform regular testing of our security measures to ensure their ongoing effectiveness. Our incident response plan is integrated with these monitoring activities to ensure we can restore access and availability if a security incident occurs.",
+  "evidence": [
+   "Technical and organizational measures (TOMs) document",
+   "Security testing or penetration test report",
+   "Incident response policy",
+   "Logging configuration documentation",
+   "Evidence of regular security control reviews"
+  ],
+  "mistakes": [
+   "Failing to link logging to incident response capabilities",
+   "Treating monitoring as a 'set and forget' task",
+   "Not documenting the risk-based rationale for your logging scope"
+  ],
+  "faq": [
+   {
+    "q": "How do I determine what is 'appropriate' for GDPR?",
+    "a": "Appropriateness is determined by a risk assessment. Consider the nature, scope, context, and purpose of the processing, as well as the risk to the rights and freedoms of data subjects. Your logging should be scaled to match these risks."
+   },
+   {
+    "q": "Does GDPR require specific logging formats?",
+    "a": "No, GDPR is principle-based. You must choose measures that effectively ensure security. The key is to prove that your monitoring allows you to detect incidents that could jeopardize the data you process on behalf of your customers."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "The reviewer is performing a HIPAA compliance assessment to ensure you are meeting the Security Rule's requirements for audit controls and system activity reviews. As a business associate, you are required to implement mechanisms that record and examine activity in systems containing protected health information (PHI). The reviewer needs to see that you have specific controls in place to track who is accessing PHI and that you have a formal process for reviewing these records to detect potential unauthorized access or security breaches.",
+  "requirement": "Under the HIPAA Security Rule, 45 CFR 164.312(b) requires the implementation of hardware, software, or procedural mechanisms that record and examine activity in information systems that contain or use ePHI. Additionally, 45 CFR 164.308(a)(1)(ii)(D) requires you to implement procedures to regularly review records of information system activity, such as audit logs and access reports. These are critical for detecting unauthorized access. While these controls are 'addressable,' you must document your assessment of why they are appropriate for your environment and how you have implemented them. You must prove that your audit logs are sufficient to reconstruct activity and that your review process is consistent and documented.",
+  "template": "We have implemented audit controls in accordance with 45 CFR 164.312(b) to record activity in systems that contain or use ePHI. Our logging configuration captures [specific events, e.g., access, modification, deletion of PHI]. We perform regular information system activity reviews as required by 45 CFR 164.308(a)(1)(ii)(D) on a [frequency] basis to detect potential security incidents. These reviews are documented, and any identified anomalies are addressed through our incident response process. We have assessed these controls as reasonable and appropriate for our environment and ensure they are maintained as part of our ongoing HIPAA compliance program.",
+  "evidence": [
+   "Audit control implementation documentation",
+   "Information system activity review logs",
+   "HIPAA risk assessment report",
+   "Incident response policy",
+   "Documentation of addressable implementation decisions"
+  ],
+  "mistakes": [
+   "Failing to review audit logs after they are collected",
+   "Not including PHI access in your logging scope",
+   "Neglecting to document the decision-making process for 'addressable' controls"
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean for these HIPAA controls?",
+    "a": "Addressable does not mean optional. You must assess if the control is reasonable and appropriate. If it is, you implement it. If not, you must document why it is not appropriate and implement an equivalent alternative measure."
+   },
+   {
+    "q": "How often should I review system activity?",
+    "a": "HIPAA requires 'regular' review. The frequency should be defined by your risk assessment. For high-risk systems containing ePHI, reviews should be more frequent to ensure timely detection of unauthorized access."
+   }
+  ]
+ }
+}

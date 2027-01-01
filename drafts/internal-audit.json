@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In the context of a SOC 2 examination, this question seeks to confirm that your organization maintains a rigorous monitoring program to ensure controls remain effective over time. Auditors look for evidence that you proactively perform separate evaluations of your control environment, rather than relying solely on external snapshots. By documenting these internal assessments, you demonstrate a commitment to the Trust Services Criteria regarding ongoing monitoring. A strong answer shows that you identify control deficiencies early, track remediation efforts, and communicate these findings to management. This provides the reviewer with confidence that your security posture is dynamic, self-correcting, and consistently aligned with the commitments made in your service description.",
+  "requirement": "Under SOC 2, the organization must implement ongoing monitoring and separate evaluations of its security controls to ensure they remain effective throughout the reporting period, as required by CC4.1. This involves a systematic approach to verifying that controls are designed and operating as intended. When deficiencies are identified through these monitoring efforts or separate evaluations, the organization must follow a formal process for deficiency communication and resolution, as outlined in CC4.2. This ensures that any weaknesses in the control environment are evaluated, documented, and subjected to corrective action, allowing the organization to maintain a robust security posture and provide assurance to stakeholders regarding the reliability of their systems.",
+  "template": "We maintain a continuous monitoring program to ensure our controls meet the AICPA Trust Services Criteria. Per our internal policy, we conduct [frequency] separate evaluations of our security infrastructure. These reviews are tracked in [tool], where we document findings and assign remediation tasks to control owners. We evaluate the effectiveness of our controls through both ongoing monitoring and periodic reviews. Any identified deficiencies are communicated to management and tracked until resolution to ensure compliance with our established control objectives.",
+  "evidence": [
+   "Internal audit plan",
+   "List of identified control deficiencies",
+   "Corrective action plan documentation",
+   "Management review meeting minutes",
+   "Independent SOC 2 auditor report"
+  ],
+  "mistakes": [
+   "Confusing ongoing monitoring with a formal annual audit.",
+   "Failing to track remediation of identified deficiencies.",
+   "Lacking documented evidence of management review."
+  ],
+  "faq": [
+   {
+    "q": "Do you perform internal audits?",
+    "a": "Yes, we perform periodic separate evaluations of our controls to verify they are operating effectively. These evaluations are integrated into our broader monitoring program to ensure we meet our internal security commitments."
+   },
+   {
+    "q": "How do you handle audit findings?",
+    "a": "We document all findings in our tracking system, assess their impact, and assign them to the appropriate control owner for remediation. We track these items to closure to ensure risks are mitigated."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "For ISO/IEC 27001 certification, this question addresses the requirement for an Information Security Management System to undergo systematic, independent internal audits. The reviewer wants to verify that your organization has established a formal audit program to assess whether your security policies and controls comply with both international standards and your own internal requirements. A positive response demonstrates that you conduct objective reviews to identify non-conformities and opportunities for improvement. By maintaining an audit schedule and documenting the results, you prove that your ISMS is not static but is subject to continuous, evidence-based oversight, which is a fundamental pillar of the certification process.",
+  "requirement": "ISO/IEC 27001:2022 requires organizations to conduct internal audits at planned intervals to provide information on whether the ISMS conforms to the organization's requirements and the standard itself, as specified in Clause 9.2. Furthermore, the framework emphasizes the need for an independent review of information security (A.5.35) and systematic verification of compliance with policies, rules, and standards (A.5.36). These audits must be conducted by objective personnel to ensure impartiality. The organization must retain documented information as evidence of the audit program implementation and the audit results, ensuring that any non-conformities are identified and addressed through a formal corrective action process.",
+  "template": "We conduct internal audits of our ISMS at [frequency] intervals to verify alignment with ISO/IEC 27001:2022 requirements. Our audit program includes independent reviews of our security controls (A.5.35) and compliance with our internal policies and standards (A.5.36). Audits are performed by [internal team/external auditor] to ensure objectivity. Findings are recorded in our [tool] and reported to management. We maintain a register of non-conformities and track all corrective actions to ensure our ISMS remains effective and compliant with our Statement of Applicability.",
+  "evidence": [
+   "Internal audit program document",
+   "Internal audit reports",
+   "Non-conformity register",
+   "Management review records",
+   "Evidence of auditor independence"
+  ],
+  "mistakes": [
+   "Performing audits without a defined schedule.",
+   "Failing to document the independence of the auditor.",
+   "Ignoring the requirement to audit policy compliance."
+  ],
+  "faq": [
+   {
+    "q": "How often do you conduct internal audits?",
+    "a": "We conduct internal audits of our ISMS at least annually, or when significant changes occur, to ensure our controls remain effective and compliant with our defined security standards."
+   },
+   {
+    "q": "Who performs your internal audits?",
+    "a": "Our audits are performed by personnel who are independent of the processes being audited, ensuring an objective assessment of our compliance with ISO/IEC 27001:2022 requirements."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act, this question is designed to gauge your readiness to meet the stringent compliance obligations imposed on data fiduciaries, particularly those categorized as Significant Data Fiduciaries. Reviewers are assessing whether you have implemented a robust governance framework to protect personal data throughout its lifecycle. By performing internal audits, you demonstrate the ability to monitor your processing activities, verify adherence to legal requirements, and identify potential risks to data subjects. A good answer highlights your proactive approach to accountability, showing that you regularly validate your data protection measures to prevent breaches and ensure transparency, which is essential for maintaining trust within the Indian regulatory landscape.",
+  "requirement": "Under the DPDP Act, 2023, specifically Section 10, a Significant Data Fiduciary has specific obligations regarding the oversight of their data processing activities. This includes the requirement to appoint an independent data auditor and to undertake periodic Data Protection Impact Assessments (DPIAs) and audits. While these specific obligations apply to entities categorized as Significant Data Fiduciaries, all organizations are expected to maintain robust governance over personal data. Organizations must prepare for these mandates by establishing internal audit functions that verify adherence to the Act's requirements, ensuring that data processing activities are transparent, secure, and aligned with the legal framework governing personal data in India.",
+  "template": "We are actively preparing our governance framework to align with the requirements of the DPDP Act, 2023. We maintain a schedule for periodic internal reviews of our data processing activities to ensure compliance with our security obligations. Should we be classified as a Significant Data Fiduciary, we are prepared to appoint an independent data auditor and conduct necessary DPIAs as required by Section 10. Our internal audit program currently focuses on verifying our data protection controls, documenting our findings in [tool], and implementing corrective actions to ensure we meet the standards set forth by the Act.",
+  "evidence": [
+   "Internal data protection assessment reports",
+   "Data processing inventory",
+   "Documentation of security measures",
+   "Privacy policy review records",
+   "Records of internal compliance monitoring"
+  ],
+  "mistakes": [
+   "Claiming full compliance with the 2025 Rules before they are in force.",
+   "Failing to distinguish between general and Significant Data Fiduciary obligations.",
+   "Lacking documentation for data protection assessments."
+  ],
+  "faq": [
+   {
+    "q": "Are you audited for DPDP compliance?",
+    "a": "We conduct internal reviews of our data protection practices to ensure readiness. We are prepared to meet the audit requirements of the DPDP Act as they become applicable to our operations."
+   },
+   {
+    "q": "Do you perform Data Protection Impact Assessments?",
+    "a": "We perform internal assessments of our data processing activities. We are establishing the necessary processes to conduct formal DPIAs as required by the DPDP Act for Significant Data Fiduciaries."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, this question focuses on the requirement for processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. An EU customer’s data protection officer asks this to verify that you are not just claiming compliance, but actively validating the efficacy of your safeguards. A strong response demonstrates that you perform regular testing and evaluation of your security controls to protect personal data from unauthorized access or accidental loss. This shows the customer that you take your role as a data processor seriously and have a mechanism to detect and mitigate risks before they impact data subjects.",
+  "requirement": "Under GDPR Article 32, controllers and processors are required to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This explicitly includes a process for regularly testing, assessing, and evaluating the effectiveness of these measures to ensure the ongoing confidentiality, integrity, availability, and resilience of processing systems. This requirement necessitates that organizations maintain documented evidence of their assessment activities, including internal audits or security reviews, to demonstrate that they are actively monitoring the security of personal data. These evaluations must be comprehensive enough to identify potential vulnerabilities and ensure that corrective measures are implemented to maintain a high standard of data protection.",
+  "template": "We implement a security program that includes regular testing and evaluation of our technical and organizational measures, as required by GDPR Article 32. We conduct [frequency] internal reviews of our security controls to ensure they remain effective at protecting personal data. These reviews are documented in [tool] and cover our encryption, access controls, and system resilience. We utilize these assessments to identify areas for improvement and track the remediation of any identified gaps. Our management team reviews these assessment reports to ensure our security measures remain appropriate to the risks associated with our processing activities.",
+  "evidence": [
+   "Security testing and assessment reports",
+   "Internal audit schedules",
+   "Vulnerability assessment logs",
+   "Corrective action tracking records",
+   "Management review summaries"
+  ],
+  "mistakes": [
+   "Failing to link security testing to risk assessment.",
+   "Not documenting the results of periodic reviews.",
+   "Treating security testing as a one-time event rather than a regular process."
+  ],
+  "faq": [
+   {
+    "q": "How do you test your security measures?",
+    "a": "We conduct regular internal assessments and security reviews to test the effectiveness of our technical and organizational measures, ensuring they remain appropriate for the data we process."
+   },
+   {
+    "q": "Do you provide evidence of these evaluations?",
+    "a": "Yes, we maintain documentation of our security reviews and assessment findings, which are available for review as part of our commitment to data protection transparency."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Within the HIPAA framework, this question relates to the specific requirement for covered entities and business associates to perform periodic technical and non-technical evaluations of their security measures. A healthcare customer’s compliance officer needs to know that you are actively reviewing how your systems handle protected health information to ensure they remain compliant with the Security Rule. A good answer explains that you conduct regular, documented assessments of your environment to identify vulnerabilities and ensure that your administrative, physical, and technical safeguards are functioning as intended. This demonstrates that you are maintaining a continuous state of compliance necessary to protect sensitive patient information from threats.",
+  "requirement": "The HIPAA Security Rule, specifically 45 CFR 164.308(a)(8), requires that a covered entity or business associate perform periodic technical and nontechnical evaluations. These evaluations must establish the extent to which the organization's security policies and procedures meet the requirements of the Security Rule. This is an addressable implementation specification, meaning the organization must assess whether this evaluation is a reasonable and appropriate safeguard given its size, complexity, and risk profile. If deemed appropriate, the organization must implement the evaluation process and document the results to demonstrate compliance, ensuring that security measures are adjusted as needed based on the findings of these periodic reviews.",
+  "template": "We perform periodic technical and nontechnical evaluations of our security policies and procedures to ensure compliance with the HIPAA Security Rule (45 CFR 164.308(a)(8)). We conduct these evaluations [frequency] to assess the effectiveness of our safeguards. Our evaluation process is documented in [tool], and findings are reviewed by our compliance team. We treat these evaluations as a critical component of our security management process, ensuring that any identified gaps are addressed promptly. We maintain records of these evaluations to demonstrate our ongoing commitment to protecting protected health information.",
+  "evidence": [
+   "Periodic security evaluation policy",
+   "Evaluation report documentation",
+   "Risk analysis records",
+   "Corrective action plan",
+   "Management review sign-off"
+  ],
+  "mistakes": [
+   "Failing to document the evaluation process.",
+   "Neglecting to perform both technical and nontechnical reviews.",
+   "Not linking evaluations to the HIPAA Security Rule requirements."
+  ],
+  "faq": [
+   {
+    "q": "Do you conduct HIPAA-specific audits?",
+    "a": "We perform periodic technical and nontechnical evaluations of our security policies and procedures, as required by 45 CFR 164.308(a)(8), to ensure our safeguards remain effective."
+   },
+   {
+    "q": "How do you document these evaluations?",
+    "a": "We maintain formal documentation of our evaluation process, including the scope of the review, the findings identified, and the corrective actions taken to address any deficiencies."
+   }
+  ]
+ }
+}

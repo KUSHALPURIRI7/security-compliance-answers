@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In the context of a SOC 2 examination, this question evaluates your adherence to the common criteria regarding logical access. An auditor or reviewer is testing whether your organization has implemented effective internal controls to ensure that user access is revoked promptly upon employment termination. They want to verify that your deprovisioning processes are not just documented policies but are consistently executed operational activities. A strong response demonstrates that you maintain a reliable audit trail of access removal, proving that the risk of unauthorized access by former personnel is mitigated, thereby supporting the overall integrity and security of the system throughout the reporting period.",
+  "requirement": "Under SOC 2 CC6.2 and CC6.3, the organization must demonstrate an effective process for deprovisioning user access. The requirement centers on the timely removal of credentials and authorization rights to prevent unauthorized access by former personnel. This involves a formal workflow where HR notifies IT or security teams upon termination, triggering an immediate revocation of access across all production environments and internal systems. The process must be consistently applied to ensure that access rights remain commensurate with the user's current role and employment status. Auditors look for evidence that these procedures are not only designed to be timely but are also consistently operating as intended throughout the examination period.",
+  "template": "Upon the termination of an employee or contractor, [Company Name] follows a documented offboarding procedure. HR submits a termination request to the IT team via [tool], which triggers the immediate suspension of all system credentials, including [SSO provider] and [production environment]. Access is revoked within [timeframe] of the effective termination date. We maintain a centralized [registry] to track access removal and perform periodic user access reviews at a [frequency] to ensure no orphaned accounts remain. This process is validated through internal audits and management reviews to ensure consistent adherence to our internal access control policies and organizational security objectives.",
+  "evidence": [
+   "Documented offboarding policy",
+   "Termination ticket records",
+   "Evidence of account deprovisioning",
+   "Access review logs",
+   "HR-to-IT notification records"
+  ],
+  "mistakes": [
+   "Failing to document the exact time of deprovisioning",
+   "Relying on manual processes without a central checklist",
+   "Neglecting to revoke access to secondary SaaS tools"
+  ],
+  "faq": [
+   {
+    "q": "How do you verify the effectiveness of your offboarding process?",
+    "a": "We perform periodic user access reviews to compare active user lists against current employee records. Any discrepancies found during these reviews are investigated, remediated, and documented to ensure our access controls remain effective."
+   },
+   {
+    "q": "Is the offboarding process automated?",
+    "a": "We utilize automated workflows for primary identity providers to ensure immediate access suspension, supplemented by manual checklists for specialized systems that do not support automated deprovisioning."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "For ISO/IEC 27001 compliance, this question addresses the fundamental requirement to maintain information security throughout the entire employment lifecycle. An auditor is seeking evidence that your Information Security Management System includes robust procedures for the immediate termination of access rights and the recovery of physical and logical assets. They are looking to confirm that you have defined clear responsibilities for HR and IT departments to synchronize actions when an employee leaves. Providing a clear, repeatable process demonstrates that you proactively manage personnel-related risks, ensuring that access rights are revoked in alignment with your established security policies and organizational risk appetite.",
+  "requirement": "ISO/IEC 27001:2022 requires organizations to manage the transition of personnel access as part of their information security management system. Per A.5.18, access rights must be removed upon termination. Additionally, A.5.11 emphasizes the physical and logical return of all corporate assets, while A.6.5 mandates that responsibilities after employment changes are clearly defined. The organization must ensure that access is not only revoked but that all information assets, including hardware and software, are recovered and secured. This process must be integrated into the broader ISMS to ensure that changes in employment status do not create vulnerabilities or gaps in the protection of information assets.",
+  "template": "At [Company Name], we manage personnel transitions according to our internal security policy. Upon termination, we execute our offboarding checklist, which mandates the return of [hardware assets] and the immediate revocation of all system access rights. We verify the return of assets and confirm the closure of accounts in [system] within [timeframe]. Access rights are managed through [tool], ensuring that permissions are adjusted or removed in alignment with the individual's change in role or departure. All activities are recorded in our [tracking system] to provide an audit trail for compliance verification and to ensure no residual access remains.",
+  "evidence": [
+   "Asset return acknowledgement forms",
+   "Offboarding checklist records",
+   "Access rights modification logs",
+   "Personnel change notification emails",
+   "Audit trail of account closure"
+  ],
+  "mistakes": [
+   "Forgetting to collect physical security tokens or keys",
+   "Failing to update the asset register after return",
+   "Inconsistent application of offboarding for remote contractors"
+  ],
+  "faq": [
+   {
+    "q": "How is the return of assets tracked?",
+    "a": "We maintain an asset inventory that tracks the lifecycle of all company-issued equipment. Upon termination, the return of items is signed off by the employee and verified by the IT department."
+   },
+   {
+    "q": "What happens if an employee changes roles instead of leaving?",
+    "a": "We follow a formal change-of-employment process where existing access rights are reviewed and modified to match the new role, ensuring the principle of least privilege is maintained."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act and its associated rules, this inquiry focuses on your obligation to implement reasonable security safeguards to protect personal data. A reviewer or the Data Protection Board is assessing whether you have the necessary technical and organizational measures to prevent unauthorized access to personal data held by your systems. They want to ensure that access is terminated immediately upon the cessation of employment to prevent potential data breaches or unauthorized processing. A solid answer indicates that you treat the protection of personal data as a priority, thereby minimizing the risk of liability and ensuring compliance with the statutory duty to protect data integrity.",
+  "requirement": "The DPDP Rules, 2025, specifically Rule 6, mandate that organizations implement reasonable security safeguards to protect personal data. This includes robust access control mechanisms to ensure that only authorized personnel have access to data. When an employee departs, the organization must ensure that their access to personal data is immediately terminated to prevent unauthorized processing or data leakage. While the specific provisions are part of a broader security mandate, the intent is to maintain the integrity and confidentiality of personal data throughout its lifecycle. Organizations must maintain adequate logs and monitoring to demonstrate that access controls remain effective and that data access is restricted to authorized individuals only.",
+  "template": "To protect personal data, [Company Name] enforces strict access control policies. Upon the conclusion of an employment contract, we immediately revoke the individual's access to all systems containing personal data. This is managed via [tool], which centralizes our identity management. We maintain logs of all access changes to ensure compliance with our security safeguards. Access is granted on a need-to-know basis, and upon departure, all administrative or user-level rights are terminated. We are committed to maintaining these security measures in accordance with the DPDP Rules, 2025, ensuring that personal data is protected against unauthorized access and processing at all times.",
+  "evidence": [
+   "Access control policy documentation",
+   "System logs showing account suspension",
+   "Personnel termination records",
+   "Documented access review procedures",
+   "Evidence of security awareness training"
+  ],
+  "mistakes": [
+   "Delaying account suspension until the end of the business day",
+   "Allowing shared accounts that persist after employee departure",
+   "Failing to audit access logs for unauthorized data access"
+  ],
+  "faq": [
+   {
+    "q": "How do you ensure logs are kept for the required duration?",
+    "a": "We maintain audit logs of all access and account changes for a minimum of one year, as required by our internal data retention policies and the DPDP Rules."
+   },
+   {
+    "q": "Are your security safeguards updated regularly?",
+    "a": "Yes, we perform regular reviews of our security safeguards and access control configurations to ensure they remain effective against evolving risks to personal data."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, this question is centered on your role as a data processor and your obligation to ensure the security of processing as required by Article 32. An EU customer’s data protection officer is evaluating whether your technical measures are sufficient to prevent unauthorized access to personal data. They are looking for proof that you have a formal, rapid offboarding process to ensure that former employees no longer have the capability to access, process, or expose sensitive data. A robust response provides the customer with assurance that you are upholding your contractual and regulatory duties to protect their data subjects from unauthorized access risks.",
+  "requirement": "GDPR Article 32 requires the implementation of appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This includes the ability to ensure the ongoing confidentiality and integrity of processing systems. Removing access for departing employees is a fundamental organizational measure to prevent unauthorized access to personal data. The organization must demonstrate that it has a systematic process for deprovisioning users and that these measures are regularly tested for effectiveness. By ensuring that access is revoked promptly, the organization mitigates the risk of data breaches and demonstrates its commitment to the security of processing as mandated by the regulation.",
+  "template": "At [Company Name], we treat the security of personal data as a priority. In line with our organizational measures under GDPR, we have established a mandatory offboarding process. When an employee leaves, their access to all systems processing personal data is revoked immediately by our IT team. We utilize [tool] to manage access and ensure that no orphaned accounts remain. These processes are subject to regular testing and internal review to confirm their effectiveness. We maintain documentation of these procedures to demonstrate our compliance with security requirements and to ensure that only authorized personnel have access to the personal data we process.",
+  "evidence": [
+   "Documented access control policy",
+   "Records of account deprovisioning",
+   "Internal audit reports on access controls",
+   "Evidence of regular security testing",
+   "Employee offboarding checklist"
+  ],
+  "mistakes": [
+   "Relying on informal or verbal communication for termination",
+   "Failing to audit access to cloud-based storage",
+   "Neglecting to remove access to third-party integrations"
+  ],
+  "faq": [
+   {
+    "q": "How do you define 'appropriate' security measures?",
+    "a": "We assess risks to personal data based on the nature, scope, and context of processing. Our access controls are designed to mitigate identified risks, ensuring confidentiality and integrity."
+   },
+   {
+    "q": "Do you test your access control effectiveness?",
+    "a": "Yes, we conduct regular security assessments and internal audits to test the effectiveness of our technical and organizational measures, including user access management."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Within the HIPAA framework, this question addresses the specific requirement for termination procedures to secure Protected Health Information. A healthcare customer’s compliance officer is verifying that you have implemented addressable measures to ensure that access to electronic PHI is disabled immediately when a staff member leaves the organization. They are assessing your ability to prevent unauthorized individuals from viewing or modifying sensitive health data, which is critical for maintaining patient confidentiality. A strong response demonstrates that your termination procedures are effective, well-documented, and strictly enforced, providing the assurance that you are safeguarding patient information in accordance with federal security standards.",
+  "requirement": "The HIPAA Security Rule, specifically 45 CFR 164.308(a)(3)(ii)(C), requires the implementation of procedures for terminating access to ePHI when employment or other arrangements end. This is an addressable implementation specification, meaning the organization must evaluate whether it is reasonable and appropriate to implement. Given the sensitivity of ePHI, it is standard practice to implement robust termination procedures. This involves ensuring that all logical access to systems containing ePHI is removed immediately upon the end of the employment relationship. The organization must document these procedures and maintain records showing that access was successfully terminated to comply with HIPAA security standards.",
+  "template": "For systems containing ePHI, [Company Name] follows strict termination procedures to ensure the security of health information. Upon the end of an employee's tenure, we execute a formal offboarding workflow that includes the immediate revocation of all credentials for systems that store or process ePHI. This process is documented in our [policy manual] and verified through our [tracking system]. We ensure that access is terminated promptly to prevent any unauthorized exposure of ePHI. All deprovisioning activities are recorded and reviewed to maintain compliance with our internal HIPAA security policies and to ensure the ongoing protection of health data.",
+  "evidence": [
+   "Documented termination procedures",
+   "Logs of access revocation for ePHI systems",
+   "Signed offboarding checklists",
+   "Internal HIPAA compliance audit reports",
+   "Records of access review for ePHI"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for termination procedures",
+   "Leaving access active during a notice period without supervision",
+   "Ignoring access removal for contractors with system access"
+  ],
+  "faq": [
+   {
+    "q": "Is the termination procedure mandatory under HIPAA?",
+    "a": "Termination procedures are an addressable implementation specification. We have determined that they are necessary and appropriate for our environment to protect ePHI from unauthorized access."
+   },
+   {
+    "q": "How do you ensure no ePHI is accessed after departure?",
+    "a": "We use identity and access management tools to ensure immediate revocation. We also perform regular audits of access logs to verify that no former employees have accessed our systems."
+   }
+  ]
+ }
+}

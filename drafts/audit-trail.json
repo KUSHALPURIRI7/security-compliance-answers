@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditors and customers ask this to verify that you have sufficient visibility into system activity to detect unauthorized access or malicious behavior. They are looking for assurance that your logical access architecture is robust and that you can identify anomalies in system component activity. This question is central to demonstrating that your security controls are not just designed on paper, but are actively monitored and reviewed to maintain the integrity and confidentiality of the system. You must prove that you can trace specific actions back to unique users, which is essential for accountability and incident response during a SOC 2 examination.",
+  "requirement": "Under SOC 2, this control is evaluated against the Common Criteria. Specifically, CC6.1 requires that the entity implements logical access security architecture to restrict access to protected information assets. Furthermore, CC7.2 requires that the entity monitors system components to detect anomalies that may indicate unauthorized access or system failure. To satisfy these, your audit logs must capture all critical activities, be protected from unauthorized modification or deletion, and be reviewed periodically. The auditor will look for evidence that your logging infrastructure is comprehensive, that logs are synchronized to a reliable time source, and that you have a documented process for investigating anomalies identified through log analysis.",
+  "template": "We maintain comprehensive audit trails for all system activity. Logs are captured at the application, database, and infrastructure layers. Each log entry includes a unique user ID, timestamp, source IP, and the action performed. Logs are forwarded to a centralized, immutable storage [tool] where they are protected against unauthorized modification. We review these logs [frequency] to identify anomalies as required by our internal security policy. Clock synchronization is enforced across all systems using [NTP service]. Access to audit logs is restricted to authorized security personnel only.",
+  "evidence": [
+   "Redacted sample of application audit logs",
+   "Screenshot of centralized logging configuration",
+   "Policy document on log retention and review",
+   "Documentation of NTP configuration settings",
+   "Access control list for log management system"
+  ],
+  "mistakes": [
+   "Providing logs that lack unique user identifiers",
+   "Failing to show protection against log tampering",
+   "Omitting evidence of regular log review processes"
+  ],
+  "faq": [
+   {
+    "q": "Do you review logs regularly?",
+    "a": "Yes. We perform periodic reviews of our audit logs to identify potential security anomalies. These reviews are documented, and any identified issues are tracked through our incident management process."
+   },
+   {
+    "q": "How do you ensure log integrity?",
+    "a": "Logs are streamed in real-time to a secure, centralized repository where they are stored in a read-only format to prevent tampering or unauthorized deletion by any user."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "ISO 27001 auditors want to see that you have a systematic approach to logging and monitoring as part of your ISMS. This question addresses the need for accountability and the ability to reconstruct events following a security incident. The auditor will evaluate whether you have identified which events are critical enough to log and whether you maintain the integrity of those logs. This is not just about having logs, but about ensuring that the logging process is reliable, synchronized, and serves as a verifiable record of activity within your information systems.",
+  "requirement": "ISO/IEC 27001:2022 A.8.15 requires that logging facilities and log information are produced, kept, and regularly reviewed. Additionally, A.8.17 mandates that clocks of information processing systems are synchronized to a single reference time source to ensure the accuracy of audit trails. A.5.28 emphasizes the collection of evidence, requiring that you gather appropriate information to prove that your controls are functioning. You must demonstrate that your logging covers user activities, exceptions, and security events, and that the logs are protected from tampering. The auditor will check that your logging practices are consistent with your Statement of Applicability and that you have defined roles for log management.",
+  "template": "We implement logging across our environment in accordance with ISO 27001:2022 A.8.15. Our systems generate logs for all user access and administrative actions. Each entry is timestamped using a synchronized clock source via [NTP service] to satisfy A.8.17. Logs are stored in a secured environment with restricted access to ensure the integrity of the evidence collected. We perform routine monitoring of these logs to detect security events. Our logging configuration is audited periodically to ensure it remains aligned with our ISMS requirements and to support the collection of evidence for security audits.",
+  "evidence": [
+   "Excerpt from the ISMS logging policy",
+   "Configuration report showing NTP synchronization",
+   "Sample log entries showing unique user IDs",
+   "Record of the most recent log review",
+   "Documentation of log storage security controls"
+  ],
+  "mistakes": [
+   "Inconsistent time synchronization across servers",
+   "Logging sensitive data like passwords or PII",
+   "Lack of documented roles for log review"
+  ],
+  "faq": [
+   {
+    "q": "What events do you log?",
+    "a": "We log all successful and failed authentication attempts, administrative configuration changes, and access to sensitive data, ensuring we have a reliable audit trail for all critical system activities."
+   },
+   {
+    "q": "How long do you retain logs?",
+    "a": "Our log retention period is defined in our retention policy, ensuring we maintain sufficient history to support security investigations and compliance requirements as outlined in our ISMS."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP framework, the focus is on the security of personal data. Customers are looking for evidence that you have implemented reasonable security safeguards to protect the data you process. Logging is a fundamental component of these safeguards, as it allows for the monitoring of data access and the identification of potential breaches. The inquiry is driven by the need to ensure that you can account for who accessed what data and when, which is critical for fulfilling your obligations as a data processor to maintain the integrity and confidentiality of personal data.",
+  "requirement": "The DPDP Rules, 2025, Rule 6, mandates the implementation of reasonable security safeguards to protect personal data. This includes logging, monitoring, and review of system activity. You are required to maintain these logs to ensure that you can detect and respond to unauthorized access or data processing activities. While the rules emphasize the outcome of security, maintaining an audit trail is a core part of the 'reasonable security' requirement. You must ensure that logs are retained for at least one year and that your logging practices are documented as part of your overall security and privacy framework to demonstrate compliance with these obligations.",
+  "template": "We maintain audit trails of user activity as part of our reasonable security safeguards under the DPDP Rules, 2025. Our systems log all access to personal data, including the identity of the user via unique IDs, the timestamp, and the specific action taken. These logs are stored securely to prevent unauthorized access or modification. We conduct regular monitoring and reviews of these logs to detect potential security incidents. In line with regulatory guidance, we retain these audit logs for at least one year. We have implemented [tool] to ensure our logging and monitoring processes meet current security standards.",
+  "evidence": [
+   "Documented log retention policy (1-year minimum)",
+   "Sample of redacted access logs",
+   "Internal policy on reasonable security safeguards",
+   "Access control matrix for log data",
+   "Record of periodic log monitoring activities"
+  ],
+  "mistakes": [
+   "Retaining logs for less than one year",
+   "Failing to link logs to specific unique users",
+   "Lack of evidence regarding log monitoring procedures"
+  ],
+  "faq": [
+   {
+    "q": "Do your logs contain personal data?",
+    "a": "We ensure that our audit logs contain only the necessary identifiers to track activity, such as unique user IDs, while avoiding the capture of sensitive personal data within the logs themselves."
+   },
+   {
+    "q": "Are these logs accessible to auditors?",
+    "a": "Yes. Our audit logs are maintained in a secure, structured format that can be produced for review by authorized parties or the Data Protection Board as required by law."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "GDPR-focused reviewers are concerned with the principles of integrity, confidentiality, and accountability. They ask about audit trails to ensure that you, as a data processor, can provide transparency into how personal data is handled. The core of this inquiry is risk-based: can you demonstrate that your logging measures are appropriate to the risk of the processing? They want to verify that you have the capability to detect unauthorized access to personal data and that you hold your users accountable for their actions within your system, thereby supporting the controller's own compliance obligations.",
+  "requirement": "Under GDPR Article 5, you must ensure the integrity and confidentiality of personal data. Maintaining an audit trail is a necessary technical measure to provide accountability and to demonstrate that processing is performed in accordance with the law. While the GDPR does not dictate a specific logging technology, it requires that you implement measures appropriate to the risk. This means your audit logs should be sufficient to identify who accessed personal data and what they did with it. You must ensure that these logs are protected, accurate, and available to support the controller in the event of a data protection impact assessment or a potential security incident.",
+  "template": "We maintain audit trails of all user activity to ensure the integrity and confidentiality of personal data, as required by GDPR Article 5. Every interaction with our systems is logged with a unique user ID and a precise timestamp. These logs are stored in a secure, centralized environment [tool] to prevent tampering. We review these logs [frequency] to monitor for suspicious activity and to uphold our accountability obligations. Our logging practices are designed to be proportionate to the risks associated with our processing activities, ensuring we can provide the necessary transparency to our customers regarding data access.",
+  "evidence": [
+   "Privacy impact assessment documentation",
+   "Sample log file showing user ID and action",
+   "Security policy regarding data integrity",
+   "List of authorized personnel with log access",
+   "Record of regular security monitoring reviews"
+  ],
+  "mistakes": [
+   "Logging excessive personal data within the audit trail",
+   "Storing logs in an insecure, public-facing location",
+   "Lacking a process to report log-detected breaches"
+  ],
+  "faq": [
+   {
+    "q": "How do logs help with GDPR compliance?",
+    "a": "Logs provide the accountability necessary to demonstrate that data access is restricted to authorized purposes, helping us maintain the integrity and confidentiality of the data we process for our customers."
+   },
+   {
+    "q": "Do you monitor for unauthorized access?",
+    "a": "Yes. We actively monitor our audit logs to detect any unauthorized attempts to access or process personal data, allowing us to respond quickly to potential security threats."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA reviewers ask this to verify that you have implemented the necessary audit controls to protect electronic protected health information (ePHI). Because you are acting as a business associate, your customer needs to know that you are tracking access to their data. The primary concern is the ability to identify who accessed ePHI, when, and what they changed. This is a mandatory requirement for any system handling ePHI, and the reviewer will expect to see that your controls are robust enough to support their own HIPAA compliance and breach notification obligations.",
+  "requirement": "45 CFR 164.312(b) requires that you implement hardware, software, or procedural mechanisms that record and examine activity in information systems that contain or use ePHI. This is an 'addressable' specification, meaning you must implement it if reasonable and appropriate, or document why you have chosen an alternative. Additionally, 45 CFR 164.312(a)(2)(i) requires unique user identification to ensure that you can track the identity of every user accessing ePHI. Your logs must be detailed enough to reconstruct events and must be protected from unauthorized access. You should document your decision-making process for these controls and ensure that your logging mechanisms are consistently applied across all systems that touch ePHI.",
+  "template": "We maintain audit controls in accordance with 45 CFR 164.312(b) for all systems that process ePHI. Every user is assigned a unique identifier as required by 45 CFR 164.312(a)(2)(i), and all system activity is recorded in an immutable audit trail. These logs capture the user ID, timestamp, and the nature of the activity. Logs are stored securely within [tool] and are reviewed [frequency] to ensure compliance and identify unauthorized access. We have documented our approach to these audit controls as part of our HIPAA compliance program, ensuring that our logging mechanisms are appropriate for the protection of ePHI.",
+  "evidence": [
+   "HIPAA compliance documentation for audit controls",
+   "Sample audit logs showing unique user identifiers",
+   "Access control policy for ePHI systems",
+   "Log review schedule and procedure",
+   "Documentation of log integrity protections"
+  ],
+  "mistakes": [
+   "Using shared accounts instead of unique user IDs",
+   "Failing to document the audit control implementation",
+   "Ignoring log review requirements for ePHI systems"
+  ],
+  "faq": [
+   {
+    "q": "Are your audit controls always on?",
+    "a": "Yes. We maintain active audit controls for all systems containing or using ePHI, ensuring we have a continuous record of all access and modifications to health information."
+   },
+   {
+    "q": "Can you track who accessed specific patient records?",
+    "a": "Yes. Our audit logs capture unique user identifiers for every access event, allowing us to trace activity to specific individuals who have interacted with ePHI within our system."
+   }
+  ]
+ }
+}

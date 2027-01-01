@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In the context of a SOC 2 examination, this question evaluates your adherence to the Trust Services Criteria regarding logical access, specifically how you mitigate external threats to your production environment. A reviewer is assessing whether your controls are suitably designed to prevent unauthorized entry while ensuring that data remains protected during transmission and remote sessions. They want to see documented evidence that you enforce strict authentication, such as multi-factor authentication, and secure encrypted tunnels for all remote connections. A strong answer demonstrates that your remote access controls are not just policies on paper but are consistently operating effectively to maintain system confidentiality and integrity throughout the audit period.",
+  "requirement": "The organization must implement logical access controls to mitigate threats from external environments, satisfying CC6.6 (Protection against external access threats). This involves enforcing secure transmission protocols and authentication mechanisms to protect data in movement, aligning with CC6.7 (Protection of data in transmission, movement, and removal). Auditors evaluate whether the design of these controls effectively restricts access to authorized users only, ensuring that remote connections do not bypass internal security boundaries. You must demonstrate that remote access is restricted to authenticated sessions, typically via encrypted tunnels, and that these controls are consistently monitored to prevent unauthorized access to the system environment.",
+  "template": "All remote access to [Company name] systems is routed through a secure, encrypted [VPN or Zero-Trust Access] solution. We enforce multi-factor authentication (MFA) for every remote session. Access is granted based on the principle of least privilege, and all remote endpoints must meet our minimum security baseline, including [disk encryption] and [endpoint protection software]. We review access logs [frequency] to ensure only authorized personnel interact with our production environment.",
+  "evidence": [
+   "Remote Access Policy",
+   "VPN/Zero-Trust configuration screenshots",
+   "MFA enforcement logs",
+   "Endpoint security baseline documentation",
+   "Access review records"
+  ],
+  "mistakes": [
+   "Failing to mention how transmission is secured.",
+   "Describing tools without explaining the access control policy.",
+   "Omitting evidence of periodic access reviews."
+  ],
+  "faq": [
+   {
+    "q": "Do you perform periodic reviews of remote access?",
+    "a": "Yes, we perform access reviews on a [frequency] basis to confirm that remote access permissions remain appropriate for each user's job function and that terminated employees have had their access revoked."
+   },
+   {
+    "q": "Is MFA required for all remote connections?",
+    "a": "Yes, multi-factor authentication is enforced for all remote access to our production systems, ensuring that we verify the identity of the user before a session is established."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "For an ISO 27001 ISMS, this question probes your ability to manage risks associated with remote working and the security of user endpoint devices. An auditor is verifying that you have established, implemented, and maintained a systematic approach to secure remote access as part of your broader risk treatment plan. They are looking for evidence that you have defined security requirements for remote access, including secure connectivity and endpoint hardening, to prevent unauthorized access to your information assets. A good answer shows that you have integrated these technical measures into your management system, ensuring that remote access remains aligned with your organizational security policies and risk appetite.",
+  "requirement": "Under ISO/IEC 27001:2022, remote access is addressed through A.6.7 (Remote working) and A.8.1 (User endpoint devices). The organization is required to define and implement measures to secure the remote working environment, ensuring that information accessed remotely remains protected. This includes managing the security of user endpoint devices used for remote work, ensuring they are configured to corporate standards and protected against unauthorized access. Controls should encompass physical and logical security measures that reflect the risks associated with remote environments, ensuring that remote work practices do not compromise the confidentiality, integrity, or availability of organizational information assets.",
+  "template": "We have established a remote working policy that mandates the use of secure, company-managed devices for all remote access. As per our A.8.1 requirements, all endpoints are equipped with [security controls] and are subject to [management software] oversight. Remote connections are established via [secure gateway] which requires [MFA]. We provide training to staff on the secure use of these devices in remote locations, as outlined in our A.6.7 procedures, to ensure the protection of information assets outside the office perimeter.",
+  "evidence": [
+   "Remote Working Policy",
+   "Endpoint device hardening standard",
+   "Device management (MDM) configuration",
+   "Remote access training records",
+   "Access control logs"
+  ],
+  "mistakes": [
+   "Ignoring the security requirements for the endpoint device itself.",
+   "Confusing remote access with general user access policies.",
+   "Failing to document remote working procedures."
+  ],
+  "faq": [
+   {
+    "q": "Are personal devices allowed for remote work?",
+    "a": "No, we strictly prohibit the use of personal devices for accessing production systems. All remote work must be performed on company-issued devices that meet our security hardening standards."
+   },
+   {
+    "q": "How do you manage remote endpoint security?",
+    "a": "We utilize mobile device management (MDM) to enforce security configurations, such as disk encryption and automated updates, on all company-issued laptops used for remote work."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act, this question addresses your organizational obligation to implement reasonable security safeguards to protect personal data from unauthorized access or processing. A reviewer or regulator is assessing whether your remote access architecture is robust enough to prevent data breaches that could lead to significant harm to individuals. They want to learn if you have implemented adequate technical and organizational measures to secure the digital environment where personal data is accessed remotely. A successful response demonstrates that your security posture is commensurate with the sensitivity of the data handled, ensuring that remote access is strictly controlled and monitored to comply with statutory requirements.",
+  "requirement": "The DPDP Rules, 2025, Rule 6 (Reasonable security safeguards) mandates that organizations implement robust technical and organizational measures to protect personal data. For remote access, this includes implementing access control, encryption, and monitoring. Organizations must ensure that data accessed remotely is protected against unauthorized processing. While these rules formalize requirements, the focus is on maintaining the integrity and confidentiality of personal data through technical safeguards. You must be prepared to demonstrate that remote access is managed with security controls that prevent data leakage and provide for the retention of logs, ensuring that all access to systems containing personal data is documented and reviewed.",
+  "template": "To ensure compliance with Rule 6, we implement [encryption] for all data in transit during remote sessions. Access is managed through [identity provider] with mandatory MFA. We maintain detailed logs of all remote access attempts, which are reviewed [frequency] to detect potential anomalies. Our remote access policy mandates that employees follow secure data handling practices, and we utilize [technology] to prevent unauthorized data exfiltration. We are committed to maintaining these security safeguards to protect personal data processed through our systems.",
+  "evidence": [
+   "Information Security Policy (Rule 6 aligned)",
+   "Access control logs",
+   "Encryption configuration documentation",
+   "Data retention and logging policy",
+   "Remote access audit reports"
+  ],
+  "mistakes": [
+   "Claiming full compliance before the enforcement date.",
+   "Failing to mention log retention for security monitoring.",
+   "Neglecting to address encryption for remote transmission."
+  ],
+  "faq": [
+   {
+    "q": "How do you handle log retention for remote access?",
+    "a": "We maintain comprehensive logs of all remote access and data processing activities. In accordance with best practices and regulatory expectations, we retain these logs for at least one year."
+   },
+   {
+    "q": "What safeguards are in place for data accessed remotely?",
+    "a": "We utilize encryption for all remote data transmissions and implement strict access controls to ensure that only authorized personnel can access personal data processed within our systems."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "In a GDPR context, where you act as a processor for an EU controller, this question tests your compliance with the requirement to ensure a level of security appropriate to the risk of processing. A data protection officer is looking for assurance that your remote access mechanisms protect the confidentiality, integrity, and availability of personal data. They want to see that you have implemented state-of-the-art technical measures, such as secure VPNs and strong identity management, to prevent unauthorized remote access to the controller's data. A high-quality answer demonstrates your commitment to data protection by design, effectively minimizing the risk of unauthorized processing during remote operations.",
+  "requirement": "GDPR Article 32 (Security of processing) requires the implementation of appropriate technical and organizational measures to ensure a level of security appropriate to the risk. When providing remote access, this includes ensuring the ongoing confidentiality, integrity, and availability of systems and services. You must demonstrate that you have assessed the risks associated with remote access and implemented measures such as encryption, strong authentication, and testing of security effectiveness. The focus is on the protection of personal data from unauthorized access or accidental loss, ensuring that remote work environments do not become a weak link in the overall data protection strategy.",
+  "template": "We protect remote access through [encryption protocols] and mandatory [multi-factor authentication]. We conduct regular risk assessments to ensure our remote access measures remain appropriate to the identified risks, as required by Article 32. Our employees are provided with secure, monitored devices and are trained on data protection requirements for remote environments. We regularly test the effectiveness of these controls through [vulnerability scanning or penetration testing] to ensure that our remote access infrastructure remains resilient against unauthorized processing threats.",
+  "evidence": [
+   "Risk assessment report",
+   "Penetration testing summary",
+   "Encryption standard documentation",
+   "Employee security training logs",
+   "MFA configuration evidence"
+  ],
+  "mistakes": [
+   "Focusing only on the tool rather than the risk-based approach.",
+   "Omitting the requirement for regular testing of control effectiveness.",
+   "Failing to mention data protection training for remote staff."
+  ],
+  "faq": [
+   {
+    "q": "How do you ensure remote access remains secure over time?",
+    "a": "We perform periodic risk assessments and technical testing, such as penetration testing, to verify the effectiveness of our remote access controls and ensure they continue to mitigate current threats."
+   },
+   {
+    "q": "Are your remote access measures suitable for protecting personal data?",
+    "a": "Yes, we implement encryption and strict access controls specifically designed to protect the confidentiality and integrity of personal data during remote processing, in alignment with Article 32."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Within the HIPAA framework, this question focuses on your responsibilities as a business associate to safeguard protected health information (PHI) accessed outside of a secure facility. A compliance officer is assessing your implementation of technical safeguards, specifically how you verify the identity of individuals accessing PHI and how you secure workstations used in remote environments. They are looking for proof that you have implemented unique user identification and automatic log-off procedures to prevent unauthorized access to electronic PHI. A solid response demonstrates that your remote access policies strictly adhere to the security rule, ensuring that PHI remains protected from unauthorized disclosure, alteration, or destruction.",
+  "requirement": "Under HIPAA, securing remote access involves addressing 45 CFR 164.312(d) (Person or entity authentication) and 45 CFR 164.310(b) (Workstation use). You must implement procedures to verify that any person seeking access to systems containing electronic protected health information (ePHI) is who they claim to be. Furthermore, you must define the proper functions and surroundings for workstations that access ePHI, even in remote settings. These requirements are 'addressable', meaning you must document the rationale for the specific controls chosen to mitigate the risks to ePHI. Your remote access strategy must ensure that ePHI is not accessible to unauthorized individuals and that access is strictly controlled.",
+  "template": "We verify the identity of all users accessing ePHI via [identity provider] with mandatory multi-factor authentication, satisfying the requirements of 45 CFR 164.312(d). Regarding 45 CFR 164.310(b), our remote work policy mandates that workstations used to access ePHI are configured with [full disk encryption] and [automatic screen locking]. Employees are trained to ensure that their remote workstations are kept in secure, private surroundings to prevent unauthorized viewing. We have documented these measures in our security management plan to ensure our approach to remote workstation use is reasonable and appropriate for protecting ePHI.",
+  "evidence": [
+   "Workstation Security Policy",
+   "MFA implementation documentation",
+   "Risk analysis for remote access",
+   "Security training records",
+   "Evidence of disk encryption on endpoints"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for choosing addressable controls.",
+   "Ignoring the 'workstation use' requirement for remote locations.",
+   "Not explicitly mentioning identity verification for remote users."
+  ],
+  "faq": [
+   {
+    "q": "How do you verify the identity of remote users accessing ePHI?",
+    "a": "We utilize multi-factor authentication for every remote session, ensuring that we verify the identity of the person seeking access to ePHI as required by 45 CFR 164.312(d)."
+   },
+   {
+    "q": "What are your requirements for remote workstations accessing ePHI?",
+    "a": "We mandate that all remote workstations use disk encryption and automatic log-offs, and we instruct staff to maintain secure, private surroundings to protect ePHI from unauthorized access."
+   }
+  ]
+ }
+}

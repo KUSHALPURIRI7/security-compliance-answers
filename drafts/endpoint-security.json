@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "To address endpoint security, you should demonstrate formal controls for managing the device lifecycle, enforcing encryption, and deploying security software across your fleet. Auditors evaluate these measures against the SOC 2 Trust Services Criteria, which focus on outcomes rather than specific technologies. You must show how your controls prevent and detect malicious software, as required by CC6.8. Additionally, you should provide evidence that your processes restrict data movement and protect information during transmission to satisfy CC6.7. Ultimately, you must prove that your implemented controls effectively maintain the confidentiality and integrity of client data across all endpoints.",
+  "requirement": "Under the SOC 2 framework, the organization must demonstrate that it has implemented controls to satisfy CC6.8 regarding the prevention and detection of unauthorized or malicious software, and CC6.7 concerning the protection of data in movement and removal. While SOC 2 does not mandate specific software, it requires that the organization defines, implements, and monitors controls that mitigate the risk of unauthorized access or malware. The auditor evaluates whether the selected controls are suitably designed to address these risks and whether they have operated effectively throughout the examination period. This includes maintaining an inventory of devices, enforcing full-disk encryption, utilizing centralized management for configuration, and ensuring endpoint protection software is active and updated to defend against emerging threats.",
+  "template": "We manage endpoints through a centralized [MDM tool] to enforce security policies. All laptops require full-disk encryption and are protected by [EDR software] which is monitored for [frequency]. Access is restricted to authorized personnel via [authentication method]. We perform [frequency] reviews of endpoint configurations to ensure compliance with our internal security standards, ensuring that data in movement and removal remains protected per our internal policies.",
+  "evidence": [
+   "MDM configuration profile report",
+   "Full-disk encryption status logs",
+   "Endpoint protection agent deployment report",
+   "Device inventory list",
+   "Policy enforcement audit logs"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for chosen controls",
+   "Inconsistent application of encryption across the fleet",
+   "Lack of evidence showing regular monitoring of security alerts"
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require specific antivirus software?",
+    "a": "No. SOC 2 is technology-neutral. You must demonstrate that your chosen controls effectively prevent or detect malicious software as required by CC6.8, regardless of the specific vendor or product you select."
+   },
+   {
+    "q": "How do you prove these controls are effective?",
+    "a": "Effectiveness is proven through the examination of operating effectiveness, where an auditor reviews samples of configuration reports, logs, and change management records to confirm controls functioned as intended during the period."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How does your organization maintain the security of endpoint devices used by employees, especially when those devices are used off-premises? ISO 27001 requires a structured approach to managing the lifecycle of assets. Reviewers are looking for evidence that you have defined security requirements for user devices, implemented protections against malware, and established procedures for managing assets that leave the corporate environment, ensuring that the confidentiality, integrity, and availability of information are maintained at all times.",
+  "requirement": "ISO/IEC 27001:2022 requires the implementation of Annex A controls to manage the security of information assets. Specifically, A.8.1 (User endpoint devices) necessitates establishing and applying security requirements for devices. A.7.9 (Security of assets off-premises) requires controls to protect equipment used outside the organization's physical premises, and A.8.7 (Protection against malware) mandates the implementation of defenses against malicious software. The organization must document these requirements in its Statement of Applicability and demonstrate that these controls are applied consistently. This involves formalizing policies for endpoint configuration, remote access, and incident response to address the specific risks posed by portable and remote computing devices in the organization's threat landscape.",
+  "template": "All company-issued devices are managed via [MDM solution] to enforce security settings including encryption and screen locks. We apply [antivirus/EDR] software across all endpoints to address A.8.7 requirements. Off-premises security is governed by our remote access policy, which mandates [VPN/Zero Trust] for all connections. We audit these controls [frequency] to ensure alignment with our Statement of Applicability.",
+  "evidence": [
+   "Asset register for all endpoints",
+   "Annex A control implementation evidence",
+   "Remote access policy document",
+   "Endpoint configuration baseline report",
+   "Malware detection incident logs"
+  ],
+  "mistakes": [
+   "Missing assets from the formal inventory",
+   "Inconsistent application of security policies to remote devices",
+   "Failure to update the Statement of Applicability when controls change"
+  ],
+  "faq": [
+   {
+    "q": "Are the Annex A controls mandatory?",
+    "a": "Annex A is a reference set. You must justify the inclusion or exclusion of controls in your Statement of Applicability based on your specific risk assessment."
+   },
+   {
+    "q": "What is the focus of A.7.9?",
+    "a": "A.7.9 focuses specifically on the risks associated with assets used outside the office, requiring you to implement controls that protect the device and the information it holds while off-site."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "How do you ensure that your employee endpoints meet the 'reasonable security safeguards' required by the DPDP Act and Rules? As a data processor, you are expected to protect personal data stored on or accessed via employee devices. Reviewers want to see that you have implemented technical measures like encryption and access controls, and that you maintain logs of access to personal data to demonstrate compliance with the upcoming regulatory requirements for securing digital personal data.",
+  "requirement": "The DPDP Rules, 2025, Rule 6, mandates the implementation of 'reasonable security safeguards' to protect personal data. While the specific obligations apply fully from 13 May 2027, the standard requires organizations to adopt measures such as encryption, access control, and monitoring. For endpoint security, this means ensuring that devices accessing personal data are encrypted and that access is strictly limited to authorized personnel. Furthermore, organizations must maintain logging and monitoring of access to personal data, retain those logs for at least one year, and ensure continuity of security. These measures are intended to prevent unauthorized access, disclosure, or alteration of personal data processed by the organization.",
+  "template": "We implement reasonable security safeguards on all endpoints, including [encryption standard] for data at rest and [MFA method] for access control. We maintain audit logs of system access and personal data processing activities, which are retained for [duration, minimum 1 year]. Our security posture is reviewed [frequency] to ensure compliance with Rule 6 of the DPDP Rules, 2025.",
+  "evidence": [
+   "Encryption configuration documentation",
+   "Access control policy and logs",
+   "Log retention policy for personal data access",
+   "Security audit report for endpoint safeguards",
+   "Continuity and backup procedures"
+  ],
+  "mistakes": [
+   "Failing to document data access logs",
+   "Retaining logs for less than one year",
+   "Assuming encryption is sufficient without access controls"
+  ],
+  "faq": [
+   {
+    "q": "Does this apply before May 2027?",
+    "a": "While the core obligations apply from 13 May 2027, implementing these safeguards now is a recommended practice to ensure readiness for the statutory requirements."
+   },
+   {
+    "q": "What constitutes a reasonable safeguard?",
+    "a": "Rule 6 lists examples including encryption, access control, and monitoring. The reasonableness is determined by the nature of the data and the risks involved in your processing activities."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "To address this question, describe how endpoint security measures satisfy the requirement for appropriate technical and organisational measures under GDPR Art. 32: Security of processing. You should explain how your organization ensures the confidentiality, integrity, availability, and resilience of processing systems. Detail the specific controls applied to employee laptops and endpoints to protect personal data against unauthorized access, loss, or destruction. Furthermore, outline your processes for regularly testing the effectiveness of these measures and your ability to restore access to personal data in a timely manner following a security incident. Ensure that your response demonstrates a risk-based approach to securing all devices used to process personal data.",
+  "requirement": "Article 32 of the GDPR requires the implementation of appropriate technical and organizational measures to ensure a level of security appropriate to the risk. For endpoint security, this includes measures such as encryption, pseudonymization, and ensuring the ongoing confidentiality, integrity, availability, and resilience of processing systems. The organization must be able to restore the availability and access to personal data in a timely manner in the event of a physical or technical incident. Furthermore, the organization is expected to regularly test, assess, and evaluate the effectiveness of these measures. This risk-based approach requires documenting the rationale for the chosen security controls on endpoints to demonstrate compliance to controllers.",
+  "template": "We employ [encryption method] on all endpoints to protect personal data at rest. We ensure system resilience through [backup strategy] and [incident response process]. Our security measures are tested [frequency] to ensure they remain appropriate to the risks of processing. We maintain an audit trail of [security activity] to demonstrate our compliance with Article 32.",
+  "evidence": [
+   "Risk assessment documentation",
+   "Encryption and access control policy",
+   "Disaster recovery and restoration test reports",
+   "Regular vulnerability scan results",
+   "Data processing impact assessment (if applicable)"
+  ],
+  "mistakes": [
+   "Lacking evidence of regular testing of security measures",
+   "Failing to link endpoint security to the specific risks of the data processed",
+   "No process for restoring data after an incident"
+  ],
+  "faq": [
+   {
+    "q": "Is encryption mandatory under GDPR?",
+    "a": "Article 32 lists encryption as an example of an appropriate measure. Whether it is mandatory depends on your specific risk assessment; however, it is widely considered a baseline industry standard."
+   },
+   {
+    "q": "How often should I test these measures?",
+    "a": "GDPR requires 'regular' testing. The frequency should be determined by your risk assessment, taking into account the sensitivity of the data and the current threat landscape."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "How do you protect workstations that access electronic Protected Health Information (ePHI)? HIPAA requires specific physical and technical safeguards to ensure that only authorized users can access systems containing ePHI and that these systems are protected from malicious software. Please describe your workstation security procedures and how you guard against, detect, and report malware to comply with the HIPAA Security Rule.",
+  "requirement": "The HIPAA Security Rule mandates specific implementation specifications for workstations. Under 45 CFR 164.310(c), the organization must implement physical safeguards to restrict access to workstations that access ePHI to authorized users only. This includes controlling the physical environment and the logical access to the device. Additionally, under 45 CFR 164.308(a)(5)(ii)(B), the organization must implement procedures for guarding against, detecting, and reporting malicious software. Since these are addressable specifications, the organization must assess whether they are reasonable and appropriate; if not, it must implement an equivalent measure or document why the measure is not reasonable and implement an alternative, if applicable, to protect the security of ePHI.",
+  "template": "We restrict workstation access to authorized personnel via [authentication method] and [physical security measure]. We have implemented [antivirus/EDR] to guard against, detect, and report malicious software as required by 45 CFR 164.308(a)(5)(ii)(B). All workstations are monitored for unauthorized access, and any security incidents are handled according to our [incident response plan]. We document our compliance decisions for these addressable specifications annually.",
+  "evidence": [
+   "Workstation access control policy",
+   "Malware protection implementation documentation",
+   "Incident response and reporting logs",
+   "Physical security audit records",
+   "Documentation of addressable implementation decisions"
+  ],
+  "mistakes": [
+   "Treating 'addressable' as 'optional' without documentation",
+   "Failing to document the rationale for security choices",
+   "Lack of a formal process for reporting malicious software"
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean?",
+    "a": "Addressable does not mean optional. You must assess if the requirement is reasonable for your environment. If it is, you must implement it. If not, you must document why and implement a reasonable alternative."
+   },
+   {
+    "q": "Does this cover remote workstations?",
+    "a": "Yes. 45 CFR 164.310(c) applies to all workstations, including remote or home-office devices, that access ePHI. You must ensure the same level of protection is applied regardless of location."
+   }
+  ]
+ }
+}

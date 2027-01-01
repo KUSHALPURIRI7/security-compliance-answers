@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In a SOC 2 assessment, the auditor evaluates whether the organization maintains effective communication channels for reporting security events under the Common Criteria. This question seeks to verify that management has established and communicated clear, accessible procedures for employees to report potential threats, ensuring that these events are evaluated promptly. A strong answer demonstrates that the organization has operationalized its commitment to security through documented, repeatable processes that facilitate timely detection. By confirming that employees know how and where to report suspicious activity, the vendor proves that its internal controls are not just designed but actively operating to support the organization’s overall security posture.",
+  "requirement": "Under SOC 2, organizations must demonstrate that security events are reported and evaluated effectively to maintain the integrity of the system. Per CC2.2, internal communication of responsibilities is required to ensure that all personnel understand their role in identifying and reporting suspicious activity. Furthermore, CC7.3 mandates that detected events are evaluated to determine if they constitute security incidents. This requires a formal process where reports are captured, assessed for risk, and documented. Auditors look for evidence that employees know how to report incidents and that the organization has a consistent, repeatable method for evaluating these reports to ensure that security objectives are met and risks to the system are managed appropriately.",
+  "template": "Employees are instructed to report suspected security incidents immediately via [Channel/Email/Slack]. Our internal [Policy Name] defines the scope of reportable events. Once a report is received, the [Security Team] follows our incident evaluation procedure to assess the event against criteria defined in CC7.3. All reports, regardless of severity, are documented in our [Incident Tracking System]. We conduct internal training [Frequency] to ensure all staff understand these communication channels and their responsibilities as outlined in our security awareness program.",
+  "evidence": [
+   "Security awareness training records",
+   "Incident response policy document",
+   "Slack/Email channel access logs",
+   "Incident tracking system entries",
+   "Internal security communication memos"
+  ],
+  "mistakes": [
+   "Failing to document non-incident reports",
+   "Lack of evidence for employee training",
+   "Undefined evaluation criteria for incoming reports"
+  ],
+  "faq": [
+   {
+    "q": "Do you need to report every single suspicious email?",
+    "a": "Yes, we encourage reporting any suspicious activity. Our security team evaluates all submissions to determine if they represent a security incident, ensuring we remain compliant with our internal evaluation processes."
+   },
+   {
+    "q": "How do I know my report was received?",
+    "a": "Once you submit a report through our [Channel], you will receive an automated acknowledgement. Our security team reviews the submission and will follow up if additional information is required for their assessment."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "For ISO 27001 certification, the auditor examines how the organization integrates information security event reporting into its broader Information Security Management System. The reviewer is looking for evidence that the vendor has defined, documented, and communicated formal reporting channels to all personnel, as required by the standard. A successful response shows that the organization treats security reporting as a core component of its risk management lifecycle, ensuring that events are captured, assessed, and acted upon consistently. This demonstrates that the vendor maintains a mature security culture where staff are empowered to identify and report anomalies, thereby supporting the continuous improvement of the ISMS.",
+  "requirement": "ISO/IEC 27001:2022 requires a structured approach to managing information security events. A.6.8 (Information security event reporting) necessitates that employees report observed or suspected security weaknesses or events through designated management channels. Following the receipt of a report, A.5.25 (Assessment and decision on information security events) requires the organization to assess the event to determine whether it should be classified as an information security incident. This framework demands that the organization maintains a consistent process for capturing these reports and making informed decisions on how to respond. Auditors verify that these channels are accessible, communicated to staff, and that the assessment process is consistently applied to all reported information security events.",
+  "template": "In accordance with our ISMS, all personnel are required to report security events via [Reporting Channel]. We have established clear procedures under A.6.8 to ensure that reports are captured and routed to the [Security Team]. Per A.5.25, every report undergoes an assessment to determine if it constitutes an information security incident. Decisions made during this assessment are recorded in our [System Name]. We provide periodic training to ensure all staff are aware of their obligation to report events and understand the process for escalating suspicious activity to the appropriate stakeholders within the organization.",
+  "evidence": [
+   "Information security incident register",
+   "Security awareness training curriculum",
+   "Incident reporting policy",
+   "Assessment logs for reported events",
+   "Evidence of communication channels"
+  ],
+  "mistakes": [
+   "Reporting channels are not clearly defined",
+   "Assessment of events is ad-hoc",
+   "Lack of evidence showing staff awareness"
+  ],
+  "faq": [
+   {
+    "q": "What constitutes an information security event?",
+    "a": "An event is any occurrence indicating a possible breach of security, such as unauthorized access attempts or suspicious system behavior. We encourage reporting anything that seems unusual."
+   },
+   {
+    "q": "Is my report kept confidential?",
+    "a": "Yes, all reports are handled in accordance with our internal privacy and security policies. We treat all security event reports with discretion while ensuring necessary investigations are completed."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act, organizations have a legal obligation to implement robust technical and organizational measures to safeguard personal data. This inquiry from a customer or privacy team is designed to confirm that the vendor has established clear internal mechanisms for reporting security incidents that could impact data integrity or confidentiality. A high-quality answer explains how these reporting pathways facilitate the organization’s ability to comply with its duty to protect personal data and respond to potential breaches. By detailing these procedures, the vendor demonstrates its readiness to fulfill statutory obligations and its capacity to mitigate risks to data principals effectively.",
+  "requirement": "The DPDP Act, 2023, specifically Section 8(4), mandates that Data Fiduciaries implement appropriate technical and organizational measures to observe the provisions of the Act. While many specific obligations under the DPDP Rules come into force later, the requirement to maintain security measures for protecting personal data is a foundational obligation. Reporting channels for security incidents are a critical technical and organizational measure. Organizations must ensure that employees are empowered to report potential breaches or security lapses that could impact personal data. This demonstrates a proactive stance toward data protection, ensuring that the organization can identify, assess, and manage incidents that might otherwise lead to non-compliance with the Act's data security mandates.",
+  "template": "We maintain a robust reporting framework for security incidents to ensure compliance with our obligations under the DPDP Act. Employees are trained to report any suspicious activity or potential data security lapses through [Reporting Channel]. These reports are reviewed by our [Security/Privacy Team] as part of our technical and organizational measures required by Section 8(4). We maintain a log of all reported incidents to ensure accountability and to facilitate the necessary responses. We are continuously updating our internal processes to align with the evolving requirements of the DPDP Act and the associated Rules as they come into force.",
+  "evidence": [
+   "Internal data protection policy",
+   "Incident reporting workflow documentation",
+   "Security training materials",
+   "Data incident log",
+   "Evidence of internal security communications"
+  ],
+  "mistakes": [
+   "Assuming the Act does not apply yet",
+   "Lack of clear reporting channels for data-specific incidents",
+   "No documentation of incident assessment"
+  ],
+  "faq": [
+   {
+    "q": "How does reporting help with DPDP compliance?",
+    "a": "Reporting allows us to identify and address security risks early. This is a core part of the technical and organizational measures required to protect the personal data we process."
+   },
+   {
+    "q": "Should I report a potential data leak?",
+    "a": "Yes, any suspicion of a data breach or security incident must be reported immediately via [Channel] so that our team can evaluate the situation and take appropriate action."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, a processor must ensure that security incidents are identified and managed to support the controller’s obligation to report personal data breaches to supervisory authorities. When a customer asks this, they are evaluating whether the vendor has the necessary internal infrastructure to detect and escalate incidents that could constitute a breach of personal data. A good response highlights a clear, reliable reporting process that ensures the vendor can inform the controller without undue delay. This demonstrates that the vendor is a compliant partner capable of supporting the controller’s stringent regulatory obligations regarding breach notification and risk mitigation.",
+  "requirement": "Under the GDPR, specifically Article 33, processors have a duty to notify the controller without undue delay after becoming aware of a personal data breach. To fulfill this, the organization must have reliable internal reporting channels that allow employees to flag security incidents immediately. These incidents are then evaluated to determine if they qualify as personal data breaches. The ability to act quickly is essential to meeting the 'without undue delay' requirement. Documentation of all incidents, including those not meeting the threshold for notification, is required to demonstrate compliance. Auditors and controllers look for evidence of a clear, documented process that empowers staff to report and ensures the organization can meet its notification obligations.",
+  "template": "We have implemented a mandatory incident reporting process to ensure compliance with GDPR Article 33. Employees report all suspicious security activities via [Reporting Channel]. These reports are immediately triaged by our [Security Team] to determine if a personal data breach has occurred. If a breach is identified, we follow our established procedures to notify the affected controller without undue delay. We maintain comprehensive documentation of all incidents and the outcomes of our assessments. Regular training is provided to ensure all employees understand the importance of timely reporting in the context of our data protection obligations.",
+  "evidence": [
+   "Incident response policy",
+   "Personal data breach register",
+   "Training records for security reporting",
+   "Communication logs with controllers",
+   "Incident triage documentation"
+  ],
+  "mistakes": [
+   "Delaying internal reporting of incidents",
+   "Failure to document non-breach incidents",
+   "Lack of clear criteria for escalating to a breach"
+  ],
+  "faq": [
+   {
+    "q": "Why is it important to report incidents quickly?",
+    "a": "Under the GDPR, we have strict timelines for notifying our customers of data breaches. Early reporting by employees allows us to assess the risk and meet these regulatory obligations."
+   },
+   {
+    "q": "What happens after I report an incident?",
+    "a": "Your report is reviewed by our security team. They assess the incident for potential data impact and determine if further action or notification to the customer is required."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "For HIPAA compliance, a business associate must implement security incident procedures to protect the confidentiality, integrity, and availability of protected health information. The customer’s compliance officer asks this to verify that the vendor has established a formal, reliable process for employees to report suspicious activity that could threaten healthcare data. A strong answer provides evidence of a well-defined incident response framework that ensures prompt detection and evaluation of security events. This demonstrates that the vendor is prepared to identify potential breaches early, which is essential for the covered entity to fulfill its own mandatory breach notification requirements under the law.",
+  "requirement": "The HIPAA Security Rule, specifically 45 CFR 164.308(a)(6), requires covered entities and business associates to implement security incident procedures. This includes identifying and responding to suspected or known security incidents, mitigating harmful effects, and documenting the incident and its outcome. Organizations must provide a clear mechanism for employees to report suspicious activity, as this is the first step in the incident response lifecycle. Because this is an addressable implementation specification, the organization must document its rationale for the chosen reporting mechanism. Effective reporting channels ensure that the organization can fulfill its duty to identify, mitigate, and document incidents, which is essential for maintaining the security of protected health information.",
+  "template": "In accordance with 45 CFR 164.308(a)(6), we have established formal procedures for reporting and managing security incidents. Employees are required to report any suspected or known security incidents via [Reporting Channel]. Upon receipt, our [Security Team] initiates an investigation to mitigate any potential harm to protected health information. Every incident is documented in our [Incident Log], which includes the nature of the event and the final outcome. We conduct routine security awareness training to ensure all staff members are familiar with these reporting procedures and understand their role in protecting the integrity and confidentiality of health information.",
+  "evidence": [
+   "Security incident policy",
+   "Incident log/register",
+   "Employee training attendance logs",
+   "Incident response plan",
+   "Documentation of reporting procedures"
+  ],
+  "mistakes": [
+   "Failing to document the outcome of an incident",
+   "Employees are unaware of the reporting channel",
+   "Lack of a formal investigation process"
+  ],
+  "faq": [
+   {
+    "q": "What is a security incident under HIPAA?",
+    "a": "A security incident is the attempted or successful unauthorized access, use, disclosure, modification, or destruction of information. Any such activity must be reported."
+   },
+   {
+    "q": "Why must I document every incident?",
+    "a": "HIPAA requires us to maintain documentation of all security incidents and their outcomes. This documentation is critical for our compliance efforts and for demonstrating that we are managing risks appropriately."
+   }
+  ]
+ }
+}

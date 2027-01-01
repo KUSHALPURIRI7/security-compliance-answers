@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In a SOC 2 examination, auditors assess whether your organization has established and maintained effective controls to detect and communicate security incidents. This question seeks to verify that you have defined procedures for external communication as required by the Trust Services Criteria. An auditor is evaluating if your incident response plan is suitably designed to ensure timely notification to affected customers when a breach occurs. A strong answer demonstrates that your internal controls are not just written policies but are actively practiced, ensuring that stakeholders receive accurate, transparent information that allows them to assess the impact on the security, availability, and confidentiality of their data.",
+  "requirement": "To satisfy SOC 2 Trust Services Criteria, you should maintain an incident response program that aligns with CC7.4. This program must facilitate the identification, containment, and eradication of security incidents. Regarding external communication, CC2.3 requires the establishment of procedures for notifying relevant external parties, including customers, when incidents occur. You should document all communications to demonstrate that controls are operating effectively. Your process must ensure that stakeholders receive timely updates based on the sensitivity of the data and the impact of the incident. Furthermore, you should regularly test your notification procedures through tabletop exercises to ensure that your communication strategy remains effective and that your response team can execute these defined processes consistently during a real-world event. Note that SOC 2 criteria describe outcomes rather than specific technologies.",
+  "template": "Upon confirming a security incident affecting [Customer Name] data, [Company Name] will notify the primary security contact via [Communication Method] within [Timeframe]. Our notification includes the nature of the breach, the types of data impacted, and the immediate steps taken by our team to mitigate further risk. We provide follow-up communications at [Frequency] until the incident is fully resolved. For inquiries, please contact our security team at [Email Address].",
+  "evidence": [
+   "Incident response policy",
+   "Communication plan document",
+   "Tabletop exercise reports",
+   "Sample notification email template",
+   "Incident log records"
+  ],
+  "mistakes": [
+   "Failing to document communication logs",
+   "Inconsistent notification timelines",
+   "Lack of defined external communication roles"
+  ],
+  "faq": [
+   {
+    "q": "How do you decide when to notify a customer?",
+    "a": "We notify customers based on the severity and scope of the incident as determined by our incident response team. Per our defined procedures, we assess the impact on customer data to ensure that our communication aligns with our commitment to transparency and security."
+   },
+   {
+    "q": "Are your notification procedures tested?",
+    "a": "Yes, we conduct periodic tabletop exercises that simulate breach scenarios. These exercises test our ability to trigger communication protocols, identify the correct stakeholders, and deliver accurate information in accordance with our internal incident response program."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Under ISO/IEC 27001, this question probes the effectiveness of your Information Security Management System regarding incident management and external communication. An auditor wants to confirm that you have a structured process for responding to information security incidents, including clear triggers for when and how to notify relevant stakeholders and authorities. The goal is to ensure that your organization maintains operational resilience and accountability. A high-quality response demonstrates that you have documented, tested, and repeatable processes in place, ensuring that communication occurs in a manner consistent with your risk management strategy and your commitment to maintaining the integrity of the ISMS.",
+  "requirement": "To address incident notification requirements, you should describe the structured approach used to detect, analyze, and respond to security threats. Ensure your response aligns with your organization's Statement of Applicability regarding ISO/IEC 27001:2022. You must demonstrate how your incident management framework satisfies ISO/IEC 27001:2022 A.5.26: Response to information security incidents. Furthermore, explain how your process identifies the necessity for external notifications during the initial impact assessment phase. If a breach involves legal or regulatory implications, your procedures should adhere to ISO/IEC 27001:2022 A.5.5: Contact with authorities. Maintain clear reporting lines to ensure that customers and other relevant parties are informed according to your established communication protocols. Your response should confirm that all incident handling remains consistent, documented, and aligned with your organizational security objectives.",
+  "template": "In the event of a security incident, [Company Name] will notify [Customer Contact] as defined in our service agreement. Our notification will outline the incident details, the impact on [Service Name] environments, and the remediation actions taken. We are committed to maintaining open lines of communication throughout the incident lifecycle. Please ensure your contact information remains updated in our [Portal Name] to receive these alerts promptly.",
+  "evidence": [
+   "Incident response procedure",
+   "Incident escalation matrix",
+   "External communication log",
+   "Management review meeting minutes",
+   "Corrective action reports"
+  ],
+  "mistakes": [
+   "Missing contact details in the CRM",
+   "Delaying internal escalation",
+   "Inconsistent definition of a security incident"
+  ],
+  "faq": [
+   {
+    "q": "Do you have a specific policy for notifying authorities?",
+    "a": "Yes, our incident response policy includes specific triggers for contacting relevant authorities as required by A.5.5. We evaluate the nature of the incident to determine if regulatory reporting is necessary based on the scope and impact of the event."
+   },
+   {
+    "q": "How does ISO 27001 influence your notification process?",
+    "a": "ISO 27001 requires us to maintain a consistent and repeatable process for incident handling. By integrating notification procedures into our incident management system, we ensure that external communications are handled professionally and in compliance with our documented security controls."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "This question addresses the mandatory legal obligation under the DPDP Act for data fiduciaries and their processors to report personal data breaches to the Data Protection Board and affected individuals. A reviewer is assessing your readiness for the 2027 enforcement deadline by verifying that you have established clear timelines and protocols for breach intimation. They need to know if you can identify a breach and report it according to the statutory requirements of the Act and the 2025 Rules. A robust answer demonstrates that you have operationalized specific workflows to ensure compliance, minimizing potential legal liability and protecting the privacy rights of data principals.",
+  "requirement": "When addressing data breach notification, you should outline your processes for complying with the Digital Personal Data Protection Act, 2023, and the DPDP Rules, 2025. Note that most obligations under this framework become enforceable on 13 May 2027; therefore, you should accurately describe your current readiness without claiming compliance with provisions not yet in force. Under DPDP Act, 2023, Section 8(6), a Data Fiduciary must intimate the Board and each affected Data Principal regarding a personal data breach. Furthermore, DPDP Rules, 2025, Rule 7 requires you to notify affected Data Principals and the Board without delay, providing the Board with a detailed report within 72 hours unless otherwise permitted. You should demonstrate that you are establishing the internal workflows and reporting mechanisms necessary to meet these requirements by the effective date.",
+  "template": "In compliance with applicable data protection laws, [Company Name] will notify affected Data Principals and the Data Protection Board without delay following the discovery of a personal data breach. Our notification will describe the nature of the breach, the data involved, and the remedial measures undertaken by [Company Name]. We maintain records of these incidents to ensure full transparency and accountability as required by our internal data governance standards.",
+  "evidence": [
+   "Data breach response plan",
+   "Internal breach reporting workflow",
+   "Data protection impact assessment",
+   "Compliance readiness roadmap",
+   "Records of data processing activities"
+  ],
+  "mistakes": [
+   "Confusing current readiness with full compliance",
+   "Lack of a 72-hour reporting workflow",
+   "Inadequate data mapping for breach impact analysis"
+  ],
+  "faq": [
+   {
+    "q": "Are you currently compliant with the DPDP Act?",
+    "a": "We are currently aligning our processes with the DPDP Act and Rules, 2025. We are building the necessary infrastructure to ensure we meet all notification obligations by the effective date of the legislation."
+   },
+   {
+    "q": "What happens if a breach occurs before the 2027 deadline?",
+    "a": "We maintain robust security practices and incident response procedures today. Any breach will be handled according to our internal security policies and current contractual obligations to our customers, while we continue to mature our systems toward full DPDP readiness."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "In the context of the GDPR, this question is critical for customers acting as data controllers who must satisfy their own regulatory obligations to notify supervisory authorities and data subjects. They are evaluating you as a data processor to ensure your incident response procedures align with their contractual and legal requirements. The reviewer is looking for evidence that you can detect a breach and inform the controller without undue delay, providing sufficient information for them to meet their own 72-hour reporting deadlines. A strong answer proves that you have the technical capabilities and contractual commitment to support the controller’s accountability and transparency obligations.",
+  "requirement": "When addressing data breach notifications, you must adhere to the risk-based requirements of the EU General Data Protection Regulation (Regulation (EU) 2016/679). As a processor, you are required to notify the controller without undue delay upon becoming aware of a personal data breach. This ensures the controller can meet their obligation to notify the supervisory authority within 72 hours, as stipulated in GDPR Art. 33. Furthermore, you should support the controller in communicating with data subjects without undue delay when a breach is likely to result in a high risk to their rights and freedoms, in accordance with GDPR Art. 34. You must maintain comprehensive documentation of all breaches, their effects, and any remedial actions taken to ensure full compliance and accountability.",
+  "template": "Upon discovery of a personal data breach, [Company Name] will notify [Controller Name] without undue delay via [Communication Channel]. We will provide all necessary information, including the nature of the breach, the categories of data affected, and our mitigation plan. We will cooperate fully with [Controller Name] to ensure all regulatory obligations are met, including support for communications to data subjects if required by GDPR Art. 34.",
+  "evidence": [
+   "Data Processing Agreement",
+   "Breach notification log",
+   "Incident response policy",
+   "Processor-to-controller notification template",
+   "Staff training records on GDPR"
+  ],
+  "mistakes": [
+   "Assuming the controller handles all notifications",
+   "Failing to document non-reportable breaches",
+   "Incomplete breach impact assessments"
+  ],
+  "faq": [
+   {
+    "q": "Do you notify the supervisory authority directly?",
+    "a": "As a processor, our primary obligation under GDPR Art. 33 is to notify the controller. We provide the controller with the information they need to fulfill their reporting duties to the relevant supervisory authority."
+   },
+   {
+    "q": "How do you define 'undue delay'?",
+    "a": "We define 'undue delay' as the shortest possible time required to assess the breach and prepare an accurate report. Our internal response team is trained to prioritize these notifications to ensure our customers have the time they need to act."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "For HIPAA, this question focuses on your role as a business associate handling protected health information. A covered entity is asking this to ensure you have the necessary safeguards to report breaches of unsecured information as mandated by the Breach Notification Rule. The reviewer needs to confirm that your procedures facilitate their ability to notify individuals, the Secretary of Health and Human Services, and potentially the media in a timely manner. A good answer demonstrates that your incident response plan specifically addresses the strict timelines and notification content requirements of the HIPAA regulations, ensuring that the covered entity remains compliant and that patient privacy is protected.",
+  "requirement": "When addressing data breach notification requirements under the HIPAA Security, Privacy and Breach Notification Rules, you must establish a formal incident response process. As a business associate, you are required to notify the covered entity of any breach involving unsecured protected health information without unreasonable delay and no later than 60 calendar days after discovery, as mandated by 45 CFR 164.410. You should document the discovery of the breach and all mitigation efforts. Your procedures must provide the covered entity with sufficient information to fulfill their own notification obligations to affected individuals under 45 CFR 164.404. Note that many HIPAA implementation specifications are addressable, requiring you to assess, implement, and document your specific approach. Always verify the current text of the rule to ensure continued compliance.",
+  "template": "If a breach of unsecured protected health information occurs, [Company Name] will notify [Covered Entity Name] without unreasonable delay and no later than 60 days following discovery. We will provide the identity of the affected individuals and any other information required by the covered entity to satisfy their notification obligations. Please contact our Privacy Officer at [Email Address] for incident-related inquiries.",
+  "evidence": [
+   "Business Associate Agreement",
+   "Breach notification policy",
+   "Incident discovery log",
+   "Risk assessment documentation",
+   "HIPAA training materials"
+  ],
+  "mistakes": [
+   "Exceeding the 60-day notification window",
+   "Failing to classify data as PHI",
+   "Inadequate documentation of breach discovery dates"
+  ],
+  "faq": [
+   {
+    "q": "Do you notify the individuals directly?",
+    "a": "As a business associate, our primary notification obligation under 45 CFR 164.410 is to the covered entity. The covered entity is responsible for notifying the affected individuals, though we provide all necessary support to facilitate that process."
+   },
+   {
+    "q": "What information do you provide in the notification?",
+    "a": "We provide the covered entity with a description of the breach, the types of PHI involved, the steps taken to investigate and mitigate the incident, and contact information for our security team to answer any follow-up questions."
+   }
+  ]
+ }
+}

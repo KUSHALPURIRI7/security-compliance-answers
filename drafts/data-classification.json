@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "The reviewer is assessing whether you have a formal process to identify, classify, and protect confidential information. They want to verify that you meet your commitments regarding data confidentiality, which is a core component of the Trust Services Criteria. By asking this, they are looking for evidence that your security controls are not applied uniformly to all data, but are instead tailored based on the sensitivity and value of the information you process. This ensures that resources are focused on protecting the most critical assets, thereby reducing risk to your customers and demonstrating a mature security program that aligns with your stated confidentiality objectives.",
+  "requirement": "Under SOC 2, specifically C1.1, the organization must identify and retain confidential information to meet its confidentiality commitments. While the criteria do not mandate a specific classification schema, auditors look for a systematic approach to identify which data categories are considered confidential and how those categories are protected. This requirement is satisfied by implementing a data classification policy that defines sensitivity levels and links them to specific handling, storage, and access controls. The auditor will test whether these controls are suitably designed and effectively operated throughout the review period. You must demonstrate that you have a clear inventory of data types and that your internal controls effectively restrict access to sensitive information, ensuring it is handled according to the commitments made to your customers.",
+  "template": "To meet our confidentiality commitments, [Company Name] maintains a formal data classification policy. We categorize data into [Number] levels, ranging from Public to [Highest Classification Level]. Our data inventory is reviewed [Frequency] to ensure all data assets are correctly identified. We apply technical controls, including [Access Control Mechanism] and [Encryption Method], based on the assigned classification. All employees must complete training on handling these levels annually. Detailed procedures for data lifecycle management, including retention and destruction, are documented in our internal [Policy Name]. We perform periodic audits to ensure that data is stored and processed according to these defined sensitivity requirements.",
+  "evidence": [
+   "Data Classification Policy document",
+   "Data Inventory or Asset Register",
+   "Data Handling Guidelines matrix",
+   "Sample of data labels or metadata tags",
+   "Training records for data handling"
+  ],
+  "mistakes": [
+   "Failing to link classification levels to specific technical controls.",
+   "Maintaining an outdated data inventory that misses new data types.",
+   "Applying the same security controls to all data regardless of sensitivity."
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require a specific number of classification levels?",
+    "a": "No. SOC 2 is flexible. You must define a schema that is appropriate for your business and the commitments you have made to your customers. The focus is on demonstrating that you have identified confidential data and applied controls consistent with those commitments."
+   },
+   {
+    "q": "How often should we review our data classification?",
+    "a": "You should review your classification policy and data inventory whenever there are significant changes to your infrastructure, data processing activities, or business model. Periodic reviews, such as annually, are standard practice to ensure your controls remain effective."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "The reviewer is checking your adherence to information security best practices by determining if you have implemented a structured approach to information classification and labelling. This is a fundamental requirement under the ISO/IEC 27001:2022 framework, which emphasizes that information should be classified based on its legal requirements, value, criticality, and sensitivity to unauthorized disclosure or modification. By asking this, the reviewer wants to confirm that you have a consistent methodology for identifying information assets and that your employees understand how to handle these assets based on their classification status, as mandated by your Statement of Applicability.",
+  "requirement": "ISO/IEC 27001:2022 requires organizations to establish and maintain information classification as part of their ISMS. Specifically, Annex A 5.12 (Classification of information) requires that information be classified in terms of legal requirements, value, criticality, and sensitivity. Annex A 5.13 (Labelling of information) further requires that a set of appropriate procedures for information labelling be developed and implemented in accordance with the classification scheme. Compliance involves documenting these procedures, assigning classification levels to information assets, and ensuring that appropriate handling rules are enforced. Auditors will verify that your classification scheme is consistently applied across the organization and that your staff adheres to the labelling requirements to prevent unauthorized access or accidental disclosure.",
+  "template": "In accordance with our ISMS, [Company Name] classifies all information assets based on their sensitivity and criticality. Our classification scheme consists of [List Levels]. Each level is defined in our [Document Name], which dictates handling requirements for storage, transmission, and disposal. Information is labelled using [Tool or Method] to ensure users are aware of the sensitivity. We conduct regular reviews of our asset inventory to verify that all information is correctly classified. Our employees receive training on the meaning of these labels and the required security measures for each level. We maintain records of these classifications in our [Central Registry] to ensure consistent application across all business processes.",
+  "evidence": [
+   "Information Classification Policy",
+   "Asset Inventory including classification fields",
+   "Examples of labelled data or documents",
+   "Statement of Applicability (SoA)",
+   "Internal audit report of classification controls"
+  ],
+  "mistakes": [
+   "Creating a classification policy but failing to implement labelling.",
+   "Inconsistent classification of the same data type across different departments.",
+   "Ignoring the legal and regulatory requirements during the classification process."
+  ],
+  "faq": [
+   {
+    "q": "Is labelling mandatory for all information?",
+    "a": "ISO/IEC 27001:2022 A.5.13 requires that you have procedures for labelling. While every single piece of data may not need a physical label, your procedures must define how information is identified and handled according to its classification."
+   },
+   {
+    "q": "How does this relate to the Statement of Applicability?",
+    "a": "Your Statement of Applicability identifies which Annex A controls you have chosen to implement. If you have selected A.5.12 and A.5.13, you must show that your classification and labelling practices are fully operational and documented."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "The reviewer is inquiring about your technical and organizational measures to ensure you are prepared to meet the data protection obligations under the Digital Personal Data Protection Act (DPDP), 2023. As the law emphasizes the duty of a Data Fiduciary to protect personal data, the reviewer wants to confirm that you have a proactive mechanism to classify and handle personal data based on its nature and risk. This inquiry serves to verify your readiness to comply with the Act's requirements for secure data processing, ensuring that you can demonstrate accountability and adequate protection of personal data once the relevant provisions are fully in force.",
+  "requirement": "Under the DPDP Act, 2023, specifically Section 8(4), a Data Fiduciary is required to implement appropriate technical and organizational measures to ensure observance of the Act. While the Act does not explicitly use the term 'data classification,' it is a necessary foundational measure to satisfy the mandate for robust security and protection of personal data. By classifying personal data, a Data Fiduciary can better apply the specific safeguards required to prevent data breaches and ensure the integrity of the data. Organizations must demonstrate that they have mapped their data flows and implemented measures proportional to the risk associated with the personal data they process, ensuring they can fulfill their obligations under the Act.",
+  "template": "To prepare for the DPDP Act, 2023, [Company Name] has implemented a data governance framework that identifies and classifies personal data. We categorize data based on sensitivity and the specific purpose of processing. This classification informs our technical and organizational measures, including [Encryption/Pseudonymization] and [Access Controls]. Our data inventory is maintained to track the lifecycle of personal data from collection to disposal. We are actively refining our internal policies to ensure alignment with the Act's requirements. All staff are trained on the importance of handling personal data according to its classification to maintain the security and confidentiality required under our obligations as a Data Fiduciary.",
+  "evidence": [
+   "Data protection impact assessment (DPIA) documentation",
+   "Data mapping and inventory register",
+   "Internal policy on personal data handling",
+   "Records of technical security measures implemented",
+   "Staff training materials on DPDP obligations"
+  ],
+  "mistakes": [
+   "Claiming full compliance with the DPDP Act before all rules are in force.",
+   "Lacking a clear distinction between personal data and other business data.",
+   "Failing to document the security measures applied to specific data categories."
+  ],
+  "faq": [
+   {
+    "q": "Does the DPDP Act explicitly require a classification policy?",
+    "a": "The Act requires technical and organizational measures to protect personal data. Data classification is a recommended organizational measure to ensure that appropriate security controls are applied to the personal data you process."
+   },
+   {
+    "q": "How should we handle data until the DPDP Rules are fully in force?",
+    "a": "You should maintain strong data management practices, including mapping and classifying your data, to ensure you are well-positioned to meet the obligations set out in the Act and the forthcoming rules."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "The reviewer is assessing your compliance with the GDPR's requirements for secure data processing. By asking about data classification, they are looking for evidence that you have identified the types of personal data you process and applied appropriate security measures in line with Article 32. This helps the customer, as a controller, verify that you, as a processor, have the necessary organizational maturity to maintain the security, integrity, and confidentiality of their data. It is a critical check to ensure that you are managing risk effectively and can maintain the required records of processing activities as mandated by the regulation.",
+  "requirement": "GDPR Article 32 requires processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. Data classification is an essential component of this, as it allows you to identify which data requires higher levels of protection, such as encryption or pseudonymization. Furthermore, Article 30 requires that both controllers and processors maintain records of processing activities. A robust classification system supports these records by categorizing data flows and the associated risks. Auditors and data protection authorities look for evidence that you have analyzed the data you process and implemented security measures that are proportional to the sensitivity and risk profile of the personal data involved.",
+  "template": "At [Company Name], we prioritize the security of personal data in accordance with GDPR Article 32. We maintain an internal classification system that categorizes data based on its sensitivity and the risk to data subjects. This classification is integrated into our Records of Processing Activities (ROPA). We apply technical measures such as [Encryption/Pseudonymization] specifically to data identified as higher risk. Our data lifecycle management process ensures that all data is handled, stored, and deleted according to its classification. We regularly test the effectiveness of these measures to ensure they remain appropriate for the risks associated with our processing activities as a data processor.",
+  "evidence": [
+   "Records of Processing Activities (ROPA)",
+   "Technical and Organizational Measures (TOMs) document",
+   "Data protection impact assessment (DPIA) reports",
+   "Security testing results (e.g., penetration tests)",
+   "Data retention and deletion policy"
+  ],
+  "mistakes": [
+   "Treating all personal data as having the same risk profile.",
+   "Failing to update the ROPA when data processing activities change.",
+   "Applying security measures without considering the specific risk to data subjects."
+  ],
+  "faq": [
+   {
+    "q": "Is data classification explicitly required by GDPR?",
+    "a": "While the term 'data classification' is not explicitly used, it is necessary to perform the risk assessment required by Article 32. Classifying data is a standard way to determine the 'appropriate' technical and organizational measures."
+   },
+   {
+    "q": "How does classification help with Article 30 records?",
+    "a": "Classifying your data allows you to provide a more accurate and structured description of the categories of personal data being processed, which is a core requirement for maintaining your records of processing activities."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "The reviewer is performing a due diligence check to ensure that you, as a business associate, have adequate controls in place to protect Protected Health Information (PHI). HIPAA requires that you conduct an analysis of the criticality of your applications and data. By asking about data classification, the reviewer is verifying that you have evaluated the sensitivity of the information you handle and have implemented appropriate, addressable safeguards to secure it. This ensures that you are treating PHI with the necessary level of care and that you have a documented rationale for the security measures you have chosen to implement.",
+  "requirement": "Under the HIPAA Security Rule, 45 CFR 164.308(a)(7)(ii)(E), organizations must perform an applications and data criticality analysis. This is an 'addressable' implementation specification, meaning you must assess whether it is reasonable and appropriate for your environment and, if so, implement it. Data classification is the primary method for performing this analysis. You must categorize data and applications based on their relative criticality to the organization and the potential impact of a breach. Once classified, you must implement security measures that address the identified risks. You are required to document your assessment and the reasons for choosing or not choosing specific security implementations for each classification level.",
+  "template": "As a business associate, [Company Name] conducts a formal criticality analysis of our systems and data in accordance with HIPAA requirements. We classify all data, specifically identifying PHI, based on its criticality and sensitivity. This classification informs our security strategy, ensuring that [Encryption/Access Control] is applied to all PHI as required. We maintain a documented record of this analysis and the security measures implemented for each data category. Our team reviews this classification [Frequency] to ensure it remains accurate. We are committed to maintaining the confidentiality, integrity, and availability of PHI through these structured, risk-based security practices.",
+  "evidence": [
+   "Data criticality and risk analysis report",
+   "Documentation of addressable implementation decisions",
+   "Security management process policy",
+   "Access control logs for PHI systems",
+   "Business Associate Agreement (BAA) documentation"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for 'addressable' implementation decisions.",
+   "Not distinguishing between PHI and non-PHI data in the criticality analysis.",
+   "Neglecting to update the criticality analysis after system changes."
+  ],
+  "faq": [
+   {
+    "q": "Is data classification mandatory under HIPAA?",
+    "a": "The Security Rule requires an 'applications and data criticality analysis' as an addressable specification. Data classification is the industry-standard approach to fulfilling this requirement effectively."
+   },
+   {
+    "q": "What does 'addressable' mean in this context?",
+    "a": "Addressable means you must assess the requirement's applicability. If you determine it is reasonable and appropriate, you must implement it. If not, you must document why and implement an equivalent alternative measure if available."
+   }
+  ]
+ }
+}

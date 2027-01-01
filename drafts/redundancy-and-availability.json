@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How do you ensure high availability and redundancy? This question seeks to understand your operational resilience and capacity management practices in the context of the SOC 2 Availability and Confidentiality criteria. Auditors want to verify that you have established processes to monitor, maintain, and recover your systems effectively. You must demonstrate that your infrastructure is designed to withstand failures and that you have the capacity to meet your stated service level commitments. The focus is on the maturity of your underlying controls rather than specific technology stacks, ensuring that your environment remains available and performant for your users throughout the reporting period.",
+  "requirement": "To satisfy SOC 2 criteria, you must demonstrate alignment with A1.1 (Capacity management) and A1.2 (Backup and recovery). A1.1 requires the maintenance, monitoring, and evaluation of capacity to ensure that your infrastructure can meet availability commitments. You must provide evidence that you track system performance and scale resources accordingly. A1.2 requires documented processes for environmental protections and data backup to ensure recovery infrastructure is ready when needed. While SOC 2 does not mandate specific technologies, you must provide the auditor with documentation, such as architecture diagrams, that proves redundancy is designed into your environment. You must also show that your recovery plans are tested regularly to ensure that availability objectives are met even during an unexpected system disruption or infrastructure failure.",
+  "template": "We maintain system availability by utilizing a multi-zone architecture across [Cloud Provider] regions. Our capacity management process, as defined in A1.1, involves ongoing monitoring of [Metric Name] to ensure resources meet our service commitments. We perform automated backups of all critical data as required by A1.2, with recovery infrastructure tested on a [Frequency] basis. Our uptime is tracked via [Monitoring Tool], and historical performance is documented in our internal logs. We ensure redundancy for all critical services, allowing for automatic failover in the event of hardware or software failure.",
+  "evidence": [
+   "Architecture diagram showing multi-zone redundancy",
+   "Capacity monitoring dashboard screenshots",
+   "Documented backup and recovery policy",
+   "Evidence of recent disaster recovery testing",
+   "Uptime report for the last 12 months"
+  ],
+  "mistakes": [
+   "Claiming 100% uptime, which is rarely achievable",
+   "Failing to provide evidence of testing backups",
+   "Confusing disaster recovery with simple high availability"
+  ],
+  "faq": [
+   {
+    "q": "Do I need to show my source code for redundancy?",
+    "a": "No. SOC 2 auditors focus on the operational controls and infrastructure design, not the underlying source code. Focus on providing architecture diagrams and evidence of capacity monitoring."
+   },
+   {
+    "q": "How often should I test my recovery infrastructure?",
+    "a": "While no specific frequency is mandated, industry best practice is at least annually, or whenever significant changes are made to the production environment to ensure continued compliance."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How do you ensure high availability and redundancy? This question assesses your compliance with ISO/IEC 27001:2022 requirements regarding operational continuity. Reviewers are looking for evidence that you have implemented structural safeguards to prevent service interruptions and that you proactively manage the capacity of your information processing facilities. This is a fundamental component of your Information Security Management System (ISMS), demonstrating that you have identified risks to availability and implemented the necessary controls to mitigate them effectively. Your answer should reflect the controls identified in your Statement of Applicability.",
+  "requirement": "Compliance with ISO/IEC 27001:2022 requires adherence to A.8.14 (Redundancy of information processing facilities) and A.8.6 (Capacity management). A.8.14 necessitates the implementation of redundant components to ensure that information processing facilities meet availability requirements. You must demonstrate that your architecture is built to avoid single points of failure. A.8.6 requires that you manage the capacity of your resources to prevent performance degradation or system failure. You must provide evidence that you monitor resource utilization and that your infrastructure design is sufficient to handle expected loads. These controls must be documented within your ISMS, and you must be able to produce evidence of regular reviews and testing of these redundancy measures.",
+  "template": "In accordance with our ISMS, we maintain redundancy of information processing facilities as per A.8.14. Our infrastructure utilizes [Redundancy Strategy] to ensure continuous operation. We manage capacity under A.8.6 by monitoring [Resource Type] and scaling according to [Scaling Policy]. We conduct regular reviews of our capacity and redundancy controls to ensure they remain effective against current threats. All critical infrastructure components are configured with failover capabilities, and our architecture is reviewed [Frequency] to ensure it meets our stated availability objectives and organizational requirements.",
+  "evidence": [
+   "Statement of Applicability showing A.8.14 and A.8.6",
+   "Capacity management review meeting minutes",
+   "Redundancy configuration documentation",
+   "System performance monitoring reports",
+   "Infrastructure failover test results"
+  ],
+  "mistakes": [
+   "Stating you are ISO certified when you are only compliant",
+   "Omitting reference to your Statement of Applicability",
+   "Failing to link capacity management to performance monitoring"
+  ],
+  "faq": [
+   {
+    "q": "Must I have a separate disaster recovery site?",
+    "a": "ISO 27001 does not strictly mandate a physical secondary site, but you must demonstrate that your chosen redundancy strategy effectively mitigates the risk of service loss as per A.8.14."
+   },
+   {
+    "q": "Is capacity management only about server CPU?",
+    "a": "No. Capacity management includes storage, bandwidth, and database performance, all of which must be monitored to ensure system availability and resilience."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "How do you ensure high availability and redundancy? Under the DPDP Rules, 2025, this inquiry relates to the requirement for 'reasonable security safeguards' to protect personal data. The Data Protection Board of India expects organizations to maintain data availability and continuity to prevent unauthorized loss or destruction of personal data. As the law emphasizes the protection of personal data throughout its lifecycle, your ability to maintain uptime and recover from incidents is a direct reflection of your commitment to data integrity and availability for your data principals.",
+  "requirement": "The DPDP Rules, 2025, Rule 6 mandates the implementation of reasonable security safeguards, which includes explicit provisions for backups and continuity. You are required to maintain systems that ensure the availability of personal data, preventing accidental loss, destruction, or damage. While the law focuses on data protection, maintaining high availability is a necessary component of your broader security posture. You must document your procedures for continuity and data backups, ensuring that you can restore access to personal data promptly. Furthermore, you must ensure that your service providers or data processors are contractually bound to maintain similar standards, ensuring a consistent level of security across the data processing lifecycle.",
+  "template": "To ensure the availability of personal data as required by the DPDP Rules, 2025, we have implemented reasonable security safeguards including [Backup Solution] and [Continuity Procedure]. We maintain redundant systems to ensure data availability and prevent unauthorized destruction. Our continuity plans are reviewed [Frequency] to ensure we can restore access to personal data in the event of an incident. We have established contractual provisions with our data processors to ensure they adhere to our security standards, maintaining the integrity and availability of personal data throughout the processing lifecycle.",
+  "evidence": [
+   "Data backup and retention policy",
+   "Business continuity plan documentation",
+   "Contractual clauses for data processors",
+   "Log of recent backup integrity checks",
+   "Incident response plan for data availability"
+  ],
+  "mistakes": [
+   "Assuming DPDP compliance is fully active before 2027",
+   "Ignoring the requirement to secure data at processors",
+   "Failing to document the retention of logs"
+  ],
+  "faq": [
+   {
+    "q": "Does DPDP require specific uptime percentages?",
+    "a": "No. The DPDP Rules focus on 'reasonable security safeguards.' You must define what is reasonable for your data scale and risk profile to prevent data loss."
+   },
+   {
+    "q": "Are backups considered 'personal data' under DPDP?",
+    "a": "Yes, if they contain personal data. Therefore, backups must be protected with the same security safeguards as active production data."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "How do you ensure high availability and resilience? This question targets your ability to meet the requirements of GDPR Article 32, which mandates that controllers and processors implement technical measures to ensure the ongoing confidentiality, integrity, availability, and resilience of processing systems. You must demonstrate that you have considered the risks to the data you process and have put in place appropriate measures to restore availability and access to personal data in a timely manner following a physical or technical incident. This is a critical aspect of your accountability under the regulation.",
+  "requirement": "GDPR Article 32 requires that you implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This explicitly includes the ability to restore the availability and access to personal data in a timely manner in the event of a physical or technical incident. You must demonstrate that your redundancy and high availability measures are proportional to the risk involved in your processing activities. You should document your testing procedures to prove the effectiveness of these measures. As a processor, you must provide your customers with sufficient guarantees that these measures are implemented, often documented within your Data Processing Agreement.",
+  "template": "We ensure the resilience of our processing systems through [Redundancy Measure], which allows for the restoration of availability as required by GDPR Article 32. Our infrastructure is designed to mitigate risks to personal data, with automated failover and [Backup Type] processes. We regularly test the effectiveness of these measures, as documented in our [Testing Report]. We maintain these measures to ensure that personal data remains available, even in the event of technical incidents. Our security measures are evaluated [Frequency] to ensure they remain appropriate to the risks associated with our processing activities.",
+  "evidence": [
+   "Data Processing Agreement (DPA) summary",
+   "Documented risk assessment for processing",
+   "Evidence of regular availability testing",
+   "Disaster recovery and restoration logs",
+   "Technical specifications of redundancy setup"
+  ],
+  "mistakes": [
+   "Failing to link availability to risk assessment",
+   "Neglecting to test the restoration process",
+   "Providing generic marketing claims instead of technical detail"
+  ],
+  "faq": [
+   {
+    "q": "What does 'timely manner' mean for restoration?",
+    "a": "GDPR does not define a specific time. It depends on the risk to the data subject. Your recovery time objective (RTO) should be based on your internal risk assessment."
+   },
+   {
+    "q": "Is encryption required for availability?",
+    "a": "While encryption is primarily for confidentiality, Article 32 lists it alongside availability. Ensure your backups are encrypted to maintain integrity and security during restoration."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "How do you ensure high availability and redundancy? This question addresses your obligation as a business associate to ensure the protection of protected health information (PHI). Under the HIPAA Security Rule, you must ensure that PHI is available when needed by the covered entity. This involves implementing measures that allow you to continue critical business processes during an emergency. Your answer should reassure the customer that your infrastructure is resilient enough to prevent the unauthorized loss of access to PHI, which is essential for the continuity of patient care.",
+  "requirement": "To comply with the HIPAA Security Rule, you must implement an Emergency mode operation plan as required by 45 CFR 164.308(a)(7)(ii)(C). This is a required implementation specification that mandates you have procedures to enable the continuation of critical business processes for the protection of PHI while operating in emergency mode. You must assess the risks to your systems and implement redundancy or backup solutions that are reasonable and appropriate. Your documentation must show that you have considered how to maintain access to PHI during system failures and that you have a plan in place to restore operations effectively, thereby minimizing the impact on the covered entity.",
+  "template": "We maintain an emergency mode operation plan in accordance with 45 CFR 164.308(a)(7)(ii)(C) to ensure the availability of PHI. Our architecture utilizes [Redundancy Type] to maintain critical processes during system interruptions. We perform backups of all PHI-related systems on a [Frequency] basis, and we have verified our ability to restore these systems as part of our contingency planning. Our emergency procedures are reviewed [Frequency] to ensure they remain effective. In the event of a failure, our systems are designed to failover to [Backup Site/System], ensuring that PHI remains accessible to authorized users.",
+  "evidence": [
+   "Emergency mode operation plan document",
+   "Contingency plan testing records",
+   "Data backup and restoration policy",
+   "Risk assessment report for PHI systems",
+   "Business Associate Agreement (BAA) summary"
+  ],
+  "mistakes": [
+   "Failing to address the 'emergency mode' requirement explicitly",
+   "Treating HIPAA as a purely technical, not administrative, requirement",
+   "Neglecting to document the decision-making process for 'addressable' controls"
+  ],
+  "faq": [
+   {
+    "q": "Is a disaster recovery plan the same as an emergency mode operation plan?",
+    "a": "They are related but distinct. The emergency mode operation plan focuses on maintaining critical processes during the emergency, while disaster recovery focuses on long-term restoration."
+   },
+   {
+    "q": "Do I need to report downtime to the covered entity?",
+    "a": "Check your BAA. Most BAAs require notification of security incidents, and a significant loss of availability may constitute a reportable event under your contract."
+   }
+  ]
+ }
+}

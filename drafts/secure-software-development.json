@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditors and customers ask this to ensure that your development process is not ad-hoc. They want to verify that security is considered throughout the lifecycle, rather than being an afterthought. This helps provide assurance that changes to your production environment are authorized, tested, and documented. By asking about your SDLC, they are evaluating whether your organization has established formal controls that prevent unauthorized code from reaching production, thereby protecting customer data and system integrity. This inquiry focuses on the reliability of your system changes and the effectiveness of your general technology controls as defined by the AICPA Trust Services Criteria.",
+  "requirement": "To satisfy SOC 2 criteria, specifically CC8.1 (Authorized change) and CC5.2 (Technology general controls), you must demonstrate that changes to your software are managed through a structured process. This includes formalizing the steps for designing, developing, testing, and approving code changes before deployment. You must maintain evidence that these changes were authorized and that testing was conducted to identify potential vulnerabilities. Furthermore, you need to show that access to the production environment is restricted and that only authorized personnel can deploy code. Documentation must prove that these processes are consistently followed over the audit period, ensuring that all changes are tracked and that security risks are mitigated throughout the development lifecycle.",
+  "template": "We follow a formal SDLC that mandates security reviews at the design, development, and testing phases. All code changes require peer review and approval by [Role] before merging. We utilize [Tool] for automated testing and vulnerability scanning. Production deployments are restricted to [Role] and are governed by our change management policy. All changes are documented in [System], ensuring traceability from the initial request to final deployment. We perform regular security training for all developers to ensure awareness of secure coding practices.",
+  "evidence": [
+   "SDLC policy document",
+   "Code review logs from version control",
+   "Automated testing and scanning reports",
+   "Change management approval records",
+   "Developer training completion logs"
+  ],
+  "mistakes": [
+   "Providing a policy that lacks evidence of actual enforcement",
+   "Failing to link specific code changes to approval records",
+   "Omitting evidence of developer training"
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require specific automated scanning tools?",
+    "a": "No, SOC 2 is technology-neutral. It requires that you implement controls to manage risk. While automated tools are common evidence of effective change management and security testing, the auditor focuses on whether your chosen controls effectively meet the criteria for authorized and tested changes."
+   },
+   {
+    "q": "How often should we review our SDLC policy?",
+    "a": "The SOC 2 criteria expect that you maintain and periodically update your policies to reflect current operations. It is recommended to review the policy annually or whenever significant changes are made to the development environment to ensure it remains suitable for your operations."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "This question seeks confirmation that your organization manages software development in accordance with international security standards. Auditors and customers want to know if you have a defined framework that addresses security requirements, architecture, and coding standards. Because ISO/IEC 27001:2022 emphasizes a risk-based approach, this inquiry is designed to verify that your development team integrates security from the initial requirements phase through to deployment. It serves as a check on your ability to maintain the confidentiality, integrity, and availability of information assets by preventing common vulnerabilities through structured engineering and rigorous security practices.",
+  "requirement": "Compliance with ISO/IEC 27001:2022 requires adherence to several Annex A controls. Under A.8.25 (Secure development life cycle), you must implement a structured process for development. This is supported by A.8.26 (Application security requirements), which mandates defining security needs early, and A.8.27 (Secure system architecture and engineering principles), which requires applying security concepts to the design phase. Finally, A.8.28 (Secure coding) necessitates the establishment of rules for secure programming to minimize vulnerabilities. You must maintain documentation of these processes, evidence of their application in specific projects, and records showing that security requirements were identified, implemented, and verified through testing or code review as part of your ISMS.",
+  "template": "[Company Name] follows a documented secure development life cycle that is part of its ISMS and reflects ISO/IEC 27001:2022 controls [list applicable controls, e.g., A.8.25 to A.8.28]. Security requirements are defined during planning, and secure design principles from [architecture guidelines] are applied. Developers follow [secure coding standard], and code is subject to peer review and [automated security analysis tool]. Records of these activities are kept as evidence for internal and certification audits.",
+  "evidence": [
+   "Secure development policy",
+   "Security requirements documentation for projects",
+   "Evidence of secure coding standard training",
+   "Records of architecture security reviews",
+   "Automated vulnerability scan results"
+  ],
+  "mistakes": [
+   "Claiming compliance without a defined Statement of Applicability",
+   "Separating security from the development process",
+   "Lacking documentation for secure design decisions"
+  ],
+  "faq": [
+   {
+    "q": "Are all ISO/IEC 27001:2022 development controls mandatory?",
+    "a": "Controls are selected based on your organization's risk assessment and documented in your Statement of Applicability. While these controls are standard for software development, you must justify their inclusion or exclusion based on your specific business context and risk profile."
+   },
+   {
+    "q": "How does ISO 27001 differ from a general SDLC?",
+    "a": "ISO 27001 focuses on the management system surrounding the SDLC. It requires not just the existence of a process, but evidence that the process is governed, monitored, and improved within your broader information security management system."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "This question assesses whether your organization is preparing for the technical obligations under India's DPDP Act, 2023. As a Data Fiduciary, you are expected to implement appropriate technical and organizational measures to safeguard personal data. Customers are looking for assurance that your development lifecycle inherently considers data protection. This is a forward-looking inquiry to determine if your engineering culture is aligned with the requirements that will govern the processing of personal data. They want to verify that you are building systems with the necessary safeguards to protect user privacy and comply with regulatory expectations regarding data security.",
+  "requirement": "Under Section 8(4) of the DPDP Act, 2023, you are required to implement appropriate technical and organizational measures to observe the Act. While specific technical standards are not exhaustively listed in the Act, this requires your SDLC to incorporate data protection principles. You must demonstrate that you have processes to identify data protection risks during the design phase, implement security measures to prevent unauthorized access or loss, and ensure that data is handled according to the user's consent. Documentation should reflect that your development lifecycle includes security testing and data protection impact assessments where necessary, ensuring that your technical environment remains robust and capable of protecting personal data as required by law.",
+  "template": "[Company Name] is aligning its development practices with the DPDP Act, 2023, whose main obligations apply from [13 May 2027]. The SDLC includes technical measures to protect personal data, such as [encryption approach], access controls and [security assessment frequency] security assessments. Security and privacy reviews are carried out during design and development to identify risks to personal data. Developers are trained on [training topic], and internal policies describe the technical and organisational measures used.",
+  "evidence": [
+   "Data protection policy",
+   "Technical measure implementation logs",
+   "Access control documentation",
+   "Security review and assessment reports",
+   "Developer data privacy training records"
+  ],
+  "mistakes": [
+   "Claiming full compliance with the Act before the relevant provisions are in force",
+   "Ignoring data protection in the design phase",
+   "Failing to document organizational measures alongside technical ones"
+  ],
+  "faq": [
+   {
+    "q": "Does the DPDP Act mandate specific SDLC tools?",
+    "a": "No, the Act focuses on the outcome of protecting personal data through appropriate measures. You are expected to choose tools and processes that effectively safeguard data based on the nature of your processing activities."
+   },
+   {
+    "q": "What is the primary focus of DPDP regarding development?",
+    "a": "The focus is on the Data Fiduciary's obligation to implement technical and organizational measures. Your SDLC is the vehicle through which these measures are designed and implemented, ensuring that data protection is not an afterthought."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Customers subject to GDPR ask this to ensure you act as a responsible processor. They need to verify that your development lifecycle supports their obligations under Article 25, which mandates data protection by design and by default. This inquiry helps them confirm that you have integrated necessary safeguards into your systems to protect the personal data of EU data subjects. By evaluating your SDLC, they are assessing whether you have implemented appropriate technical measures to prevent data breaches and ensure that only data necessary for the specific purpose is processed, thereby reducing overall risk to the data controller.",
+  "requirement": "To meet GDPR Article 25 (Data protection by design and by default), your SDLC must demonstrate that data protection is an integral part of your development process. You must show that you assess the privacy impact of new features or system changes during the design phase. This includes implementing technical safeguards like encryption, pseudonymization, and strict access controls by default. Your development process must ensure that only the minimum amount of personal data required is processed. You are expected to maintain documentation of these design decisions and evidence that security testing is performed to ensure that these safeguards function as intended throughout the lifecycle of the application.",
+  "template": "[Company Name] applies data protection by design and by default in its SDLC. During design, the privacy impact of new features is evaluated and safeguards such as [safeguard] are implemented before deployment. The development process includes [security testing type] to verify that these protections work. Only data needed for [purpose] is processed, in line with the data minimisation policy. Documentation of these measures is maintained to support customers who act as controllers.",
+  "evidence": [
+   "Privacy by design policy",
+   "Data protection impact assessment records",
+   "Security and privacy testing reports",
+   "Access control and encryption documentation",
+   "Data minimization guidelines"
+  ],
+  "mistakes": [
+   "Failing to document the 'by design' decision-making process",
+   "Assuming security is the same as data protection",
+   "Neglecting to address data minimization in the SDLC"
+  ],
+  "faq": [
+   {
+    "q": "Is a formal data protection impact assessment required for every change?",
+    "a": "GDPR requires assessments for processing that is likely to result in a high risk to the rights and freedoms of individuals. You should have a process to determine when an assessment is necessary for your development changes."
+   },
+   {
+    "q": "How do we prove 'by default' settings?",
+    "a": "You can provide documentation of your system configuration standards and evidence that these settings are applied automatically to all new user accounts or data processing activities without requiring manual intervention from the user."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Healthcare customers ask this to ensure you are managing the security of protected health information (PHI) within your systems. Under HIPAA, you are likely a business associate, and your customer needs to confirm that you have a robust security management process. This inquiry helps them verify that you perform risk analyses and have implemented appropriate, addressable security measures to protect PHI. They are looking for evidence that your development lifecycle is not just a coding process, but a security-conscious framework that identifies and mitigates threats to the confidentiality, integrity, and availability of electronic PHI.",
+  "requirement": "Under 45 CFR 164.308(a)(1), the Security management process requires you to conduct a risk analysis to identify vulnerabilities in your information systems. Your SDLC must be the mechanism that manages these risks. You must document the implementation of security measures and, where specifications are 'addressable', you must document your assessment of whether they are reasonable and appropriate for your environment. This includes implementing security controls during development that address the risks identified. You must maintain records of your risk management activities, including how your SDLC helps prevent unauthorized access to PHI and ensures that your systems are regularly reviewed for security effectiveness.",
+  "template": "[Company Name] integrates its SDLC into its HIPAA security management process. Risk analyses are performed [frequency] to identify threats to ePHI, and appropriate controls are built into development to reduce those risks. Decisions about addressable implementation specifications are documented. Development includes security reviews, testing and access controls that protect ePHI, and information systems are evaluated periodically, for example during [evaluation activity].",
+  "evidence": [
+   "Risk analysis and management documentation",
+   "Documentation of addressable implementation decisions",
+   "System security review reports",
+   "Access control policies for PHI",
+   "Security testing and vulnerability assessment logs"
+  ],
+  "mistakes": [
+   "Treating 'addressable' as 'optional' without documentation",
+   "Failing to link development activities to the risk analysis",
+   "Not maintaining a history of security decision-making"
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean in our SDLC?",
+    "a": "Addressable means you must assess if the implementation specification is reasonable and appropriate for your environment. If it is, you must implement it. If not, you must document why and implement an equivalent measure if necessary."
+   },
+   {
+    "q": "Do we need to show our risk analysis to customers?",
+    "a": "While you are not always required to share the full internal risk analysis, you must be able to demonstrate that you have performed one and that your security measures are based on the risks identified to provide the required assurance."
+   }
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Auditors and customer reviewers ask this to determine if the organization has implemented logical access controls to protect information assets from unauthorized disclosure. In a SOC 2 context, the focus is on whether the control environment is designed to prevent unauthorized access to data stored in production environments. Reviewers want to see that encryption is not just a checkbox, but an integrated part of the data lifecycle, ensuring that if physical media or storage volumes are compromised, the data remains unreadable without the proper decryption keys, thereby supporting the overall security posture and integrity of the system.",
+  "requirement": "Under the AICPA Trust Services Criteria, specifically CC6.1 and CC6.7, entities must demonstrate logical security architecture and protection of data. While SOC 2 does not mandate specific encryption algorithms, it requires that the organization identifies risks to data and implements controls to mitigate those risks. For data at rest, this means implementing technical controls that restrict access to data to authorized users and processes. The auditor evaluates whether the organization's encryption strategy is consistently applied across databases, backups, and object storage. The design must ensure that encryption keys are managed securely and that the architecture prevents unauthorized access, aligning with the broader objective of protecting information assets throughout their lifecycle.",
+  "template": "We protect data at rest using industry-standard encryption protocols. All [storage type] volumes and [database type] instances are encrypted using [encryption standard, e.g., AES-256]. We utilize [Key Management Service] to manage our encryption keys, ensuring strict separation of duties. Access to these keys is restricted to authorized personnel and automated service identities. We conduct periodic reviews of our encryption configuration to ensure all new data assets are automatically encrypted upon creation. Our internal policies mandate that all persistent storage media are encrypted by default, and we maintain audit logs for all key management operations.",
+  "evidence": [
+   "Encryption configuration screenshots for cloud storage",
+   "Key management policy document",
+   "System architecture diagram showing encryption at rest",
+   "Configuration management audit logs",
+   "Third-party cloud provider compliance documentation"
+  ],
+  "mistakes": [
+   "Claiming compliance with specific encryption standards that are not actually configured",
+   "Failing to mention that encryption keys are managed via a centralized service",
+   "Providing outdated documentation that does not reflect current architecture"
+  ],
+  "faq": [
+   {
+    "q": "Is encryption at rest a mandatory control for SOC 2?",
+    "a": "SOC 2 does not mandate specific technologies, but encryption is widely considered a standard control for meeting CC6.1 and CC6.7. If you do not use encryption, you must provide a strong alternative compensatory control to protect data against unauthorized access."
+   },
+   {
+    "q": "How do you handle key rotation?",
+    "a": "We utilize our cloud provider's managed key service, which performs automated key rotation on a [frequency] basis. This ensures that our encryption keys are refreshed regularly without manual intervention, maintaining the security of our stored data."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Security reviewers ask about encryption at rest to verify that the organization has a systematic approach to protecting data confidentiality. In the context of ISO/IEC 27001:2022, this is about demonstrating that the organization has identified the need for cryptographic controls and has implemented them consistently across the information security management system. Reviewers look for evidence that the organization has a defined policy for cryptography and that this policy is effectively enforced across all technical assets, including databases, disks, and backups, to prevent unauthorized access and maintain the confidentiality of information.",
+  "requirement": "ISO/IEC 27001:2022, under control A.8.24, explicitly addresses the use of cryptography. The requirement is to establish and implement a policy on the use of cryptographic controls for the protection of information. This includes defining the rules for the use, protection, and lifetime of cryptographic keys. The organization must ensure that encryption is applied based on the classification of the data and the identified risks. This is not just about turning on encryption; it is about having a documented process for managing the entire cryptographic lifecycle, including the selection of algorithms and the secure management of keys within the ISMS.",
+  "template": "In accordance with our internal cryptography policy, we implement encryption for all data at rest. We use [encryption algorithm] for our [storage system] and [database system]. Our approach is governed by our ISMS, which mandates the use of [Key Management System] for the lifecycle management of all cryptographic keys. We perform regular audits of our cryptographic configurations to ensure compliance with our established security standards. All infrastructure components, including virtual disks and backup repositories, are configured to enforce encryption by default, ensuring that data remains protected even in the event of physical or logical storage access.",
+  "evidence": [
+   "Documented Cryptography Policy",
+   "Statement of Applicability (SoA) confirming A.8.24",
+   "Internal audit report on cryptographic controls",
+   "Key management system configuration settings",
+   "Risk assessment documentation regarding data storage"
+  ],
+  "mistakes": [
+   "Providing an answer that contradicts the Statement of Applicability",
+   "Neglecting to mention the management of cryptographic keys",
+   "Listing encryption methods that are not supported by the current infrastructure"
+  ],
+  "faq": [
+   {
+    "q": "Does ISO 27001 require specific encryption algorithms?",
+    "a": "No, it does not mandate specific algorithms. However, control A.8.24 requires you to choose and implement cryptographic controls that are appropriate for the identified risks and consistent with your organization's internal policy."
+   },
+   {
+    "q": "How is encryption at rest audited?",
+    "a": "As part of our ISMS, we conduct internal audits and management reviews of our cryptographic controls. We verify that our encryption configurations match our policies and that key management procedures are followed as documented."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act and Rules, regulators and customers ask this to confirm that the organization is implementing 'reasonable security safeguards' to prevent personal data breaches. The focus is on the proactive protection of personal data stored by the organization or its processors. As this framework emphasizes the protection of personal data specifically, reviewers are looking for evidence that the organization understands its duty to safeguard data throughout its lifecycle. Encryption is explicitly highlighted in the rules as a minimum safeguard that organizations should consider to mitigate the risk of data exposure.",
+  "requirement": "The DPDP Act, 2023, Section 8(5) requires Data Fiduciaries to implement reasonable security safeguards. The DPDP Rules, 2025, Rule 6 further clarifies that these safeguards include encryption, obfuscation, or masking. While the rules provide a flexible framework, they emphasize that the security measures must be proportionate to the risk. Organizations are expected to document their security practices, including the use of encryption for data at rest. This is a baseline expectation for protecting personal data, and failure to implement such safeguards could be considered a breach of the duty to protect data under the Act.",
+  "template": "We implement reasonable security safeguards to protect all personal data in our possession. Our strategy includes the use of [encryption standard] for data at rest across our [storage infrastructure]. This is part of our broader commitment to data protection, as outlined in our internal [security policy document]. We utilize [key management service] to ensure that cryptographic keys are protected and that access is strictly controlled. We regularly monitor our storage environments to ensure that encryption remains active and effective, fulfilling our obligations to maintain reasonable security as required by the DPDP Act and associated rules.",
+  "evidence": [
+   "Data Protection Impact Assessment (DPIA) documentation",
+   "Internal security policy referencing Rule 6 safeguards",
+   "Evidence of encryption for production database volumes",
+   "Records of access control reviews for data stores",
+   "Contractual terms with processors regarding security"
+  ],
+  "mistakes": [
+   "Claiming full compliance with rules that are not yet in force",
+   "Failing to link encryption to the broader concept of 'reasonable security'",
+   "Ignoring the requirement to document security safeguards for personal data"
+  ],
+  "faq": [
+   {
+    "q": "Is encryption mandatory under the DPDP Act?",
+    "a": "The DPDP Rules, 2025, Rule 6 lists encryption as a minimum safeguard. While the Act is risk-based, implementing encryption is considered a primary method to demonstrate 'reasonable security safeguards' for protecting personal data."
+   },
+   {
+    "q": "Does this apply to all data or just personal data?",
+    "a": "The DPDP Act and Rules specifically govern the protection of personal data. However, our security strategy applies encryption to all data at rest to ensure a consistent and high level of protection across our systems."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "GDPR Article 32 requires controllers and processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. Customers ask about encryption at rest to verify that you have assessed the risks to their data and taken steps to mitigate them. Because the GDPR is principle-based, there is no 'one size fits all' solution. Reviewers want to see that you have considered encryption as a standard measure to protect the confidentiality, integrity, and availability of personal data, and that you have a process to test the effectiveness of these measures.",
+  "requirement": "GDPR Article 32 explicitly mentions encryption as an example of an appropriate technical measure. The requirement is not just to encrypt, but to maintain a process of ongoing evaluation and testing of the effectiveness of security measures. You must be able to justify your choice of encryption based on the risks associated with the processing of personal data. This includes ensuring that the encryption is robust and that keys are managed in a way that prevents unauthorized access. The organization must document these measures and be prepared to demonstrate them to a supervisory authority or a customer during a data processing agreement review.",
+  "template": "We maintain a high level of security for personal data by implementing encryption at rest for all [storage systems, e.g., databases and object storage]. We use [encryption algorithm, e.g., AES-256] to ensure that data remains unintelligible to unauthorized parties. In line with GDPR Article 32, we regularly assess the risks associated with our processing activities and test the effectiveness of our security measures, including our encryption configurations. We manage our cryptographic keys through [key management service], ensuring that access is restricted and logged. We are committed to maintaining the confidentiality and integrity of the personal data we process on behalf of our customers.",
+  "evidence": [
+   "Record of Processing Activities (ROPA)",
+   "Technical and Organizational Measures (TOMs) document",
+   "Encryption configuration audit logs",
+   "Risk assessment report for data storage",
+   "Documentation of periodic security testing"
+  ],
+  "mistakes": [
+   "Stating that encryption makes the data 'anonymous' (it is still pseudonymized)",
+   "Failing to explain how encryption fits into your overall security risk assessment",
+   "Providing a generic 'we are GDPR compliant' statement without technical detail"
+  ],
+  "faq": [
+   {
+    "q": "Does GDPR mandate specific encryption standards?",
+    "a": "No. GDPR Article 32 requires measures 'appropriate to the risk.' We select encryption standards that are considered industry best practice to ensure that we meet our obligations to protect personal data throughout its lifecycle."
+   },
+   {
+    "q": "How do we verify your encryption measures?",
+    "a": "We provide our Technical and Organizational Measures (TOMs) document as part of our data processing agreement. This document outlines our security architecture and the measures we take to ensure the ongoing security of your data."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "HIPAA-covered entities and their business associates must address the security of Protected Health Information (PHI). Reviewers ask about encryption at rest because it is a key component of the HIPAA Security Rule. While 'addressable' in the regulation, encryption is widely considered the industry standard for protecting ePHI. If you do not encrypt, you must document why it is not reasonable or appropriate and implement an equivalent alternative, which is rarely accepted in modern cloud environments. Reviewers want to confirm that ePHI is protected against unauthorized access, whether in transit or at rest, to comply with federal requirements.",
+  "requirement": "Under 45 CFR 164.312(a)(2)(iv), encryption and decryption are an addressable implementation specification. This means the organization must assess whether encryption is a reasonable and appropriate safeguard for the ePHI it stores. If it is, the organization must implement it. Given the current threat landscape, failing to encrypt ePHI at rest is generally considered an inadequate security practice. The organization must document its decision to implement encryption and maintain the necessary technical controls, including secure key management, to ensure that ePHI remains protected and that the organization can effectively decrypt the data when authorized access is required.",
+  "template": "We protect all ePHI at rest by implementing [encryption standard] across our [database and storage systems]. We have assessed this control as reasonable and appropriate for our environment, as required by 45 CFR 164.312(a)(2)(iv). We utilize [key management service] to manage our encryption keys, ensuring that access is limited to authorized personnel and processes. We maintain a documented policy regarding our cryptographic controls and perform regular audits to verify that all ePHI storage volumes remain encrypted. Our approach ensures that ePHI is protected against unauthorized access and that we meet our obligations as a business associate.",
+  "evidence": [
+   "Documented HIPAA Security Rule risk assessment",
+   "Evidence of encryption on all ePHI-containing volumes",
+   "Key management policy and access logs",
+   "Internal audit report confirming encryption controls",
+   "Business Associate Agreement (BAA) security provisions"
+  ],
+  "mistakes": [
+   "Treating 'addressable' as 'optional' without documentation",
+   "Failing to mention the specific mechanism used for key management",
+   "Providing incomplete evidence that does not cover all storage locations for ePHI"
+  ],
+  "faq": [
+   {
+    "q": "Why is encryption 'addressable' rather than 'required'?",
+    "a": "The HIPAA Security Rule uses 'addressable' to allow organizations to implement measures appropriate to their specific environment. However, for most SaaS providers handling ePHI, encryption is the only reasonable way to meet the security standard."
+   },
+   {
+    "q": "Where is this documented in your HIPAA compliance program?",
+    "a": "Our encryption practices are documented in our HIPAA Security Rule risk assessment and our internal security policies. These documents outline our assessment of the necessity of encryption and the technical controls we have implemented."
+   }
+  ]
+ }
+}

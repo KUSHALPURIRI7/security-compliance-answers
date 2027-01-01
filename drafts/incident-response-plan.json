@@ -1,0 +1,132 @@
+{
+ "soc2": {
+  "asking": "Auditors and customers ask this to verify that you have a structured, repeatable process for handling security events. They need to know that you don't just 'wing it' when a breach occurs. The goal is to prove that you can detect, evaluate, and contain threats while minimizing impact. By asking this, they are checking if your internal controls are designed to meet the AICPA Trust Services Criteria for security, specifically ensuring that you have defined roles, communication paths, and recovery procedures that operate consistently over time to protect their data.",
+  "requirement": "To satisfy SOC 2 criteria, you must have a documented incident response program that aligns with CC7.3, CC7.4, and CC7.5. This involves establishing formal procedures to evaluate detected events to determine if they constitute security incidents (CC7.3). Once identified, you must execute a defined response program to contain the impact (CC7.4). Finally, you must have clear processes for recovery and post-incident improvement (CC7.5). These controls must be documented and consistently applied, as auditors will look for evidence of operational effectiveness—such as incident logs, post-mortem reports, and documentation of assigned responsibilities—to ensure your team can effectively manage and remediate threats within the defined scope of your SOC 2 examination.",
+  "template": "[Company Name] maintains a formal Incident Response Plan that outlines roles, responsibilities, and escalation paths. We utilize [tool] to monitor system events, which are evaluated according to our internal security event evaluation policy. In the event of a confirmed incident, our team executes the response plan to contain, eradicate, and recover from the threat. Following resolution, we conduct a post-incident review to identify lessons learned and update our controls. The plan is reviewed [frequency] and updated to ensure it remains effective against evolving threats.",
+  "evidence": [
+   "Documented Incident Response Plan",
+   "Incident log or register",
+   "Post-incident review records",
+   "Defined escalation contact list"
+  ],
+  "mistakes": [
+   "Failing to document the post-incident review",
+   "Having an outdated contact list",
+   "Lack of evidence showing incident evaluation"
+  ],
+  "faq": [
+   {
+    "q": "Do you test your incident response plan?",
+    "a": "Yes, we conduct periodic tabletop exercises to test our response procedures. These exercises involve key stakeholders and are documented to ensure our team is prepared to execute the plan effectively during a real-world scenario."
+   },
+   {
+    "q": "How do you define a security incident?",
+    "a": "We define a security incident as an event that violates our security policies or compromises the confidentiality, integrity, or availability of our systems, as evaluated under our internal criteria aligning with SOC 2 requirements."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "ISO 27001 auditors ask this to confirm that your Information Security Management System (ISMS) includes a robust framework for incident management. They want to see that you have a systematic approach to planning, assessment, response, and organizational learning. This ensures that you are not just reacting to incidents in isolation but are continuously improving your security posture. The inquiry seeks to verify that your organization has the necessary preparation, defined decision-making processes for events, and a culture of learning from past incidents, as required by the Annex A controls of the ISO 27001:2022 standard.",
+  "requirement": "To meet ISO 27001:2022 requirements, you must implement controls A.5.24 through A.5.27. You need a formal plan for incident management preparation (A.5.24) and a defined process for the assessment and decision-making on information security events (A.5.25). Your response to incidents must be structured and documented (A.5.26) to ensure consistent application of security measures. Furthermore, you must demonstrate a commitment to organizational learning by analyzing incidents to improve future defenses (A.5.27). These requirements ensure that your ISMS is capable of handling security threats systematically, and auditors will expect to see evidence that these processes are integrated into your daily operations and that incidents are consistently tracked, analyzed, and used to refine your security controls.",
+  "template": "Our organization maintains an Incident Management Plan in accordance with ISO 27001:2022. We perform ongoing preparation and planning for security incidents (A.5.24). All security events are subject to a formal assessment and decision-making process to classify them (A.5.25). Upon confirmation of an incident, we follow a structured response (A.5.26) to mitigate impact. We maintain a record of all incidents and conduct reviews to facilitate learning and preventative improvement (A.5.27). Our incident response procedures are audited [frequency] to ensure compliance with our ISMS requirements.",
+  "evidence": [
+   "Incident management policy document",
+   "Event assessment logs",
+   "Incident response procedure manual",
+   "Lessons learned reports"
+  ],
+  "mistakes": [
+   "Missing the 'learning' phase of the incident cycle",
+   "Inconsistent classification of security events",
+   "Lack of alignment with the Statement of Applicability"
+  ],
+  "faq": [
+   {
+    "q": "How does this plan integrate with your ISMS?",
+    "a": "The incident management plan is a core component of our ISMS. It is linked to our risk assessment process, ensuring that identified risks drive our response planning and that incident outcomes inform our ongoing risk management."
+   },
+   {
+    "q": "Who is responsible for incident management?",
+    "a": "We have designated roles within our security team responsible for the execution of the incident response plan, including assessment, containment, and reporting, as defined in our organizational security policy."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act, 2023, customers are assessing whether you are prepared to meet your statutory obligations regarding personal data breaches. They want to ensure that you have the internal mechanisms to identify, manage, and report breaches to the Data Protection Board and affected individuals. Because the law places specific emphasis on transparency and timely notification, customers ask this to confirm that your organization has the governance structure in place to handle sensitive data responsibly and to comply with the stringent reporting requirements that will be enforced under the DPDP Rules, 2025.",
+  "requirement": "To align with the DPDP Act, 2023 and DPDP Rules, 2025, you must establish an incident response framework capable of fulfilling the notification obligations under Section 8(6) of the Act and Rule 7 of the Rules. You must be prepared to intimate the Board and each affected Data Principal regarding a personal data breach without delay. Your procedures must facilitate the creation of a detailed report for the Board within 72 hours of the breach, unless otherwise permitted. While many obligations apply from 13 May 2027, you should demonstrate that your current incident response design includes the capability to identify personal data breaches and initiate the necessary communication channels to meet these statutory reporting requirements.",
+  "template": "[Company Name] is preparing our incident response framework to align with the DPDP Act, 2023. We have established internal procedures to identify personal data breaches and ensure we can fulfill our obligation to intimate the Data Protection Board and affected Data Principals without delay. Our current plan includes a process for generating the detailed reports required by Rule 7 within 72 hours. We are actively monitoring regulatory guidance to ensure our internal response capabilities are fully compliant with the DPDP requirements by the statutory implementation date.",
+  "evidence": [
+   "Draft personal data breach notification procedure",
+   "Data breach classification policy",
+   "Internal reporting structure for data incidents",
+   "Communication templates for Data Principals"
+  ],
+  "mistakes": [
+   "Claiming full compliance before the 2027 enforcement date",
+   "Lacking a process to identify 'personal data' breaches specifically",
+   "Failing to account for the 72-hour reporting window"
+  ],
+  "faq": [
+   {
+    "q": "Are you currently DPDP compliant?",
+    "a": "We are currently aligning our internal security and privacy frameworks with the requirements of the DPDP Act, 2023. We are building the necessary capabilities to meet all statutory obligations by the effective date of May 2027."
+   },
+   {
+    "q": "How do you handle breach notifications?",
+    "a": "Our breach notification process is designed to ensure that the Data Protection Board and affected Data Principals are notified without delay, following the specific requirements outlined in the DPDP Rules, 2025."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "EU customers ask this because they are legally responsible for the data they entrust to you as a processor. Under GDPR, they must ensure their vendors have appropriate technical and organizational measures to handle personal data breaches. They are checking if you have the capability to detect a breach and notify them 'without undue delay' so they can fulfill their own Article 33 obligations to supervisory authorities. Essentially, they need to know that your incident response plan is robust enough to protect their data and provide them with the necessary information to maintain their own compliance.",
+  "requirement": "To satisfy GDPR requirements, you must maintain an incident response plan that ensures compliance with Article 33. As a processor, your plan must include a defined mechanism to notify the controller (your customer) of a personal data breach without undue delay after becoming aware of it. Your procedures must facilitate the documentation of all breaches, including the facts, effects, and remedial actions taken, to enable the controller to meet their own reporting obligations to the supervisory authority. While the GDPR does not mandate a specific plan format, your measures must be appropriate to the risk, ensuring that you can identify, contain, and report incidents in a manner that supports the controller's regulatory responsibilities.",
+  "template": "As a data processor, [Company Name] maintains an incident response plan designed to support our obligations under GDPR Article 33. We have implemented technical and organizational measures to detect and manage personal data breaches. Our policy requires us to notify our customers without undue delay upon becoming aware of any personal data breach affecting their data. We maintain an internal record of all security incidents, including those involving personal data, to ensure we can provide the information necessary for our customers to comply with their reporting requirements to supervisory authorities.",
+  "evidence": [
+   "Data breach incident log",
+   "Internal breach notification policy",
+   "Record of processing activities (ROPA)",
+   "Communication protocol for data controllers"
+  ],
+  "mistakes": [
+   "Failing to define 'without undue delay' for the customer",
+   "Not documenting non-reportable incidents",
+   "Lack of clear internal escalation for data privacy incidents"
+  ],
+  "faq": [
+   {
+    "q": "Will you notify us if a breach occurs?",
+    "a": "Yes, we are committed to notifying our customers without undue delay upon becoming aware of any personal data breach, as required by our data processing agreements and the GDPR."
+   },
+   {
+    "q": "Do you keep records of all breaches?",
+    "a": "Yes, we maintain an internal register of all security incidents, including those involving personal data, to document the facts, the effects, and the remedial actions taken, in accordance with GDPR requirements."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Healthcare customers ask this because they are 'covered entities' under HIPAA, and you are a 'business associate.' They need to verify that you have implemented the security incident procedures required by the HIPAA Security Rule. They are looking for assurance that you can identify, respond to, and document any security incident that involves Protected Health Information (PHI). If a breach occurs, they need to rely on your documentation and response capabilities to fulfill their own breach notification obligations under the HIPAA Breach Notification Rule, ensuring that the integrity and confidentiality of patient data are maintained.",
+  "requirement": "To comply with HIPAA, you must implement security incident procedures as required by 45 CFR 164.308(a)(6). This includes identifying and responding to suspected or known security incidents, mitigating any harmful effects, and documenting the incidents and their outcomes. Because these requirements are 'addressable,' you must assess whether these procedures are reasonable and appropriate for your environment and document your implementation decisions. Your plan must be specifically tailored to address incidents involving PHI, ensuring that you can perform an effective risk assessment to determine if a breach of unsecured PHI has occurred and provide the necessary support to your covered entity customers.",
+  "template": "[Company Name] has implemented security incident procedures in compliance with 45 CFR 164.308(a)(6). Our plan includes specific protocols for identifying and responding to incidents involving Protected Health Information (PHI). We have established processes to mitigate harmful effects of any security incident and maintain comprehensive documentation of all incidents and their outcomes. We review these procedures [frequency] to ensure they remain reasonable and appropriate for our role as a business associate and to support our customers in meeting their HIPAA obligations.",
+  "evidence": [
+   "Security incident response policy",
+   "Incident documentation log",
+   "Risk assessment records for PHI incidents",
+   "Business Associate Agreement (BAA) reference"
+  ],
+  "mistakes": [
+   "Failing to document the 'addressable' implementation decision",
+   "Ignoring the requirement to mitigate harm",
+   "Not distinguishing between general incidents and PHI-specific incidents"
+  ],
+  "faq": [
+   {
+    "q": "How do you handle PHI-related incidents?",
+    "a": "We follow a specific incident response protocol for events involving PHI. This includes immediate containment, a formal risk assessment to determine if a reportable breach occurred, and full documentation of the outcome."
+   },
+   {
+    "q": "Are your incident procedures documented?",
+    "a": "Yes, we maintain written security incident procedures as required by the HIPAA Security Rule, and these are reviewed periodically to ensure they remain effective and aligned with our operational environment."
+   }
+  ]
+ }
+}

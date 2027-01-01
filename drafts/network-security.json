@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In a SOC 2 examination, auditors evaluate whether your organization has implemented effective controls to satisfy the Trust Services Criteria related to logical access and external threats. A reviewer asks this to verify that you have a formally documented architecture that prevents unauthorized access to your production environment. They are looking for evidence that your security controls, such as boundary protection and intrusion detection, are not only designed correctly but have operated consistently throughout the review period. A strong answer demonstrates a mature, audited control environment where network perimeters are hardened, access is restricted to authorized personnel, and internal processes ensure continuous compliance with your stated security commitments.",
+  "requirement": "Under SOC 2, you must demonstrate that logical access security architecture (CC6.1) is designed to protect information assets. This involves showing that the network perimeter is defined and that logical access controls are enforced to prevent unauthorized ingress and egress. Furthermore, you must satisfy CC6.6 by implementing protection against external access threats. This requires evidence that your network boundaries are hardened, typically through the use of firewalls, security groups, and ingress/egress filtering. Auditors look for documentation confirming that these controls are not only designed to restrict access based on the principle of least privilege but are also operating effectively over the examination period to prevent unauthorized access to the production environment.",
+  "template": "We secure our network architecture by implementing [security groups/firewalls] that enforce strict logical access controls. In alignment with our internal architecture standards, we restrict all traffic to [authorized ports/protocols] and utilize [VPC/network segmentation] to isolate sensitive environments. We review these logical access rules [frequency] to ensure they remain consistent with our business requirements. Access to our internal network infrastructure is restricted to authorized personnel via [VPN/bastion hosts] with multi-factor authentication, ensuring that all logical access points are protected against external threats.",
+  "evidence": [
+   "Network architecture diagrams",
+   "Firewall and security group configuration exports",
+   "VPC configuration documentation",
+   "Change management records for network rules",
+   "Periodic firewall rule review logs"
+  ],
+  "mistakes": [
+   "Failing to document the rationale for open ports.",
+   "Providing outdated diagrams that do not reflect current state.",
+   "Lacking evidence of periodic reviews of access rules."
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 mandate specific firewall vendors?",
+    "a": "No. SOC 2 is technology-agnostic. The auditor focuses on whether your chosen controls effectively mitigate risks to the system boundaries, not which specific brand of firewall you use."
+   },
+   {
+    "q": "How often should I review my network security rules?",
+    "a": "While SOC 2 does not dictate a timeframe, you must establish a frequency that is reasonable for your risk profile and consistent with your defined internal policies."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Within an ISO 27001 ISMS, this question probes your adherence to Annex A controls regarding network security and service management. An auditor or reviewer wants to confirm that you have systematically identified network risks and implemented appropriate segregation, traffic filtering, and service security measures. They are assessing whether your network infrastructure is governed by a risk-based approach that ensures the confidentiality, integrity, and availability of information assets. A successful response demonstrates that your network security is not ad-hoc but is instead an integrated component of your management system, featuring clear policies for network segregation and the secure configuration of all interconnected network services.",
+  "requirement": "ISO/IEC 27001:2022 requires a structured approach to network security as outlined in the Statement of Applicability. A.8.20 mandates that network security be managed to protect information in systems and applications. This is supported by A.8.21, which requires the security of network services to be identified and included in service agreements. Furthermore, A.8.22 necessitates the segregation of networks, particularly separating public-facing services from internal systems. You must demonstrate that your network is segmented to limit the impact of a potential breach and that these controls are managed through a documented process that covers configuration, monitoring, and regular testing of the network security environment.",
+  "template": "We manage network security by applying controls defined in our ISMS, specifically addressing network security and segregation. We utilize [segmentation strategy] to isolate our production environment from development and corporate networks. All network services are managed according to [policy name], which defines the security requirements for our infrastructure. We maintain segregation of networks to ensure that traffic between zones is strictly controlled by [firewall/routing rules]. Our network security posture is assessed [frequency] to ensure compliance with our internal requirements and to identify any potential vulnerabilities in our network service configurations.",
+  "evidence": [
+   "Network segmentation policy",
+   "Statement of Applicability extract",
+   "Network service inventory",
+   "Evidence of logical network separation",
+   "Network security audit reports"
+  ],
+  "mistakes": [
+   "Neglecting to update the Statement of Applicability.",
+   "Lacking clear documentation on network zone boundaries.",
+   "Failing to define security requirements for network services."
+  ],
+  "faq": [
+   {
+    "q": "Must we implement all Annex A controls related to networking?",
+    "a": "Only if they are deemed applicable in your Statement of Applicability. You must justify any exclusions based on your specific risk assessment."
+   },
+   {
+    "q": "What is the primary goal of A.8.22?",
+    "a": "The goal is to prevent unauthorized access between different network segments, thereby limiting the scope of a potential security incident."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Under the DPDP Act and its associated rules, this inquiry focuses on your obligation to implement reasonable security safeguards to protect personal data from unauthorized access or breaches. A privacy team or the Data Protection Board seeks to understand if your network architecture acts as a robust barrier protecting the digital personal data you process. They want to verify that you have adopted industry-standard practices to prevent data leakage and unauthorized intrusion. A compelling answer demonstrates that you have proactively assessed the risks to personal data and maintained technical safeguards that align with the statutory requirements for protecting data subjects within the Indian jurisdiction.",
+  "requirement": "Under the DPDP Rules, 2025, Rule 6, you are required to implement reasonable security safeguards to prevent personal data breaches. While the specific network controls are not explicitly listed, the rule mandates a combination of technical and organizational measures. This includes access control, logging, monitoring, and review of network activities. You must ensure that your network infrastructure is designed to support these safeguards, including the protection of data in transit and at rest. As these obligations become enforceable, you must be prepared to demonstrate that your network configuration acts as a primary layer of defense for personal data, ensuring that access is restricted to authorized entities only.",
+  "template": "We implement reasonable security safeguards across our network infrastructure to protect personal data. This includes robust access control mechanisms that restrict network access to authorized personnel only. We maintain [logging/monitoring] systems to monitor network traffic and detect potential anomalies. In accordance with our security policy, we apply [encryption/masking] for data in transit across our networks. We conduct regular reviews of our network security posture to ensure that our safeguards remain effective and aligned with the requirements for protecting personal data as mandated by the DPDP Rules, 2025.",
+  "evidence": [
+   "Network access control policy",
+   "Logging and monitoring configuration logs",
+   "Data protection impact assessment records",
+   "Network security review documentation",
+   "Employee access authorization logs"
+  ],
+  "mistakes": [
+   "Claiming full compliance before the enforcement date.",
+   "Ignoring the requirement to retain logs for one year.",
+   "Failing to link network security to data protection."
+  ],
+  "faq": [
+   {
+    "q": "Are network logs considered personal data under DPDP?",
+    "a": "They may contain metadata that could be linked to an individual; therefore, they should be managed and protected according to the same security standards as other personal data."
+   },
+   {
+    "q": "What is a 'reasonable security safeguard'?",
+    "a": "It is a risk-based standard that requires implementing measures appropriate to the nature of the personal data processed and the potential harm from a breach."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, this question addresses the processor's obligation to ensure the security of processing as mandated by Article 32. An EU customer’s data protection officer asks this to ensure that your network infrastructure provides an appropriate level of security relative to the risks posed to the data subjects' rights and freedoms. They are evaluating your ability to protect data during transit and prevent unauthorized access to the underlying processing environment. A high-quality answer demonstrates that you have implemented state-of-the-art technical measures, such as encryption and robust perimeter defenses, to fulfill your contractual and legal duties as a data processor protecting sensitive personal information.",
+  "requirement": "GDPR Article 32 requires the implementation of appropriate technical and organizational measures to ensure a level of security appropriate to the risk. This includes the ability to ensure the ongoing confidentiality, integrity, availability, and resilience of processing systems and services. Your network infrastructure must be designed to withstand attacks and technical failures. You are expected to document the measures taken to secure the network, such as encryption of data in transit, network segmentation to prevent lateral movement, and regular testing, assessing, and evaluating the effectiveness of these technical measures. The focus is on the risk to the rights and freedoms of natural persons.",
+  "template": "We employ a risk-based approach to secure our network infrastructure, ensuring the confidentiality, integrity, and availability of our processing systems. We utilize [encryption protocols] for all data in transit across our networks. Our network is segmented using [VPC/subnets] to limit access and prevent unauthorized lateral movement. We perform [regular testing/vulnerability scanning] to evaluate the effectiveness of these measures and ensure the resilience of our network against potential threats. All network configurations are managed under our internal security policy, which is reviewed [frequency] to address evolving risks to the data we process as a data processor.",
+  "evidence": [
+   "Technical and organizational measures (TOMs) document",
+   "Network resilience and availability plan",
+   "Encryption standard documentation",
+   "Vulnerability assessment reports",
+   "Incident response and recovery procedures"
+  ],
+  "mistakes": [
+   "Failing to account for data availability and resilience.",
+   "Assuming encryption alone satisfies Article 32.",
+   "Not documenting the risk assessment process for network security."
+  ],
+  "faq": [
+   {
+    "q": "Does GDPR require specific network security tools?",
+    "a": "No. It requires measures that are 'appropriate to the risk.' You must justify your choices based on the sensitivity of the data and the potential impact of a breach."
+   },
+   {
+    "q": "What is the role of resilience in network security?",
+    "a": "Resilience ensures that your network can maintain availability and continue processing data even during a security incident or technical failure."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "When handling protected health information, this question tests your compliance with the HIPAA Security Rule’s requirements for transmission security and access control. A healthcare customer’s compliance officer is specifically looking for evidence that you have protected health information from unauthorized access during transmission over electronic communication networks. They need to ensure that your infrastructure prevents interception and maintains the integrity of health data while it moves across your systems. A strong response demonstrates that you have implemented technical safeguards, such as secure protocols and encrypted tunnels, to ensure that only authorized entities can access or intercept sensitive patient data.",
+  "requirement": "Under the HIPAA Security Rule, 45 CFR 164.312(e)(1), you are required to implement technical security measures to guard against unauthorized access to ePHI that is being transmitted over an electronic communications network. This is an addressable implementation specification, meaning you must assess whether it is reasonable and appropriate to implement and document your decision. If you determine it is appropriate, you must implement measures such as encryption or other integrity controls to ensure that ePHI is not intercepted or altered during transmission. You must maintain documentation of these controls and the risk analysis that supports their implementation as part of your HIPAA compliance program.",
+  "template": "To protect ePHI during transmission, we have implemented [encryption protocols/TLS] across all network segments. We have conducted a risk analysis and determined that these measures are reasonable and appropriate to guard against unauthorized access. Our network infrastructure is configured to [restrict/monitor] traffic containing ePHI, and we utilize [integrity controls] to ensure that data is not altered during transit. We review our network security controls [frequency] to ensure they remain effective and compliant with our obligations as a business associate. All decisions regarding these network security measures are documented in our security management plan.",
+  "evidence": [
+   "Risk analysis documentation",
+   "Encryption policy for data in transit",
+   "Network security configuration documentation",
+   "Audit logs of network transmission security",
+   "Business Associate Agreement (BAA) references"
+  ],
+  "mistakes": [
+   "Failing to document the risk assessment for 'addressable' controls.",
+   "Neglecting to secure internal network traffic for ePHI.",
+   "Not maintaining records of network security testing."
+  ],
+  "faq": [
+   {
+    "q": "What does 'addressable' mean in this context?",
+    "a": "It means you must evaluate if the control is reasonable. If not, you must document why and implement an equivalent alternative measure if available."
+   },
+   {
+    "q": "Does HIPAA require end-to-end encryption for network traffic?",
+    "a": "HIPAA requires reasonable measures to protect ePHI. Encryption is widely considered the standard for protecting ePHI transmitted over open networks."
+   }
+  ]
+ }
+}

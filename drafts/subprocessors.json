@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "Do you use subprocessors, and do you maintain a list of them? This question aims to verify how your organization manages the risk associated with third-party service providers that handle customer data. Auditors and customers want to ensure that you have visibility into your supply chain and that you maintain oversight of any entity that could impact the security or availability of your services. They are looking for evidence that you have identified these vendors, assessed their security posture, and established a mechanism to monitor them throughout the duration of the engagement to satisfy the requirements for vendor risk management.",
+  "requirement": "Under SOC 2, this requirement is addressed through the Common Criteria. Specifically, CC9.2 (Vendor and partner risk) requires the organization to assess and manage risks associated with vendors and business partners. This includes the identification of subprocessors and the evaluation of their security controls. Furthermore, CC2.3 (External communication) necessitates that the organization communicates relevant information to external parties, which includes maintaining transparency regarding the use of subprocessors. While SOC 2 does not mandate a specific format for a subprocessor list, the organization must demonstrate that it has a formal process to evaluate, approve, and monitor these third parties to ensure they meet the organization's security and privacy commitments as defined in the system description.",
+  "template": "Yes. [Company name] maintains a comprehensive list of subprocessors that process customer data. This list is updated periodically, and customers can subscribe to notifications regarding changes to our subprocessor list via [link/portal]. All subprocessors are vetted through our vendor risk management program, which evaluates their security controls before engagement. We maintain written agreements with all subprocessors that require them to implement security measures consistent with our own obligations. The current list of our authorized subprocessors is available at [URL].",
+  "evidence": [
+   "Internal subprocessor registry",
+   "Vendor risk assessment reports",
+   "Signed data processing agreements",
+   "Subprocessor change notification log",
+   "Vendor management policy"
+  ],
+  "mistakes": [
+   "Failing to update the list after adding a new vendor",
+   "Omitting the process for notifying customers of changes",
+   "Lacking signed contracts for minor subprocessors"
+  ],
+  "faq": [
+   {
+    "q": "How often do you update your subprocessor list?",
+    "a": "We review our subprocessor list on a [frequency] basis or whenever a material change occurs. We provide notifications to customers at least [number] days before adding a new subprocessor that handles customer data."
+   },
+   {
+    "q": "Do you assess the security of your subprocessors?",
+    "a": "Yes. We conduct a risk assessment for every subprocessor prior to onboarding to ensure their security practices align with our internal standards and SOC 2 commitments."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Do you use subprocessors, and do you maintain a list of them? This inquiry evaluates your compliance with information security requirements for supplier relationships. Customers need to confirm that you maintain control over your supply chain and that your ISMS includes specific provisions for the secure management of cloud services and third-party vendors. The goal is to ensure that your organization has vetted these entities and that information security requirements are clearly defined, documented, and enforced within your contractual agreements with all third-party providers.",
+  "requirement": "ISO/IEC 27001:2022 addresses this through Annex A controls. A.5.19 (Information security in supplier relationships) requires the organization to define and implement processes to manage security risks associated with the use of suppliers. This includes maintaining a list of suppliers and ensuring that security requirements are agreed upon. Additionally, A.5.23 (Information security for use of cloud services) specifically requires that the security of cloud services is managed, which often involves identifying subprocessors and ensuring they adhere to the organization's information security policies. The organization must demonstrate that it has established, implemented, and maintained a process for managing these relationships, ensuring that security obligations are flowed down to all relevant third-party subprocessors.",
+  "template": "Yes. [Company name] maintains a formal register of all subprocessors as part of our supplier management process. In accordance with our ISMS, we assess the security risks of each supplier before engagement. We ensure that our information security requirements are documented in our supplier contracts. We monitor our subprocessors to ensure they continue to meet our security standards. Our current list of subprocessors, including their roles and locations, is maintained internally and provided to customers upon request via [method].",
+  "evidence": [
+   "Supplier register/inventory",
+   "Supplier risk assessment records",
+   "Contracts with security clauses",
+   "ISMS supplier management procedure",
+   "Evidence of periodic supplier review"
+  ],
+  "mistakes": [
+   "Maintaining a list that is not aligned with the Statement of Applicability",
+   "Failing to document the security requirements for cloud providers",
+   "Lack of evidence showing regular supplier monitoring"
+  ],
+  "faq": [
+   {
+    "q": "Are your subprocessors audited for security?",
+    "a": "We require our subprocessors to provide evidence of their security posture, such as SOC 2 reports or ISO 27001 certifications, as part of our initial and ongoing supplier risk assessment process."
+   },
+   {
+    "q": "How do you ensure subprocessors protect our data?",
+    "a": "We include specific information security obligations in our contracts with all subprocessors, requiring them to implement appropriate technical and organizational measures to protect data."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "Do you use subprocessors, and do you maintain a list of them? This question pertains to your readiness for the DPDP Act, 2023. Customers are seeking assurance that you have a clear understanding of the entities involved in your data processing activities. Under the upcoming regulatory framework, the ability to account for all parties handling personal data is essential for transparency and accountability. You must be prepared to demonstrate that you have the necessary contractual safeguards in place with any third-party processors to comply with the obligations regarding the processing of personal data.",
+  "requirement": "The DPDP Act, 2023, establishes requirements for engaging third parties. Section 8(2) (Engaging a Data Processor) mandates that a Data Fiduciary may engage a Data Processor only under a valid contract. This implies that the organization must have visibility into all subprocessors to ensure that each engagement is legally governed. Furthermore, Section 11 (Right to access information) grants Data Principals the right to obtain the identities of entities with whom their personal data has been shared. Therefore, maintaining an accurate and up-to-date list of subprocessors is a critical component of your readiness to fulfill these transparency obligations and demonstrate compliance with the Act's requirements for data processing agreements.",
+  "template": "Yes. [Company name] maintains a record of all subprocessors engaged in the processing of personal data. We ensure that every subprocessor is engaged under a valid contract that mandates compliance with our data protection obligations. As we prepare for the full implementation of the DPDP Act, we maintain this registry to ensure transparency. Upon request, we provide our customers with information regarding the subprocessors involved in the processing of their data in accordance with our contractual commitments and applicable legal requirements.",
+  "evidence": [
+   "Record of processing activities",
+   "Template data processing agreement",
+   "List of authorized subprocessors",
+   "Internal vendor vetting policy",
+   "Procedure for responding to data subject requests"
+  ],
+  "mistakes": [
+   "Claiming full compliance with DPDP rules prior to their effective date",
+   "Failing to map data sharing to specific subprocessors",
+   "Lacking a formal process for subprocessor contracts"
+  ],
+  "faq": [
+   {
+    "q": "Will you inform us if you change subprocessors?",
+    "a": "Yes. We maintain a process to notify our customers of any material changes to our subprocessor list, ensuring you remain informed about the entities processing your data."
+   },
+   {
+    "q": "Do your contracts with subprocessors meet DPDP requirements?",
+    "a": "We are actively updating our standard contractual terms to ensure they align with the requirements of the DPDP Act, 2023, specifically regarding the engagement of data processors."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Do you use subprocessors, and do you maintain a list of them? This is a fundamental question for GDPR compliance. As a processor, you are required to maintain high standards of transparency regarding the entities you engage to assist with your services. Customers, acting as controllers, need to verify that you have authorized subprocessors and that you have the necessary contractual mechanisms in place to ensure that these subprocessors provide sufficient guarantees to protect personal data as required by the regulation.",
+  "requirement": "GDPR Article 28 (Processor) is the primary requirement here. It stipulates that a processor shall not engage another processor without prior specific or general written authorization of the controller. If you engage a subprocessor, you must impose the same data protection obligations on that subprocessor as those set out in the contract between the controller and the processor. This requires the processor to maintain a list of subprocessors to ensure visibility and accountability. The processor must be able to demonstrate that they have conducted due diligence on these subprocessors and that the contractual 'flow-down' of security and privacy obligations is effectively implemented to protect the rights of the data subjects.",
+  "template": "Yes. [Company name] uses subprocessors to support our service delivery. We maintain an up-to-date list of these subprocessors, which is available at [URL]. All subprocessors are vetted for their security and privacy capabilities. We enter into written data processing agreements with every subprocessor, which contain contractual obligations equivalent to those in our customer agreements, ensuring the protection of personal data in accordance with GDPR Article 28. We notify our customers of any intended changes regarding the addition or replacement of subprocessors, providing an opportunity to object.",
+  "evidence": [
+   "Publicly accessible subprocessor list",
+   "Template subprocessor agreement",
+   "Due diligence documentation",
+   "Data processing agreement (DPA)",
+   "Subprocessor change notification policy"
+  ],
+  "mistakes": [
+   "Using subprocessors without prior controller authorization",
+   "Failing to impose equivalent data protection obligations",
+   "Not providing a mechanism for customers to object to new subprocessors"
+  ],
+  "faq": [
+   {
+    "q": "How can I object to a new subprocessor?",
+    "a": "If we announce a new subprocessor, we provide a [number]-day notice period. You may object to the addition by contacting [email address], and we will discuss the concerns or potential remediations."
+   },
+   {
+    "q": "Are your subprocessors located outside the EEA?",
+    "a": "Yes, some subprocessors are located globally. We ensure that appropriate transfer mechanisms, such as Standard Contractual Clauses, are in place to maintain compliance with GDPR requirements."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "Do you use subprocessors, and do you maintain a list of them? In the context of HIPAA, subprocessors that handle protected health information (PHI) are considered business associates. Customers, who are covered entities, must ensure that you have satisfactory assurances that these subcontractors will appropriately safeguard all ePHI. This question is designed to confirm that you have identified all entities that touch PHI and that you have established the required contractual safeguards to maintain the security, integrity, and confidentiality of the health information entrusted to your organization.",
+  "requirement": "HIPAA requires that business associates obtain satisfactory assurances from their subcontractors. 45 CFR 164.308(b) (Business associate contracts) mandates that you obtain written assurance that your subcontractors will safeguard ePHI. Furthermore, 45 CFR 164.314(a) (Business associate contracts or other arrangements) requires that these contracts bind the subcontractor to the same restrictions and conditions that apply to you as a business associate. This includes the requirement to report any security incidents or breaches involving PHI. Maintaining a list of these subprocessors is an essential part of your compliance program, as it allows you to demonstrate that you have properly managed and contracted with all parties handling patient information.",
+  "template": "Yes. [Company name] maintains a list of all subprocessors that act as business associates and handle PHI. We have conducted a risk assessment on these entities to ensure they safeguard ePHI in accordance with the HIPAA Security Rule. We have executed Business Associate Agreements (BAAs) with all such subprocessors, which require them to implement appropriate administrative, physical, and technical safeguards. These agreements also mandate that our subprocessors report any security incidents or breaches to us immediately. Our list of these subprocessors is reviewed [frequency] to ensure continued compliance.",
+  "evidence": [
+   "Executed Business Associate Agreements (BAAs)",
+   "Subprocessor risk assessment documentation",
+   "Internal PHI data flow map",
+   "Security incident response policy",
+   "HIPAA compliance training records"
+  ],
+  "mistakes": [
+   "Failing to sign a BAA with a subprocessor that handles PHI",
+   "Neglecting to include incident reporting requirements in subprocessor contracts",
+   "Not accounting for all third-party cloud services that store PHI"
+  ],
+  "faq": [
+   {
+    "q": "Do you require BAAs from all your subprocessors?",
+    "a": "We require a signed Business Associate Agreement from any subprocessor that has access to, or handles, protected health information on our behalf."
+   },
+   {
+    "q": "What happens if a subprocessor has a data breach?",
+    "a": "Our contracts require subprocessors to report any security incidents or breaches to us immediately, allowing us to fulfill our notification obligations to our customers and relevant authorities."
+   }
+  ]
+ }
+}

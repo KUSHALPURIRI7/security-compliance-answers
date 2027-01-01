@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do you encrypt data in transit: HIPAA answer guide</title>
+<meta name="description" content="How to answer &quot;Do you encrypt data in transit?&quot; for HIPAA: what the question is really asking, what 45 CFR 164.312(e)(1) and 45 CFR 164.312(e)(2)(ii) require, a sample answer template and the evidence reviewers expect.">
+<link rel="canonical" href="https://kushalpuriri7.github.io/security-compliance-answers/hipaa/encryption-in-transit/">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Do you encrypt data in transit: HIPAA answer guide">
+<meta property="og:description" content="How to answer &quot;Do you encrypt data in transit?&quot; for HIPAA: what the question is really asking, what 45 CFR 164.312(e)(1) and 45 CFR 164.312(e)(2)(ii) require, a sample answer template and the evidence reviewers expect.">
+<meta property="og:url" content="https://kushalpuriri7.github.io/security-compliance-answers/hipaa/encryption-in-transit/">
+<meta property="og:site_name" content="Security &amp; Compliance Answer Library">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Do you encrypt data in transit: HIPAA answer guide">
+<meta name="twitter:description" content="How to answer &quot;Do you encrypt data in transit?&quot; for HIPAA: what the question is really asking, what 45 CFR 164.312(e)(1) and 45 CFR 164.312(e)(2)(ii) require, a sample answer template and the evidence reviewers expect.">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="stylesheet" href="/security-compliance-answers/assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Do you encrypt data in transit: HIPAA answer guide","description":"How to answer \"Do you encrypt data in transit?\" for HIPAA: what the question is really asking, what 45 CFR 164.312(e)(1) and 45 CFR 164.312(e)(2)(ii) require, a sample answer template and the evidence reviewers expect.","dateModified":"2027-01-01","inLanguage":"en","author":{"@type":"Person","name":"Kushal Puri"},"publisher":{"@type":"Organization","name":"CiteTrust","url":"https://citetrust-app.cloud.run"},"mainEntityOfPage":"https://kushalpuriri7.github.io/security-compliance-answers/hipaa/encryption-in-transit/","about":["HIPAA Security, Privacy and Breach Notification Rules (45 CFR Parts 160 and 164)","Encryption"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is \"Do you encrypt data in transit?\" asking in a HIPAA context?","acceptedAnswer":{"@type":"Answer","text":"HIPAA requires covered entities and their business associates to protect the integrity and confidentiality of electronic protected health information (ePHI). This question is designed to verify that you have addressed the transmission security requirements of the HIPAA Security Rule. Because ePHI is highly sensitive, your customers need to know that you have implemented technical safeguards to prevent unauthorized access while data is being transmitted over open networks. Demonstrating your compliance with these standards is a critical step in maintaining your status as a trusted business associate and ensuring your customers can meet their own HIPAA obligations."}},{"@type":"Question","name":"What does HIPAA require regarding: Do you encrypt data in transit?","acceptedAnswer":{"@type":"Answer","text":"The HIPAA Security Rule at 45 CFR 164.312(e)(1) mandates that you implement technical security measures to guard against unauthorized access to ePHI that is being transmitted over an electronic communications network. Furthermore, 45 CFR 164.312(e)(2)(ii) classifies encryption in transmission as an 'addressable' implementation specification. This means you must assess whether encryption is a reasonable and appropriate safeguard for your specific environment. If you determine it is appropriate—which is standard practice for SaaS providers—you must implement it. You must document this assessment and your decision-making process to show that you have carefully considered the risks to ePHI and implemented necessary protections to ensure its security during transit."}},{"@type":"Question","name":"What does 'addressable' mean in this context?","acceptedAnswer":{"@type":"Answer","text":"Addressable does not mean optional. It means you must evaluate whether the requirement is reasonable and appropriate for your system. If it is, you must implement it. If not, you must document why and implement an equivalent alternative."}},{"@type":"Question","name":"Is TLS enough to meet HIPAA requirements?","acceptedAnswer":{"@type":"Answer","text":"TLS is a standard method for meeting the transmission security requirement. However, your documentation should show that you have evaluated the risk and concluded that this level of encryption is appropriate for protecting ePHI."}}]}</script>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="nav">
+<a class="logo" href="/security-compliance-answers/">Security &amp; Compliance <span>Answer Library</span></a>
+<nav aria-label="Frameworks">
+<a href="/security-compliance-answers/soc2/">SOC 2</a>
+<a href="/security-compliance-answers/iso27001/">ISO 27001</a>
+<a href="/security-compliance-answers/dpdp/">DPDP Act</a>
+<a href="/security-compliance-answers/gdpr/">GDPR</a>
+<a href="/security-compliance-answers/hipaa/">HIPAA</a>
+<a href="https://citetrust-app.cloud.run" rel="noopener">CiteTrust</a>
+</nav>
+</div>
+
+</div>
+</header>
+<main class="wrap">
+
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/security-compliance-answers/">Home</a> › <a href="/security-compliance-answers/hipaa/">HIPAA</a> › Encryption</nav>
+<p><span class="badge">HIPAA</span><span class="badge dom">Encryption</span></p>
+<h1>Do you encrypt data in transit? <span class="muted" style="font-weight:500">(HIPAA)</span></h1>
+<div class="card answer">
+<strong>Short answer:</strong> For HIPAA, this question is assessed mainly against <strong>45 CFR 164.312(e)(1)</strong> (Transmission security) and <strong>45 CFR 164.312(e)(2)(ii)</strong> (Encryption in transmission (Addressable)). Many HIPAA Security Rule implementation specifications are 'addressable', which means you must assess whether they are reasonable and appropriate, implement them if so, and document the decision. Check the current text of the rule before relying on it.
+</div>
+
+<h2>What this question is really asking</h2>
+<p>HIPAA requires covered entities and their business associates to protect the integrity and confidentiality of electronic protected health information (ePHI). This question is designed to verify that you have addressed the transmission security requirements of the HIPAA Security Rule. Because ePHI is highly sensitive, your customers need to know that you have implemented technical safeguards to prevent unauthorized access while data is being transmitted over open networks. Demonstrating your compliance with these standards is a critical step in maintaining your status as a trusted business associate and ensuring your customers can meet their own HIPAA obligations.</p>
+
+<h2>What HIPAA requires</h2>
+<p>The HIPAA Security Rule at 45 CFR 164.312(e)(1) mandates that you implement technical security measures to guard against unauthorized access to ePHI that is being transmitted over an electronic communications network. Furthermore, 45 CFR 164.312(e)(2)(ii) classifies encryption in transmission as an 'addressable' implementation specification. This means you must assess whether encryption is a reasonable and appropriate safeguard for your specific environment. If you determine it is appropriate—which is standard practice for SaaS providers—you must implement it. You must document this assessment and your decision-making process to show that you have carefully considered the risks to ePHI and implemented necessary protections to ensure its security during transit.</p>
+<div class="tablewrap citations"><table>
+<thead><tr><th>Reference</th><th>Title</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td>45 CFR 164.312(e)(1)</td><td>Transmission security</td><td>Guard against unauthorized access to ePHI transmitted over an electronic communications network.</td></tr>
+<tr><td>45 CFR 164.312(e)(2)(ii)</td><td>Encryption in transmission (Addressable)</td><td>Implement a mechanism to encrypt ePHI whenever deemed appropriate.</td></tr>
+</tbody></table></div>
+<p class="sources">Primary source: <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164" rel="noopener">HIPAA Rules, 45 CFR Parts 160 and 164 (eCFR)</a>. Written for health-tech and SaaS vendors that handle protected health information for US covered entities, usually as business associates.</p>
+
+<h2>Sample answer template</h2>
+<div class="template">
+<span class="tlabel">TEMPLATE: REPLACE EVERY [PLACEHOLDER]</span>
+<p>We protect all ePHI in transit by enforcing encryption using <mark>[Encryption Protocol/TLS 1.2+]</mark>. We have performed a security risk assessment in accordance with the HIPAA Security Rule, and we have determined that encryption is a necessary and appropriate safeguard for our environment. We maintain <mark>[Frequency]</mark> monitoring of our transmission channels and ensure that all data is encrypted before it enters any electronic communications network. We document our security configuration and testing as part of our HIPAA compliance program, ensuring that we meet the standards for transmission security and protect ePHI from unauthorized access at all times.</p>
+</div>
+<p class="muted">This is a template, not a statement about any company. Keep only what is true for you, replace every placeholder with your real tools, roles and timeframes, and cite the policy that supports the answer.</p>
+
+<h2>Evidence reviewers may expect</h2>
+<ul class="check">
+<li>Documented HIPAA security risk assessment</li>
+<li>Technical specifications of encryption protocols</li>
+<li>Network security configuration documentation</li>
+<li>Evidence of regular vulnerability and security scans</li>
+<li>Business Associate Agreement (BAA) documentation</li>
+<li>TLS configuration and certificate settings</li>
+<li>HTTPS enforcement and HSTS settings</li>
+</ul>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Failing to document the 'addressable' assessment process.</li>
+<li>Assuming encryption is optional because it is 'addressable'.</li>
+<li>Not linking encryption to the protection of ePHI specifically.</li>
+</ul>
+
+<section class="cta">
+<h2>Answer this automatically from your own policies with CiteTrust</h2>
+<p>CiteTrust drafts security-questionnaire answers from your company's own policies, so each reply can point back to the policy text that supports it. Review every draft before you send it.</p>
+<a class="btn" href="https://citetrust-app.cloud.run" rel="noopener">Try CiteTrust for "Do you encrypt data in transit"</a>
+</section>
+
+<h2>Frequently asked questions</h2>
+<details><summary>What does 'addressable' mean in this context?</summary><p>Addressable does not mean optional. It means you must evaluate whether the requirement is reasonable and appropriate for your system. If it is, you must implement it. If not, you must document why and implement an equivalent alternative.</p></details>
+<details><summary>Is TLS enough to meet HIPAA requirements?</summary><p>TLS is a standard method for meeting the transmission security requirement. However, your documentation should show that you have evaluated the risk and concluded that this level of encryption is appropriate for protecting ePHI.</p></details>
+
+<h2>Related questions</h2>
+<h3>Same question under other frameworks</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/soc2/encryption-in-transit/">Do you encrypt data in transit?: SOC 2</a></li>
+<li><a href="/security-compliance-answers/iso27001/encryption-in-transit/">Do you encrypt data in transit?: ISO 27001</a></li>
+<li><a href="/security-compliance-answers/dpdp/encryption-in-transit/">Do you encrypt data in transit?: DPDP Act</a></li>
+<li><a href="/security-compliance-answers/gdpr/encryption-in-transit/">Do you encrypt data in transit?: GDPR</a></li>
+</ul>
+<h3>More HIPAA questions about encryption</h3>
+<ul class="related">
+<li><a href="/security-compliance-answers/hipaa/encryption-at-rest/">Do you encrypt data at rest?</a></li>
+<li><a href="/security-compliance-answers/hipaa/">All HIPAA questions</a></li>
+</ul>
+
+</main>
+<footer class="site">
+<div class="wrap">
+<p><strong>By Kushal Puri, founder of CiteTrust</strong> · <a href="https://citetrust-app.cloud.run" rel="noopener">citetrust-app.cloud.run</a></p>
+<p>Free guides: <a href="https://kushalpuriri7.github.io/soc2-readiness-assessment/">SOC 2 Readiness Checker</a> · <a href="https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/">DPDP Privacy Notice Generator</a> · <a href="https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/">India DPDP Readiness Report 2027</a> · <a href="/security-compliance-answers/llms.txt">llms.txt</a></p>
+<p class="disclaimer">Disclaimer: this library is general information for security and compliance teams, not legal advice. Framework requirements depend on your scope, contracts and circumstances. Check the official sources and consult a qualified professional before relying on any answer. Sample answers are templates with placeholders, not statements about any company.</p>
+</div>
+</footer>
+</body>
+</html>

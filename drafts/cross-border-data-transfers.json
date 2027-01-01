@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "In the context of a SOC 2 examination, this question assesses whether your organization has established effective controls to manage the risks associated with moving data across jurisdictions. Auditors and reviewers are focused on the Privacy criteria regarding disclosure to third parties and how you identify and retain confidential information under C1.1. They want to verify that your system protects data integrity and confidentiality regardless of where it is processed. A strong response demonstrates that you have documented procedures for data handling, clear accountability for cross-border flows, and evidence that these controls are consistently applied to maintain the security and privacy commitments made to your customers.",
+  "requirement": "Under SOC 2, organizations must demonstrate that they have identified and maintained confidentiality commitments as per C1.1 and managed disclosures to third parties under the Privacy criteria. When data crosses borders, the organization must show that the controls protecting that data remain effective regardless of the geographic location. This requires documented policies and procedures that define how data is classified, transferred, and stored. The auditor looks for evidence that the organization has assessed the risks associated with third-party subprocessors and ensures that the privacy commitments made to the customer are upheld through contractual obligations and technical controls that prevent unauthorized access or disclosure during transit and at rest.",
+  "template": "We manage cross-border data transfers by maintaining a comprehensive inventory of subprocessors. Our [Company Name] privacy program ensures that all data transfers are governed by internal policies that meet our confidentiality commitments. We perform [frequency] reviews of our subprocessor locations to ensure alignment with our security posture. All transfers are protected by [encryption method] and governed by our standard DPA which mandates that all downstream parties adhere to our security standards. We maintain a list of all subprocessor locations in our [document name], which is available upon request.",
+  "evidence": [
+   "Subprocessor list with geographic locations",
+   "Data Processing Agreement (DPA) template",
+   "Privacy policy documentation",
+   "Vendor risk assessment reports",
+   "Data classification policy"
+  ],
+  "mistakes": [
+   "Failing to disclose the specific locations of data centers",
+   "Neglecting to include confidentiality clauses in vendor contracts",
+   "Lacking a formal process for vetting international subprocessors"
+  ],
+  "faq": [
+   {
+    "q": "Does SOC 2 require specific international transfer agreements?",
+    "a": "SOC 2 does not mandate specific legal instruments like SCCs; however, it requires that you meet your stated privacy and confidentiality commitments. Auditors will verify that you have controls in place to ensure third parties uphold these commitments."
+   },
+   {
+    "q": "How is subprocessor oversight tested?",
+    "a": "Auditors test the controls over the identification and monitoring of third parties. This typically involves reviewing your vendor management policy, evidence of due diligence, and the contractual agreements that bind subprocessors to your security and privacy requirements."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "Under ISO/IEC 27001, this question probes the maturity of your Information Security Management System regarding information transfer and the protection of personally identifiable information. An auditor seeks evidence that you have identified the risks of cross-border data movement and implemented appropriate technical and organizational measures as outlined in controls A.5.14 and A.5.34. They are looking to confirm that your ISMS encompasses the entire lifecycle of data, including its geographic transit. A successful answer demonstrates that you have performed a formal risk assessment, established secure transfer protocols, and maintained oversight to ensure that data remains protected according to your defined information security policy.",
+  "requirement": "ISO/IEC 27001:2022 requires organizations to establish and maintain controls for information security. Specifically, A.5.14 Information transfer addresses the need for secure transfer mechanisms to prevent loss or unauthorized access. Furthermore, A.5.34 Privacy and protection of PII requires the organization to ensure that personal data is processed in accordance with legal and regulatory requirements. When data is transferred across borders, the ISMS must account for these risks by implementing appropriate technical and organizational measures. Organizations must demonstrate that they have identified the locations of data processing and have implemented controls to maintain the integrity and confidentiality of the information throughout the transfer lifecycle.",
+  "template": "At [Company Name], we manage information transfer risks in accordance with our ISMS. We utilize [encryption protocol] for all data in transit. Our approach to cross-border transfers is defined in our [policy name], which ensures that all PII is handled according to international standards. We maintain a register of all locations where [data type] is processed. All international subprocessors are vetted through our [process name] and are contractually obligated to follow our security requirements as outlined in our [agreement name].",
+  "evidence": [
+   "Information Transfer Policy",
+   "Asset register including geographic locations",
+   "Supplier security assessment records",
+   "Network encryption configuration standards",
+   "Statement of Applicability"
+  ],
+  "mistakes": [
+   "Omitting cross-border transfers from the risk assessment",
+   "Failing to update the supplier register after changing vendors",
+   "Not documenting encryption standards for international transit"
+  ],
+  "faq": [
+   {
+    "q": "Does ISO 27001 certify international transfer compliance?",
+    "a": "ISO 27001 certifies that your ISMS is effective at managing information security risks. It does not certify compliance with specific regional data transfer laws, but it provides the framework to manage the security risks associated with those transfers."
+   },
+   {
+    "q": "Are there specific controls for cross-border data?",
+    "a": "While ISO 27001 does not have a single 'cross-border' control, A.5.14 and A.5.34 require you to manage the security of information transfers and PII protection, which collectively cover the risks inherent in international data movement."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "This inquiry evaluates your compliance posture regarding the stringent requirements for cross-border data flows under the DPDP Act and the upcoming DPDP Rules. Reviewers and regulators are checking if you have established the necessary legal and operational frameworks to process personal data outside India while ensuring that the rights of data principals are not compromised. They want to see that you understand the specific restrictions and obligations imposed by the Act and its associated rules. A good answer demonstrates proactive readiness by detailing your mechanisms for lawful transfer, compliance with local data protection standards, and your ability to uphold governance obligations post-2027.",
+  "requirement": "The DPDP Act, 2023, Section 16, grants the Central Government authority to restrict the transfer of personal data to specific territories. Organizations must prepare for these potential restrictions by maintaining transparency regarding data processing locations. DPDP Rules, 2025, Rule 15, further clarifies that transfers outside India will be subject to specific requirements as notified by the government. Until these provisions are fully in force, organizations should focus on data mapping, identifying all international subprocessors, and ensuring that their data processing agreements are flexible enough to accommodate future regulatory changes regarding notified countries and territories.",
+  "template": "We are actively monitoring the implementation of the DPDP Act, 2023. Our current data processing activities are documented in our [document name], which tracks data flows to [countries]. We are preparing for the requirements of Rule 15 by ensuring our [contract type] includes provisions for compliance with Indian law. [Company Name] maintains a strict data governance framework to ensure that we can pivot our transfer mechanisms should the Central Government issue notifications regarding restricted territories. We are committed to maintaining data sovereignty as defined by the evolving regulatory landscape in India.",
+  "evidence": [
+   "Data flow map showing international destinations",
+   "List of international subprocessors",
+   "Internal DPDP readiness assessment",
+   "Standard DPA with India-specific addenda",
+   "Privacy notice for Indian data principals"
+  ],
+  "mistakes": [
+   "Claiming full compliance before the rules are fully in force",
+   "Ignoring potential restrictions on notified countries",
+   "Failing to maintain a clear record of data processing locations"
+  ],
+  "faq": [
+   {
+    "q": "Are cross-border transfers currently restricted under DPDP?",
+    "a": "The government has the power to restrict transfers to specific countries under Section 16 of the DPDP Act. You should monitor government notifications, as these restrictions will define the allowable scope for international data flows."
+   },
+   {
+    "q": "What should we include in our contracts now?",
+    "a": "It is prudent to include clauses that mandate cooperation with regulatory requests and allow for the modification of transfer mechanisms to align with future government notifications issued under the DPDP Rules."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "Under the GDPR, this question is critical for customers acting as data controllers who must ensure their processors maintain an equivalent level of protection when data leaves the EEA. Reviewers are verifying that you have a legal basis for such transfers, such as adequacy decisions or appropriate safeguards like Standard Contractual Clauses, as required by Article 44. They are assessing your accountability and the robustness of your data processing agreements. A high-quality response clearly outlines the mechanisms you use to protect data, ensures that transfers are documented, and proves that you have the necessary protections in place to mitigate risks to individual privacy rights.",
+  "requirement": "Under GDPR Article 44, transfers of personal data to third countries must comply with Chapter V. Organizations must rely on Article 45 (adequacy decisions) or Article 46 (appropriate safeguards like SCCs) to ensure that the level of protection afforded by the GDPR is not undermined. Organizations are expected to conduct transfer impact assessments where necessary to ensure the destination country provides essentially equivalent protection. Furthermore, Article 32 requires the implementation of technical and organizational measures appropriate to the risk. Documentation of these mechanisms, including signed DPAs with subprocessors, is essential for proving compliance to supervisory authorities and customers.",
+  "template": "We ensure lawful cross-border transfers by adhering to GDPR Chapter V. For transfers to countries without an adequacy decision, we utilize [Standard Contractual Clauses/Binding Corporate Rules] as our primary safeguard. We maintain a detailed record of all international data transfers and have conducted a [transfer impact assessment] for our primary [cloud provider/region]. Our [Company Name] DPA includes specific modules for international transfers to ensure that our subprocessors provide adequate protections. We monitor developments in EU law to ensure our transfer mechanisms remain valid and effective.",
+  "evidence": [
+   "Signed Standard Contractual Clauses (SCCs)",
+   "Transfer Impact Assessment (TIA) report",
+   "Data Processing Agreement (DPA)",
+   "Subprocessor list with legal transfer basis",
+   "Technical security measures documentation"
+  ],
+  "mistakes": [
+   "Relying on expired transfer mechanisms",
+   "Failing to conduct a TIA for high-risk transfers",
+   "Not having a signed DPA with international subprocessors"
+  ],
+  "faq": [
+   {
+    "q": "Are SCCs sufficient for all transfers?",
+    "a": "SCCs are a valid mechanism under Article 46, but you must also assess whether the laws of the destination country allow the importer to comply with those clauses, often necessitating a Transfer Impact Assessment."
+   },
+   {
+    "q": "What is the role of the DPA in transfers?",
+    "a": "The DPA serves as the contractual vehicle to implement the safeguards required by Article 46. It ensures that the processor is legally bound to protect the data according to the controller’s instructions and GDPR standards."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "For HIPAA, this question centers on your role as a business associate and your responsibility to safeguard protected health information during cross-border operations. A healthcare customer’s compliance officer needs to ensure that any transfer of health data does not violate the security and privacy rules, specifically regarding the business associate contract requirements under 45 CFR 164.308(b). They are looking for assurance that you have implemented technical safeguards to keep health information secure during transit and at rest in foreign locations. A strong answer demonstrates that you maintain strict access controls, encryption, and contractual protections that extend to all locations where data is processed.",
+  "requirement": "HIPAA requires covered entities and business associates to protect the confidentiality, integrity, and availability of ePHI. Under 45 CFR 164.308(b), business associates must obtain satisfactory assurances, through a written contract, that their subcontractors will appropriately safeguard ePHI. While HIPAA does not explicitly prohibit cross-border transfers, it requires that the business associate maintains full accountability for the ePHI regardless of where it is processed. The organization must ensure that any international subprocessor is bound by a Business Associate Agreement (BAA) that mandates the same level of security and privacy protections as required by the HIPAA Security Rule.",
+  "template": "At [Company Name], we treat all ePHI with the same level of security regardless of the processing location. We require all international subprocessors to sign a Business Associate Agreement (BAA) that mandates adherence to HIPAA requirements. Our [security policy] ensures that we maintain visibility and control over ePHI at all times. We perform [frequency] audits of our subprocessors to verify that their technical and physical safeguards meet our internal standards. Any international transfer of ePHI is protected by [encryption technology] to ensure compliance with our security obligations.",
+  "evidence": [
+   "Signed Business Associate Agreement (BAA)",
+   "Subprocessor risk assessment documentation",
+   "Encryption policy for ePHI in transit",
+   "Internal audit report of subprocessor controls",
+   "Data inventory of ePHI locations"
+  ],
+  "mistakes": [
+   "Assuming a standard DPA is sufficient without a HIPAA BAA",
+   "Failing to vet the security controls of international subcontractors",
+   "Neglecting to include international vendors in the HIPAA risk analysis"
+  ],
+  "faq": [
+   {
+    "q": "Does HIPAA forbid storing ePHI outside the US?",
+    "a": "HIPAA does not explicitly prohibit storing or processing ePHI outside the United States. However, the covered entity and its business associates remain fully responsible for ensuring that the ePHI is protected according to the Security Rule."
+   },
+   {
+    "q": "Is a BAA required for international vendors?",
+    "a": "Yes. If an international vendor meets the definition of a business associate because they handle ePHI on your behalf, you must have a written BAA in place, regardless of the vendor's physical location."
+   }
+  ]
+ }
+}

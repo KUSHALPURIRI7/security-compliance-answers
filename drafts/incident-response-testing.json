@@ -1,0 +1,137 @@
+{
+ "soc2": {
+  "asking": "How does your organization validate the effectiveness of its incident response procedures under the SOC 2 framework? Auditors look for evidence that your defined incident response program is not just documented, but actively tested to ensure it functions as intended. This process confirms that your team can identify, contain, and recover from security events while maintaining the integrity and availability of the system. Demonstrating a recurring schedule of testing and subsequent updates to your documentation provides the necessary assurance that your operational controls are suitably designed and effectively operating throughout the reporting period.",
+  "requirement": "To meet the SOC 2 criteria, specifically CC7.4 regarding the execution of a defined incident response program and CC7.5 regarding recovery and improvement, organizations must demonstrate that their incident response procedures are tested periodically. While the criteria do not mandate a specific testing frequency or method, they require evidence that the organization evaluates its ability to respond to and recover from identified security incidents. This involves conducting simulations or tabletop exercises, documenting findings, and implementing corrective actions to improve the response plan. Auditors examine these artifacts to verify that the control is not only designed to address potential threats but is also actively maintained and refined based on real-world or simulated outcomes to ensure continuous protection of customer data.",
+  "template": "We perform [frequency] tabletop exercises to validate our incident response procedures, as required by our internal control framework. These exercises involve [key departments], simulating various threat scenarios to test our identification, containment, and recovery capabilities. Post-exercise, we document lessons learned and update our incident response plan to address any identified gaps. All exercise reports are reviewed by [management/security team] to ensure continuous improvement. We maintain records of attendance, exercise scenarios, and remediation tracking as part of our ongoing commitment to the security and availability of our systems.",
+  "evidence": [
+   "Tabletop exercise agendas",
+   "Attendance records for simulation exercises",
+   "Incident response exercise after-action reports",
+   "Documented updates to incident response procedures",
+   "Annual schedule of planned security exercises"
+  ],
+  "mistakes": [
+   "Providing a plan that has never been tested",
+   "Failing to document lessons learned from exercises",
+   "Inconsistent attendance records for key stakeholders"
+  ],
+  "faq": [
+   {
+    "q": "Do you need to perform full-scale penetration tests to satisfy SOC 2 incident response requirements?",
+    "a": "No. While penetration testing is a common security practice, CC7.4 and CC7.5 focus on the maturity of your incident response process. Tabletop exercises are often sufficient to demonstrate that your team knows how to respond and recover when an incident is detected."
+   },
+   {
+    "q": "What happens if we don't have a formal testing schedule?",
+    "a": "An auditor may identify this as a control deficiency. Without a recurring schedule, you cannot provide evidence that your incident response program is operating effectively over the course of the audit period."
+   }
+  ]
+ },
+ "iso27001": {
+  "asking": "How does your organization fulfill the requirements for incident management planning and preparation under ISO/IEC 27001:2022? Certification auditors assess whether you have established a systematic approach to handle information security incidents. This involves verifying that your team is prepared to respond to incidents and that you actively learn from these events to improve your security posture. Providing evidence of regular exercises, documented reports, and subsequent updates to your incident management processes demonstrates that you are effectively monitoring and improving your information security management system (ISMS) in alignment with international standards.",
+  "requirement": "ISO/IEC 27001:2022 requires organizations to manage information security incidents through planning and preparation (A.5.24) and by learning from those incidents (A.5.27). Testing the incident response plan is a fundamental component of ensuring that the preparation is effective. Organizations must perform regular exercises to validate that their response procedures are understood, applicable, and capable of mitigating security risks. The findings from these tests must be analyzed to identify weaknesses, and the organization is required to update its processes accordingly. This iterative cycle of planning, testing, and learning ensures that the ISMS remains resilient against evolving threats and maintains alignment with the organization’s established security objectives.",
+  "template": "In accordance with our ISMS, we conduct [frequency] incident response exercises. These sessions are designed to test our readiness as outlined in A.5.24, involving [roles] to simulate realistic threat scenarios. Following each exercise, we conduct a debrief to capture lessons learned, satisfying the requirements of A.5.27. Any necessary adjustments to our incident management procedures are tracked and implemented by [department]. We maintain a repository of exercise documentation, including scenarios, participant feedback, and action items, which are reviewed during our management review meetings to ensure the ongoing effectiveness of our incident response capabilities.",
+  "evidence": [
+   "Incident management exercise reports",
+   "Evidence of management review of exercise outcomes",
+   "Records of process updates following simulations",
+   "Defined schedule for periodic incident testing",
+   "List of personnel trained in incident response"
+  ],
+  "mistakes": [
+   "Treating incident testing as a one-time activity",
+   "Failing to link exercise outcomes to procedure updates",
+   "Excluding relevant stakeholders from the exercise"
+  ],
+  "faq": [
+   {
+    "q": "Does ISO/IEC 27001:2022 mandate a specific type of incident test?",
+    "a": "No. The standard requires you to plan and prepare for incidents and learn from them. The specific testing methodology should be based on your risk assessment and the nature of your information assets."
+   },
+   {
+    "q": "How do I prove that I am learning from incidents?",
+    "a": "You prove this by maintaining documentation that links the findings of your exercises or real-world incidents to specific changes made in your incident response plans, policies, or technical controls."
+   }
+  ]
+ },
+ "dpdp": {
+  "asking": "How does your organization demonstrate its commitment to technical and organizational measures under India's DPDP Act, 2023? As a Data Fiduciary, you are expected to implement robust security practices to protect personal data. While the Act provides a high-level obligation to maintain reasonable security, customers look for evidence that your incident response program is not just theoretical. Regular testing of your ability to respond to and mitigate data breaches is a critical component of demonstrating that you have implemented the necessary organizational measures to observe the Act and protect the data entrusted to you.",
+  "requirement": "Section 8(4) of the DPDP Act, 2023 requires Data Fiduciaries to implement appropriate technical and organizational measures to ensure the security of personal data. Testing the incident response plan is a vital organizational measure that ensures the company can effectively manage a data breach or security incident. By conducting regular exercises, the organization verifies its ability to identify, contain, and report incidents as required by law. These tests allow the organization to identify vulnerabilities in its response strategy and refine its measures to minimize the risk of harm to data principals. Documenting these exercises serves as evidence of the organization's proactive efforts to maintain security and compliance.",
+  "template": "We prioritize the security of personal data by implementing organizational measures as required by the DPDP Act, 2023. Our approach includes [frequency] testing of our incident response protocols to ensure we can effectively manage security events. These exercises simulate potential data breaches to evaluate our response time, communication channels, and mitigation strategies. The results are documented and reviewed by our [security team] to ensure our measures remain appropriate for the risks identified. We are committed to maintaining these standards and continuously improving our response capabilities to protect the personal data of our users.",
+  "evidence": [
+   "Incident response exercise reports",
+   "Internal audit logs of security testing",
+   "Documented breach response procedures",
+   "Records of staff training on incident protocols",
+   "Evidence of post-incident procedure reviews"
+  ],
+  "mistakes": [
+   "Assuming the law does not require proactive testing",
+   "Failing to document the results of incident simulations",
+   "Not aligning incident response with data privacy requirements"
+  ],
+  "faq": [
+   {
+    "q": "Does the DPDP Act explicitly require tabletop exercises?",
+    "a": "The Act requires appropriate technical and organizational measures. Regular testing is widely considered a best practice and a necessary organizational measure to ensure you can meet your obligations under Section 8(4)."
+   },
+   {
+    "q": "When do these requirements become fully active?",
+    "a": "While the DPDP Act is in effect, the majority of the business obligations under the Act and its Rules apply from 13 May 2027. We are currently implementing these measures to ensure compliance by that date."
+   }
+  ]
+ },
+ "gdpr": {
+  "asking": "How does your organization ensure the resilience and availability of processing systems as required by GDPR Article 32? GDPR requires controllers and processors to implement appropriate technical and organizational measures to ensure a level of security appropriate to the risk. Testing the effectiveness of your incident response plan is a key activity to demonstrate that you can restore availability and access to personal data in a timely manner following an incident. Customers expect evidence that you regularly test your procedures to ensure they remain effective against current threats.",
+  "requirement": "GDPR Article 32 explicitly mandates that organizations implement a process for regularly testing, assessing, and evaluating the effectiveness of technical and organizational measures for ensuring the security of processing. An incident response plan is a core organizational measure. By testing this plan through simulations or exercises, the organization fulfills the requirement to verify that it can restore the availability and access to personal data in the event of a physical or technical incident. These tests provide the necessary evidence to demonstrate that the organization has considered the risks and has a proven, reliable method for responding to security incidents, thereby protecting the rights and freedoms of data subjects.",
+  "template": "We maintain a robust incident response program that is tested [frequency] to ensure the effectiveness of our security measures, in alignment with GDPR Article 32. Our testing activities include [type of exercise], which evaluates our ability to detect, contain, and recover from incidents that could impact the availability or integrity of personal data. We document the outcomes of these tests and use the findings to update our response strategies. This ongoing evaluation process ensures that our technical and organizational measures remain effective and appropriate for the evolving threat landscape, supporting our commitment to data protection.",
+  "evidence": [
+   "Records of periodic incident response testing",
+   "After-action reports from security simulations",
+   "Documented improvements to response procedures",
+   "Evidence of regular security awareness training",
+   "Risk assessment documentation linked to testing"
+  ],
+  "mistakes": [
+   "Ignoring the requirement to test 'effectiveness'",
+   "Failing to update plans after a failed test",
+   "Not maintaining documentation for auditor review"
+  ],
+  "faq": [
+   {
+    "q": "Why is testing incident response specifically mentioned for GDPR?",
+    "a": "Article 32 requires you to test the effectiveness of your measures. If your incident response plan is not tested, you cannot prove that your measures are effective at restoring availability as the regulation demands."
+   },
+   {
+    "q": "Does this apply to me if I am a processor?",
+    "a": "Yes. GDPR Article 32 applies to both controllers and processors. As a processor, you are required to implement appropriate measures to ensure the security of the processing you perform on behalf of your customers."
+   }
+  ]
+ },
+ "hipaa": {
+  "asking": "How does your organization comply with the HIPAA Security Rule requirements for incident procedures and periodic evaluation? HIPAA mandates that you identify and respond to security incidents and perform periodic evaluations of your security policies. Customers expect evidence that you have a tested incident response plan to ensure you can mitigate harm and document outcomes when a security incident occurs. Providing evidence of your testing activities confirms that you are meeting your obligations to evaluate the effectiveness of your security procedures in protecting protected health information (PHI).",
+  "requirement": "Under 45 CFR 164.308(a)(6), organizations must implement policies and procedures to address security incidents, including identifying, responding to, and mitigating harm. Furthermore, 45 CFR 164.308(a)(8) requires periodic technical and non-technical evaluations of the security policies and procedures. Testing the incident response plan serves as a critical component of these evaluations. By conducting regular exercises, the organization ensures its incident procedures are effective and appropriate. This practice allows the organization to refine its response to suspected or known incidents, ensuring the protection of PHI and maintaining compliance with the HIPAA Security Rule through documented, repeatable processes that are evaluated periodically.",
+  "template": "We maintain incident response procedures as required by 45 CFR 164.308(a)(6) and conduct periodic evaluations of these procedures in accordance with 45 CFR 164.308(a)(8). We perform [frequency] tabletop exercises to test our response to potential security incidents involving PHI. These exercises allow us to assess our ability to mitigate harm and document outcomes. Findings from these evaluations are used to update our incident response plan, ensuring our security controls remain effective. We maintain comprehensive documentation of our testing activities, which are available for review to demonstrate our ongoing commitment to the security and privacy of protected health information.",
+  "evidence": [
+   "Incident response exercise reports",
+   "Documentation of periodic security evaluations",
+   "Records of incident mitigation actions taken",
+   "Evidence of updates to response procedures",
+   "Training records for incident response team"
+  ],
+  "mistakes": [
+   "Failing to conduct periodic evaluations of procedures",
+   "Not documenting the outcomes of incident tests",
+   "Treating HIPAA compliance as a static requirement"
+  ],
+  "faq": [
+   {
+    "q": "Is testing the incident response plan a mandatory HIPAA requirement?",
+    "a": "While the Security Rule does not use the term 'tabletop exercise,' it requires periodic evaluation of your security policies and procedures. Testing is the most effective way to satisfy this requirement for your incident response program."
+   },
+   {
+    "q": "What is the primary goal of these tests under HIPAA?",
+    "a": "The goal is to ensure you can identify, respond to, and mitigate the harm of a security incident, thereby protecting the confidentiality, integrity, and availability of protected health information."
+   }
+  ]
+ }
+}
